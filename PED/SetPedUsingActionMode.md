@@ -17,4 +17,3 @@ p2 is usually -1 in the scripts. action is either 0 or "DEFAULT_ACTION".
 * **p1**: 
 * **p2**: 
 * **action**: 
-

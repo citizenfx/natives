@@ -15,4 +15,3 @@ Sets the range at which members will automatically leave the group.
 ## Parameters
 * **groupHandle**: 
 * **separationRange**: 
-

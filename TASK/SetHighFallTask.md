@@ -14,4 +14,3 @@ void SET_HIGH_FALL_TASK(Ped ped, Any duration, Any p2, Any p3);
 * **duration**: 
 * **p2**: 
 * **p3**: 
-

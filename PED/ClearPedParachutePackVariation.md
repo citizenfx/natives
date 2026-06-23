@@ -11,4 +11,3 @@ void CLEAR_PED_PARACHUTE_PACK_VARIATION(Ped ped);
 
 ## Parameters
 * **ped**: 
-

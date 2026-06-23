@@ -15,4 +15,3 @@ Disables selecting the given weapon. Ped isn't forced to put the gun away. Howev
 * **ped**: 
 * **weaponHash**: 
 * **toggle**: 
-

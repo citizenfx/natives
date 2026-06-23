@@ -18,4 +18,3 @@ void SET_ENTITY_COORDS_WITHOUT_PLANTS_RESET(Entity entity, float xPos, float yPo
 * **deadFlag**: 
 * **ragdollFlag**: 
 * **clearArea**: 
-

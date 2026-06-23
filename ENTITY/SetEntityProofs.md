@@ -24,4 +24,3 @@ p7 is to to '1' in am_mp_property_ext/int: entity::set_entity_proofs(uParam0->f_
 * **steamProof**: 
 * **p7**: 
 * **drownProof**: 
-

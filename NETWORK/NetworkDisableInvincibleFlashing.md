@@ -12,4 +12,3 @@ void NETWORK_DISABLE_INVINCIBLE_FLASHING(Player player, BOOL toggle);
 ## Parameters
 * **player**: 
 * **toggle**: 
-

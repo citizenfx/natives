@@ -12,4 +12,3 @@ void SET_BLIP_ROUTE_COLOUR(Blip blip, int colour);
 ## Parameters
 * **blip**: 
 * **colour**: 
-

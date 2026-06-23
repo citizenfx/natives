@@ -11,4 +11,3 @@ void REMOVE_ANIM_DICT(char* animDict);
 
 ## Parameters
 * **animDict**: 
-

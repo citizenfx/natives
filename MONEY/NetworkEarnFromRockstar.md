@@ -10,4 +10,3 @@ void NETWORK_EARN_FROM_ROCKSTAR(int amount);
 
 ## Parameters
 * **amount**: 
-

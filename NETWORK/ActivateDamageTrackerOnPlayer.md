@@ -13,4 +13,3 @@ void _ACTIVATE_DAMAGE_TRACKER_ON_PLAYER(Player player, BOOL toggle);
 ## Parameters
 * **player**: 
 * **toggle**: 
-

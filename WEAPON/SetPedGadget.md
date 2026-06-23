@@ -17,4 +17,3 @@ p2 is always true.
 * **ped**: 
 * **gadgetHash**: 
 * **p2**: 
-

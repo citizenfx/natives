@@ -14,4 +14,3 @@ void SET_PED_COORDS_NO_GANG(Ped ped, float posX, float posY, float posZ);
 * **posX**: 
 * **posY**: 
 * **posZ**: 
-

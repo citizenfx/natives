@@ -20,4 +20,3 @@ void SPAWNPOINTS_START_SEARCH_IN_ANGLED_AREA(float x, float y, float z, float p3
 * **interiorFlags**: 
 * **scale**: 
 * **duration**: 
-

@@ -13,4 +13,3 @@ void GET_VEHICLE_COLOURS(Vehicle vehicle, int* colorPrimary, int* colorSecondary
 * **vehicle**: 
 * **colorPrimary**: 
 * **colorSecondary**: 
-

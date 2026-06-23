@@ -16,4 +16,3 @@ void TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP(Ped ped, float x, float y, float z,
 * **z**: 
 * **radius**: 
 * **p5**: 
-

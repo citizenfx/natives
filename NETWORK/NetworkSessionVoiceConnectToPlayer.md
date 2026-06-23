@@ -29,4 +29,3 @@ Contains string "NETWORK_VOICE_CONNECT_TO_PLAYER" in ida
 
 ## Parameters
 * **globalPtr**: 
-

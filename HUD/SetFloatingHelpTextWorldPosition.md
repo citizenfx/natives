@@ -14,4 +14,3 @@ void SET_FLOATING_HELP_TEXT_WORLD_POSITION(int hudIndex, float x, float y, float
 * **x**: 
 * **y**: 
 * **z**: 
-

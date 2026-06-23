@@ -11,4 +11,3 @@ void FLAG_PLAYER_CONTEXT_IN_TOURNAMENT(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

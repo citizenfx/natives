@@ -20,4 +20,3 @@ Gets current UTC time
 * **hour**: 
 * **minute**: 
 * **second**: 
-

@@ -15,4 +15,3 @@ SET_PED_ALLOW*
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

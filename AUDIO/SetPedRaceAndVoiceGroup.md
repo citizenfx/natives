@@ -14,4 +14,3 @@ void SET_PED_RACE_AND_VOICE_GROUP(Ped ped, int pedRace, int pvgHash);
 * **ped**:
 * **pedRace**:
 * **pvgHash**: PedVoiceGroup hash, defaults to 0
-

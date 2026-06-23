@@ -12,4 +12,3 @@ void NETWORK_SET_CHOICE_MIGRATE_OPTIONS(BOOL toggle, Player player);
 ## Parameters
 * **toggle**: 
 * **player**: 
-

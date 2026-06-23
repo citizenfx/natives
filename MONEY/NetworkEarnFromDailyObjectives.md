@@ -14,4 +14,3 @@ void NETWORK_EARN_FROM_DAILY_OBJECTIVES(int p0, char* p1, int p2);
 * **p0**: 
 * **p1**: 
 * **p2**: 
-

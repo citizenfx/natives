@@ -13,4 +13,3 @@ Sets the ped so they sound drunk
 ## Parameters
 * **ped**:
 * **toggle**:
-

@@ -13,4 +13,3 @@ Calls the same internal function [`_SET_PED_VOICE_GROUP`](#_0x7CDC8C3B89F661B3) 
 
 ## Parameters
 * **ped**:
-

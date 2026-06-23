@@ -14,4 +14,3 @@ Example of a "Pause Menu Warning Screen":
 
 ## Parameters
 * **isActive**: Lets the game code know that a pause menu warning message is active.
-

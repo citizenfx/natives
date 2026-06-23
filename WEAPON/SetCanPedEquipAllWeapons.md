@@ -15,4 +15,3 @@ Does the same as [`_SET_CAN_PED_SELECT_WEAPON`](#_0xB4771B9AAF4E68E4) except for
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

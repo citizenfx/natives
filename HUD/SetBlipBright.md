@@ -12,4 +12,3 @@ void SET_BLIP_BRIGHT(Blip blip, BOOL toggle);
 ## Parameters
 * **blip**: 
 * **toggle**: 
-

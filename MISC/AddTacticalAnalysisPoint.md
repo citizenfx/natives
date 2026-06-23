@@ -17,4 +17,3 @@ Adds a point related to CTacticalAnalysis
 * **x**: 
 * **y**: 
 * **z**: 
-

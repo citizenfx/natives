@@ -17,4 +17,3 @@ makes ped parachute to coords x y z. Works well with PATHFIND::GET_SAFE_COORD_FO
 * **x**: 
 * **y**: 
 * **z**: 
-

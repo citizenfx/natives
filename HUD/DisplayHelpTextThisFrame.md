@@ -14,4 +14,3 @@ Do note that this message doesn't get added to the Pause Menu info section.
 ## Parameters
 * **pTextLabel**: Text label for this message.
 * **bCurvedWindow**: Unused parameter. 
-

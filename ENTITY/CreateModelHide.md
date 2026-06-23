@@ -20,4 +20,3 @@ Use [`REMOVE_MODEL_HIDE`](#_0xD9E3006FB3CBD765) to make hidden objects visible a
 * **radius**: Radius of the hiding sphere.
 * **model**: The object's model hash to hide.
 * **surviveMapReload**: If false, only currently loaded objects are hidden. If their map unloads (e.g. by moving away) and reloads, the objects will reappear.
-

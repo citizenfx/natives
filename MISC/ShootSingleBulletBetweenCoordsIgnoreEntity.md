@@ -32,4 +32,3 @@ NativeDB Added Parameter 15: Any p14
 * **isInvisible**: 
 * **speed**: 
 * **entity**: 
-

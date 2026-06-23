@@ -12,4 +12,3 @@ void _GET_VEHICLE_INTERIOR_COLOR(Vehicle vehicle, int* color);
 ## Parameters
 * **vehicle**: 
 * **color**: 
-

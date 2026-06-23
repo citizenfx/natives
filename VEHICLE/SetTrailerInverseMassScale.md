@@ -12,4 +12,3 @@ void SET_TRAILER_INVERSE_MASS_SCALE(Vehicle vehicle, float p1);
 ## Parameters
 * **vehicle**: 
 * **p1**: 
-

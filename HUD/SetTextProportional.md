@@ -12,4 +12,3 @@ void SET_TEXT_PROPORTIONAL(BOOL p0);
 
 ## Parameters
 * **p0**: 
-

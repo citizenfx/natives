@@ -14,4 +14,3 @@ void SET_ANIM_LOOPED(Any p0, BOOL p1, Any p2, BOOL p3);
 * **p1**: 
 * **p2**: 
 * **p3**: 
-

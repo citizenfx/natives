@@ -17,4 +17,3 @@ This turns off surrounding sounds not connected directly to peds.
 ## Parameters
 * **emitterName**: 
 * **toggle**: 
-

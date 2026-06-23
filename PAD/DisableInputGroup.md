@@ -12,4 +12,3 @@ void _DISABLE_INPUT_GROUP(int padIndex);
 
 ## Parameters
 * **padIndex**: 
-

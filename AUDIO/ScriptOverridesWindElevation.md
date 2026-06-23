@@ -14,4 +14,3 @@ Overrides wind elevation sounds
 ## Parameters
 * **override**:
 * **windElevationHashName**:
-

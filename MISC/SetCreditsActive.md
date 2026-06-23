@@ -11,4 +11,3 @@ void SET_CREDITS_ACTIVE(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

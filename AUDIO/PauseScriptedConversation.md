@@ -12,4 +12,3 @@ To resume the conversation use [RESTART_SCRIPTED_CONVERSATION](#_0x9AEB285D1818C
 
 ## Parameters
 * **finishCurrentLine**:
-

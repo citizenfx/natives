@@ -16,4 +16,3 @@ Note: after you retract it the natives for dropping the hook no longer work
 
 ## Parameters
 * **cargobob**: 
-

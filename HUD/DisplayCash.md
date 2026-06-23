@@ -15,4 +15,3 @@ void DISPLAY_CASH(BOOL display);
 
 ## Parameters
 * **display**: 
-

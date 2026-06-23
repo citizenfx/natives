@@ -26,4 +26,3 @@ Will make the ped move to a coordinate while aiming (and optionally shooting) at
 * **flags**: 0 / 512 / 513, etc
 * **p13**: 
 * **firingPattern**: ${firing_pattern_full_auto}, 0xC6EE6B4C
-

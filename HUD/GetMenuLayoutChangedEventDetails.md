@@ -18,4 +18,3 @@ Layout changed events become active whenever the menu is navigated up or down.
 * **previousScreen**: Screen id of the last selected item minus 1000. See [`PAUSE_MENUCEPTION_GO_DEEPER`](#_0x77F16B447824DA6C) for a list of screens.
 * **currentScreen**: Current menu it's screen id. 
 * **uniqueId**: Unique ID of the menu item.
-

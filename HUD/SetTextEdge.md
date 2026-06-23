@@ -16,4 +16,3 @@ void SET_TEXT_EDGE(int p0, int r, int g, int b, int a);
 * **g**: 
 * **b**: 
 * **a**: 
-

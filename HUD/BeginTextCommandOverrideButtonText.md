@@ -11,4 +11,3 @@ void BEGIN_TEXT_COMMAND_OVERRIDE_BUTTON_TEXT(char* gxtEntry);
 
 ## Parameters
 * **gxtEntry**: 
-

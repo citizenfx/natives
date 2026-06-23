@@ -12,4 +12,3 @@ void SET_VEHICLE_USE_PLAYER_LIGHT_SETTINGS(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

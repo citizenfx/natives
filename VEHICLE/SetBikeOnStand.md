@@ -21,4 +21,3 @@ Example with X -1/Y 1:
 * **vehicle**: 
 * **x**: 
 * **y**: 
-

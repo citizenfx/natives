@@ -12,4 +12,3 @@ void _FREEZE_PED_CAMERA_ROTATION(Ped ped);
 
 ## Parameters
 * **ped**: 
-

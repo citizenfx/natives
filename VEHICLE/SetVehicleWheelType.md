@@ -12,4 +12,3 @@ Refer to [GET_VEHICLE_WHEEL_TYPE](#_0xB3ED1BFB4BE636DC) for wheel types.
 ## Parameters
 * **vehicle**:
 * **wheelType**:
-

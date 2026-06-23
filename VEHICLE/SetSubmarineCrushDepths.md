@@ -15,4 +15,3 @@ void SET_SUBMARINE_CRUSH_DEPTHS(Vehicle vehicle, BOOL toggle, float depth1, floa
 * **depth1**: 
 * **depth2**: 
 * **depth3**: 
-

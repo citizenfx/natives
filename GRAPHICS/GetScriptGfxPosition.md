@@ -22,4 +22,3 @@ Calculates the effective X/Y fractions when applying the values set by `SET_SCRI
 ```lua
 local calcX, calcX = GetScriptGfxPosition(0.2, 0.2)
 ```
-

@@ -12,4 +12,3 @@ void RESET_DEEP_OCEAN_SCALER();
 ```
 Sets the waves intensity back to original (1.0 in most cases). 
 ```
-

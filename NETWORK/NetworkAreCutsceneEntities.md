@@ -16,4 +16,3 @@ Getter for SET_NETWORK_CUTSCENE_ENTITIES.
 ```
 NativeDB Introduced: v2699
 ```
-

@@ -13,4 +13,3 @@ void SET_ENTITY_COMPLETELY_DISABLE_COLLISION(Entity entity, BOOL toggle, BOOL ke
 * **entity**: 
 * **toggle**: 
 * **keepPhysics**: 
-

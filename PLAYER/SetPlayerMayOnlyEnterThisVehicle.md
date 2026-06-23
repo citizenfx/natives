@@ -13,4 +13,3 @@ Limit the player to only enter this vehicle. Note set vehicle to false if you wa
 ## Parameters
 * **player**: The player index.
 * **vehicle**: Vehicle id.
-

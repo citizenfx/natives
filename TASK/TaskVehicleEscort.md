@@ -32,4 +32,3 @@ Driving Styles guide: gtaforums.com/topic/822314-guide-driving-styles/
 * **minDistance**: 
 * **p7**: 
 * **noRoadsDistance**: 
-

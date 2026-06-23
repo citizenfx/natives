@@ -11,4 +11,3 @@ void SET_MINIMAP_BLOCK_WAYPOINT(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

@@ -14,4 +14,3 @@ Sets the footstep tuning modes
 ## Parameters
 * **overriddenMaterialHash**:
 * **scriptOverrides**: True to override with the given overridenMaterialHash, false to stop overriding
-

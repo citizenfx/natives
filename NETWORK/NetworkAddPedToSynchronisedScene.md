@@ -47,4 +47,3 @@ These flags can be combined with the `|` operator.
 * **ragdollFlags**: Ragdoll blocking flags. Default is `0`.
 * **moverBlendInDelta**: Determines the rate at which the mover blends in to the scene. Useful for ensuring a seamless entry onto a synchronized scene. Default is `1000.0`.
 * **ikFlags**: Inverse kinematics flags. Default is `0`.
-

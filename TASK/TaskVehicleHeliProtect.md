@@ -27,4 +27,3 @@ NOTE: If the pilot finds enemies, it will engage them until it kills them, but w
 * **radius**: 
 * **altitude**: 
 * **p7**: 
-

@@ -16,4 +16,3 @@ This requires these two natives to be called as well to configure the grid: [`TE
 
 ## Parameters
 * **toggle**: Enables or disables the golf putting grid display.
-

@@ -103,4 +103,3 @@ WOBBLY_SHAKE
 ## Parameters
 * **shakeName**: The name of the shake.
 * **intensity**: The intensity of the shake.
-

@@ -63,4 +63,3 @@ Thanks to elsewhat for list.
 * **ped**: 
 * **clipSet**: 
 * **transitionSpeed**: time in seconds it takes to transition from one movement clipset to another.
-

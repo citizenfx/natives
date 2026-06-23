@@ -11,4 +11,3 @@ void SET_AMBIENT_VEHICLE_RANGE_MULTIPLIER_THIS_FRAME(float range);
 
 ## Parameters
 * **range**: Most likely a value between 0.0 and 1.0.
-

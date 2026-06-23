@@ -54,4 +54,3 @@ enum eVehicleMission {
 * **iFlightHeight**: The height above sea level the plane tries to maintain, i.e. `50` meters.
 * **iMinHeightAboveTerrain**: The minimum height above terrain, i.e. `30` meters.
 * **bPrecise**: A boolean value, defaults to `true`.
-

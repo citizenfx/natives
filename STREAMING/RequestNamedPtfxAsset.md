@@ -27,4 +27,3 @@ void REQUEST_NAMED_PTFX_ASSET(char* fxName);
 
 ## Parameters
 * **fxName**: 
-

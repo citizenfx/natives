@@ -7,5 +7,3 @@ ns: APP
 // 0xE8E3FCF72EAC0EF8 0xED97B202
 void APP_CLOSE_BLOCK();
 ```
-
-

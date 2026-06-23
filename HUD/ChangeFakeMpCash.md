@@ -16,4 +16,3 @@ Displays cash change notifications on HUD.
 ## Parameters
 * **cash**: 
 * **bank**: 
-

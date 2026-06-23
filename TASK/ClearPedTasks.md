@@ -12,4 +12,3 @@ Clear a ped's tasks. Stop animations and other tasks created by scripts.
 
 ## Parameters
 * **ped**: Ped id. Use PlayerPedId() for your own character.
-

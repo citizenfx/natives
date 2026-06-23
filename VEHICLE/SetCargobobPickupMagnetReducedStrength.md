@@ -12,4 +12,3 @@ void SET_CARGOBOB_PICKUP_MAGNET_REDUCED_STRENGTH(Vehicle cargobob, Vehicle vehic
 ## Parameters
 * **cargobob**: 
 * **vehicle**: 
-

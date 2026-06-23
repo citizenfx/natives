@@ -48,4 +48,3 @@ SetMpGamerTagVisibility(playerId, 0, true)
 SetMpGamerTagVisibility(playerId, 1, true)
 SetMpGamerTagVisibility(playerId, 16, true)
 ```
-

@@ -29,4 +29,3 @@ get door info: pastebin.com/i14rbekD
 * **locked**: 
 * **heading**: 
 * **p6**: 
-

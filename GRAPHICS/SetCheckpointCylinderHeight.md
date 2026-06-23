@@ -21,4 +21,3 @@ Parameters:
 * **nearHeight**: 
 * **farHeight**: 
 * **radius**: 
-

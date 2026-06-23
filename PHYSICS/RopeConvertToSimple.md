@@ -11,4 +11,3 @@ void ROPE_CONVERT_TO_SIMPLE(int ropeId);
 
 ## Parameters
 * **ropeId**: 
-

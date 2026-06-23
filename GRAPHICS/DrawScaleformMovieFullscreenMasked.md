@@ -16,4 +16,3 @@ void DRAW_SCALEFORM_MOVIE_FULLSCREEN_MASKED(int scaleform1, int scaleform2, int 
 * **green**: 
 * **blue**: 
 * **alpha**: 
-

@@ -26,4 +26,3 @@ In the example given below, `uWeaponHash` defines weapon hashes for the vehicle.
 * **vehicle**: The vehicle handle
 * **weaponIndex**: The weapon index we're setting ammo for (between `0` and `3`), see description for more.
 * **ammoCount**: When set positive, will count down with every fire and prevent firing at `0`. Set `-1` to disable restricted ammo.
-

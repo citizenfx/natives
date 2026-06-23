@@ -20,4 +20,3 @@ First BOOL does not give any visual explosion, the vehicle just falls apart comp
 * **vehicle**: 
 * **isAudible**: 
 * **isInvisible**: 
-

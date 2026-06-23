@@ -12,4 +12,3 @@ void _OVERRIDE_MULTIPLAYER_CHAT_COLOUR(int p0, int hudColor);
 ## Parameters
 * **p0**: 
 * **hudColor**: 
-

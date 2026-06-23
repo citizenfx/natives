@@ -19,4 +19,3 @@ void DRAW_SCALEFORM_MOVIE(int scaleformHandle, float x, float y, float width, fl
 * **blue**: 
 * **alpha**: 
 * **unk**: 
-

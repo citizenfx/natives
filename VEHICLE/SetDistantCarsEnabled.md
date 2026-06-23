@@ -15,4 +15,3 @@ Toggles to render distant vehicles. They may not be vehicles but images to look 
 
 ## Parameters
 * **toggle**: 
-

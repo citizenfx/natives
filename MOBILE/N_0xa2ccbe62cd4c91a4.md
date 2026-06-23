@@ -24,4 +24,3 @@ else
 
 ## Parameters
 * **toggle**: 
-

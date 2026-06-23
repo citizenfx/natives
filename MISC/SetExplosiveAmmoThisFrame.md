@@ -11,4 +11,3 @@ void SET_EXPLOSIVE_AMMO_THIS_FRAME(Player player);
 
 ## Parameters
 * **player**: 
-

@@ -15,4 +15,3 @@ After:
 
 ## Parameters
 * **allow**: Toggles if MP Cash HUD displays 'Cash' and 'Bank' texts before the balance.
-

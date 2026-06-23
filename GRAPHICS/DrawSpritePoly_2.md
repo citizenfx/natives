@@ -48,4 +48,3 @@ For UVW mapping (u,v,w parameters), reference your favourite internet resource f
 * **u3**: 
 * **v3**: 
 * **w3**: 
-

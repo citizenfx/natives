@@ -14,4 +14,3 @@ Birds will try to reach the given height.
 
 ## Parameters
 * **height**: 
-

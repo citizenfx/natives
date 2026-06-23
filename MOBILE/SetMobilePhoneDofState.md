@@ -13,4 +13,3 @@ Toggles depth of field on the cellphone camera.
 
 ## Parameters
 * **toggle**: true/false to toggle DOF.
-

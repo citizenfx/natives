@@ -14,4 +14,3 @@ Calling this native will keep a vehicle's engine running after exiting.
 ## Parameters
 * **vehicle**: The vehicle handle.
 * **toggle**: `true` to keep the engine on, otherwise `false`.
-

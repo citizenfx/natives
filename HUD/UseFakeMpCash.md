@@ -16,4 +16,3 @@ Always called before HUD::CHANGE_FAKE_MP_CASH in decompiled scripts
 
 ## Parameters
 * **p0**: 
-

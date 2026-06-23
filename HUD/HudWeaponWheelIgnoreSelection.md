@@ -12,4 +12,3 @@ void _HUD_WEAPON_WHEEL_IGNORE_SELECTION();
 ```
 Calling this each frame, stops the player from receiving a weapon via the weapon wheel.
 ```
-

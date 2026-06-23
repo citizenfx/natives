@@ -20,4 +20,3 @@ BRAIN::REGISTER_OBJECT_SCRIPT_BRAIN("ob_telescope", ${prop_telescope_01}, 100, 4
 * **activationRange**: 
 * **p4**: 
 * **p5**: 
-

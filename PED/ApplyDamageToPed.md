@@ -23,4 +23,3 @@ NativeDB Added Parameter 4: Any p3
 * **ped**: 
 * **damageAmount**: 
 * **armorFirst**: 
-

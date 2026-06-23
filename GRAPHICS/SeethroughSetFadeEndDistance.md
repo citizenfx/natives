@@ -12,4 +12,3 @@ void _SEETHROUGH_SET_FADE_END_DISTANCE(float distance);
 
 ## Parameters
 * **distance**: 
-

@@ -11,4 +11,3 @@ void TEXTURE_DOWNLOAD_RELEASE(int p0);
 
 ## Parameters
 * **p0**: 
-

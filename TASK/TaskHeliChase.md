@@ -21,4 +21,3 @@ NOTE: If the pilot finds enemies, it will engage them, then remain there idle, n
 * **x**: 
 * **y**: 
 * **z**: 
-

@@ -14,4 +14,3 @@ Enable or disable exhaust pops on the given vehicle.
 ## Parameters
 * **vehicle**:
 * **toggle**: Enables or disables exaust pops.
-

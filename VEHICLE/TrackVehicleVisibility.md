@@ -16,4 +16,3 @@ Function.Call(Hash.TRACK_VEHICLE_VISIBILITY, v.Handle);
 
 ## Parameters
 * **vehicle**: 
-

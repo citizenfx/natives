@@ -14,4 +14,3 @@ This is a NOP function. It does nothing at all.
 
 ## Parameters
 * **toggle**: 
-

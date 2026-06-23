@@ -16,4 +16,3 @@ Based on scripts such as in freemode.c how they call their vars vVar and fVar th
 * **randomInt**: 
 * **coordinates**: 
 * **heading**: 
-

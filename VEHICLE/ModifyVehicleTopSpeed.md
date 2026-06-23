@@ -18,4 +18,3 @@ Calling this native will initiate transmission setup for the given vehicle so an
 ## Parameters
 * **vehicle**: The vehicle handle.
 * **percentChange**: A percentage from 0 to 100, it can go past 100.
-

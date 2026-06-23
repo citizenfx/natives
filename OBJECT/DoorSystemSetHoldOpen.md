@@ -14,4 +14,3 @@ Includes networking check: ownership vs. or the door itself **isn't** networked.
 ## Parameters
 * **doorHash**: Door system identifier
 * **toggle**: 
-

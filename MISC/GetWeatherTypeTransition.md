@@ -14,4 +14,3 @@ Refer to [`SET_WEATHER_TYPE_NOW`](#_0x29B487C359E19889) for weather types.
 * **weatherType1**: 
 * **weatherType2**: 
 * **percentWeather2**: 
-

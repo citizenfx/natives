@@ -15,4 +15,3 @@ The player will be ignored by the police if toggle is set to true
 ## Parameters
 * **player**: 
 * **toggle**: 
-

@@ -18,4 +18,3 @@ sub_1CD9(&l_49, 0, getElem(3, &l_34, 4), "MICHAEL", 0, 1);
 ## Parameters
 * **ped**: 
 * **lookAt**: 
-

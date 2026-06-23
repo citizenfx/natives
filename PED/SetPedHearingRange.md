@@ -12,4 +12,3 @@ void SET_PED_HEARING_RANGE(Ped ped, float value);
 ## Parameters
 * **ped**: 
 * **value**: 
-

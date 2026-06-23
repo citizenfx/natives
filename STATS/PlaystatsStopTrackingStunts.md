@@ -10,4 +10,3 @@ void PLAYSTATS_STOP_TRACKING_STUNTS();
 ```
 
 Disallows CEventNetworkStuntPerformed to be triggered (Resets [`PLAYSTATS_START_TRACKING_STUNTS`](#_0x928DBFB892638EF3)).
-

@@ -12,4 +12,3 @@ Stops currently playing ambient speech.
 
 ## Parameters
 * **ped**:
-

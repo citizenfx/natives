@@ -19,4 +19,3 @@ Used to be known as _DRAW_SUBTITLE_TIMED
 ## Parameters
 * **duration**: 
 * **drawImmediately**: 
-

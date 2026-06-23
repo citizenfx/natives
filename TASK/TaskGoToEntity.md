@@ -23,4 +23,3 @@ Ped will run towards the vehicle for 5 seconds and stop when time is over or whe
 * **speed**: 
 * **p5**: 
 * **p6**: 
-

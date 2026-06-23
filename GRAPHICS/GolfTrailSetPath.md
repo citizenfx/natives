@@ -23,4 +23,3 @@ p8 seems to always be false.
 * **p6**: 
 * **p7**: 
 * **p8**: 
-

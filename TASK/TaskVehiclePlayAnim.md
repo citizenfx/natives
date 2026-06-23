@@ -20,4 +20,3 @@ FYI : Speedo is the name of van in which chop was put in the mission.
 * **vehicle**: 
 * **animationSet**: 
 * **animationName**: 
-

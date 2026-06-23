@@ -12,4 +12,3 @@ void SET_PED_HELMET_FLAG(Ped ped, int helmetFlag);
 ## Parameters
 * **ped**: 
 * **helmetFlag**: 
-

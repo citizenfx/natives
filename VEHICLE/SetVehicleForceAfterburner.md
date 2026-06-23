@@ -12,4 +12,3 @@ void SET_VEHICLE_FORCE_AFTERBURNER(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

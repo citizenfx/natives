@@ -11,4 +11,3 @@ void TOGGLE_STEALTH_RADAR(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

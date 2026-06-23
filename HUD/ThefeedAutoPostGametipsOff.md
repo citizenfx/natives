@@ -10,4 +10,3 @@ void THEFEED_AUTO_POST_GAMETIPS_OFF();
 ```
 
 Disables tip notifications enabled by [`THEFEED_AUTO_POST_GAMETIPS_ON`](#_0x56C8B608CFD49854)
-

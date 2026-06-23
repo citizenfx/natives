@@ -12,4 +12,3 @@ void REGISTER_SCRIPT_WITH_AUDIO(cs_type(int) BOOL inChargeOfAudio);
 
 ## Parameters
 * **inChargeOfAudio**:
-

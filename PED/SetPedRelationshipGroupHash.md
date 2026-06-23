@@ -12,4 +12,3 @@ void SET_PED_RELATIONSHIP_GROUP_HASH(Ped ped, Hash hash);
 ## Parameters
 * **ped**: 
 * **hash**: 
-

@@ -23,4 +23,3 @@ See [`IS_POINT_IN_ANGLED_AREA`](#_0x2A70BAE8883E4C81) for the definition of an a
 * **unknown1**: 
 * **unknown2**: 
 * **unknown3**: 
-

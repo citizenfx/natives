@@ -28,4 +28,3 @@ TASK::TASK_MOVE_NETWORK_ADVANCED_BY_NAME(PLAYER::PLAYER_PED_ID(), "minigame_tatt
 * **p10**: 
 * **animDict**: 
 * **flags**: 
-

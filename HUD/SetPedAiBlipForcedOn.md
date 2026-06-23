@@ -17,4 +17,3 @@ If "flag" is false, the AI blip will only be displayed when the player is in com
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

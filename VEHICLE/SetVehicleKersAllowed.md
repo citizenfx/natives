@@ -13,4 +13,3 @@ void SET_VEHICLE_KERS_ALLOWED(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

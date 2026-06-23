@@ -12,4 +12,3 @@ void WATER_OVERRIDE_SET_OCEANWAVEAMPLITUDE(float amplitude);
 
 ## Parameters
 * **amplitude**: 
-

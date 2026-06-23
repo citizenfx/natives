@@ -15,4 +15,3 @@ Stops CTaskBringVehicleToHalt
 
 ## Parameters
 * **vehicle**: 
-

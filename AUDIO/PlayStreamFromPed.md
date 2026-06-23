@@ -13,4 +13,3 @@ Plays a preloaded stream back from the specified ped.
 
 ## Parameters
 * **ped**:
-

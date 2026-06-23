@@ -10,4 +10,3 @@ void SET_MOBILE_RADIO_ENABLED_DURING_GAMEPLAY(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

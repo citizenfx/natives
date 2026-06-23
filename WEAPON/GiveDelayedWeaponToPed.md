@@ -18,4 +18,3 @@ WEAPON::GIVE_DELAYED_WEAPON_TO_PED(PED::PLAYER_PED_ID(), MISC::GET_HASH_KEY("WEA
 * **weaponHash**: 
 * **ammoCount**: 
 * **bForceInHand**: 
-

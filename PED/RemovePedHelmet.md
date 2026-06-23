@@ -13,4 +13,3 @@ Remove a helmet from a ped
 ## Parameters
 * **ped**: Ped index.
 * **instantly**: Force to remove.
-

@@ -11,4 +11,3 @@ void STOP_PAD_SHAKE(int padIndex);
 
 ## Parameters
 * **padIndex**: 
-

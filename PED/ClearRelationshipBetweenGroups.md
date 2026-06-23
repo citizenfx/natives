@@ -28,4 +28,3 @@ PED::CLEAR_RELATIONSHIP_BETWEEN_GROUPS(2, 0xA49E591C, l_1017);
 * **relationship**: 
 * **group1**: 
 * **group2**: 
-

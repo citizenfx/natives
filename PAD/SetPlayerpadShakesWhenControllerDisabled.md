@@ -11,4 +11,3 @@ void SET_PLAYERPAD_SHAKES_WHEN_CONTROLLER_DISABLED(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

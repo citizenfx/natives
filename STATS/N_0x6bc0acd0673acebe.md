@@ -13,4 +13,3 @@ void _0x6BC0ACD0673ACEBE(Any p0, int* valueA, int* valueB);
 * **p0**: 
 * **valueA**: 
 * **valueB**: 
-

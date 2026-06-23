@@ -13,4 +13,3 @@ void SET_CARGOBOB_PICKUP_ROPE_DAMPING_MULTIPLIER(Vehicle cargobob, cs_type(Playe
 ## Parameters
 * **cargobob**: 
 * **p1**: 
-

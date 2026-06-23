@@ -12,4 +12,3 @@ void SET_PED_AI_BLIP_GANG_ID(Ped ped, int gangId);
 ## Parameters
 * **ped**: 
 * **gangId**: 
-

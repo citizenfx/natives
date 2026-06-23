@@ -16,4 +16,3 @@ rage::netBlenderLinInterp::GetPositionMaxForUpdateLevel
 ## Parameters
 * **vehicle**: 
 * **multiplier**: 
-

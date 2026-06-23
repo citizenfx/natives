@@ -35,4 +35,3 @@ You may need to call [`SetPedHeadBlendData`](#_0x9414E18B9434C2FE) prior to call
 * **overlayID**: The overlay id displayed up above.
 * **index**: An integer representing the index (from 0 to `_GET_NUM_OVERLAY_VALUES(overlayID)-1`)
 * **opacity**: A float ranging from 0.0 to 1.0
-

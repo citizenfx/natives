@@ -14,4 +14,3 @@ void SET_CAM_SPLINE_NODE_EXTRA_FLAGS(Cam cam, int p1, int flags);
 * **cam**: 
 * **p1**: 
 * **flags**: 
-

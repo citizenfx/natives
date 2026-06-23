@@ -13,4 +13,3 @@ void PLAYSTATS_WEBSITE_VISITED(Hash scaleformHash, int p1);
 ## Parameters
 * **scaleformHash**: 
 * **p1**: 
-

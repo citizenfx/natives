@@ -11,4 +11,3 @@ void DONT_RENDER_IN_GAME_UI(BOOL p0);
 
 ## Parameters
 * **p0**: 
-

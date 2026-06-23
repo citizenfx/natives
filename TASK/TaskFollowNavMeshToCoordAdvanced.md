@@ -22,4 +22,3 @@ void TASK_FOLLOW_NAV_MESH_TO_COORD_ADVANCED(Ped ped, float x, float y, float z, 
 * **unkY**: 
 * **unkZ**: 
 * **unk_40000f**: 
-

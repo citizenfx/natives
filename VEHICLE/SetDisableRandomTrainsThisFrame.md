@@ -11,4 +11,3 @@ void SET_DISABLE_RANDOM_TRAINS_THIS_FRAME(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

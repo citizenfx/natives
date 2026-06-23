@@ -11,4 +11,3 @@ int NETWORK_GET_EVC_BALANCE();
 ```
 NativeDB Introduced: v323
 ```
-

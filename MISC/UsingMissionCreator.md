@@ -11,4 +11,3 @@ void USING_MISSION_CREATOR(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

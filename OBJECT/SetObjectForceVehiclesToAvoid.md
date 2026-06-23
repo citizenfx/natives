@@ -15,4 +15,3 @@ Tested on vehicles that were created by the vehicle generators.
 ## Parameters
 * **object**: 
 * **toggle**: 
-

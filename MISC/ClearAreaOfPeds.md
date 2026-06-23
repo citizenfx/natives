@@ -22,4 +22,3 @@ ClearAreaOfPeds(0.0, 0.0, 0.0, 10000.0, true)
 * **z**: The z coordinate of where to clear peds.
 * **radius**: The area radius to clear peds.
 * **createNetEvent**: specifies whether a `CClearAreaEvent` event of should be created for online use.
-

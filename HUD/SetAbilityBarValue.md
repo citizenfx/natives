@@ -11,4 +11,3 @@ void SET_ABILITY_BAR_VALUE(float value, float maxValue);
 ## Parameters
 * **value**: 
 * **maxValue**: 
-

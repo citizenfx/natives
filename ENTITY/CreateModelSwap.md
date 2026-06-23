@@ -21,4 +21,3 @@ Network players do not see changes done with this.
 * **originalModel**: 
 * **newModel**: 
 * **bSurviveMapReload**:
-

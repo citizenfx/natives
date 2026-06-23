@@ -16,4 +16,3 @@ void APPLY_PED_BLOOD_DAMAGE_BY_ZONE(Ped ped, Any p1, float p2, float p3, Any p4)
 * **p2**: 
 * **p3**: 
 * **p4**: 
-

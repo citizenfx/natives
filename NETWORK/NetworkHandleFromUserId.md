@@ -17,4 +17,3 @@ Returns a NetworkHandle* from the specified user ID and stores it in a given buf
 * **userId**: 
 * **networkHandle**: 
 * **bufferSize**: 
-

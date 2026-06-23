@@ -18,4 +18,3 @@ PED::SET_PED_GRAVITY(Local_289[iVar0 /*20*/], 0x00000001);
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

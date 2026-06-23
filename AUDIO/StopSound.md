@@ -13,4 +13,3 @@ after stopping it.
 
 ## Parameters
 * **soundId**: The sound id to stop
-

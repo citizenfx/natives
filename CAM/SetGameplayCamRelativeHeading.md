@@ -15,4 +15,3 @@ Heading is alwyas 0 in aiming camera.
 
 ## Parameters
 * **heading**: 
-

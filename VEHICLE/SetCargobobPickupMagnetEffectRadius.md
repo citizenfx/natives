@@ -12,4 +12,3 @@ void SET_CARGOBOB_PICKUP_MAGNET_EFFECT_RADIUS(Vehicle vehicle, float p1);
 ## Parameters
 * **vehicle**: 
 * **p1**: 
-

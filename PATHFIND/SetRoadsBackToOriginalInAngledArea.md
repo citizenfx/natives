@@ -24,4 +24,3 @@ bool p7 - always 1
 * **y2**: Y dimension of the angled area 'extent'
 * **z2**: Z dimension of the angled area 'extent'
 * **width**: Width of the angled area
-

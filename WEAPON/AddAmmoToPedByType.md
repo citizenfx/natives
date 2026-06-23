@@ -14,4 +14,3 @@ void _ADD_AMMO_TO_PED_BY_TYPE(Ped ped, cs_type(Any) Hash ammoType, int ammo);
 * **ped**: 
 * **ammoType**: 
 * **ammo**: 
-

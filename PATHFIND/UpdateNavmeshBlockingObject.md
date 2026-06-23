@@ -18,4 +18,3 @@ void UPDATE_NAVMESH_BLOCKING_OBJECT(Object object, float posX, float posY, float
 * **scaleZ**: Z Scale.
 * **heading**: Heading of the blocking object.
 * **flags**: Flags for the blocking object, see [`ADD_NAVMESH_BLOCKING_OBJECT`](#_0xFCD5C8E06E502F5A) for list of blocking object flags.
-

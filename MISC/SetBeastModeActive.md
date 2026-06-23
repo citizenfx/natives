@@ -12,4 +12,3 @@ void _SET_BEAST_MODE_ACTIVE(Player player);
 
 ## Parameters
 * **player**: 
-

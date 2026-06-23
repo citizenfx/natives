@@ -10,4 +10,3 @@ void _THEFEED_DISABLE_LOADING_SCREEN_TIPS();
 ```
 
 Stops loading screen tips shown by invoking either `0x488043841BBE156F` or `0x15CFA549788D35EF`
-

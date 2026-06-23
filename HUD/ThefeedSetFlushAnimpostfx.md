@@ -15,4 +15,3 @@ If true, remove all feed components instantly. Otherwise tween/animate close eac
 
 ## Parameters
 * **toggle**: 
-

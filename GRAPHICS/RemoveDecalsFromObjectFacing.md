@@ -14,4 +14,3 @@ void REMOVE_DECALS_FROM_OBJECT_FACING(Object obj, float x, float y, float z);
 * **x**: 
 * **y**: 
 * **z**: 
-

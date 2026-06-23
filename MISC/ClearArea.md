@@ -21,4 +21,3 @@ Example: CLEAR_AREA(0, 0, 0, 30, true, false, false, false);
 * **ignoreCopCars**: 
 * **ignoreObjects**: 
 * **p7**: 
-

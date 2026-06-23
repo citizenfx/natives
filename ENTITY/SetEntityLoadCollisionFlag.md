@@ -19,4 +19,3 @@ NativeDB Added Parameter 3: Any p2
 ## Parameters
 * **entity**: 
 * **toggle**: 
-

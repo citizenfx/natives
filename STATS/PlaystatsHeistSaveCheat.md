@@ -12,4 +12,3 @@ void PLAYSTATS_HEIST_SAVE_CHEAT(cs_type(Any) Hash hash, int p1);
 ## Parameters
 * **hash**: 
 * **p1**: 
-

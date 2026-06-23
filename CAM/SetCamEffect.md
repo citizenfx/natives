@@ -16,4 +16,3 @@ if p0 is 2, effect immediately tilts cam clockwise apx 30 degrees, begins to wob
 
 ## Parameters
 * **p0**: 
-

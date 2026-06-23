@@ -12,4 +12,3 @@ void FLASH_MINIMAP_DISPLAY();
 adds a short flash to the Radar/Minimap  
 Usage: UI.FLASH_MINIMAP_DISPLAY  
 ```
-

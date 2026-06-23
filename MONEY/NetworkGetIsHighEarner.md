@@ -11,4 +11,3 @@ BOOL _NETWORK_GET_IS_HIGH_EARNER();
 ```
 NativeDB Introduced: v323
 ```
-

@@ -13,4 +13,3 @@ void REQUEST_ADDITIONAL_TEXT_FOR_DLC(char* gxt, int slot);
 ## Parameters
 * **gxt**: 
 * **slot**: 
-

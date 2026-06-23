@@ -14,4 +14,3 @@ Toggles the incoming missile warning system for specified vehicle.
 ## Parameters
 * **vehicle**: Vehicle to toggle warning system for.
 * **toggle**: `true` to enable, `false` to disable.
-

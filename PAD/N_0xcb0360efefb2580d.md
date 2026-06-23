@@ -11,4 +11,3 @@ void _0xCB0360EFEFB2580D(int padIndex);
 
 ## Parameters
 * **padIndex**: 
-

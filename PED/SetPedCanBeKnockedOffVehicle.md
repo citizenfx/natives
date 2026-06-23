@@ -15,4 +15,3 @@ state: https://alloc8or.re/gta5/doc/enums/eKnockOffVehicle.txt
 ## Parameters
 * **ped**: 
 * **state**: 
-

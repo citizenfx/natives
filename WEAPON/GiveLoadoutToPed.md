@@ -66,4 +66,3 @@ LOADOUT_COW
 ```lua
 GiveLoadoutToPed(PlayerPedId(), `LOADOUT_FIREMAN`)
 ```
-

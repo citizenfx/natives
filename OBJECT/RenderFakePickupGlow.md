@@ -25,4 +25,3 @@ draws circular marker at pos
 * **y**: 
 * **z**: 
 * **colorIndex**: 
-

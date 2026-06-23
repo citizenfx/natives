@@ -14,4 +14,3 @@ void GET_PLAYER_PARACHUTE_SMOKE_TRAIL_COLOR(Player player, int* r, int* g, int* 
 * **r**: 
 * **g**: 
 * **b**: 
-

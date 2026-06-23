@@ -16,4 +16,3 @@ vehicle must be a plane
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

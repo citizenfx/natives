@@ -14,4 +14,3 @@ Links a static emitter to the given entity
 ## Parameters
 * **emitterName**:
 * **entity**:
-

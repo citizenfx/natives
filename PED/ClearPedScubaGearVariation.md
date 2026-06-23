@@ -14,4 +14,3 @@ Removes the scubagear (for mp male: component id: 8, drawableId: 123, textureId:
 
 ## Parameters
 * **ped**: The ped to remove the scuba gear from.
-

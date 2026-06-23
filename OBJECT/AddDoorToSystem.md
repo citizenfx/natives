@@ -23,4 +23,3 @@ A simple "localized" door-system (with hundreds/thousands of doors) can be creat
 * **p5**: 
 * **scriptDoor**: false; relies upon getNetworkGameScriptHandler.
 * **isLocal**: On true disables the creation ``CRequestDoorEvent's`` in [DOOR_SYSTEM_SET_DOOR_STATE](#_0x6BAB9442830C7F53).
-

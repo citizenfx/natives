@@ -14,4 +14,3 @@ void SET_MINIMAP_FOW_REVEAL_COORDINATE(float x, float y, float z);
 * **x**: 
 * **y**: 
 * **z**: 
-

@@ -11,4 +11,3 @@ void NETWORK_SET_TEAM_ONLY_CHAT(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

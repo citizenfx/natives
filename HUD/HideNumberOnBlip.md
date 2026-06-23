@@ -11,4 +11,3 @@ void HIDE_NUMBER_ON_BLIP(Blip blip);
 
 ## Parameters
 * **blip**: 
-

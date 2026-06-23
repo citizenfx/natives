@@ -11,4 +11,3 @@ void CASCADE_SHADOWS_SET_DYNAMIC_DEPTH_MODE(BOOL p0);
 
 ## Parameters
 * **p0**: 
-

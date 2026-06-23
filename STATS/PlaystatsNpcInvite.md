@@ -11,4 +11,3 @@ void PLAYSTATS_NPC_INVITE(Any* p0);
 
 ## Parameters
 * **p0**: 
-

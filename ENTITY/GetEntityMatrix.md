@@ -15,6 +15,3 @@ void GET_ENTITY_MATRIX(Entity entity, Vector3* forwardVector, Vector3* rightVect
 * **rightVector**: 
 * **upVector**: 
 * **position**: 
-
-
-

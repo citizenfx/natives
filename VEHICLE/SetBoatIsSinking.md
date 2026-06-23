@@ -11,4 +11,3 @@ void _SET_BOAT_IS_SINKING(Vehicle vehicle);
 
 ## Parameters
 * **vehicle**: 
-

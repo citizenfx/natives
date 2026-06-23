@@ -11,4 +11,3 @@ void REMOVE_MULTIPLAYER_HUD_CASH();
 ```
 Removes multiplayer cash hud each frame  
 ```
-

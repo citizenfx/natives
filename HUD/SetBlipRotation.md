@@ -15,4 +15,3 @@ After some testing, looks like you need to use CEIL() on the rotation (vehicle/p
 ## Parameters
 * **blip**: 
 * **rotation**: 
-

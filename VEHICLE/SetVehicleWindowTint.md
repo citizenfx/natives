@@ -24,4 +24,3 @@ enum WindowTints
 ## Parameters
 * **vehicle**: 
 * **tint**: 
-

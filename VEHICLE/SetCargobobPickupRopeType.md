@@ -12,4 +12,3 @@ void SET_CARGOBOB_PICKUP_ROPE_TYPE(Vehicle vehicle, int state);
 ## Parameters
 * **vehicle**: 
 * **state**: 
-

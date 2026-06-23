@@ -20,4 +20,3 @@ void SET_TASK_VEHICLE_CHASE_BEHAVIOR_FLAG(Ped ped, int flag, BOOL set);
 * **ped**: 
 * **flag**: 
 * **set**: 
-

@@ -13,4 +13,3 @@ void PRESENCE_EVENT_UPDATESTAT_FLOAT(cs_type(Any) Hash statHash, float value, in
 * **statHash**: 
 * **value**: 
 * **p2**: 
-

@@ -12,4 +12,3 @@ void _SET_VEHICLE_DASHBOARD_COLOR(Vehicle vehicle, int color);
 ## Parameters
 * **vehicle**: 
 * **color**: 
-

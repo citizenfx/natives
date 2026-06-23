@@ -14,4 +14,3 @@ NativeDB Introduced: v323
 NativeDB Added Parameter 1: Hash attrHash
 NativeDB Added Parameter 2: float value
 ```
-

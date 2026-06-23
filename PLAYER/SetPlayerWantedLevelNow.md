@@ -17,4 +17,3 @@ Second parameter is unknown (always false).
 ## Parameters
 * **player**: 
 * **p1**: 
-

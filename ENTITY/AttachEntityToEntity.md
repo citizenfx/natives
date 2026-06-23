@@ -26,4 +26,3 @@ Attach an entity to the specified entity.
 * **isPed**: Pitch doesnt work when false and roll will only work on negative numbers (only peds)
 * **rotationOrder**: The order in which the rotation is applied. See [`GET_ENTITY_ROTATION`](#_0xAFBD61CC738D9EB9)
 * **syncRot**: If false it ignores entity rotation.
-

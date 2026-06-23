@@ -16,4 +16,3 @@ CAM::SHAKE_SCRIPT_GLOBAL("HAND_SHAKE", 0.2);
 ## Parameters
 * **p0**: 
 * **p1**: 
-

@@ -15,4 +15,3 @@ Simply loads the cutscene and doesn't do extra stuff that REQUEST_CUTSCENE does.
 
 ## Parameters
 * **cutsceneName**: 
-

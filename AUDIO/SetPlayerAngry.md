@@ -13,4 +13,3 @@ Sets a player ped to use his ANGRY speech contexts
 ## Parameters
 * **ped**:
 * **isAngry**:
-

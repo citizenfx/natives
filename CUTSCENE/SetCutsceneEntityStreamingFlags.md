@@ -15,4 +15,3 @@ Only used in networked environment with MP cutscenes
 * **cutsceneEntName**: MP_1, MP_2, etc
 * **p1**: Always 0 in R* scripts
 * **p2**: Always 1 in R* scripts
-

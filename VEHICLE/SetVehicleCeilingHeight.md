@@ -18,4 +18,3 @@ VEHICLE::SET_VEHICLE_CEILING_HEIGHT(l_BD9[2/*2*/], 420.0);
 ## Parameters
 * **vehicle**: 
 * **height**: 
-

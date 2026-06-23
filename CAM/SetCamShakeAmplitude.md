@@ -12,4 +12,3 @@ void SET_CAM_SHAKE_AMPLITUDE(Cam cam, float amplitude);
 ## Parameters
 * **cam**: 
 * **amplitude**: 
-

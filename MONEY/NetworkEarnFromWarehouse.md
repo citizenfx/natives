@@ -13,4 +13,3 @@ void _NETWORK_EARN_FROM_WAREHOUSE();
 NativeDB Added Parameter 1: int amount
 NativeDB Added Parameter 2: int id
 ```
-

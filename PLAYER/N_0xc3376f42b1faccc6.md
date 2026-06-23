@@ -15,4 +15,3 @@ void _0xC3376F42B1FACCC6(Player player);
 
 ## Parameters
 * **player**: 
-

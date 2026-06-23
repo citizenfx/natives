@@ -22,4 +22,3 @@ NativeDB Removed Parameter 2: int index
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

@@ -21,4 +21,3 @@ Default health for male peds is `200`, for female peds it is `175`.
 ## Parameters
 * **entity**: The entity handle.
 * **health**: The health we should set this entity to.
-

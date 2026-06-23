@@ -11,4 +11,3 @@ void SET_CINEMATIC_CAM_SHAKE_AMPLITUDE(float p0);
 
 ## Parameters
 * **p0**: 
-

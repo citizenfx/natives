@@ -11,4 +11,3 @@ void NETWORK_SET_NO_SPECTATOR_CHAT(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

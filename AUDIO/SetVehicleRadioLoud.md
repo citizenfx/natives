@@ -12,4 +12,3 @@ void SET_VEHICLE_RADIO_LOUD(Vehicle vehicle, BOOL loud);
 ## Parameters
 * **vehicle**:
 * **loud**:
-

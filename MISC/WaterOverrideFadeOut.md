@@ -12,4 +12,3 @@ void WATER_OVERRIDE_FADE_OUT(float p0);
 
 ## Parameters
 * **p0**: 
-

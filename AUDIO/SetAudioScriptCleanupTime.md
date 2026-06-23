@@ -13,4 +13,3 @@ Set a delay in milliseconds for the audio to be cleaned up when the script finis
 
 ## Parameters
 * **timeMs**:
-

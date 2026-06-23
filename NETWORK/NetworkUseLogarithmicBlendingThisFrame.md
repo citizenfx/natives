@@ -11,4 +11,3 @@ void NETWORK_USE_LOGARITHMIC_BLENDING_THIS_FRAME(Entity entity);
 
 ## Parameters
 * **entity**: 
-

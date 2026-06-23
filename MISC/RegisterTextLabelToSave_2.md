@@ -20,4 +20,3 @@ MISC::_6F7794F28C6B2535(&a_0._f10B, "tlCarAppPlateText");
 ## Parameters
 * **p0**: 
 * **name**: 
-

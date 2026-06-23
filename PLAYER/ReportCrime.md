@@ -68,4 +68,3 @@ crimeType:
 * **player**: 
 * **crimeType**: 
 * **wantedLvlThresh**: 
-

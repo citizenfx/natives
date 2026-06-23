@@ -19,4 +19,3 @@ WEAPON::SET_CURRENT_PED_VEHICLE_WEAPON(pilot,GAMEPLAY::GET_HASH_KEY("VEHICLE_WEA
 * **xTarget**: 
 * **yTarget**: 
 * **zTarget**: 
-

@@ -18,4 +18,3 @@ min: 1.9f, max: 100.0f
 * **length1**: 
 * **length2**: 
 * **state**: 
-

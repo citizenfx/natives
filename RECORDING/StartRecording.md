@@ -14,4 +14,3 @@ If already recording a replay, does nothing.
 
 ## Parameters
 * **mode**:  0 turns on action replay, 1 starts recording
-

@@ -12,4 +12,3 @@ void NETWORK_SET_TRANSITION_VISIBILITY_LOCK(BOOL p0, BOOL p1);
 ## Parameters
 * **p0**: 
 * **p1**: 
-

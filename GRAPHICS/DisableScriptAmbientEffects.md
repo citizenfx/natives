@@ -11,4 +11,3 @@ void _DISABLE_SCRIPT_AMBIENT_EFFECTS(Any p0);
 
 ## Parameters
 * **p0**: 
-

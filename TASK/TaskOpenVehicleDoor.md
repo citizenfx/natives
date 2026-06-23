@@ -18,4 +18,3 @@ Example: telling the ped to open the door for the driver seat does not necessari
 * **timeOut**: Sets a timeout to the task; doesn't work for 0
 * **seat**: The seat index - the ped will attempt to open doors to get to the specified seat
 * **speed**:
-

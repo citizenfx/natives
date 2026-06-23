@@ -12,4 +12,3 @@ For a full list, see [here](https://gist.github.com/4mmonium/f76f3ecef649ed275b2
 
 ## Parameters
 * **scriptName**: 
-

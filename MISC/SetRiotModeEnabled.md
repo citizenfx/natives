@@ -13,4 +13,3 @@ Activates riot mode. All NPCs are being hostile to each other (including player)
 
 ## Parameters
 * **toggle**: Turn on or off riot mode. Set to `true` to enable riot mode.
-

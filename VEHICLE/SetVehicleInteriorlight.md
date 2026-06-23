@@ -12,4 +12,3 @@ void SET_VEHICLE_INTERIORLIGHT(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

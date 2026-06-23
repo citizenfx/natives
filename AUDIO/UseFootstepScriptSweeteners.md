@@ -15,4 +15,3 @@ Allows script to trigger a sweetener footstep sound
 * **ped**:
 * **useSweetner**:
 * **soundSetHash**:
-

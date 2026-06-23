@@ -12,4 +12,3 @@ void DISABLE_PED_PAIN_AUDIO(Ped ped, BOOL shouldDisable);
 ## Parameters
 * **ped**:
 * **shouldDisable**:
-

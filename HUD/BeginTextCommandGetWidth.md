@@ -19,4 +19,3 @@ float width = _END_TEXT_COMMAND_GET_WIDTH(1);
 
 ## Parameters
 * **text**: 
-

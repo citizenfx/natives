@@ -15,4 +15,3 @@ This native refers to the field of vision the ped has above them, starting at 0 
 ## Parameters
 * **ped**: 
 * **angle**: 
-

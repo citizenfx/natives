@@ -12,4 +12,3 @@ Cam _GET_DEBUG_CAMERA();
 ```
 NativeDB Introduced: v2372
 ```
-

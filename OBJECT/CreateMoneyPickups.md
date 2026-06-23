@@ -30,4 +30,3 @@ Max is 2000 in MP. So if you put the amount to 20, but the value to $400,000 eg.
 * **value**: 
 * **amount**: 
 * **model**: 
-

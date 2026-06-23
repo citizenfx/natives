@@ -15,4 +15,3 @@ void _NETWORK_EARN_FROM_BUSINESS_PRODUCT(int amount, Any p1, Any p2, Any p3);
 * **p1**: 
 * **p2**: 
 * **p3**: 
-

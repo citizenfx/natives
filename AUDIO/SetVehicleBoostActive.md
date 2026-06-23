@@ -17,4 +17,3 @@ Will give a boost-soundeffect.
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

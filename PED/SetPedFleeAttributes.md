@@ -16,4 +16,3 @@ bit 15 (0x8000) = force cower
 * **ped**: 
 * **attributeFlags**: 
 * **enable**: 
-

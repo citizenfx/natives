@@ -18,4 +18,3 @@ void SET_SYNCHRONIZED_SCENE_ORIGIN(int sceneID, float x, float y, float z, float
 * **pitch**: 
 * **yaw**: 
 * **p7**: 
-

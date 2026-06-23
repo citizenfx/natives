@@ -14,4 +14,3 @@ Shows this warning message when trying to switch pause menu header tabs:
 
 ## Parameters
 * **setWarn**: Wether to show the message or not.
-

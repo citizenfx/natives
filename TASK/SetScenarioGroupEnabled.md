@@ -15,4 +15,3 @@ Occurrences in the b617d scripts: pastebin.com/Tvg2PRHU
 ## Parameters
 * **scenarioGroup**: 
 * **p1**: 
-

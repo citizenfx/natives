@@ -12,4 +12,3 @@ void SET_DISABLE_PRETEND_OCCUPANTS(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

@@ -13,4 +13,3 @@ void ADD_AMMO_TO_PED(Ped ped, Hash weaponHash, int ammo);
 * **ped**: 
 * **weaponHash**: 
 * **ammo**: 
-

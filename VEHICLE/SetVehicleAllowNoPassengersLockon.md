@@ -15,4 +15,3 @@ Makes the vehicle accept no passengers.
 ## Parameters
 * **veh**: 
 * **toggle**: 
-

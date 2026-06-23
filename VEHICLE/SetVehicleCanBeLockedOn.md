@@ -17,4 +17,3 @@ SET_VEHICLE_AL*
 * **vehicle**: 
 * **canBeLockedOn**: 
 * **unk**: 
-

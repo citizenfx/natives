@@ -13,4 +13,3 @@ void SET_PARTICLE_FX_LOOPED_EVOLUTION(int ptfxHandle, char* propertyName, float 
 * **propertyName**: 
 * **amount**: 
 * **noNetwork**: 
-

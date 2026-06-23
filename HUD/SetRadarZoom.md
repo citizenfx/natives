@@ -14,4 +14,3 @@ zoomLevel ranges from 0 to 200
 
 ## Parameters
 * **zoomLevel**: 
-

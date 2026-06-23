@@ -21,4 +21,3 @@ STREAMING::REQUEST_MODEL(vehicleHash);
 ## Parameters
 * **scheduleId**: 
 * **vehicleHash**: 
-

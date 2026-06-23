@@ -15,4 +15,3 @@ Toggles the pause menu ped sleep state for frontend menus.
 
 ## Parameters
 * **state**: 0 will make the ped slowly fall asleep, 1 will slowly wake the ped up.
-

@@ -24,4 +24,3 @@ Bone indexes are usually given by this native [GET_ENTITY_BONE_INDEX_BY_NAME](#_
 * **offY**: The Y offset direction.
 * **offZ**: The Z offset direction.
 * **fixedDirection**: Whether or not the camera direction will relative to the vehicle direction.
-

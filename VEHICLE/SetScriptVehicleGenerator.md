@@ -15,4 +15,3 @@ Only called once in the decompiled scripts. Presumably activates the specified g
 ## Parameters
 * **vehicleGenerator**: 
 * **enabled**: 
-

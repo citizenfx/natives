@@ -17,4 +17,3 @@ end - right boundry on screen position (0.0 - 1.0)
 ## Parameters
 * **start**: 
 * **end**: 
-

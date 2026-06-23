@@ -12,4 +12,3 @@ void SET_PLAYER_LEAVE_PED_BEHIND(Player player, BOOL toggle);
 ## Parameters
 * **player**: 
 * **toggle**: 
-

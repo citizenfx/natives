@@ -14,4 +14,3 @@ Toggles Heatvision on/off.
 
 ## Parameters
 * **toggle**: 
-

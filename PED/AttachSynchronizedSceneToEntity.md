@@ -13,4 +13,3 @@ void ATTACH_SYNCHRONIZED_SCENE_TO_ENTITY(int sceneID, Entity entity, int boneInd
 * **sceneID**: 
 * **entity**: 
 * **boneIndex**: 
-

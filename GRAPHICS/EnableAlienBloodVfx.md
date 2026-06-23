@@ -18,4 +18,3 @@ This native does not seem to work, however by using the [ANIMPOSTFX_PLAY](#_0x22
 
 ## Parameters
 * **toggle**: 
-

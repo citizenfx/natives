@@ -13,4 +13,3 @@ void _SET_PED_HAS_AI_BLIP_WITH_COLOR(Ped ped, BOOL hasCone, int color);
 * **ped**: 
 * **hasCone**: 
 * **color**: See [`SET_BLIP_COLOUR`](#_0x03D7FB09E75D6B7E).
-

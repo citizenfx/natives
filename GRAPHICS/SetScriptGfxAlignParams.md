@@ -19,4 +19,3 @@ command.
 * **y**: The Y offset for the item to be drawn.
 * **w**: The width of the item to be drawn.
 * **h**: The height of the item to be drawn.
-

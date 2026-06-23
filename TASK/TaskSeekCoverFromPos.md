@@ -16,4 +16,3 @@ void TASK_SEEK_COVER_FROM_POS(Ped ped, float x, float y, float z, int duration, 
 * **z**: 
 * **duration**: 
 * **p5**: 
-

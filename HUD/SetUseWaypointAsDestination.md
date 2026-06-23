@@ -22,4 +22,3 @@ Name guess:
 
 ## Parameters
 * **toggle**: `true` to show 'Destination', `false` to show 'Waypoint' (the default)
-

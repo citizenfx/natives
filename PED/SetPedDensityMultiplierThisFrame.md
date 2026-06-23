@@ -34,4 +34,3 @@ setTick(() => {
     SetPedDensityMultiplierThisFrame(pedsDensityFactor);  
 });
 ```
-

@@ -12,4 +12,3 @@ void OPEN_REPORTUGC_MENU();
 ```
 Shows a menu for reporting UGC content.
 ```
-

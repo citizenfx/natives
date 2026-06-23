@@ -11,4 +11,3 @@ void DETACH_CONTAINER_FROM_HANDLER_FRAME(Vehicle vehicle);
 
 ## Parameters
 * **vehicle**: 
-

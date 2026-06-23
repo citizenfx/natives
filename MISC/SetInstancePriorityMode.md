@@ -13,4 +13,3 @@ Sets the maximum prop density and changes a loading screen flag from 'loading st
 
 ## Parameters
 * **toggle**: toggles the instance priority mode
-

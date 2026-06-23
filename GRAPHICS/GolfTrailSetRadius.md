@@ -14,4 +14,3 @@ void GOLF_TRAIL_SET_RADIUS(float p0, float p1, float p2);
 * **p0**: 
 * **p1**: 
 * **p2**: 
-

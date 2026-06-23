@@ -59,4 +59,3 @@ enum eScriptedAnimFlags
 * **lockX**: 
 * **lockY**: 
 * **lockZ**: 
-

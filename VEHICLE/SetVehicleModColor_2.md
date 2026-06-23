@@ -24,4 +24,3 @@ color: number of the color
 * **vehicle**: 
 * **paintType**: 
 * **color**: 
-

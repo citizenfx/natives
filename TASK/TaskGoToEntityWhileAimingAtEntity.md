@@ -25,4 +25,3 @@ If false, peds will just walk till they reach the entity and will cease shooting
 * **p7**: 
 * **p8**: 
 * **firingPattern**: 
-

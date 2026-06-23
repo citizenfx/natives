@@ -16,4 +16,3 @@ Adds a green checkmark on top of a blip.
 ## Parameters
 * **blip**: 
 * **toggle**: 
-

@@ -42,4 +42,3 @@ Function.Call(Hash.DRAW_SPOT_LIGHT, pos.X, pos.Y, pos.Z, dirVector.X, dirVector.
 * **hardness**: 
 * **radius**: 
 * **falloff**: 
-

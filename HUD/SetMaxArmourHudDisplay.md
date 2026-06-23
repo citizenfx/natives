@@ -11,4 +11,3 @@ void SET_MAX_ARMOUR_HUD_DISPLAY(int maximumValue);
 
 ## Parameters
 * **maximumValue**: 
-

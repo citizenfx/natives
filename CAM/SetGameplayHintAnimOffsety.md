@@ -11,4 +11,3 @@ void _SET_GAMEPLAY_HINT_ANIM_OFFSETY(float yOffset);
 
 ## Parameters
 * **yOffset**: 
-

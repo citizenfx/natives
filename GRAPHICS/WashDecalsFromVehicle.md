@@ -12,4 +12,3 @@ void WASH_DECALS_FROM_VEHICLE(Vehicle vehicle, float p1);
 ## Parameters
 * **vehicle**: 
 * **p1**: 
-

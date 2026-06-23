@@ -13,4 +13,3 @@ void SET_HUD_COMPONENT_POSITION(int id, float x, float y);
 * **id**: 
 * **x**: 
 * **y**: 
-

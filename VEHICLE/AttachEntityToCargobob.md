@@ -16,4 +16,3 @@ void ATTACH_ENTITY_TO_CARGOBOB(Vehicle vehicle, Entity entity, int p2, float x, 
 * **x**: 
 * **y**: 
 * **z**: 
-

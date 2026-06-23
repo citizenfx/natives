@@ -17,4 +17,3 @@ void APPLY_IMPULSE_TO_CLOTH(float posX, float posY, float posZ, float vecX, floa
 * **vecY**: 
 * **vecZ**: 
 * **impulse**: 
-

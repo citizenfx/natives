@@ -12,4 +12,3 @@ void _NETWORK_MANUAL_DELETE_CHARACTER(int characterSlot);
 
 ## Parameters
 * **characterSlot**: 
-

@@ -11,4 +11,3 @@ void SET_PED_INCREASED_AVOIDANCE_RADIUS(Ped ped);
 
 ## Parameters
 * **ped**: 
-

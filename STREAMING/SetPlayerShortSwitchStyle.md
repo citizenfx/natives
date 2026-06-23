@@ -11,4 +11,3 @@ void SET_PLAYER_SHORT_SWITCH_STYLE(int style);
 
 ## Parameters
 * **style**: Always 0
-

@@ -16,4 +16,3 @@ Inverse of 0x95CF53B3D687F9FA
 ```
 NativeDB Added Parameter 1: Vehicle vehicle
 ```
-

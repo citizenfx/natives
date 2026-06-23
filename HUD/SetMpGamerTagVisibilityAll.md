@@ -14,4 +14,3 @@ Sets the visibility of all components of the gamer tag to the specified value.
 ## Parameters
 * **gamerTagId**: 
 * **toggle**: The new visibility state of all gamer tag components.
-

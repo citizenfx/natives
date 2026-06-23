@@ -21,4 +21,3 @@ return END_TEXT_COMMAND_IS_MESSAGE_DISPLAYED();
 
 ## Parameters
 * **text**: 
-

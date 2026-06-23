@@ -18,4 +18,3 @@ if loop is true, the effect won't stop until you call ANIMPOSTFX_STOP on it. (on
 * **effectName**: 
 * **duration**: 
 * **looped**: 
-

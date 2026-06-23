@@ -15,4 +15,3 @@ p1 is always 0 in the native scripts
 ## Parameters
 * **ptfxHandle**: 
 * **p1**: 
-

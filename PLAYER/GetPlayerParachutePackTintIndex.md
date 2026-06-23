@@ -12,4 +12,3 @@ void GET_PLAYER_PARACHUTE_PACK_TINT_INDEX(Player player, int* tintIndex);
 ## Parameters
 * **player**: 
 * **tintIndex**: 
-

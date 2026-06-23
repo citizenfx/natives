@@ -11,4 +11,3 @@ void ASSISTED_MOVEMENT_OVERRIDE_LOAD_DISTANCE_THIS_FRAME(float dist);
 
 ## Parameters
 * **dist**: 
-

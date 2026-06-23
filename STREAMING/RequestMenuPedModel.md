@@ -13,4 +13,3 @@ Calls [`REQUEST_MODEL`](#_0x963D27A58DF860AC) with the `STRFLAG_PRIORITY_LOAD` a
 
 ## Parameters
 * **model**: The model to request.
-

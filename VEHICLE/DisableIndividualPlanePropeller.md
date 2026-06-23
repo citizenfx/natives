@@ -16,4 +16,3 @@ NativeDB Introduced: v323
 ## Parameters
 * **vehicle**: The propeller plane
 * **propeller**: The propeller index to disable (starts at 0).
-

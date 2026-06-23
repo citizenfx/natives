@@ -11,4 +11,3 @@ void STAT_SET_BLOCK_SAVES(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

@@ -15,4 +15,3 @@ See [`SET_VEHICLE_CUSTOM_PRIMARY_COLOUR`](#_0x7141766F91D15BEA) and [`SET_VEHICL
 * **r**:
 * **g**:
 * **b**:
-

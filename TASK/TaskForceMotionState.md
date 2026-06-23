@@ -14,4 +14,3 @@ See [`FORCE_PED_MOTION_STATE`](#_0xF28965D04F570DCA)
 * **ped**: 
 * **state**: 
 * **p2**: 
-

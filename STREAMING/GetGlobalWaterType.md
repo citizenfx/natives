@@ -11,4 +11,3 @@ int _GET_GLOBAL_WATER_TYPE();
 ```
 NativeDB Introduced: v2189
 ```
-

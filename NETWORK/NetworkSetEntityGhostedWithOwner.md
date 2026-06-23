@@ -12,4 +12,3 @@ void _NETWORK_SET_ENTITY_GHOSTED_WITH_OWNER(Entity entity, BOOL p1);
 ## Parameters
 * **entity**: 
 * **p1**: 
-

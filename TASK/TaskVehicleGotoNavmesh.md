@@ -30,4 +30,3 @@ EDIT:  This is being discussed in more detail at http://gtaforums.com/topic/8185
 * **speed**: 
 * **behaviorFlag**: 
 * **stoppingRange**: 
-

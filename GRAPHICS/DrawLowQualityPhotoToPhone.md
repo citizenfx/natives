@@ -12,4 +12,3 @@ void DRAW_LOW_QUALITY_PHOTO_TO_PHONE(BOOL p0, BOOL p1);
 ## Parameters
 * **p0**: 
 * **p1**: 
-

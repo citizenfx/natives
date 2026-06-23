@@ -16,4 +16,3 @@ The vehicle health value is stored separate from the player health and using it 
 ## Parameters
 * **gamerTagId**: 
 * **toggle**: If vehicle health should be displayed instead of player health.
-

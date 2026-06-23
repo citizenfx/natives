@@ -22,4 +22,3 @@ Use [`_0x4852FC386E2E1BB5`](#_0x4852FC386E2E1BB5) to get the hair colors.
 * **outR**: Output red value.
 * **outG**: Output green value.
 * **outB**: Output blue value.
-

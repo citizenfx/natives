@@ -12,4 +12,3 @@ void SET_PED_PARACHUTE_TINT_INDEX(Ped ped, int tintIndex);
 ## Parameters
 * **ped**: 
 * **tintIndex**: 
-

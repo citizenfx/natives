@@ -12,4 +12,3 @@ void TASK_USE_MOBILE_PHONE_TIMED(Ped ped, int duration);
 ## Parameters
 * **ped**: 
 * **duration**: 
-

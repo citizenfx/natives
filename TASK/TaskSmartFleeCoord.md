@@ -21,4 +21,3 @@ Makes the specified ped flee the specified distance from the specified position.
 * **time**: 
 * **p6**: 
 * **p7**: 
-

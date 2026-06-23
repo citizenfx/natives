@@ -13,4 +13,3 @@ void REMOVE_WEAPON_COMPONENT_FROM_PED(Ped ped, Hash weaponHash, Hash componentHa
 * **ped**: 
 * **weaponHash**: 
 * **componentHash**: 
-

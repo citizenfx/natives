@@ -12,4 +12,3 @@ void _SET_VEHICLE_ROCKET_BOOST_REFILL_TIME(Vehicle vehicle, float time);
 ## Parameters
 * **vehicle**: 
 * **time**: 
-

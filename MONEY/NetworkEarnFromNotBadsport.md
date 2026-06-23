@@ -11,4 +11,3 @@ void NETWORK_EARN_FROM_NOT_BADSPORT(int amount);
 
 ## Parameters
 * **amount**: 
-

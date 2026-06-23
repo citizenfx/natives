@@ -12,4 +12,3 @@ void SET_AUTO_GIVE_SCUBA_GEAR_WHEN_EXIT_VEHICLE(Player player, BOOL toggle);
 ## Parameters
 * **player**: 
 * **toggle**: 
-

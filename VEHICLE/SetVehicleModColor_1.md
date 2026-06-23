@@ -25,4 +25,3 @@ p3 seems to always be 0.
 * **paintType**: 
 * **color**: 
 * **pearlescentColor**: 
-

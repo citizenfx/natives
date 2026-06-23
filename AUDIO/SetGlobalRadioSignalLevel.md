@@ -14,4 +14,3 @@ Used only a handful of times in scripts.
 
 ## Parameters
 * **signalLevel**: Radio signal level.
-

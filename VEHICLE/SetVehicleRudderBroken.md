@@ -12,4 +12,3 @@ void SET_VEHICLE_RUDDER_BROKEN(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

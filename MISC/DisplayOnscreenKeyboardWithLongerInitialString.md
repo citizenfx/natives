@@ -24,4 +24,3 @@ Displays the text input box with support for input with 500 characters.
 * **defaultConcat6**: 
 * **defaultConcat7**: 
 * **maxInputLength**: Value between 2 - 500.
-

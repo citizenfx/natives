@@ -12,4 +12,3 @@ void SET_PED_CAN_USE_AUTO_CONVERSATION_LOOKAT(Ped ped, BOOL toggle);
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

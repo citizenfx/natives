@@ -13,4 +13,3 @@ Sets profile setting 939
 ```
 NativeDB Introduced: v1734
 ```
-

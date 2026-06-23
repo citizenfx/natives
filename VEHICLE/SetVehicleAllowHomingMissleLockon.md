@@ -50,4 +50,3 @@ if (vehicle != 0)
     SetVehicleAllowHomingMissleLockon(vehicle, false, false);
 }
 ```
-

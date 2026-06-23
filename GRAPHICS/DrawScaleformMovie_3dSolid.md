@@ -24,4 +24,3 @@ void DRAW_SCALEFORM_MOVIE_3D_SOLID(int scaleform, float posX, float posY, float 
 * **scaleY**: 
 * **scaleZ**: 
 * **p13**: 
-

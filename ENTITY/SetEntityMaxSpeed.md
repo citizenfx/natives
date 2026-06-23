@@ -12,4 +12,3 @@ void SET_ENTITY_MAX_SPEED(Entity entity, float speed);
 ## Parameters
 * **entity**: Entity to apply a maximum speed on
 * **speed**: Speed in meters per second
-

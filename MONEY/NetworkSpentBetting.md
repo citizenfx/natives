@@ -14,4 +14,3 @@ void NETWORK_SPENT_BETTING(int amount, int p1, cs_type(AnyPtr) char* matchId, BO
 * **matchId**: 
 * **p3**: 
 * **p4**: 
-

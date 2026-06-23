@@ -56,4 +56,3 @@ enum eTempAction {
 * **vehicle**: The vehicle handle.
 * **action**: The temporary action, see `eTempAction`.
 * **time**: The time to run this temp action for, use `-1` for infinite. Time is in milliseconds.
-

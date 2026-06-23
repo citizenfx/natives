@@ -11,4 +11,3 @@ void SET_SIREN_WITH_NO_DRIVER(Vehicle vehicle, cs_type(ScrHandlePtr) BOOL toggle
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

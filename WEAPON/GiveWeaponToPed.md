@@ -14,4 +14,3 @@ void GIVE_WEAPON_TO_PED(Ped ped, Hash weaponHash, int ammoCount, BOOL isHidden, 
 * **ammoCount**: 
 * **isHidden**: 
 * **bForceInHand**: 
-

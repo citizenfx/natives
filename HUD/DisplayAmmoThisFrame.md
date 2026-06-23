@@ -11,4 +11,3 @@ void DISPLAY_AMMO_THIS_FRAME(BOOL display);
 
 ## Parameters
 * **display**: 
-

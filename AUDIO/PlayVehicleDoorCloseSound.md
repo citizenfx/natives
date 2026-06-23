@@ -11,4 +11,3 @@ void PLAY_VEHICLE_DOOR_CLOSE_SOUND(Vehicle vehicle, int doorIndex);
 ## Parameters
 * **vehicle**: 
 * **doorIndex**: 
-

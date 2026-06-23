@@ -14,4 +14,3 @@ Stops cargobob from being able to detach the attached vehicle.
 ## Parameters
 * **cargobob**: 
 * **toggle**: 
-

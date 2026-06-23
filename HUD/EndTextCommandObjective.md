@@ -11,4 +11,3 @@ void _END_TEXT_COMMAND_OBJECTIVE(BOOL p0);
 
 ## Parameters
 * **p0**: 
-

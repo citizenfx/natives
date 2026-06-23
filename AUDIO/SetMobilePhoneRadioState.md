@@ -11,4 +11,3 @@ void SET_MOBILE_PHONE_RADIO_STATE(BOOL state);
 
 ## Parameters
 * **state**: 
-

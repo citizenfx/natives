@@ -14,4 +14,3 @@ This fixes the deformation of a vehicle but the vehicle health doesn't improve
 
 ## Parameters
 * **vehicle**: 
-

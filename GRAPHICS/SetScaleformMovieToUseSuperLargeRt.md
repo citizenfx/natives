@@ -14,4 +14,3 @@ Adjusts a scaleform movie's dimensions to fit a large rendertarget. Mostly used 
 ## Parameters
 * **scaleformHandle**: 
 * **toggle**: 
-

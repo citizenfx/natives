@@ -13,4 +13,3 @@ The native ensures the 'modifier' parameter is 0.1 or greater.
 ## Parameters
 * **player**: 
 * **modifier**: 
-

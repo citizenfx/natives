@@ -14,4 +14,3 @@ void NETWORK_SPENT_FROM_ROCKSTAR(int bank, BOOL p1, BOOL p2);
 * **bank**: 
 * **p1**: 
 * **p2**: 
-

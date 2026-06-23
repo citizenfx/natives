@@ -11,4 +11,3 @@ void DETACH_SYNCHRONIZED_SCENE(int sceneID);
 
 ## Parameters
 * **sceneID**: 
-

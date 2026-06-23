@@ -12,4 +12,3 @@ void UPDATE_TASK_HANDS_UP_DURATION(Ped ped, int duration);
 ## Parameters
 * **ped**: 
 * **duration**: 
-

@@ -12,4 +12,3 @@ Releases the script ownership assigned by REQUEST\_MODEL. This command should be
 
 ## Parameters
 * **model**: The model to release ownership of.
-

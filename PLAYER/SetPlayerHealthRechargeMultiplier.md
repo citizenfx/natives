@@ -22,4 +22,3 @@ SetPlayerHealthRechargeMultiplier(PlayerId(), 0.0)
 -- To reset it back to the normal recharge speed:
 SetPlayerHealthRechargeMultiplier(PlayerId(), 1.0)
 ```
-

@@ -14,4 +14,3 @@ void TASK_AIM_GUN_SCRIPTED(Ped ped, Hash scriptTask, BOOL bDisableBlockingClip, 
 * **scriptTask**: 
 * **bDisableBlockingClip**:
 * **bInstantBlendToAim**:
-

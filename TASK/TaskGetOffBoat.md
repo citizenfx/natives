@@ -12,4 +12,3 @@ void TASK_GET_OFF_BOAT(Ped ped, Vehicle boat);
 ## Parameters
 * **ped**: 
 * **boat**: 
-

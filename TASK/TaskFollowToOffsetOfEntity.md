@@ -24,4 +24,3 @@ p8 always 1
 * **timeout**: 
 * **stoppingRange**: 
 * **persistFollowing**: 
-

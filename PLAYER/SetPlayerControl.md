@@ -29,4 +29,3 @@ See: https://alloc8or.re/gta5/doc/enums/eSetPlayerControlFlag.txt
 * **player**: 
 * **bHasControl**: 
 * **flags**: 
-

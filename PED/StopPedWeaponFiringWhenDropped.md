@@ -11,4 +11,3 @@ void STOP_PED_WEAPON_FIRING_WHEN_DROPPED(Ped ped);
 
 ## Parameters
 * **ped**: 
-

@@ -15,4 +15,3 @@ void SET_FORCE_STEP_TYPE(Ped ped, BOOL p1, int type, int p3);
 * **p1**: 
 * **type**: 
 * **p3**: 
-

@@ -17,4 +17,3 @@ r, g, b, a - color
 * **g**: Green color.
 * **b**: Blue color.
 * **a**: Alpha.
-

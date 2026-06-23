@@ -12,4 +12,3 @@ void _RESET_EDITOR_VALUES();
 ```
 Sets (almost, not sure) all Rockstar Editor values (bIsRecording etc) to 0.  
 ```
-

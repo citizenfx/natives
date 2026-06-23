@@ -13,4 +13,3 @@ This multiplier has no limit, by default the game has this set to `1.0`.
 ## Parameters
 * **vehicle**: The vehicle handle.
 * **multiplier**: The multiplier applied to the vehicle's headlights.
-

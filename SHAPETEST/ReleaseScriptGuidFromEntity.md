@@ -14,4 +14,3 @@ ambient entity from shape testing natives, but can also be used for other native
 
 ## Parameters
 * **entity**: The entity handle to invalidate.
-

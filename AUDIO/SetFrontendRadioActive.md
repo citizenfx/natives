@@ -12,4 +12,3 @@ Allows the radio to be played in the frontend.
 
 ## Parameters
 * **active**:
-

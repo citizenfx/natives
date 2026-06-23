@@ -13,4 +13,3 @@ void _CLEAR_GARAGE_AREA(cs_type(Any) Hash garageHash, BOOL isNetwork);
 ## Parameters
 * **garageHash**: 
 * **isNetwork**: 
-

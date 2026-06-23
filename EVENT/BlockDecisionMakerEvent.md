@@ -16,4 +16,3 @@ This is limited to 4 blocked events at a time.
 ## Parameters
 * **name**: 
 * **eventType**: 
-

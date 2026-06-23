@@ -45,4 +45,3 @@ scenarioType could be the same as scenarioName, used in for example TASK::TASK_S
 ## Parameters
 * **scenarioType**: 
 * **toggle**: 
-

@@ -12,4 +12,3 @@ void SET_NEW_WAYPOINT(float x, float y);
 ## Parameters
 * **x**: 
 * **y**: 
-

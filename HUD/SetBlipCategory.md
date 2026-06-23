@@ -63,4 +63,3 @@ SetBlipSprite(blip, 375) -- Business For Sale
 SetBlipCategory(blip, 12)
 AddTextEntry("BLIP_CAT_" .. 12, "Businesses For Sale")
 ```
-

@@ -16,4 +16,3 @@ SET_VARIABLE_ON_*
 ## Parameters
 * **variableName**: 
 * **value**: 
-

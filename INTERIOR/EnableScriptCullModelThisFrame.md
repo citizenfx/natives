@@ -11,4 +11,3 @@ void _ENABLE_SCRIPT_CULL_MODEL_THIS_FRAME(cs_type(Any) Hash mapObjectHash);
 
 ## Parameters
 * **mapObjectHash**: 
-

@@ -11,4 +11,3 @@ void DESTROY_MOBILE_PHONE();
 ```
 Destroys the currently active mobile phone.  
 ```
-

@@ -11,4 +11,3 @@ void _CELL_CAM_SET_DISTANCE(float p0);
 
 ## Parameters
 * **p0**: Value from -1.0 to 1.0
-

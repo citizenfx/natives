@@ -11,4 +11,3 @@ void BLOCK_DEATH_JINGLE(BOOL blocked);
 
 ## Parameters
 * **blocked**: Sets if the death jingle can play when a player dies or not
-

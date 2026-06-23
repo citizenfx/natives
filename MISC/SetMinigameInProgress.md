@@ -11,4 +11,3 @@ void SET_MINIGAME_IN_PROGRESS(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

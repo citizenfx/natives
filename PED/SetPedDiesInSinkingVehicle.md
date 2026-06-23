@@ -12,4 +12,3 @@ void SET_PED_DIES_IN_SINKING_VEHICLE(Ped ped, BOOL toggle);
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

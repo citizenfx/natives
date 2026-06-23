@@ -10,4 +10,3 @@ void STOP_CUTSCENE_AUDIO();
 ```
 
 Stops audio for the current cutscene.
-

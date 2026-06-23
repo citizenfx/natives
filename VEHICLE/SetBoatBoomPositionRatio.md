@@ -18,4 +18,3 @@ To get the current boom position ratio, use [GET_BOAT_BOOM_POSITION_RATIO](#_0x6
 ## Parameters
 * **vehicle**: The TR3 vehicle.
 * **ratio**: A value between 0.0 (left) and 1.0 (back)
-

@@ -12,4 +12,3 @@ Establishes a reset flag to prevent the player from entering any vehicle. Not th
 
 ## Parameters
 * **player**: The player index.
-

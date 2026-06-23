@@ -43,4 +43,3 @@ You may need to call [`SetPedHeadBlendData`](#_0x9414E18B9434C2FE) prior to call
 * **ped**: The ped entity
 * **index**: An integer ranging from 0 to 19
 * **scale**: A float ranging from -1.0 to 1.0
-

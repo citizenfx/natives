@@ -29,4 +29,3 @@ Function.Call(Hash.TASK_VEHICLE_DRIVE_TO_COORD, Ped, Vehicle, Cor X, Cor Y, Cor 
 * **drivingMode**: 
 * **stopRange**: 
 * **p10**: 
-

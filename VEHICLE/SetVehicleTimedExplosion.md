@@ -12,4 +12,3 @@ void SET_VEHICLE_TIMED_EXPLOSION(Vehicle vehicle, Ped ped, BOOL toggle);
 * **vehicle**: 
 * **ped**: 
 * **toggle**: 
-

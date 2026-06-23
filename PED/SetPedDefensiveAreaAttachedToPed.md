@@ -21,4 +21,3 @@ void SET_PED_DEFENSIVE_AREA_ATTACHED_TO_PED(Ped ped, Ped attachPed, float p2, fl
 * **p8**: 
 * **p9**: 
 * **p10**: 
-

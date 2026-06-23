@@ -12,4 +12,3 @@ void REMOVE_VEHICLE_COMBAT_AVOIDANCE_AREA(Any p0);
 
 ## Parameters
 * **p0**: 
-

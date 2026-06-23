@@ -12,4 +12,3 @@ void UPDATE_TASK_SWEEP_AIM_ENTITY(Ped ped, Entity entity);
 ## Parameters
 * **ped**: 
 * **entity**: 
-

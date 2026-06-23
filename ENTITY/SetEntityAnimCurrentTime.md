@@ -15,4 +15,3 @@ void SET_ENTITY_ANIM_CURRENT_TIME(Entity entity, char* animDictionary, char* ani
 * **animDictionary**: 
 * **animName**: 
 * **time**: 
-

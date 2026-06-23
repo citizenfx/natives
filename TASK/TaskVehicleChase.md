@@ -17,4 +17,3 @@ Makes ped (needs to be in vehicle) chase targetEnt.
 ## Parameters
 * **driver**: 
 * **targetEnt**: 
-

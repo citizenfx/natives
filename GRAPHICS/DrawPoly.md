@@ -44,4 +44,3 @@ BTW: Intersecting triangles are not supported: They overlap in the order they we
 * **green**: 
 * **blue**: 
 * **alpha**: 
-

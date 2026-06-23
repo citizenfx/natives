@@ -12,4 +12,3 @@ void SET_PED_NEVER_LEAVES_GROUP(Ped ped, BOOL toggle);
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

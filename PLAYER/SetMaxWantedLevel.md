@@ -11,4 +11,3 @@ void SET_MAX_WANTED_LEVEL(int maxWantedLevel);
 
 ## Parameters
 * **maxWantedLevel**: 
-

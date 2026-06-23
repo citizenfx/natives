@@ -14,4 +14,3 @@ Animation set and clip set are synonymous. See [`SET_PED_MOVEMENT_CLIPSET`](#_0x
 
 ## Parameters
 * **animSet**:
-

@@ -16,4 +16,3 @@ Allows creation of CEventShockingPlaneFlyby, CEventShockingHelicopterOverhead, a
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

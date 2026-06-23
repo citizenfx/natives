@@ -102,4 +102,3 @@ enum eSpawnReason {
 * **heading**: 
 * **nInvincibilityTime**: This is the length of time in milliseconds that the player will be invincible for after resurrection.
 * **bLeaveDeadPed**: Leaves the dead ped behind when resurrecting.
-

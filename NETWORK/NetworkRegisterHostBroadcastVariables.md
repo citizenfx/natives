@@ -11,4 +11,3 @@ void NETWORK_REGISTER_HOST_BROADCAST_VARIABLES(int* vars, int numVars);
 ## Parameters
 * **vars**: 
 * **numVars**: 
-

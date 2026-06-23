@@ -18,4 +18,3 @@ Example from the scripts: MISC::GET_MODEL_DIMENSIONS(ENTITY::GET_ENTITY_MODEL(PL
 * **modelHash**: 
 * **minimum**: 
 * **maximum**: 
-

@@ -12,4 +12,3 @@ void SET_PED_RESERVE_PARACHUTE_TINT_INDEX(Ped ped, Any p1);
 ## Parameters
 * **ped**: 
 * **p1**: 
-

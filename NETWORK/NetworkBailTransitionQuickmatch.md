@@ -12,4 +12,3 @@ void _NETWORK_BAIL_TRANSITION_QUICKMATCH();
 ```
 NativeDB Introduced: v2699
 ```
-

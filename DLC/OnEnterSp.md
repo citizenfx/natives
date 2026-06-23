@@ -15,4 +15,3 @@ The original (and wrong) definition is below:
 This unload the GTA:O DLC map parts (like high end garages/apartments).
 Works in singleplayer.
 ```
-

@@ -28,4 +28,3 @@ return false;
 ## Parameters
 * **entity**: 
 * **toggle**: 
-

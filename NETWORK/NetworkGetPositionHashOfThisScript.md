@@ -12,4 +12,3 @@ Any _NETWORK_GET_POSITION_HASH_OF_THIS_SCRIPT();
 ```
 NativeDB Introduced: v2372
 ```
-

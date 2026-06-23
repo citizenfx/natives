@@ -12,4 +12,3 @@ void _NETWORK_EARN_FROM_SELL_BUNKER(int amount, cs_type(Any) Hash bunkerHash);
 ## Parameters
 * **amount**: 
 * **bunkerHash**: 
-

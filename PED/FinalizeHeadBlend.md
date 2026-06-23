@@ -11,4 +11,3 @@ void FINALIZE_HEAD_BLEND(Ped ped);
 
 ## Parameters
 * **ped**: 
-

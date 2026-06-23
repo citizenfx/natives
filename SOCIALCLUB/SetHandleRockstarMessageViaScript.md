@@ -12,4 +12,3 @@ void _SET_HANDLE_ROCKSTAR_MESSAGE_VIA_SCRIPT(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

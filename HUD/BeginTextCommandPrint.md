@@ -21,4 +21,3 @@ void ShowSubtitle(char *text)
 
 ## Parameters
 * **GxtEntry**: 
-

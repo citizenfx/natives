@@ -14,4 +14,3 @@ Makes the minimap follow a scripted camera's rotation instead of the gameplay ca
 ## Parameters
 * **cam**: Cam handle returned by [CREATE_CAM](#_0xC3981DCE61D9E13F)
 * **toggle**: Whether or not this camera should control the minimap heading.
-

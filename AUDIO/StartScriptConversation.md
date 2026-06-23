@@ -14,4 +14,3 @@ void START_SCRIPT_CONVERSATION(BOOL displaySubtitles, BOOL addToBriefScreen, BOO
 * **addToBriefScreen**: Defaults to true
 * **cloneConversation**: Defaults to false
 * **interruptible**: Defaults to true
-

@@ -14,4 +14,3 @@ void GET_VARIANT_COMPONENT(Hash componentHash, int variantComponentIndex, cs_typ
 * **nameHash**: 
 * **enumValue**: 
 * **componentType**: 
-

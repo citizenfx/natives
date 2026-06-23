@@ -30,4 +30,3 @@ Sunrise = 13,
 ## Parameters
 * **player**: 
 * **index**: 
-

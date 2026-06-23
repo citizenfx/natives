@@ -23,4 +23,3 @@ Here is a list of some colors that can be used: gyazo.com/68bd384455fceb0a85a872
 
 ## Parameters
 * **hudColorIndex**: 
-

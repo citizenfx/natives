@@ -70,4 +70,3 @@ enum eNavScriptFlags {
 * **radius**: distance from the final coordinates that the pedestrian should be to consider itself at the target.
 * **flags**: Navigation Flags for the ped (see `eNavScriptFlags`).
 * **finalHeading**: Peds heading when finished.
-

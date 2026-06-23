@@ -54,4 +54,3 @@ EndTextCommandDisplayText(0.0, 0.0)
 -- reset the script draw alignment
 ResetScriptGfxAlign()
 ```
-

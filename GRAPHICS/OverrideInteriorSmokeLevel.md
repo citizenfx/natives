@@ -12,4 +12,3 @@ void OVERRIDE_INTERIOR_SMOKE_LEVEL(float level);
 
 ## Parameters
 * **level**: 
-

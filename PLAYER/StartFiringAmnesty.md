@@ -11,4 +11,3 @@ void START_FIRING_AMNESTY(int duration);
 
 ## Parameters
 * **duration**: 
-

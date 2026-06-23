@@ -13,4 +13,3 @@ void SET_PED_CHANCE_OF_FIRING_BLANKS(Ped ped, float xBias, float yBias);
 * **ped**: 
 * **xBias**: 
 * **yBias**: 
-

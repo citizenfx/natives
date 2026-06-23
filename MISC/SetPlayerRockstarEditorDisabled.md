@@ -15,4 +15,3 @@ SET_PLAYER_*
 
 ## Parameters
 * **toggle**: 
-

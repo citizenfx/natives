@@ -13,4 +13,3 @@ void SET_VEHICLE_INDIVIDUAL_DOORS_LOCKED(Vehicle vehicle, int doorIndex, int doo
 * **vehicle**: 
 * **doorIndex**: See eDoorId declared in [`SET_VEHICLE_DOOR_SHUT`](#_0x93D9BD300D7789E5)
 * **doorLockStatus**: See eCarLock declared in [`SET_VEHICLE_DOORS_LOCKED`](#_0xB664292EAECF7FA6)
-

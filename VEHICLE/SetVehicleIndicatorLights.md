@@ -17,4 +17,3 @@ Set turnSignal to 1 for left light, 0 for right light.
 * **vehicle**: 
 * **turnSignal**: 
 * **toggle**: 
-

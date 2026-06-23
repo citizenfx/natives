@@ -11,4 +11,3 @@ void NETWORK_EARN_FROM_IMPORT_EXPORT(int amount, cs_type(Any) Hash modelHash);
 ## Parameters
 * **amount**: 
 * **modelHash**: 
-

@@ -11,4 +11,3 @@ void NETWORK_SESSION_GET_INVITER(int* networkHandle);
 
 ## Parameters
 * **networkHandle**: 
-

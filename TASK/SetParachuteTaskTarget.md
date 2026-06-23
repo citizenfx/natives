@@ -14,4 +14,3 @@ void SET_PARACHUTE_TASK_TARGET(Ped ped, float x, float y, float z);
 * **x**: 
 * **y**: 
 * **z**: 
-

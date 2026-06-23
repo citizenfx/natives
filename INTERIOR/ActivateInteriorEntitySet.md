@@ -16,4 +16,3 @@ More info: http://gtaforums.com/topic/836367-adding-props-to-interiors/
 ## Parameters
 * **interior**: 
 * **entitySetName**: 
-

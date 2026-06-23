@@ -12,4 +12,3 @@ Immediately stops the pedestrian from whatever it's doing. The difference betwee
 
 ## Parameters
 * **ped**: Ped id.
-

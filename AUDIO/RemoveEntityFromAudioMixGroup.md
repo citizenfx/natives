@@ -14,4 +14,3 @@ Removes an entity from its current mix group.
 ## Parameters
 * **entity**:
 * **fadeOut**: Defaults to 0.0
-

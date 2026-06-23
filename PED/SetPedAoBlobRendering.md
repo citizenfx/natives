@@ -16,4 +16,3 @@ Enable/disable ped shadow (ambient occlusion). https://gfycat.com/thankfulesteem
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

@@ -13,4 +13,3 @@ char* GET_RADIO_STATION_NAME(int stationIndex);
 
 ## Return value
 Returns the name of the radio station with the specified index. This serves as the text label.
-

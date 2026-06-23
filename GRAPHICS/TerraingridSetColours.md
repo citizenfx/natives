@@ -47,4 +47,3 @@ N_0x1c4fc5752bcd8e48(-1114.121f, 220.789f, 63.78f, -1f, 0.85f, 0f, 15f, 15f, -1f
 // (in this case: red for lower, white for normal, yellow for higher)
 N_0x5ce62918f8d703c7(255, 0, 0, 64, 255, 255, 255, 5, 255, 255, 0, 64);
 ```
-

@@ -18,4 +18,3 @@ Adds an entity to a network synchronised scene.
 * **blendIn**: Blend in speed of the animation. Default is `8.0`.
 * **blendOut**: Blend out speed of the animation. Default is `-8.0`.
 * **flag**: Synchronized scene flags. See [`NETWORK_ADD_PED_TO_SYNCHRONISED_SCENE`](#_0x742A637471BCECD9) for more info.
-

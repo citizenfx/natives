@@ -11,4 +11,3 @@ void _DISABLE_VEHICLE_TURRET_MOVEMENT_THIS_FRAME(Vehicle vehicle);
 
 ## Parameters
 * **vehicle**: 
-

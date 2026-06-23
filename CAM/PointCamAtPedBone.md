@@ -20,4 +20,3 @@ Parameters p0-p5 seems correct. The bool p6 is unknown, but through every X360 s
 * **y**: 
 * **z**: 
 * **p6**: 
-

@@ -12,4 +12,3 @@ void DETACH_ENTITY(Entity entity, BOOL dynamic, BOOL collision);
 * **entity**: 
 * **dynamic**: Set to `true` to keep velocity after detaching
 * **collision**: 
-

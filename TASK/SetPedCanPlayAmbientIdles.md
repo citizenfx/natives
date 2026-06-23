@@ -17,4 +17,3 @@ Prevents a ped from playing ambient idle animations.
 * **ped**: Ped index.
 * **bBlockIdleClips**: If true, prevents a ped from playing an idle animation this frame.
 * **bRemoveIdleClipIfPlaying**: If true and the ped is playing an idle animation, the clip is stopped.
-

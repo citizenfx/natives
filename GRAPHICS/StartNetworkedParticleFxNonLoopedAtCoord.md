@@ -52,6 +52,3 @@ StartNetworkedParticleFxNonLoopedAtCoord("scr_indep_firework_burst_spawn", Curre
 
 RemoveNamedPtfxAsset("scr_indep_fireworks") -- Clean up
 ```
-
-
-

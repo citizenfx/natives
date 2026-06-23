@@ -14,4 +14,3 @@ Toggles the vehicle cinematic cam; requires the player ped to be in a vehicle to
 
 ## Parameters
 * **toggle**: 
-

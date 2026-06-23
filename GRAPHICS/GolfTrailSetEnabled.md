@@ -12,4 +12,3 @@ void GOLF_TRAIL_SET_ENABLED(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

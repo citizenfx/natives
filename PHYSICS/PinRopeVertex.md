@@ -15,4 +15,3 @@ void PIN_ROPE_VERTEX(int ropeId, int vertex, float x, float y, float z);
 * **x**: 
 * **y**: 
 * **z**: 
-

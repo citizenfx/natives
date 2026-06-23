@@ -12,4 +12,3 @@ void OPEN_BOMB_BAY_DOORS(Vehicle vehicle);
 
 ## Parameters
 * **vehicle**: 
-

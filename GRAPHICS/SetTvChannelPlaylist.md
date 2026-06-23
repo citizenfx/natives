@@ -38,4 +38,3 @@ https://pastebin.com/zUzGB6h7
 * **tvChannel**: 
 * **playlistName**: 
 * **restart**: 
-

@@ -21,4 +21,3 @@ Please note, this method may assign a value to [address] when used.
 ## Parameters
 * **address**: 
 * **offset**: 
-

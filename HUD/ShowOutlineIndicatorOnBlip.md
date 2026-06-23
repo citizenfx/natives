@@ -16,4 +16,3 @@ Color can be changed with [`SET_BLIP_SECONDARY_COLOUR`](#_0x14892474891E09EB). E
 ## Parameters
 * **blip**: The blip to toggle the outline on.
 * **toggle**: Enables or disables the outline.
-

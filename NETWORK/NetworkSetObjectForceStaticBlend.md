@@ -20,4 +20,3 @@ Once a remote clone is created, changing this value will not have any effect on 
 ## Parameters
 * **object**: The object to set forced blending state for.
 * **enabled**: `true` to enable forced blending.
-

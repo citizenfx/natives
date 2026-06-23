@@ -12,4 +12,3 @@ void SET_BLIP_FLASHES_ALTERNATE(Blip blip, BOOL toggle);
 ## Parameters
 * **blip**: 
 * **toggle**: 
-

@@ -14,4 +14,3 @@ Sets whether the game should fade out after the player is arrested.
 
 ## Parameters
 * **toggle**: 
-

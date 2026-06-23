@@ -16,4 +16,3 @@ void SET_GAMEPLAY_COORD_HINT(float x, float y, float z, int duration, int blendO
 * **blendOutDuration**: 
 * **blendInDuration**: 
 * **unk**: 
-

@@ -13,4 +13,3 @@ NativeDB Added Parameter 1: char* p0
 NativeDB Added Parameter 2: int* p1
 NativeDB Introduced: v323
 ```
-

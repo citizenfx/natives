@@ -13,4 +13,3 @@ void FORCE_SUBMARINE_SURFACE_MODE(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

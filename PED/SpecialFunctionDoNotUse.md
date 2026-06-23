@@ -15,4 +15,3 @@ Only to be used in very specific situations where the ped needs to be inside the
 ## Parameters
 * **ped**: 
 * **noCollisionUntilClear**: 
-

@@ -16,4 +16,3 @@ If set to TRUE, it seems to suppress door noises and doesn't allow the horn to b
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

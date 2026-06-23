@@ -14,4 +14,3 @@ void SET_AMBIENT_ZONE_LIST_STATE(char* zoneListName, BOOL enabled, BOOL forceUpd
 * **zoneListName**:
 * **enabled**: Enables/disables a list of ambient zones for the duration of this script
 * **forceUpdate**: Set to true to force a zone to become disabled even if its currently active, default behaviour is to only change state when the player leaves the zone.
-

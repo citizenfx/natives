@@ -18,4 +18,3 @@ void TASK_AIM_GUN_SCRIPTED_WITH_TARGET(Ped ped, Ped targetPed, float x, float y,
 * **iGunTaskType**:
 * **bDisableBlockingClip**:
 * **bForceAim**:
-

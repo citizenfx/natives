@@ -15,4 +15,3 @@ Toggles a global boolean, name is probably a hash collision but describes its fu
 
 ## Parameters
 * **toggle**: 
-

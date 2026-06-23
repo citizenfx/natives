@@ -11,4 +11,3 @@ float _SEETHROUGH_GET_MAX_THICKNESS();
 ```
 NativeDB Introduced: v1290
 ```
-

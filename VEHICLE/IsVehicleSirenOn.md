@@ -20,5 +20,3 @@ Returns false if siren and lights are disabled or true if they are enabled.
 local veh = GetVehiclePedIsIn(PlayerPedId())
 print(tostring(IsVehicleSirenOn(veh))
 ```
-
-

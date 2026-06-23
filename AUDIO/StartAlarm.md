@@ -13,4 +13,3 @@ You should call [PREPARE_ALARM](#_0x9D74AE343DB65533) and wait for its value to 
 ## Parameters
 * **alarmName**:
 * **skipStartup**:
-

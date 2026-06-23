@@ -16,4 +16,3 @@ If the parameter is true, sets the mission flag to true, if the parameter is fal
 
 ## Parameters
 * **toggle**: 
-

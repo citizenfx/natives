@@ -16,4 +16,3 @@ Same call as VEHICLE::_0x0F3B4D4E43177236
 ## Parameters
 * **vehicle**: 
 * **p1**: 
-

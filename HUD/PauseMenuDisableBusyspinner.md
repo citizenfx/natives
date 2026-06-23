@@ -13,4 +13,3 @@ Disables the loading spinner in Pause Menu when switching from one header tab to
 
 ## Parameters
 * **toggle**: true to disable and false to re-enable the loading icon. 
-

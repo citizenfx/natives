@@ -18,4 +18,3 @@ void SET_PED_DEFENSIVE_SPHERE_ATTACHED_TO_VEHICLE(Ped ped, Vehicle target, float
 * **zOffset**: 
 * **radius**: 
 * **p6**: 
-

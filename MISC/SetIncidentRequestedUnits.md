@@ -14,4 +14,3 @@ void SET_INCIDENT_REQUESTED_UNITS(int incidentId, int dispatchService, int numUn
 * **incidentId**: 
 * **dispatchService**: 
 * **numUnits**: 
-

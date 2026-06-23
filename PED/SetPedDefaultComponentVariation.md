@@ -14,4 +14,3 @@ Sets Ped Default Clothes
 
 ## Parameters
 * **ped**: 
-

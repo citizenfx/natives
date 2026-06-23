@@ -15,4 +15,3 @@ Hardcoded to not work in multiplayer.
 ## Parameters
 * **vehicle**: 
 * **state**: 
-

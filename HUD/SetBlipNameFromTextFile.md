@@ -15,4 +15,3 @@ Doesn't work if the label text of gxtEntry is >= 80.
 ## Parameters
 * **blip**: 
 * **gxtEntry**: 
-

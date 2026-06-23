@@ -12,4 +12,3 @@ Normally, blips can only be removed by the script or resource that created them.
 
 ## Parameters
 * **toggle**: Bool indicating if the script that called this native can remove blips created by other scripts.
-

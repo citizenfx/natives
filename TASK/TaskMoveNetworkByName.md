@@ -21,4 +21,3 @@ TASK::TASK_MOVE_NETWORK_BY_NAME(PLAYER::PLAYER_PED_ID(), "arm_wrestling_sweep_pa
 * **p3**: 
 * **animDict**: 
 * **flags**: 
-

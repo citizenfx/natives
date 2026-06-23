@@ -12,4 +12,3 @@ void ACTIVATE_DAMAGE_TRACKER_ON_NETWORK_ID(int netID, BOOL toggle);
 ## Parameters
 * **netID**: 
 * **toggle**: 
-

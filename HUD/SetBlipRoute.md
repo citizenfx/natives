@@ -15,4 +15,3 @@ Enable / disable showing route for the Blip-object.
 ## Parameters
 * **blip**: 
 * **enabled**: 
-

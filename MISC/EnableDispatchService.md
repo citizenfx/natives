@@ -40,4 +40,3 @@ Note that 'dispatch service' has nothing to do with the police scanner (audio), 
 ## Parameters
 * **dispatchService**: The ID of the dispatch service to toggle.
 * **toggle**: True to enable the dispatch service, false to disable the dispatch service.
-

@@ -18,4 +18,3 @@ Sets the color of HUD_COLOUR_SCRIPT_VARIABLE_2
 * **g**: 
 * **b**: 
 * **a**: 
-

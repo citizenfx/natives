@@ -10,4 +10,3 @@ void _REGISTER_NOIR_SCREEN_EFFECT_THIS_FRAME();
 ```
 
 Used with 'NG_filmnoir_BW{01,02}' timecycles and the "NOIR_FILTER_SOUNDS" audioref.
-

@@ -28,4 +28,3 @@ BeginTextCommandThefeedPost("STRING")
 AddTextComponentSubstringPlayerName("Hello " .. GetPlayerName(PlayerId()) .. ".")
 EndTextCommandThefeedPostTicker(true, true)
 ```
-

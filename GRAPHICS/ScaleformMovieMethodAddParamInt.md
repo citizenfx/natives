@@ -15,4 +15,3 @@ Pushes an integer for the Scaleform function onto the stack.
 
 ## Parameters
 * **value**: 
-

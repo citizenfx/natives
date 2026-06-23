@@ -12,4 +12,3 @@ void RESET_VEHICLE_WHEELS(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

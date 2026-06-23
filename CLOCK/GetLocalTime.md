@@ -28,4 +28,3 @@ TIME::GET_LOCAL_TIME(&year, &month, &day, &hour, &minute, &second);
 * **hour**: 
 * **minute**: 
 * **second**: 
-

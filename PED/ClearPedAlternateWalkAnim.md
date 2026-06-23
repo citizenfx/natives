@@ -12,4 +12,3 @@ void CLEAR_PED_ALTERNATE_WALK_ANIM(Ped ped, float p1);
 ## Parameters
 * **ped**: 
 * **p1**: 
-

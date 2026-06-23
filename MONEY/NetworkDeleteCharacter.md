@@ -16,4 +16,3 @@ Note the 2nd parameters are always 1, 0. I have a feeling it deals with your mon
 * **characterSlot**: 
 * **p1**: 
 * **p2**: 
-

@@ -16,4 +16,3 @@ NativeDB Introduced: v3407
 * **vehicle**: 
 * **seat**: 
 * **ammo**: 
-

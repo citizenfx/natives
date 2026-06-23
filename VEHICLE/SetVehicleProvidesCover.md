@@ -12,4 +12,3 @@ void SET_VEHICLE_PROVIDES_COVER(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

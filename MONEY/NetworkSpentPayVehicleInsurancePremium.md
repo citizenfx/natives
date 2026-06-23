@@ -24,4 +24,3 @@ bool hasTheMoney = MONEY::_GET_BANK_BALANCE() < carCost.
 * **networkHandle**: 
 * **notBankrupt**: 
 * **hasTheMoney**: 
-

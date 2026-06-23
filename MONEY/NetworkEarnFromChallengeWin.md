@@ -14,4 +14,3 @@ void NETWORK_EARN_FROM_CHALLENGE_WIN(Any p0, Any* p1, BOOL p2);
 * **p0**: 
 * **p1**: 
 * **p2**: 
-

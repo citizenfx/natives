@@ -23,4 +23,3 @@ Sets the rotation of the camera.
 local theCamHandle = CreateCam("DEFAULT_SCRIPTED_CAMERA", true)
 SetCamRot(theCamHandle, 0.1, 0.2, 0.3, 0)
 ```
-

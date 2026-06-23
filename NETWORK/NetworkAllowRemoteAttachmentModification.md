@@ -16,4 +16,3 @@ Allows scripts to use attachment commands on entities (eg. [`ATTACH_ENTITY_TO_EN
 ## Parameters
 * **entity**: Entity handle to allow remote attachment for.
 * **toggle**: true/false.
-

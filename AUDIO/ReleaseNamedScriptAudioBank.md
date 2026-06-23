@@ -12,4 +12,3 @@ Unloads the specified audioBank
 
 ## Parameters
 * **audioBank**:
-

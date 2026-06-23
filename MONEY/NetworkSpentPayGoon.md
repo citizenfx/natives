@@ -14,4 +14,3 @@ void _NETWORK_SPENT_PAY_GOON(int p0, int p1, int amount);
 * **p0**: 
 * **p1**: 
 * **amount**: 
-

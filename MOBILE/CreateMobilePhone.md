@@ -20,4 +20,3 @@ These values represent bit flags, so a value of '3' would toggle Trevor and Fran
 
 ## Parameters
 * **phoneType**: 
-

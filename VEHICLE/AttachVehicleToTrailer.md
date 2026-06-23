@@ -13,4 +13,3 @@ void ATTACH_VEHICLE_TO_TRAILER(Vehicle vehicle, Vehicle trailer, float radius);
 * **vehicle**: 
 * **trailer**: 
 * **radius**: 
-

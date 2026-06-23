@@ -13,4 +13,3 @@ Stops the named mixing scene (which was previously started by this script)
 
 ## Parameters
 * **sceneName**:
-

@@ -14,4 +14,3 @@ void _SET_CONTROL_LIGHT_EFFECT_COLOR(int padIndex, int red, int green, int blue)
 * **red**: 
 * **green**: 
 * **blue**: 
-

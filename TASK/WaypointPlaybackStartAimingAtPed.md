@@ -13,4 +13,3 @@ void WAYPOINT_PLAYBACK_START_AIMING_AT_PED(Any p0, Any p1, BOOL p2);
 * **p0**: 
 * **p1**: 
 * **p2**: 
-

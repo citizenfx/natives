@@ -18,4 +18,3 @@ The third parameter, `thisFrame`, decides whether the collision is to be disable
 * **entity1**: 
 * **entity2**: 
 * **thisFrameOnly**: 
-

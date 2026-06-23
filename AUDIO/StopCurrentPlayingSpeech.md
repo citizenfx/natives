@@ -13,4 +13,3 @@ Stops currently playing speech (Pain, ambient, scripted, breathing).
 
 ## Parameters
 * **ped**:
-

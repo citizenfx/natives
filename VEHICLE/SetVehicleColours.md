@@ -16,4 +16,3 @@ For a list of valid paint indexes, view: pastebin.com/pwHci0xK
 * **vehicle**: 
 * **colorPrimary**: 
 * **colorSecondary**: 
-

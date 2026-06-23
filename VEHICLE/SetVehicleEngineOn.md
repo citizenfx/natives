@@ -17,4 +17,3 @@ From what I've tested when I do this to a helicopter the propellers turn off aft
 * **value**: true to turn the vehicle on; false to turn it off.
 * **instantly**: if true, the vehicle will be set to the state immediately; otherwise, the current driver will physically turn on or off the engine.
 * **disableAutoStart**: If true, the system will prevent the engine from starting when the player got into it.
-

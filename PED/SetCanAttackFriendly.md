@@ -19,4 +19,3 @@ p1 = true & p2 = false for able to aim at.
 * **ped**: 
 * **toggle**: 
 * **p2**: 
-

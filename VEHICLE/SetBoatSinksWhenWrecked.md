@@ -12,4 +12,3 @@ void SET_BOAT_SINKS_WHEN_WRECKED(Vehicle vehicle, cs_type(Vehicle) BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

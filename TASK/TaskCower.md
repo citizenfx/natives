@@ -13,4 +13,3 @@ The ped will act like NPC's involved in a gunfight. The ped will squat down with
 ## Parameters
 * **ped**: Ped id.
 * **duration**: Duration of the animation in ms. Set to -1 if you do not want a duration.
-

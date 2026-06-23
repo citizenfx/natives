@@ -11,4 +11,3 @@ void REMOVE_SCENARIO_BLOCKING_AREA(int scenarioBlockingIndex, BOOL bNetwork);
 ## Parameters
 * **scenarioBlockingIndex**: the index of the Scenario blocking area
 * **bNetwork**: Optionally networked to all other players
-

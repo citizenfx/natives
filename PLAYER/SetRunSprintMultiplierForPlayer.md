@@ -18,4 +18,3 @@ It is not possible to "decrease" speed. Anything below 1 will be ignored.
 ## Parameters
 * **player**: 
 * **multiplier**: 
-

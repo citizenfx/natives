@@ -15,4 +15,3 @@ eventType: https://alloc8or.re/gta5/doc/enums/eEventType.txt
 ## Parameters
 * **name**: 
 * **eventType**: 
-

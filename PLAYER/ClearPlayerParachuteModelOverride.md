@@ -11,4 +11,3 @@ void CLEAR_PLAYER_PARACHUTE_MODEL_OVERRIDE(Player player);
 
 ## Parameters
 * **player**: 
-

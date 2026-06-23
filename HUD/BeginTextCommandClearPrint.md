@@ -15,4 +15,3 @@ clears a print text command with this text
 
 ## Parameters
 * **text**: 
-

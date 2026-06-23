@@ -13,4 +13,3 @@ void SET_ALLOW_COMMA_ON_TEXT_INPUT(cs_type(Any) BOOL allow);
 
 ## Parameters
 * **allow**: Toggles if the comma can be used in conjuction with the `filename` text input box type.
-

@@ -24,4 +24,3 @@ Shoots a bullet from the first vector to the second vector. The weapon used as w
 * **isAudible**: Whether the bullet should be audible. Optional, defaults to true
 * **isInvisible**: Whether the bullet should be invisible. Optional, defaults to false
 * **speed**: Speed the bullet should fly at. Optional
-

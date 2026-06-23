@@ -13,4 +13,3 @@ Toggles if the text input box can be opened with [`DISPLAY_ONSCREEN_KEYBOARD`](#
 
 ## Parameters
 * **state**: 
-

@@ -37,4 +37,3 @@ Possible values:
 
 ## Parameters
 * **type**: 
-

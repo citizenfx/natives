@@ -12,4 +12,3 @@ void _GET_BOAT_BOOM_POSITION_RATIO_3(Vehicle vehicle, BOOL p1);
 ## Parameters
 * **vehicle**: 
 * **p1**: 
-

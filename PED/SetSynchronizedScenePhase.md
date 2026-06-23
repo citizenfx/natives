@@ -12,4 +12,3 @@ void SET_SYNCHRONIZED_SCENE_PHASE(int sceneID, float phase);
 ## Parameters
 * **sceneID**: 
 * **phase**: 
-

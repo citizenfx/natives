@@ -13,4 +13,3 @@ Clears a disabled GPS route area from a certain index previously set using [`SET
 
 ## Parameters
 * **index**: Index of disabled zone.
-

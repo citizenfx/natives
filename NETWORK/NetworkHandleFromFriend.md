@@ -13,4 +13,3 @@ void NETWORK_HANDLE_FROM_FRIEND(int friendIndex, int* networkHandle, int bufferS
 * **friendIndex**: 
 * **networkHandle**: 
 * **bufferSize**: 
-

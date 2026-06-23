@@ -19,4 +19,3 @@ This native is used to "give"/duplicate a player ped to a frontend menu as confi
 ## Parameters
 * **ped**: 
 * **p1**: 
-

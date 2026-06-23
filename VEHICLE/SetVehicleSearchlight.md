@@ -16,4 +16,3 @@ Only works during nighttime.
 * **heli**: 
 * **toggle**: 
 * **canBeUsedByAI**: 
-

@@ -15,4 +15,3 @@ If true, the entire map will be revealed.
 
 ## Parameters
 * **toggle**: 
-

@@ -12,4 +12,3 @@ void _SET_DIRECTOR_MODE_CLEAR_TRIGGERED_FLAG();
 ```
 SET_*
 ```
-

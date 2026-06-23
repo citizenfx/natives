@@ -11,4 +11,3 @@ void START_PETROL_TRAIL_DECALS(float p0);
 
 ## Parameters
 * **p0**: 
-

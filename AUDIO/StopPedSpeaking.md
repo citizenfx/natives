@@ -18,4 +18,3 @@ Nb. This does not sync over the network, it will only affect peds locally. Use [
 ## Parameters
 * **ped**:
 * **shouldDisable**:
-

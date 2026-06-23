@@ -14,4 +14,3 @@ void SET_PLAYER_CLOTH_LOCK_COUNTER(int value);
 
 ## Parameters
 * **value**: 
-

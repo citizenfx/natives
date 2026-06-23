@@ -11,4 +11,3 @@ void GET_MOBILE_PHONE_RENDER_ID(int* renderId);
 
 ## Parameters
 * **renderId**: 
-

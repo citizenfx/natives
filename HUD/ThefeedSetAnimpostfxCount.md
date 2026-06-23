@@ -13,4 +13,3 @@ Related to notification color flashing, setting p0 to 0 invalidates a `_SET_NOTI
 
 ## Parameters
 * **count**: 
-

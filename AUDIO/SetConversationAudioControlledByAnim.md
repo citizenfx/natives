@@ -13,4 +13,3 @@ Sets whether or not scripted conversation flow should be controlled by anim trig
 
 ## Parameters
 * **enable**: Pass in true to set conversation flow to be controlled by animation triggers.
-

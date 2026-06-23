@@ -15,4 +15,3 @@ Similar to [`SET_CUTSCENE_ORIGIN`](#_0xB812B3FD1C01CF27) but without heading and
 * **y**: 
 * **z**: 
 * **flags**: Usually 0
-

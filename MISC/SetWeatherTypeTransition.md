@@ -19,4 +19,3 @@ execute "NativeFunction.Natives.x578C752848ECFA0C(Game.GetHashKey(""RAIN""), Gam
 * **weatherType1**: 
 * **weatherType2**: 
 * **percentWeather2**: 
-

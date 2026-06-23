@@ -11,4 +11,3 @@ void NETWORK_SESSION_ADD_ACTIVE_MATCHMAKING_GROUP(int groupId);
 
 ## Parameters
 * **groupId**: An identifier value between zero and four
-

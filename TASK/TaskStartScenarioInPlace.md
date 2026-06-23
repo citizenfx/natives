@@ -15,4 +15,3 @@ Puts the ped into the given scenario immediately at their current location. [Lis
 * **scenarioName**: The name of the scenario to start.
 * **timeToLeave**: Sets the timeout on the scenario point to the specified time in milliseconds. If less than 0, sets the `IdleForever` flag.
 * **playIntroClip**: If the ped should play the scenarios enter animation. Sets the `SkipEnterClip` flag.
-

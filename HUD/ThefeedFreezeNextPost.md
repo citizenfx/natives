@@ -12,4 +12,3 @@ void THEFEED_FREEZE_NEXT_POST();
 ```
 Requires manual management of game stream handles (i.e., 0xBE4390CB40B3E627).
 ```
-

@@ -13,4 +13,3 @@ void SET_FLOATING_HELP_TEXT_SCREEN_POSITION(int hudIndex, float x, float y);
 * **hudIndex**: 
 * **x**: 
 * **y**: 
-

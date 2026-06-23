@@ -16,4 +16,3 @@ Sets the arm position of a bulldozer. Position must be a value between 0.0 and 1
 * **vehicle**:
 * **position**:
 * **p2**:
-

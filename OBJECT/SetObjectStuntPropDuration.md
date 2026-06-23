@@ -12,4 +12,3 @@ void _SET_OBJECT_STUNT_PROP_DURATION(Object object, float duration);
 ## Parameters
 * **object**: 
 * **duration**: 
-

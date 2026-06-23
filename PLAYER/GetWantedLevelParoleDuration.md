@@ -12,4 +12,3 @@ int _GET_WANTED_LEVEL_PAROLE_DURATION();
 ```
 NativeDB Introduced: v2372
 ```
-

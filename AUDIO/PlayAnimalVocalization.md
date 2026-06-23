@@ -25,4 +25,3 @@ enum eAudAnimalType {
 * **pedHandle**:
 * **animalType**:
 * **speechName**:
-

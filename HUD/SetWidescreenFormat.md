@@ -11,4 +11,3 @@ void SET_WIDESCREEN_FORMAT(Any p0);
 
 ## Parameters
 * **p0**: 
-

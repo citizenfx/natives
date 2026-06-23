@@ -17,4 +17,3 @@ See [`_SET_VEHICLE_NEON_LIGHTS_COLOUR`](#_0x8E0A582209A62695) for more informati
 * **r**: 
 * **g**: 
 * **b**: 
-

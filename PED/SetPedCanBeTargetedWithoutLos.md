@@ -12,4 +12,3 @@ void SET_PED_CAN_BE_TARGETED_WITHOUT_LOS(Ped ped, BOOL toggle);
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

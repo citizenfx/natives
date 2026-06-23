@@ -13,4 +13,3 @@ void _NETWORK_EARN_FROM_PREMIUM_JOB(int amount, char* p1);
 ## Parameters
 * **amount**: 
 * **p1**: 
-

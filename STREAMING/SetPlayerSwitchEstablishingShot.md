@@ -15,4 +15,3 @@ All names can be found in playerswitchestablishingshots.meta
 
 ## Parameters
 * **name**: 
-

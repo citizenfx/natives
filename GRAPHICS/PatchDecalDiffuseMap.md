@@ -19,4 +19,3 @@ PATCH_DECAL_DIFFUSE_MAP(9120, "MPOnMissMarkers", "Capture_The_Flag_Base_Icon");
 * **decalType**: 
 * **textureDict**: 
 * **textureName**: 
-

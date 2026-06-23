@@ -16,4 +16,3 @@ Allows the script to ovverride the current microphone settings
 ## Parameters
 * **hash**:
 * **toggle**:
-

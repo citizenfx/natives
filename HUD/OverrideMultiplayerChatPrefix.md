@@ -11,4 +11,3 @@ void _OVERRIDE_MULTIPLAYER_CHAT_PREFIX(cs_type(Any) Hash gxtEntryHash);
 
 ## Parameters
 * **gxtEntryHash**: 
-

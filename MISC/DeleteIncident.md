@@ -19,4 +19,3 @@ If you try it you will crash (or) freeze.
 
 ## Parameters
 * **incidentId**: 
-

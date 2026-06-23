@@ -15,4 +15,3 @@ Simply unloads the cutscene and doesn't do extra stuff that REMOVE_CUTSCENE does
 
 ## Parameters
 * **cutsceneName**: 
-

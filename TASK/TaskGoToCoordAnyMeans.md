@@ -85,4 +85,3 @@ enum eDrivingMode {
 * **bUseLongRangeVehiclePathing**: Setting to `true` tells the vehicle to use longrange vehicle pathing.
 * **drivingFlags**: See `eDrivingMode` enum.
 * **fMaxRangeToShootTargets**: Determines the maximum distance at which the `Ped` will engage in combat with threatening targets.
-

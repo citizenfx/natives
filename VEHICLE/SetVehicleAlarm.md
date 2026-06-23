@@ -12,4 +12,3 @@ void SET_VEHICLE_ALARM(Vehicle vehicle, BOOL state);
 ## Parameters
 * **vehicle**: 
 * **state**: 
-

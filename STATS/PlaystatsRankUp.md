@@ -11,4 +11,3 @@ void PLAYSTATS_RANK_UP(int rank);
 
 ## Parameters
 * **rank**: 
-

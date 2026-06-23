@@ -13,4 +13,3 @@ void GET_VEHICLE_EXTRA_COLOURS(Vehicle vehicle, int* pearlescentColor, int* whee
 * **vehicle**: 
 * **pearlescentColor**: 
 * **wheelColor**: 
-

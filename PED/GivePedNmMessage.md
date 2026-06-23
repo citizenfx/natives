@@ -29,4 +29,3 @@ GIVE_PED_NM_MESSAGE(ped); // Dispatch message to Ped.
 
 ## Parameters
 * **ped**: 
-

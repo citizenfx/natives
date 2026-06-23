@@ -20,4 +20,3 @@ An alternative to TASK::TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP. Makes the ped w
 * **z**: 
 * **distance**: 
 * **duration**: 
-

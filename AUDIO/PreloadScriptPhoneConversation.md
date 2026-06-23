@@ -12,4 +12,3 @@ void PRELOAD_SCRIPT_PHONE_CONVERSATION(BOOL displaySubtitles, BOOL addToBriefScr
 ## Parameters
 * **displaySubtitles**:
 * **addToBriefScreen**: Defaults to true
-

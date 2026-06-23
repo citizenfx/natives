@@ -33,4 +33,3 @@ GRAPHICS::_CALL_SCALEFORM_MOVIE_FUNCTION_MIXED_PARAMS(scaleform, "MY_FUNCTION_2"
 * **stringParam3**: 
 * **stringParam4**: 
 * **stringParam5**: 
-

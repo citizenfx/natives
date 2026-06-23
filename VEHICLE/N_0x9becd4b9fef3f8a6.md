@@ -12,4 +12,3 @@ void _0x9BECD4B9FEF3F8A6(Vehicle vehicle, BOOL p1);
 ## Parameters
 * **vehicle**: 
 * **p1**: 
-

@@ -18,4 +18,3 @@ http://www.calculateme.com/Speed/MetersperSecond/ToMilesperHour.htm
 ## Parameters
 * **vehicle**: 
 * **speed**: 
-

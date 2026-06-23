@@ -12,4 +12,3 @@ Makes pedestrians sound their horn longer, faster and more agressive when they u
 
 ## Parameters
 * **toggle**:
-

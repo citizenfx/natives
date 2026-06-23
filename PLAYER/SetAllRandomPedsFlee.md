@@ -13,4 +13,3 @@ Sets whether all random peds will run away from the player if they are agitated 
 ## Parameters
 * **player**: The Player ID for whom you want to set this behavior.
 * **toggle**: true/false.
-

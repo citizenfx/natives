@@ -11,4 +11,3 @@ void NETWORK_SET_VOICE_ACTIVE(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

@@ -12,4 +12,3 @@ void SET_VEHICLE_CAN_BREAK(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

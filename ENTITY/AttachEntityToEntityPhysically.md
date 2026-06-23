@@ -37,4 +37,3 @@ p18 - is always 2 in scripts.
 * **collision**: 
 * **teleport**: 
 * **p18**: 
-

@@ -30,4 +30,3 @@ enum eMousePointerStyle {
 
 ## Parameters
 * **style**: Which sprite to change to, see declared enum `eMousePointerStyle`.
-

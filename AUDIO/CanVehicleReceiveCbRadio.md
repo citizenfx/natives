@@ -14,4 +14,3 @@ BOOL CAN_VEHICLE_RECEIVE_CB_RADIO(Vehicle vehicle);
 
 ## Return value
 Returns true if the vehicle can currently receive CB radio (ie. it has a capable radio and is in range of a transmitter)
-

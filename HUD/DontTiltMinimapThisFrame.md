@@ -12,4 +12,3 @@ void DONT_TILT_MINIMAP_THIS_FRAME();
 ```
 When calling this, the current frame will have the players "arrow icon" be focused on the dead center of the radar.
 ```
-

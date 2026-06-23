@@ -15,4 +15,3 @@ It switch to highbeam when p1 is set to true.
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

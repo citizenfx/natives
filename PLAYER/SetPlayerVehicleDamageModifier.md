@@ -15,4 +15,3 @@ modifier's min value is 0.1
 ## Parameters
 * **player**: 
 * **modifier**: 
-

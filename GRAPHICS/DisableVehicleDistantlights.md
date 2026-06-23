@@ -11,4 +11,3 @@ void DISABLE_VEHICLE_DISTANTLIGHTS(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

@@ -11,4 +11,3 @@ void PLAY_END_CREDITS_MUSIC(BOOL bActive);
 
 ## Parameters
 * **bActive**:
-

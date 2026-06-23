@@ -12,4 +12,3 @@ Clears the blood on a ped.
 
 ## Parameters
 * **ped**: Ped id.
-

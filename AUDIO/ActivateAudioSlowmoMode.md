@@ -27,4 +27,3 @@ Below is a list of modes and their respective hashes.
 
 ## Parameters
 * **mode**: A string indicating the audio slow motion mode to use, *see the table*.
-

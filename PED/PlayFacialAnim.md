@@ -13,4 +13,3 @@ void PLAY_FACIAL_ANIM(Ped ped, char* animName, char* animDict);
 * **ped**: 
 * **animName**: 
 * **animDict**: 
-

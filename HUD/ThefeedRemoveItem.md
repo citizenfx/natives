@@ -15,4 +15,3 @@ Removes a notification instantly instead of waiting for it to disappear
 
 ## Parameters
 * **notificationId**: 
-

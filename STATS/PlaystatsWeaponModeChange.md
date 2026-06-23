@@ -14,4 +14,3 @@ void PLAYSTATS_WEAPON_MODE_CHANGE(cs_type(Any) Hash weaponHash, cs_type(Any) Has
 * **weaponHash**: 
 * **componentHashTo**: 
 * **componentHashFrom**: 
-

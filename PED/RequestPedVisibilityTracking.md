@@ -11,4 +11,3 @@ void REQUEST_PED_VISIBILITY_TRACKING(Ped ped);
 
 ## Parameters
 * **ped**: 
-

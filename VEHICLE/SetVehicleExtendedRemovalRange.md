@@ -16,4 +16,3 @@ Max value is 32767
 ## Parameters
 * **vehicle**: 
 * **range**: 
-

@@ -15,4 +15,3 @@ void _SET_PED_WEAPON_LIVERY_COLOR(Ped ped, cs_type(Any) Hash weaponHash, cs_type
 * **weaponHash**: 
 * **camoComponentHash**: 
 * **colorIndex**: 
-

@@ -12,4 +12,3 @@ void SET_PORTAL_SETTINGS_OVERRIDE(char* oldPortalSettingsName, char* newPortalSe
 ## Parameters
 * **oldPortalSettingsName**:
 * **newPortalSettingsName**:
-

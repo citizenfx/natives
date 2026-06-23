@@ -14,4 +14,3 @@ Enable or disable the plane stall warning sounds
 ## Parameters
 * **vehicle**:
 * **enable**:
-

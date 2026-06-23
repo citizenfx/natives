@@ -12,4 +12,3 @@ void CLEAR_ADDITIONAL_TEXT(int p0, BOOL p1);
 ## Parameters
 * **p0**: 
 * **p1**: 
-

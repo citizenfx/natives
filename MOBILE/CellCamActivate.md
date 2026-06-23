@@ -13,4 +13,3 @@ Activates the cellphone camera. Make sure you have a mobile phone created with [
 ## Parameters
 * **active**: Toggle whether the camera should be active.
 * **bGoFirstPerson**: Unused parameter.
-

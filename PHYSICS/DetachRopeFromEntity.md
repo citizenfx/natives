@@ -12,4 +12,3 @@ void DETACH_ROPE_FROM_ENTITY(int ropeId, Entity entity);
 ## Parameters
 * **ropeId**: 
 * **entity**: 
-

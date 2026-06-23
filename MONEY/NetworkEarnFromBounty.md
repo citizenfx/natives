@@ -14,4 +14,3 @@ void NETWORK_EARN_FROM_BOUNTY(int amount, int* networkHandle, Any* p2, Any p3);
 * **networkHandle**: 
 * **p2**: 
 * **p3**: 
-

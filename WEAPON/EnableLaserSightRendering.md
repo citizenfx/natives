@@ -15,4 +15,3 @@ It doesn't work. Neither on tick nor OnKeyDown
 
 ## Parameters
 * **toggle**: 
-

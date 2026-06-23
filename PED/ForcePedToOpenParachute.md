@@ -11,4 +11,3 @@ void FORCE_PED_TO_OPEN_PARACHUTE(Ped ped);
 
 ## Parameters
 * **ped**: 
-

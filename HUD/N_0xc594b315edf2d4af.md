@@ -11,4 +11,3 @@ void _0xC594B315EDF2D4AF(Ped ped);
 
 ## Parameters
 * **ped**: 
-

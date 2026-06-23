@@ -10,4 +10,3 @@ void STOP_GAMEPLAY_CAM_SHAKING(BOOL bStopImmediately);
 
 ## Parameters
 * **bStopImmediately**: Should the shake stop this frame.
-

@@ -12,4 +12,3 @@ void SET_PED_AI_BLIP_HAS_CONE(Ped ped, BOOL toggle);
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

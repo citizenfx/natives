@@ -17,4 +17,3 @@ It allows you to hear other online players when their chat is on none, crew and 
 ## Parameters
 * **player**: 
 * **toggle**: 
-

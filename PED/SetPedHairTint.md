@@ -19,4 +19,3 @@ NativeDB Introduced: v323
 * **ped**: The Ped whose hair tint is to be set.
 * **colorID**: The tint index for the primary hair color.
 * **highlightColorID**: The tint index for the hair highlight color.
-

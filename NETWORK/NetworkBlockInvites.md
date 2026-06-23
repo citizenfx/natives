@@ -11,4 +11,3 @@ void NETWORK_BLOCK_INVITES(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

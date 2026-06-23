@@ -20,4 +20,3 @@ NativeDB Added Parameter 3: Any p2
 ## Parameters
 * **altitude**: 
 * **p1**: 
-

@@ -15,4 +15,3 @@ Hides the players weapon during a cutscene.
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

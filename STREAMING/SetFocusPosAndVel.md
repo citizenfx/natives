@@ -21,4 +21,3 @@ p3, p4 and p5 are usually set to 0.0
 * **offsetX**: 
 * **offsetY**: 
 * **offsetZ**: 
-

@@ -26,4 +26,3 @@ p9: Some phBoundGeometry margin value, limited to (0.0, 0.1) exclusive.
 * **p9**: 
 * **maxAngSpeed**: 
 * **buoyancyFactor**: 
-

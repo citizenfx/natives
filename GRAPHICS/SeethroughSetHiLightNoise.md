@@ -12,4 +12,3 @@ void _SEETHROUGH_SET_HI_LIGHT_NOISE(float noise);
 
 ## Parameters
 * **noise**: 
-

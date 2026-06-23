@@ -18,4 +18,3 @@ Purpose of p0 and p1 unknown.
 * **fadeIn**: 
 * **duration**: 
 * **fadeOut**: 
-

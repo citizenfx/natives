@@ -17,4 +17,3 @@ Points to the same function as for example GET_RANDOM_VEHICLE_MODEL_IN_MEMORY an
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

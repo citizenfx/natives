@@ -12,4 +12,3 @@ void SET_PED_VISUAL_FIELD_MIN_ANGLE(Ped ped, float value);
 ## Parameters
 * **ped**: 
 * **value**: 
-

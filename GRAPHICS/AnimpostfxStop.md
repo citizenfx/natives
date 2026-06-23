@@ -13,4 +13,3 @@ See [`ANIMPOSTFX_PLAY`](#_0x2206BF9A37B7F724).
 
 ## Parameters
 * **effectName**: 
-

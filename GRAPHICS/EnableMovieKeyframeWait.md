@@ -12,4 +12,3 @@ void ENABLE_MOVIE_KEYFRAME_WAIT(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

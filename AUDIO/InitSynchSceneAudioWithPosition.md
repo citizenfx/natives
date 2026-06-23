@@ -15,4 +15,3 @@ void INIT_SYNCH_SCENE_AUDIO_WITH_POSITION(cs_type(AnyPtr) char* audioName, float
 * **x**:
 * **y**:
 * **z**:
-

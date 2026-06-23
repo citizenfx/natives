@@ -19,4 +19,3 @@ HookOffset defines where the hook is attached. leave at 0 for default attachment
 * **hookOffsetX**: 
 * **hookOffsetY**: 
 * **hookOffsetZ**: 
-

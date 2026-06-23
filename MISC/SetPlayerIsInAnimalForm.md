@@ -16,4 +16,3 @@ If toggle is false, the ped's head is not shown in the pause menu
 
 ## Parameters
 * **toggle**: 
-

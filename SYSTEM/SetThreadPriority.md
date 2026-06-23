@@ -17,4 +17,3 @@ void _SET_THREAD_PRIORITY(int priority);
 
 ## Parameters
 * **priority**: 
-

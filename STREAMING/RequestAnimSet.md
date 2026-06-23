@@ -12,4 +12,3 @@ Starts loading the specified animation set. An animation set provides movement a
 
 ## Parameters
 * **animSet**:
-

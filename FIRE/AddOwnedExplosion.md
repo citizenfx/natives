@@ -18,4 +18,3 @@ void ADD_OWNED_EXPLOSION(Ped ped, float x, float y, float z, int explosionType, 
 * **isAudible**:  If explosion makes a sound.
 * **isInvisible**: If the explosion is invisible or not.
 * **cameraShake**: 
-

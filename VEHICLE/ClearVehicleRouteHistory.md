@@ -11,4 +11,3 @@ void CLEAR_VEHICLE_ROUTE_HISTORY(Vehicle vehicle);
 
 ## Parameters
 * **vehicle**: 
-

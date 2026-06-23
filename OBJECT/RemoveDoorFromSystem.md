@@ -14,4 +14,3 @@ Only its NetObj removed and flag ``*(v2 + 192) |= 8u`` (1604 retail) toggled.
 
 ## Parameters
 * **doorHash**: 
-

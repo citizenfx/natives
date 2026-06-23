@@ -11,4 +11,3 @@ void NETWORK_SESSION_SET_MATCHMAKING_GROUP(int matchmakingGroup);
 
 ## Parameters
 * **matchmakingGroup**: 
-

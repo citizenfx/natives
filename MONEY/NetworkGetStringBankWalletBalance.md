@@ -11,4 +11,3 @@ char* NETWORK_GET_STRING_BANK_WALLET_BALANCE();
 ```
 NativeDB Introduced: v323
 ```
-

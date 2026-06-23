@@ -12,4 +12,3 @@ void SET_VEHICLE_BRAKE_LIGHTS(Vehicle vehicle, BOOL toggle);
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

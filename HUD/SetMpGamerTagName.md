@@ -13,4 +13,3 @@ void SET_MP_GAMER_TAG_NAME(int gamerTagId, char* string);
 ## Parameters
 * **gamerTagId**: 
 * **string**: 
-

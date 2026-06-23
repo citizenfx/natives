@@ -13,4 +13,3 @@ void _SET_PED_CAN_PLAY_INJURED_ANIMS(Ped ped, BOOL p1);
 ## Parameters
 * **ped**: 
 * **p1**: 
-

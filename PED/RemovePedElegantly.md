@@ -14,4 +14,3 @@ Judging purely from a quick disassembly, if the ped is in a vehicle, the ped wil
 
 ## Parameters
 * **ped**: 
-

@@ -11,4 +11,3 @@ void CLEAR_PED_DRIVE_BY_CLIPSET_OVERRIDE(Ped ped);
 
 ## Parameters
 * **ped**: 
-

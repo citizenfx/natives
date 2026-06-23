@@ -23,4 +23,3 @@ void TASK_SYNCHRONIZED_SCENE(Ped ped, int scene, char* animDictionary, char* ani
 * **flag**: 
 * **playbackRate**: 
 * **p9**: 
-

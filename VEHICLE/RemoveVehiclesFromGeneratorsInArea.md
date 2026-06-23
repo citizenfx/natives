@@ -17,4 +17,3 @@ void REMOVE_VEHICLES_FROM_GENERATORS_IN_AREA(float x1, float y1, float z1, float
 * **y2**: 
 * **z2**: 
 * **unk**: 
-

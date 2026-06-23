@@ -19,4 +19,3 @@ Not for every interior zoom > 0 available.
 * **y**: 
 * **heading**: 
 * **zoom**: 
-

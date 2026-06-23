@@ -15,4 +15,3 @@ void _SET_HELP_MESSAGE_TEXT_STYLE(int style, int hudColor, int alpha, int p3, in
 * **alpha**: 
 * **p3**: 
 * **p4**: 
-

@@ -12,4 +12,3 @@ void SET_PLAYER_STEALTH_PERCEPTION_MODIFIER(Player player, float value);
 ## Parameters
 * **player**: 
 * **value**: 
-

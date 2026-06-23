@@ -17,4 +17,3 @@ The station does not have to be frozen.
 * **radioStation**:
 * **trackListName**:
 * **forceNow**: wheter or not to interrupt the current track on the tracklist
-

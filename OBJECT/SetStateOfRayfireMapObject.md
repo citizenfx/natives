@@ -21,4 +21,3 @@ State 9 == End of the animation
 ## Parameters
 * **object**: 
 * **state**: 
-

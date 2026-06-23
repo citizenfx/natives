@@ -14,4 +14,3 @@ void _SET_INTERIOR_ENTITY_SET_COLOR(int interior, char* entitySetName, int color
 * **interior**: 
 * **entitySetName**: 
 * **color**: 
-

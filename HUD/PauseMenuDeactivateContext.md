@@ -12,4 +12,3 @@ void PAUSE_MENU_DEACTIVATE_CONTEXT(Hash contextHash);
 
 ## Parameters
 * **contextHash**: 
-

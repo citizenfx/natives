@@ -19,4 +19,3 @@ Do note that this native function does not work in multiplayer/network environme
 ## Parameters
 * **ped**: The ped to lethally injure.
 * **weaponHash**: The weapon to attribute the damage to.
-

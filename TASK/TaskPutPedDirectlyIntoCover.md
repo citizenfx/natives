@@ -21,4 +21,3 @@ void TASK_PUT_PED_DIRECTLY_INTO_COVER(Ped ped, float x, float y, float z, Any ti
 * **p8**: 
 * **p9**: 
 * **p10**: 
-

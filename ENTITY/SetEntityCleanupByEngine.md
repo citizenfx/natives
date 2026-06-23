@@ -16,4 +16,3 @@ True means it can be deleted by the engine when switching lobbies/missions/etc, 
 ## Parameters
 * **entity**: 
 * **toggle**: 
-

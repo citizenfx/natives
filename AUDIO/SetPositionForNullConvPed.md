@@ -15,4 +15,3 @@ void SET_POSITION_FOR_NULL_CONV_PED(int speakerConversationIndex, float x, float
 * **x**:
 * **y**:
 * **z**:
-

@@ -15,4 +15,3 @@ void NETWORK_EXPLODE_HELI(Vehicle heli, BOOL isAudible, BOOL isInvisible, int ne
 * **isAudible**: 
 * **isInvisible**: 
 * **netScriptEntityId**: 
-

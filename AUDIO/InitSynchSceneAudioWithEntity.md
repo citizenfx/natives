@@ -13,4 +13,3 @@ void INIT_SYNCH_SCENE_AUDIO_WITH_ENTITY(char* audioName, Entity entity);
 ## Parameters
 * **audioName**:
 * **entity**:
-

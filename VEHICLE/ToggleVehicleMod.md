@@ -16,4 +16,3 @@ Enables or disables a vehicle mod by index (`modType`) for a given vehicle.
 * **vehicle**: The vehicle handle
 * **modType**: Refer to eVehicleModType in [`SET_VEHICLE_MOD`](#_0x6AF0636DDEDCB6DD).
 * **toggle**: A bool indicating whether the mod should be enabled/disabled (true/false)
-

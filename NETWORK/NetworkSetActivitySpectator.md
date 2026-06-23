@@ -11,4 +11,3 @@ void NETWORK_SET_ACTIVITY_SPECTATOR(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

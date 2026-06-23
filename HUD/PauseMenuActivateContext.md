@@ -45,4 +45,3 @@ Scripts do not make this native's purpose clear. However, this native most likel
 
 ## Parameters
 * **hash**: Context name hash.
-

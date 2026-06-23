@@ -16,4 +16,3 @@ Sets cutscene location, used for multiplayer apartments/businesses.
 * **z**: 
 * **heading**: 
 * **p4**: Often -1, 0 or 1
-

@@ -12,4 +12,3 @@ void SET_PED_BLOCKS_PATHING_WHEN_DEAD(Ped ped, BOOL toggle);
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

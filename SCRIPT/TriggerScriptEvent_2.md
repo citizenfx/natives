@@ -18,4 +18,3 @@ See TRIGGER_SCRIPT_EVENT
 * **eventData**: 
 * **eventDataSize**: 
 * **playerBits**: 
-

@@ -17,4 +17,3 @@ You are correct, just looked in IDA it breaks from the function if it's less tha
 ## Parameters
 * **ped**: 
 * **value**: 
-

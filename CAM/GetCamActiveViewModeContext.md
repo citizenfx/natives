@@ -26,4 +26,3 @@ enum eContext {
 
 ## Return value
 The active view mode context.
-

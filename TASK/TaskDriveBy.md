@@ -28,4 +28,3 @@ I marked p7 as pedAccuracy as it seems it's mostly 100 (Completely Accurate), 75
 * **pedAccuracy**: 
 * **p8**: 
 * **firingPattern**: 
-

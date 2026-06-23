@@ -12,4 +12,3 @@ Sets the memory budget level for ped population.
 
 ## Parameters
 * **budgetLevel**: Ranges from `0` to `3`, where `0` is lowest (no peds) and `3` is the full budget level.
-

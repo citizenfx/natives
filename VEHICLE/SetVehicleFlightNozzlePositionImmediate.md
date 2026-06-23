@@ -12,4 +12,3 @@ void SET_VEHICLE_FLIGHT_NOZZLE_POSITION_IMMEDIATE(Vehicle vehicle, float angle);
 ## Parameters
 * **vehicle**: 
 * **angle**: 
-

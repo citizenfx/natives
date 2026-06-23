@@ -12,4 +12,3 @@ void HIDE_PORTABLE_PICKUP_WHEN_DETACHED(Pickup pickup, BOOL toggle);
 ## Parameters
 * **pickup**: 
 * **toggle**: 
-

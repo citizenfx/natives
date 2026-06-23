@@ -17,4 +17,3 @@ void SET_PED_SPHERE_DEFENSIVE_AREA(Ped ped, float x, float y, float z, float rad
 * **radius**: 
 * **p5**: 
 * **p6**: 
-

@@ -11,4 +11,3 @@ cs_type(void) Blip _GET_AI_BLIP_2(Ped ped);
 
 ## Parameters
 * **ped**: 
-

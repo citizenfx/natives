@@ -13,4 +13,3 @@ Please refer to [`GET_VEHICLE_NUMBER_PLATE_TEXT_INDEX`](#_0xF11BC2DD9A3E7195) fo
 ## Parameters
 * **vehicle**: The vehicle handle.
 * **plateIndex**: The style to use for the plate, see plate styles.
-

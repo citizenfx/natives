@@ -12,4 +12,3 @@ void SHOW_START_MISSION_INSTRUCTIONAL_BUTTON(BOOL p0);
 
 ## Parameters
 * **p0**: 
-

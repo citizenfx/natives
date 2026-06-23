@@ -11,4 +11,3 @@ void SET_USER_RADIO_CONTROL_ENABLED(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

@@ -16,4 +16,3 @@ If you want to use this for interiors, use [SET_PED_INTERIOR_WALLA_DENSITY](#_0x
 ## Parameters
 * **density**: desired walla density
 * **applyValue**: how much the desired density affects the actual one
-

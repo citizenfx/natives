@@ -12,4 +12,3 @@ void _SAVE_BENCHMARK_RECORDING();
 ```
 Saves the benchmark recording to %USERPROFILE%\Documents\Rockstar Games\GTA V\Benchmarks and submits some metrics.
 ```
-

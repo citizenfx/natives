@@ -28,4 +28,3 @@ std::vector<UINT64> GetPlayerNetworkHandle(Player player) {
 * **player**: 
 * **networkHandle**: 
 * **bufferSize**: 
-

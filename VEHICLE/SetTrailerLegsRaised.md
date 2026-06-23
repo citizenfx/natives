@@ -15,4 +15,3 @@ in the decompiled scripts, seems to be always called on the vehicle right after 
 
 ## Parameters
 * **vehicle**: 
-

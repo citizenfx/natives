@@ -11,4 +11,3 @@ void DECOR_REGISTER_LOCK();
 ```
 Called after all decorator type initializations.  
 ```
-

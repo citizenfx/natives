@@ -13,4 +13,3 @@ void GET_PLAYER_RGB_COLOUR(Player player, int* r, int* g, int* b);
 * **r**: 
 * **g**: 
 * **b**: 
-

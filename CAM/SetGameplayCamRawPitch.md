@@ -11,4 +11,3 @@ void _SET_GAMEPLAY_CAM_RAW_PITCH(float pitch);
 
 ## Parameters
 * **pitch**: 
-

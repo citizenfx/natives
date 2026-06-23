@@ -19,4 +19,3 @@ The given ped will try to drive the plane to the given coordinates and will then
 * **zPos**: The Z coordinate.
 * **fCruiseSpeed**: The speed of the plane (in m/s).
 * **fTargetReachedDist**: Distance (in meters) at which the plane thinks it has arrived to the given coordinates.
-

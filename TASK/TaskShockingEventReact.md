@@ -12,4 +12,3 @@ void TASK_SHOCKING_EVENT_REACT(Ped ped, int eventHandle);
 ## Parameters
 * **ped**: 
 * **eventHandle**: 
-

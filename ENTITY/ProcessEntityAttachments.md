@@ -14,4 +14,3 @@ Called to update entity attachments.
 
 ## Parameters
 * **entity**: 
-

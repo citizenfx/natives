@@ -16,4 +16,3 @@ p1 (toggle) was always 1 (true) except in one case in the b678 scripts.
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

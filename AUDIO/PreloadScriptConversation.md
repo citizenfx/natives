@@ -20,4 +20,3 @@ If they want to check that the conversation is done preloading, they can use [GE
 * **addToBriefScreen**: Defaults to true
 * **cloneConversation**: Defaults to false
 * **interruptible**: Defaults to true
-

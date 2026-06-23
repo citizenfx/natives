@@ -13,4 +13,3 @@ void SET_TASK_MOVE_NETWORK_SIGNAL_BOOL(Ped ped, char* signalName, BOOL value);
 * **ped**: The ped that's performing the task.
 * **signalName**: The property name.
 * **value**: The property value to set.
-

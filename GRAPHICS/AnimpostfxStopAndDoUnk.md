@@ -13,4 +13,3 @@ Stops the effect and sets a value (bool) in its data (+0x199) to false; See [`AN
 
 ## Parameters
 * **effectName**: 
-

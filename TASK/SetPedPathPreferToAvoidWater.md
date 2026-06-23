@@ -12,4 +12,3 @@ void SET_PED_PATH_PREFER_TO_AVOID_WATER(Ped ped, BOOL avoidWater);
 ## Parameters
 * **ped**: 
 * **avoidWater**: 
-

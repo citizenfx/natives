@@ -19,4 +19,3 @@ playerBits (also known as playersToBroadcastTo) is a bitset that indicates which
 * **eventData**: 
 * **eventDataSize**: 
 * **playerBits**: 
-

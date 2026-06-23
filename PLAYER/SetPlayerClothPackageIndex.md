@@ -14,4 +14,3 @@ Every occurrence was either 0 or 2.
 
 ## Parameters
 * **index**: 
-

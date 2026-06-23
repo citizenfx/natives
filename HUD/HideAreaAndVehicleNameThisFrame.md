@@ -14,4 +14,3 @@ HIDE_*_THIS_FRAME
 
 Hides area and vehicle name HUD components for one frame.
 ```
-

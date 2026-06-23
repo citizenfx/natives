@@ -12,4 +12,3 @@ void _SET_HELI_MAIN_ROTOR_HEALTH(Vehicle vehicle, float health);
 ## Parameters
 * **vehicle**: 
 * **health**: 
-

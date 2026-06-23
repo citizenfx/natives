@@ -17,4 +17,3 @@ void TASK_PED_SLIDE_TO_COORD_HDG_RATE(Ped ped, float x, float y, float z, float 
 * **heading**: 
 * **p5**: 
 * **p6**: 
-

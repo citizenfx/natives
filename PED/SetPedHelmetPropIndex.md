@@ -15,4 +15,3 @@ NativeDB Added Parameter 3: BOOL p2
 ## Parameters
 * **ped**: The ped handle.
 * **propIndex**: The prop index to set the helmet to. Refer to [SET_PED_PROP_INDEX](#_0x93376B65A266EB5F).
-

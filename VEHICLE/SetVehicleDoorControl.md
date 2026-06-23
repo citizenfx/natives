@@ -15,4 +15,3 @@ See eDoorId declared in [`SET_VEHICLE_DOOR_SHUT`](#_0x93D9BD300D7789E5)
 * **doorIndex**: 
 * **speed**: 5 is fast, 1 is slow 3 is medium
 * **angle**: 
-

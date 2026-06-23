@@ -11,4 +11,3 @@ void NETWORK_BLOCK_JOIN_QUEUE_INVITES(BOOL toggle);
 
 ## Parameters
 * **toggle**:
-

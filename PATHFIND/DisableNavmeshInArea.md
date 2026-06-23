@@ -19,4 +19,3 @@ For smaller areas, use [`ADD_NAVMESH_BLOCKING_OBJECT`](#_0xFCD5C8E06E502F5A) ins
 * **posMaxY**: Y Max Coordinate.
 * **posMaxZ**: Z Max Coordinate.
 * **bDisable**: Whether to disable the navmesh or not.
-

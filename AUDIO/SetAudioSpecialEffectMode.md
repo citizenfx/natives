@@ -28,4 +28,3 @@ enum eAudSpecialEffectMode
 
 ## Parameters
 * **mode**: Audio mode to apply this frame
-

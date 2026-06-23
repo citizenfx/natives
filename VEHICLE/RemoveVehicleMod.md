@@ -12,4 +12,3 @@ void REMOVE_VEHICLE_MOD(Vehicle vehicle, int modType);
 ## Parameters
 * **vehicle**: 
 * **modType**: Refer to eVehicleModType in [`SET_VEHICLE_MOD`](#_0x6AF0636DDEDCB6DD).
-

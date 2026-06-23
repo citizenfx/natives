@@ -12,4 +12,3 @@ Stops a ped's ringtone from playing
 
 ## Parameters
 * **ped**:
-

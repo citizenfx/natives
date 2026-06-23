@@ -12,4 +12,3 @@ void SET_PED_PATH_CAN_DROP_FROM_HEIGHT(Ped ped, BOOL Toggle);
 ## Parameters
 * **ped**: 
 * **Toggle**: 
-

@@ -13,4 +13,3 @@ Does nothing (it's a nullsub).
 
 NativeDB Introduced: v323
 ```
-

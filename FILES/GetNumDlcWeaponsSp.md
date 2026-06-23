@@ -13,4 +13,3 @@ Returns the total number of DLC weapons that are available in SP (availableInSP 
 ```
 NativeDB Introduced: v2060
 ```
-

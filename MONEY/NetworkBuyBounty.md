@@ -17,4 +17,3 @@ p1 is just an assumption. p2 was false and p3 was true.
 * **victim**: 
 * **p2**: 
 * **p3**: 
-

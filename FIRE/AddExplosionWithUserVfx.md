@@ -19,4 +19,3 @@ void ADD_EXPLOSION_WITH_USER_VFX(float x, float y, float z, int explosionType, H
 * **isAudible**: If explosion makes a sound.
 * **isInvisible**: If the explosion is invisible or not.
 * **cameraShake**: 
-

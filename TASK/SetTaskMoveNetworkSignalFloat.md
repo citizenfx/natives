@@ -21,4 +21,3 @@ Example: TASK::_D5BB4025AE449A4E(PLAYER::PLAYER_PED_ID(), "Phase", 0.5);
 * **ped**: The ped on which the task is playing.
 * **signalName**: The property name.
 * **value**: The property value to set.
-

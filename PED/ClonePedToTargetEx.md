@@ -14,4 +14,3 @@ void _CLONE_PED_TO_TARGET_EX(Ped ped, Ped targetPed, Any p2);
 * **ped**: 
 * **targetPed**: 
 * **p2**: 
-

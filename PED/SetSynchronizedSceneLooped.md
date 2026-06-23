@@ -12,4 +12,3 @@ void SET_SYNCHRONIZED_SCENE_LOOPED(int sceneID, BOOL toggle);
 ## Parameters
 * **sceneID**: 
 * **toggle**: 
-

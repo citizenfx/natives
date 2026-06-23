@@ -13,4 +13,3 @@ Deactivates the named slowmo mode.
 
 ## Parameters
 * **mode**: name of the mode to deactivate
-

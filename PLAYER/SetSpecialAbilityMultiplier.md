@@ -11,4 +11,3 @@ void SET_SPECIAL_ABILITY_MULTIPLIER(float multiplier);
 
 ## Parameters
 * **multiplier**: 
-

@@ -20,4 +20,3 @@ ZONE::CLEAR_POPSCHEDULE_OVERRIDE_VEHICLE_MODEL(popSchedules[index]);
 
 ## Parameters
 * **scheduleId**: 
-

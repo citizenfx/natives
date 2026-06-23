@@ -13,4 +13,3 @@ void SET_HEALTH_HUD_DISPLAY_VALUES(int health, int capacity, BOOL wasAdded);
 * **health**: 
 * **capacity**: 
 * **wasAdded**: 
-

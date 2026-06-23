@@ -14,4 +14,3 @@ void SET_CGOFFSET(Entity entity, float x, float y, float z);
 * **x**: 
 * **y**: 
 * **z**: 
-

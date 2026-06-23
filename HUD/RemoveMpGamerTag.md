@@ -13,4 +13,3 @@ Removes the gamer tag associated with the provided ID. This does not happen inst
 
 ## Parameters
 * **gamerTagId**: A player ID with a gamer tag or a fake gamer tag ID.
-

@@ -11,4 +11,3 @@ void PIN_INTERIOR_IN_MEMORY(int interior);
 
 ## Parameters
 * **interior**: 
-

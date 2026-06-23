@@ -16,4 +16,3 @@ Must be toggled before being queued for animation
 ## Parameters
 * **blip**: 
 * **toggle**: 
-

@@ -19,4 +19,3 @@ blazer
 ## Parameters
 * **vehicleHash**: 
 * **vehicleAsset**: 
-

@@ -16,4 +16,3 @@ Renamed from `_GET_POSIX_TIME` to `GET_CLOUD_TIME_AS_INT` because of conflicting
 
 ## Return value
 An int representing the cloud time.
-

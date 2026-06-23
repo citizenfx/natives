@@ -13,4 +13,3 @@ Toggles the selfie mode on the cellphone camera. Only visible when the cell phon
 
 ## Parameters
 * **toggle**: True to activate and false to deactivate the selfie mode.
-

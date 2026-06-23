@@ -18,4 +18,3 @@ NativeDB Added Parameter 5: Any p4
 * **vehicle**: 
 * **seatIndex**: See eSeatPosition declared in [`IS_VEHICLE_SEAT_FREE`](#_0x22AC59A870E6A669).
 * **flags**: 
-

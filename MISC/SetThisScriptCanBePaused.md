@@ -11,4 +11,3 @@ void SET_THIS_SCRIPT_CAN_BE_PAUSED(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

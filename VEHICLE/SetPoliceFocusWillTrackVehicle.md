@@ -14,4 +14,3 @@ Sets flag on vehicle that changes behaviour in relation to when player gets want
 ## Parameters
 * **vehicle**: 
 * **p1**: 
-

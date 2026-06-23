@@ -12,4 +12,3 @@ void SET_PED_AMMO_TO_DROP(Ped ped, int ammo);
 ## Parameters
 * **ped**: 
 * **ammo**: 
-

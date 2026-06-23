@@ -18,4 +18,3 @@ A: for some reason its R B G A
 * **green**: 
 * **blue**: 
 * **alpha**: 
-

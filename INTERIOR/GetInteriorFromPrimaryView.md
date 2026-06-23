@@ -12,4 +12,3 @@ int GET_INTERIOR_FROM_PRIMARY_VIEW();
 ```
 NativeDB Introduced: v1604
 ```
-

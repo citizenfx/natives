@@ -15,4 +15,3 @@ Locks the minimap to the specified world position.
 ## Parameters
 * **x**: 
 * **y**: 
-

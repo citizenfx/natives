@@ -14,4 +14,3 @@ Enables ghosting between specific players. Name is between `_SET_RELATIONSHIP_GR
 ## Parameters
 * **player**: 
 * **p1**: 
-

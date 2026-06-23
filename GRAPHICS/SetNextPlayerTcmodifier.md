@@ -11,4 +11,3 @@ void SET_NEXT_PLAYER_TCMODIFIER(char* modifierName);
 
 ## Parameters
 * **modifierName**: 
-

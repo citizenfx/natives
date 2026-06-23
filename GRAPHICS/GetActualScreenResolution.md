@@ -18,4 +18,3 @@ NativeDB Introduced: v323
 ## Parameters
 * **x**: 
 * **y**: 
-

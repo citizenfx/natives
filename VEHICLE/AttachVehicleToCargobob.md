@@ -48,4 +48,3 @@ RegisterCommand('spawnCargobob', function(source, args)
     AttachVehicleToCargobob(cargobob, vehicle, GetEntityBoneIndexByName(vehicle, 'bodyshell'), 0.0, 0.0, 0.0) --Attach the vehicle to the magnet or hook
 end)
 ```
-

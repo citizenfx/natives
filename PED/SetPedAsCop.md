@@ -15,4 +15,3 @@ Turns the desired ped into a cop. If you use this on the player ped, you will be
 ## Parameters
 * **ped**: 
 * **toggle**: 
-

@@ -19,4 +19,3 @@ Firing Pattern Hash Information: https://pastebin.com/Px036isB
 * **z**: 
 * **duration**: 
 * **firingPattern**: 
-

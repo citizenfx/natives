@@ -16,4 +16,3 @@ PLAYER::_BC9490CA15AEA8FB(PLAYER::PLAYER_ID());
 
 ## Parameters
 * **player**: 
-

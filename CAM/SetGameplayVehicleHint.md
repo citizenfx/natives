@@ -18,4 +18,3 @@ Focuses the camera on the specified vehicle.
 * **time**: Effect duration
 * **easeInTime**: Effect fade in duration
 * **easeOutTime**: EFfect fade out duration
-

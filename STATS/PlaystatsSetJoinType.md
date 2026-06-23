@@ -13,4 +13,3 @@ Sets a byte that is then used in session_host and session_join metrics when host
 
 ## Parameters
 * **joinType**: 
-

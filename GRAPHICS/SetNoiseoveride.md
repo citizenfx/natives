@@ -11,4 +11,3 @@ void SET_NOISEOVERIDE(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

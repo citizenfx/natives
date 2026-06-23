@@ -13,4 +13,3 @@ void PRESENCE_EVENT_UPDATESTAT_INT(cs_type(charPtr) Hash statHash, int value, in
 * **statHash**: 
 * **value**: 
 * **p2**: 
-

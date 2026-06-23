@@ -11,4 +11,3 @@ void SET_THIRD_PERSON_AIM_CAM_NEAR_CLIP_THIS_UPDATE(float distance);
 
 ## Parameters
 * **distance**: 
-

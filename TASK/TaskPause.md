@@ -14,4 +14,3 @@ This is useful if you want to add a delay between tasks when using a sequence ta
 ## Parameters
 * **ped**: The ped to pause. Set to this 0 when using task sequences.
 * **ms**: The amount of miliseconds to wait.
-

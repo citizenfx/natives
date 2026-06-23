@@ -19,4 +19,3 @@ Only appeared in Golf & Golf_mp. Parameters were all ptrs
 * **p2**: 
 * **p3**: 
 * **p4**: 
-

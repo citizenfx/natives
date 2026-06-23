@@ -15,4 +15,3 @@ Max number of loaded recordings is 32.
 
 ## Parameters
 * **name**: 
-

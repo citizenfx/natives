@@ -12,4 +12,3 @@ void _RESET_INPUT_MAPPING_SCHEME();
 ```
 S*
 ```
-

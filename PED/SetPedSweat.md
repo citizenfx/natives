@@ -15,4 +15,3 @@ Sweat is set to 100.0 or 0.0 in the decompiled scripts.
 ## Parameters
 * **ped**: 
 * **sweat**: 
-

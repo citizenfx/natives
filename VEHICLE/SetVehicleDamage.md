@@ -32,4 +32,3 @@ SetVehicleDamage(vehicle, 0.0, 0.0, 0.33, 200.0, 100.0, false)
 -- will hit the first hitbox on your Z index line
 SetVehicleDamage(vehicle, 0.0, 0.0, 0.33, 200.0, 100.0, true)
 ```
-

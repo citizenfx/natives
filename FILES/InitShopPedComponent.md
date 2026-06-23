@@ -11,4 +11,3 @@ void INIT_SHOP_PED_COMPONENT(int* outComponent);
 
 ## Parameters
 * **outComponent**: 
-

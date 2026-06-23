@@ -23,4 +23,3 @@ If this is the correct name, what microphone? I know your TV isn't going to reac
 * **x3**: 
 * **y3**: 
 * **z3**: 
-

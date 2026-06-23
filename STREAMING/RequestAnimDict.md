@@ -11,4 +11,3 @@ void REQUEST_ANIM_DICT(char* animDict);
 
 ## Parameters
 * **animDict**: 
-

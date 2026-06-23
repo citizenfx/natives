@@ -14,4 +14,3 @@ Parameter `p1` does not seem to be used or referenced in game binaries.
 ## Parameters
 * **ped**: The ped entity
 * **p1**: 
-

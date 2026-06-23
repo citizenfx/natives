@@ -12,4 +12,3 @@ void CLEAR_PED_DECORATIONS_LEAVE_SCARS(Ped ped);
 
 ## Parameters
 * **ped**: 
-

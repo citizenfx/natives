@@ -13,4 +13,3 @@ void NETWORK_APPLY_TRANSITION_PARAMETER(int p0, int p1);
 ## Parameters
 * **p0**: 
 * **p1**: 
-

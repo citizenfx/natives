@@ -10,4 +10,3 @@ void QUIT_GAME();
 ```
 
 Quits the game.
-

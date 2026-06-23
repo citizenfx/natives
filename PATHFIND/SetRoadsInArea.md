@@ -26,4 +26,3 @@ If it's true,
 * **z2**: 
 * **nodeEnabled**: 
 * **unknown2**: 
-

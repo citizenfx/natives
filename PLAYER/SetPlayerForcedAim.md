@@ -12,4 +12,3 @@ void SET_PLAYER_FORCED_AIM(Player player, BOOL toggle);
 ## Parameters
 * **player**: 
 * **toggle**: 
-

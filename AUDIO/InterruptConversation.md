@@ -14,4 +14,3 @@ Handles conversation interrupts, using the code-side system for improved timing 
 * **interrupterPed**: the ped speaking
 * **context**: the line to use
 * **voiceName**: the voicename for the audio asset
-

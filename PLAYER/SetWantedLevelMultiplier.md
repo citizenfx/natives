@@ -11,4 +11,3 @@ void SET_WANTED_LEVEL_MULTIPLIER(float multiplier);
 
 ## Parameters
 * **multiplier**: 
-

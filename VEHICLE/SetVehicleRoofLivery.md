@@ -19,4 +19,3 @@ Might work on other custom vehicles but im not sure what those might be, only co
 ## Parameters
 * **vehicle**: The vehicle handle.
 * **livery**: Livery index.
-

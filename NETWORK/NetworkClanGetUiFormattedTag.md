@@ -17,4 +17,3 @@ bufferSize is 35 in the scripts.
 * **clanDesc**: 
 * **bufferSize**: 
 * **formattedTag**: 
-

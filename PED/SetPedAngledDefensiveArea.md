@@ -20,4 +20,3 @@ void SET_PED_ANGLED_DEFENSIVE_AREA(Ped ped, float p1, float p2, float p3, float 
 * **p7**: 
 * **p8**: 
 * **p9**: 
-

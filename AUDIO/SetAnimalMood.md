@@ -21,4 +21,3 @@ enum eAudAnimalMood {
 ## Parameters
 * **animal**:
 * **mood**: Refer to `eAudAnimalMood`
-

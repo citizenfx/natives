@@ -41,4 +41,3 @@ enum eFiringPatternHashes {
 * **instantBlendAtAim**: 
 * **firingPattern**: The firing pattern to use, refer to `eFiringPatternHashes`
 * **time**: Usually 20000 (ms)
-

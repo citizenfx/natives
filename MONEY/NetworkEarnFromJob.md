@@ -12,4 +12,3 @@ void NETWORK_EARN_FROM_JOB(int amount, char* p1);
 ## Parameters
 * **amount**: 
 * **p1**: 
-

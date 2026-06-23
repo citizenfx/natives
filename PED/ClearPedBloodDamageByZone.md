@@ -16,4 +16,3 @@ Somehow related to changing ped's clothes.
 ## Parameters
 * **ped**: 
 * **p1**: 
-

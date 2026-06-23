@@ -16,4 +16,3 @@ If a cutscene is laid out with 10 second sections, and section 0 and 1 are enabl
 ```
 NativeDB Introduced: v1734
 ```
-

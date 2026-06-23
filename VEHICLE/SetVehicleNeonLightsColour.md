@@ -33,4 +33,3 @@ RGB values and colour names taken from the decompiled scripts:
 * **r**: 
 * **g**: 
 * **b**: 
-

@@ -21,4 +21,3 @@ States are:
 5: "Respawn"  
 6: "In MP Cutscene"  
 ```
-

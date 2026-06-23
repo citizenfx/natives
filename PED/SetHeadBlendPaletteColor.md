@@ -17,4 +17,3 @@ Preview: https://gfycat.com/MaleRareAmazonparrot
 * **g**: 
 * **b**: 
 * **id**: From 0 to 3.
-

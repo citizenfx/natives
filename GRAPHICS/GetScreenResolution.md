@@ -13,4 +13,3 @@ Hardcoded to always return 1280x720. Use [`_GET_ACTIVE_SCREEN_RESOLUTION`](#_0x8
 ## Parameters
 * **x**: 
 * **y**: 
-

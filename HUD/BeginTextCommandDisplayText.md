@@ -19,4 +19,3 @@ Used to be known as _SET_TEXT_ENTRY
 
 ## Parameters
 * **text**: 
-

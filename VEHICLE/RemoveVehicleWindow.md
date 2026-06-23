@@ -13,4 +13,3 @@ See eWindowId declared in [`IS_VEHICLE_WINDOW_INTACT`](#_0x46E571A0E20D01F1).
 ## Parameters
 * **vehicle**: 
 * **windowIndex**: 
-

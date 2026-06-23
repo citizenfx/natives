@@ -26,4 +26,3 @@ TASK::TASK_CLEAR_LOOK_AT(l_3ED);
 
 ## Parameters
 * **ped**: 
-

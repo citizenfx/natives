@@ -12,4 +12,3 @@ void SET_PED_HEATSCALE_OVERRIDE(Ped ped, cs_type(Any) float heatScale);
 ## Parameters
 * **ped**: 
 * **heatScale**: 
-

@@ -16,4 +16,3 @@ Function.Call(Hash.SET_WAYPOINT_OFF);
 C++:
 HUD::SET_WAYPOINT_OFF();
 ```
-

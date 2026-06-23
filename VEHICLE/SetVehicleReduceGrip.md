@@ -15,4 +15,3 @@ Reduces grip significantly so it's hard to go anywhere.
 ## Parameters
 * **vehicle**: 
 * **toggle**: 
-

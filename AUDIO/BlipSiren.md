@@ -14,4 +14,3 @@ This only works on vehicles with sirens.
 
 ## Parameters
 * **vehicle**:
-

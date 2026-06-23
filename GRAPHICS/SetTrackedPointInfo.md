@@ -15,4 +15,3 @@ void SET_TRACKED_POINT_INFO(int point, float x, float y, float z, float radius);
 * **y**: 
 * **z**: 
 * **radius**: 
-

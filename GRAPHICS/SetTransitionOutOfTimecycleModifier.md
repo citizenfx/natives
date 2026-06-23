@@ -13,4 +13,3 @@ Transitions current timecycle modifier out.
 
 ## Parameters
 * **transitionTime**: How long the transition should take (In seconds)
-

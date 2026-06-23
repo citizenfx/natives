@@ -16,4 +16,3 @@ int GET_VARIATION_CHOSEN_FOR_SCRIPTED_LINE(cs_type(AnyPtr) char* textLabel);
 Returns the variation chosen for a given script speech line, or `0` if it hasn't been chosen yet.
 
 Returns `-1` if there is no conversation active or if the active conversation doesn't contain this line or if the text label can't be found in the currently loaded text blocks
-

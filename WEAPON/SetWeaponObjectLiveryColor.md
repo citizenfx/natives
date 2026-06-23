@@ -13,4 +13,3 @@ void _SET_WEAPON_OBJECT_LIVERY_COLOR(Object weaponObject, cs_type(Any) Hash camo
 * **weaponObject**: 
 * **camoComponentHash**: 
 * **colorIndex**: 
-

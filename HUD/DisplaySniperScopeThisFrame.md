@@ -11,4 +11,3 @@ void DISPLAY_SNIPER_SCOPE_THIS_FRAME();
 ```
 Displays the crosshair for this frame.  
 ```
-

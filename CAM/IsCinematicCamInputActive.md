@@ -12,4 +12,3 @@ BOOL IS_CINEMATIC_CAM_INPUT_ACTIVE();
 ```
 NativeDB Introduced: v1493
 ```
-

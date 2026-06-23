@@ -13,4 +13,3 @@ Set the number of scenario peds on the entire map
 ## Parameters
 * **interiorMult**: Multiplier for ped scenarios inside interiors.
 * **exteriorMult**: Multiplier for ped scenarios outside interiors.
-

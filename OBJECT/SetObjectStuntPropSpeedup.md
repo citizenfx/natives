@@ -26,4 +26,3 @@ Strong: `16`
 ## Parameters
 * **object**: A Speed Boost or Slow Down prop
 * **intensity**: Ranges from `1`-`254`, other values are ignored. Higher values will increase the effect of Speed Boosts and decrease the effect of Slow Downs.
-

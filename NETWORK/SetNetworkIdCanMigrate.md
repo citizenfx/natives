@@ -15,4 +15,3 @@ Whether or not another player is allowed to take control of the entity
 ## Parameters
 * **netId**: 
 * **toggle**: 
-

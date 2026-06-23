@@ -15,4 +15,3 @@ Default behaviour is that any state change only gets applied once the player lea
 ## Parameters
 * **zoneName**: the zone name to clear
 * **forceUpdate**: Whether ot not to force a zone to become disabled even if its currently active
-

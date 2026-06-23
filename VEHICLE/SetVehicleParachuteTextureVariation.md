@@ -16,4 +16,3 @@ colorIndex = 0 - 7
 ## Parameters
 * **vehicle**: 
 * **textureVariation**: 
-

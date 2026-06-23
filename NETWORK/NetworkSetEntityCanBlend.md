@@ -12,4 +12,3 @@ void NETWORK_SET_ENTITY_CAN_BLEND(Entity entity, BOOL toggle);
 ## Parameters
 * **entity**: 
 * **toggle**: 
-

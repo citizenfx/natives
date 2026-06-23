@@ -11,4 +11,3 @@ void FLASH_MINIMAP_DISPLAY_WITH_COLOR(int hudColorIndex);
 
 ## Parameters
 * **hudColorIndex**: 
-

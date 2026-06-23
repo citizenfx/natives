@@ -11,4 +11,3 @@ void CLEAR_PED_STORED_HAT_PROP(Ped ped);
 
 ## Parameters
 * **ped**: 
-

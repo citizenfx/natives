@@ -32,4 +32,3 @@ Also it may be important to note, that each time this task is called, it's follo
 * **actionType**: 
 * **p3**: 
 * **p4**: 
-

@@ -13,4 +13,3 @@ Resets AnimPostFX adaptation.
 
 ## Parameters
 * **numFrames**: Number of frames.
-

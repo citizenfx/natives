@@ -22,4 +22,3 @@ Use [`_0x013E5CFC38CD5387`](#_0x013E5CFC38CD5387) to get the makeup colors.
 * **outR**: Output red value.
 * **outG**: Output green value.
 * **outB**: Output blue value.
-

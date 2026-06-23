@@ -36,4 +36,3 @@ Wispy
 ## Parameters
 * **name**: 
 * **transitionTime**: 
-

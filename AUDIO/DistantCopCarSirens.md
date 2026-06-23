@@ -13,4 +13,3 @@ Toggles fake distant siren sounds
 
 ## Parameters
 * **shouldPlay**: True will play distand sounds, false will disable them.
-

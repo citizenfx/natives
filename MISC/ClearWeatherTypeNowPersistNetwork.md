@@ -26,4 +26,3 @@ RegisterCommand('weathertransition', function(source, args)
     end
 end, false)
 ```
-

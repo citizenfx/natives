@@ -55,4 +55,3 @@ Below is a list of all known Frontend Menu Hashes.
 * **menuhash**: 
 * **togglePause**: 
 * **component**: 
-

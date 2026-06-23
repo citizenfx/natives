@@ -16,4 +16,3 @@ Default modifier is 1.0, minimum is 0.0 and maximum is 10.0.
 ## Parameters
 * **ped**: 
 * **modifier**: 
-

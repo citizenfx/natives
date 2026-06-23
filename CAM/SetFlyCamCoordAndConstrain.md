@@ -15,4 +15,3 @@ void SET_FLY_CAM_COORD_AND_CONSTRAIN(Cam cam, float x, float y, float z);
 * **x**: 
 * **y**: 
 * **z**: 
-

@@ -14,4 +14,3 @@ void SET_FLOATING_HELP_TEXT_TO_ENTITY(int hudIndex, Entity entity, float offsetX
 * **entity**: 
 * **offsetX**: 
 * **offsetY**: 
-

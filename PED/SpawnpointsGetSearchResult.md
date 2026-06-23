@@ -14,4 +14,3 @@ void SPAWNPOINTS_GET_SEARCH_RESULT(int randomInt, float* x, float* y, float* z);
 * **x**: 
 * **y**: 
 * **z**: 
-

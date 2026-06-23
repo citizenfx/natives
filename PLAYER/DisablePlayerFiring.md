@@ -15,4 +15,3 @@ NOTE: Only disables the firing for one frame
 ## Parameters
 * **player**: The player for which to disable combat methods.
 * **toggle**: Unused, as this native will disable combat regardless of the value of this parameter.
-

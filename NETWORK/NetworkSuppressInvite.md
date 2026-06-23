@@ -11,4 +11,3 @@ void NETWORK_SUPPRESS_INVITE(BOOL toggle);
 
 ## Parameters
 * **toggle**: 
-

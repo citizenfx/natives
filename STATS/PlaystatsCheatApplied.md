@@ -11,4 +11,3 @@ void PLAYSTATS_CHEAT_APPLIED(char* cheat);
 
 ## Parameters
 * **cheat**: 
-
