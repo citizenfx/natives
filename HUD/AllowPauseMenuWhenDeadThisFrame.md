@@ -16,9 +16,9 @@ Allows opening the pause menu this frame, when the player is dead.
 
 ```lua
 Citizen.CreateThread(function()
-	while true do
-		N_0xcc3fdded67bcfc63()
-		Wait(0)
-	end
+    while true do
+        N_0xcc3fdded67bcfc63()
+        Wait(0)
+    end
 end)
 ```

@@ -26,7 +26,7 @@ enum eCombatAttribute
   // Will be forced to stay in a ny vehicel if this isn't set
   CA_LEAVE_VEHICLES = 3,
   // This ped can make decisions on whether to strafe or not based on distance to destination, recent bullet events, etc.
-  CA_CAN_USE_DYNAMIC_STRAFE_DECISIONS	= 4,
+  CA_CAN_USE_DYNAMIC_STRAFE_DECISIONS = 4,
   // Ped will always fight upon getting threat response task
   CA_ALWAYS_FIGHT = 5,
   // If in combat and in a vehicle, the ped will flee rather than attacking
@@ -70,7 +70,7 @@ enum eCombatAttribute
   // Force ped to be 100% accurate in all situations (added by Jay Reinebold)
   CA_PERFECT_ACCURACY = 27,
   // If we don't have cover and can't see our target it's possible we will advance, even if the target is in cover
-  CA_CAN_USE_FRUSTRATED_ADVANCE	= 28,
+  CA_CAN_USE_FRUSTRATED_ADVANCE = 28,
   // This will have the ped move to defensive areas and within attack windows before performing the cover search
   CA_MOVE_TO_LOCATION_BEFORE_COVER_SEARCH = 29,
   // Allow shooting of our weapon even if we don't have LOS (this isn't X-ray vision as it only affects weapon firing)
@@ -78,7 +78,7 @@ enum eCombatAttribute
   // Ped will try to maintain a min distance to the target, even if using defensive areas (currently only for cover finding + usage)
   CA_MAINTAIN_MIN_DISTANCE_TO_TARGET = 31,
   // Allows ped to use steamed variations of peeking anims
-  CA_CAN_USE_PEEKING_VARIATIONS	= 34,
+  CA_CAN_USE_PEEKING_VARIATIONS = 34,
   // Disables pinned down behaviors
   CA_DISABLE_PINNED_DOWN = 35,
   // Disables pinning down others
@@ -108,7 +108,7 @@ enum eCombatAttribute
   // Ped cannot adjust cover arcs when testing cover safety (atm done on corner cover points when  ped usingdefensive area + no LOS)
   CA_DISABLE_COVER_ARC_ADJUSTMENTS = 48,
   // Ped may use reduced accuracy with large number of enemies attacking the same local player target
-  CA_USE_ENEMY_ACCURACY_SCALING	= 49,
+  CA_USE_ENEMY_ACCURACY_SCALING = 49,
   // Ped is allowed to charge the enemy position
   CA_CAN_CHARGE = 50,
   // When defensive area is reached the area is cleared and the ped is set to use will advance movement

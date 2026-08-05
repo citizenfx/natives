@@ -22,10 +22,10 @@ we can play at once, so setting vehicles to max priority will reduce the number 
 
 ```c
 enum eAudVehiclePriority {
-	AUDIO_VEHICLE_PRIORITY_NORMAL = 0,
-	AUDIO_VEHICLE_PRIORITY_MEDIUM = 1,
-	AUDIO_VEHICLE_PRIORITY_MAX = 2,
-	AUDIO_VEHICLE_PRIORITY_HIGH = 3,
+    AUDIO_VEHICLE_PRIORITY_NORMAL = 0,
+    AUDIO_VEHICLE_PRIORITY_MEDIUM = 1,
+    AUDIO_VEHICLE_PRIORITY_MAX = 2,
+    AUDIO_VEHICLE_PRIORITY_HIGH = 3,
 }
 ```
 

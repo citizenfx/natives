@@ -13,10 +13,10 @@ Makes the ped go on a point route.
 
 ```c
 enum eFollowPointRouteMode {
-	TICKET_SINGLE = 0,
-	TICKET_RETURN = 1,
-	TICKET_SEASON = 2,
-	TICKET_LOOP = 3
+    TICKET_SINGLE = 0,
+    TICKET_RETURN = 1,
+    TICKET_SEASON = 2,
+    TICKET_LOOP = 3
 }
 ```
 

@@ -33,7 +33,7 @@ This setup keeps instance players separate from each other while allowing intera
 
 ```lua
 function GetPlayerInstance(player)
-	-- you can replace this with your own data
+    -- you can replace this with your own data
     local playerServerId = GetPlayerServerId(player)
     return Player(playerServerId).state.instance_id or 0
 end
@@ -42,29 +42,29 @@ local playerId = PlayerId()
 -- Function to manage player visibility
 function concealPlayers()
     local allPlayers = GetActivePlayers()
-	local localPlayerInstance = GetPlayerInstance(playerId)
+    local localPlayerInstance = GetPlayerInstance(playerId)
 
     for _, player in ipairs(allPlayers) do
         if player == playerId then goto continue end
 
         local playerInstance = GetPlayerInstance(player)
 
-		if playerInstance == localPlayerInstance then
-			-- if we're in the same instance then we want to be able to see them
-			NetworkConcealPlayer(player, false, false)
-		else
-			-- they're in a different instance, so hide them
-			NetworkConcealPlayer(player, true, false)
-		end
+        if playerInstance == localPlayerInstance then
+            -- if we're in the same instance then we want to be able to see them
+            NetworkConcealPlayer(player, false, false)
+        else
+            -- they're in a different instance, so hide them
+            NetworkConcealPlayer(player, true, false)
+        end
 
-		::continue::
+        ::continue::
     end
 end
 
 CreateThread(function()
-	while true do
-		concealPlayers()
-		Wait(250)
-	end
+    while true do
+        concealPlayers()
+        Wait(250)
+    end
 end)
 ```

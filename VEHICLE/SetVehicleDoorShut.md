@@ -14,13 +14,13 @@ Sets the specified door index shut on the passed vehicle.
 ```c
 enum eDoorId
 {
-	VEH_EXT_DOOR_DSIDE_F = 0,
-	VEH_EXT_DOOR_DSIDE_R = 1,
-	VEH_EXT_DOOR_PSIDE_F = 2,
-	VEH_EXT_DOOR_PSIDE_R = 3,
-	VEH_EXT_BONNET = 4,
-	VEH_EXT_BOOT = 5,
-	// 0x872E72B8 = 0xFFFFFFFF,
+    VEH_EXT_DOOR_DSIDE_F = 0,
+    VEH_EXT_DOOR_DSIDE_R = 1,
+    VEH_EXT_DOOR_PSIDE_F = 2,
+    VEH_EXT_DOOR_PSIDE_R = 3,
+    VEH_EXT_BONNET = 4,
+    VEH_EXT_BOOT = 5,
+    // 0x872E72B8 = 0xFFFFFFFF,
 }
 ```
 

@@ -79,12 +79,12 @@ Alt = {
 
 ```lua
 Citizen.CreateThread(function()
-	AddTextEntry("FACES_WARNH2", "Nice title")
-	AddTextEntry("QM_NO_0", "Cool message")
-	AddTextEntry("QM_NO_3", "Cool message 2")
-	while true do
-		Citizen.Wait(0)
-		DrawFrontendAlert("FACES_WARNH2", "QM_NO_0", 3, 3, "QM_NO_3", 2, -1, false, "FM_NXT_RAC", "QM_NO_1", true, 10)
-	end
+    AddTextEntry("FACES_WARNH2", "Nice title")
+    AddTextEntry("QM_NO_0", "Cool message")
+    AddTextEntry("QM_NO_3", "Cool message 2")
+    while true do
+        Citizen.Wait(0)
+        DrawFrontendAlert("FACES_WARNH2", "QM_NO_0", 3, 3, "QM_NO_3", 2, -1, false, "FM_NXT_RAC", "QM_NO_1", true, 10)
+    end
 end)
 ```

@@ -16,10 +16,10 @@ Resets the idle camera timer. Calling that in a loop once every few seconds is e
 
 ```lua
 Citizen.CreateThread(function()
-	while true do
-		InvalidateIdleCam()
-		InvalidateVehicleIdleCam()
-		Wait(1000) --The idle camera activates after 30 second so we don't need to call this per frame
-	end
+    while true do
+        InvalidateIdleCam()
+        InvalidateVehicleIdleCam()
+        Wait(1000) --The idle camera activates after 30 second so we don't need to call this per frame
+    end
 end)
 ```

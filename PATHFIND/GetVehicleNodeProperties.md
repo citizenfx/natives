@@ -15,17 +15,17 @@ Density is a value between 0 and 15, indicating how busy the road is.
 
 ```c
 enum eVehicleNodeProperties {
-	OFF_ROAD = 1 << 0,
-	ON_PLAYERS_ROAD =  1 << 1,
-	NO_BIG_VEHICLES = 1 << 2,
-	SWITCHED_OFF = 1 << 3,
-	TUNNEL_OR_INTERIOR = 1 << 4,
-	LEADS_TO_DEAD_END = 1 << 5,
-	HIGHWAY = 1 << 6,
-	JUNCTION = 1 << 7,
-	TRAFFIC_LIGHT = 1 << 8,
-	GIVE_WAY = 1 << 9,
-	WATER = 1 << 10,
+    OFF_ROAD = 1 << 0,
+    ON_PLAYERS_ROAD =  1 << 1,
+    NO_BIG_VEHICLES = 1 << 2,
+    SWITCHED_OFF = 1 << 3,
+    TUNNEL_OR_INTERIOR = 1 << 4,
+    LEADS_TO_DEAD_END = 1 << 5,
+    HIGHWAY = 1 << 6,
+    JUNCTION = 1 << 7,
+    TRAFFIC_LIGHT = 1 << 8,
+    GIVE_WAY = 1 << 9,
+    WATER = 1 << 10,
 }
 ```
 

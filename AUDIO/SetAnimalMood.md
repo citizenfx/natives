@@ -11,10 +11,10 @@ void SET_ANIMAL_MOOD(Ped animal, int mood);
 
 ```c
 enum eAudAnimalMood {
-	AUD_ANIMAL_MOOD_ANGRY = 0,
-	AUD_ANIMAL_MOOD_PLAYFUL = 1,
+    AUD_ANIMAL_MOOD_ANGRY = 0,
+    AUD_ANIMAL_MOOD_PLAYFUL = 1,
 
-	AUD_ANIMAL_MOOD_NUM_MOODS = 2
+    AUD_ANIMAL_MOOD_NUM_MOODS = 2
 }
 ```
 

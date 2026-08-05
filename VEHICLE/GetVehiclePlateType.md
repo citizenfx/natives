@@ -14,10 +14,10 @@ Returns the plates a vehicle has.
 ```c
 enum eVehiclePlateType
 {
-	VPT_FRONT_AND_BACK_PLATES = 0,
-	VPT_FRONT_PLATES = 1,
-	VPT_BACK_PLATES = 2,
-	VPT_NONE = 3,
+    VPT_FRONT_AND_BACK_PLATES = 0,
+    VPT_FRONT_PLATES = 1,
+    VPT_BACK_PLATES = 2,
+    VPT_NONE = 3,
 };
 ```
 

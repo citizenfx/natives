@@ -44,12 +44,12 @@ There's a [list of markers](https://docs.fivem.net/docs/game-references/markers/
 
 ```lua
 CreateThread(function()
-	while true do
-		-- draw every frame
-		Wait(0)
+    while true do
+        -- draw every frame
+        Wait(0)
 
-		local pedCoords = GetEntityCoords(PlayerPedId())
-		DrawMarker(2, pedCoords.x, pedCoords.y, pedCoords.z + 2, 0.0, 0.0, 0.0, 0.0, 180.0, 0.0, 2.0, 2.0, 2.0, 255, 128, 0, 50, false, true, 2, nil, nil, false)
-	end
+        local pedCoords = GetEntityCoords(PlayerPedId())
+        DrawMarker(2, pedCoords.x, pedCoords.y, pedCoords.z + 2, 0.0, 0.0, 0.0, 0.0, 180.0, 0.0, 2.0, 2.0, 2.0, 255, 128, 0, 50, false, true, 2, nil, nil, false)
+    end
 end)
 ```

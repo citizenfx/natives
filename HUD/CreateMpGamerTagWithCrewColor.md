@@ -35,10 +35,10 @@ local playerId = PlayerId() -- you can use any local player ID here
 
 -- clear any already existing gamer tag associated with this player
 if IsMpGamerTagActive(playerId) then
-	RemoveMpGamerTag(playerId)
+    RemoveMpGamerTag(playerId)
 
-	-- wait until the gamer tag actually becomes free
-	repeat Wait(0) until IsMpGamerTagFree(playerId)
+    -- wait until the gamer tag actually becomes free
+    repeat Wait(0) until IsMpGamerTagFree(playerId)
 end
 
 -- create the gamer tag

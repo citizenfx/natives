@@ -31,30 +31,30 @@ enum eCellInput {
 
 ```lua
 CreateThread(function()
-	local eCellInput = {
-		CELL_INPUT_NONE = 0,
-		CELL_INPUT_UP = 1,
-		CELL_INPUT_DOWN = 2,
-		CELL_INPUT_LEFT = 3,
-		CELL_INPUT_RIGHT = 4,
-		CELL_INPUT_SELECT = 5
-	}
-	-- Create a mobile phone object and animate the character
-	CreateMobilePhone(eCellInput.CELL_INPUT_NONE)
+    local eCellInput = {
+        CELL_INPUT_NONE = 0,
+        CELL_INPUT_UP = 1,
+        CELL_INPUT_DOWN = 2,
+        CELL_INPUT_LEFT = 3,
+        CELL_INPUT_RIGHT = 4,
+        CELL_INPUT_SELECT = 5
+    }
+    -- Create a mobile phone object and animate the character
+    CreateMobilePhone(eCellInput.CELL_INPUT_NONE)
 
-	Wait(2000)
+    Wait(2000)
 
-	-- Swipe up
-	CellCamMoveFinger(eCellInput.CELL_INPUT_UP)
+    -- Swipe up
+    CellCamMoveFinger(eCellInput.CELL_INPUT_UP)
 
-	Wait(1500)
+    Wait(1500)
 
-	-- Swipe right
-	CellCamMoveFinger(eCellInput.CELL_INPUT_RIGHT)
+    -- Swipe right
+    CellCamMoveFinger(eCellInput.CELL_INPUT_RIGHT)
 
-	Wait(1500)
+    Wait(1500)
 
-	-- Tap the screen
-	CellCamMoveFinger(eCellInput.CELL_INPUT_SELECT)
+    -- Tap the screen
+    CellCamMoveFinger(eCellInput.CELL_INPUT_SELECT)
 end)
 ```

@@ -41,10 +41,10 @@ NativeDB Added Parameter 12: BOOL p11
 ```lua
 -- If the PtfxAsset hasn't been loaded yet, you'll need to load it first
 if not HasNamedPtfxAssetLoaded("scr_indep_fireworks") then
-	RequestNamedPtfxAsset("scr_indep_fireworks")
-	while not HasNamedPtfxAssetLoaded("scr_indep_fireworks") do
-		Wait(10)
-	end
+    RequestNamedPtfxAsset("scr_indep_fireworks")
+    while not HasNamedPtfxAssetLoaded("scr_indep_fireworks") do
+        Wait(10)
+    end
 end
 
 local CurrentPlayerCoords = GetEntityCoords(GetPlayerPed(-1))

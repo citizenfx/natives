@@ -75,7 +75,7 @@ string animDict = "timetable@ron@ig_5_p3";
 RequestAnimDict(animDict);
 while (!HasAnimDictLoaded(animDict))
 {
-	await BaseScript.Delay(0);
+    await BaseScript.Delay(0);
 }
 
 int ped = PlayerPedId();
@@ -87,8 +87,8 @@ uint hash = Game.GenerateHashASCII("prop_bench_01a");
 int obj = GetClosestObjectOfType(pos.X, pos.Y, pos.Z, 5.0f, hash, false, false, false);
 if (obj == 0)
 {
-	Debug.WriteLine("No valid object within range!");
-	return;
+    Debug.WriteLine("No valid object within range!");
+    return;
 }
 
 Vector3 tgtPos = GetOffsetFromEntityInWorldCoords(obj, 0.0f, -0.7f, 0.0f);

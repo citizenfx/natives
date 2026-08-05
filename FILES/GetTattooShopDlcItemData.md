@@ -17,11 +17,11 @@ Character types:
 ```c
 enum eTattooFaction
 {
-	TATTOO_SP_MICHAEL = 0,
-	TATTOO_SP_FRANKLIN = 1,
-	TATTOO_SP_TREVOR = 2,
-	TATTOO_MP_FM = 3,
-	TATTOO_MP_FM_F = 4
+    TATTOO_SP_MICHAEL = 0,
+    TATTOO_SP_FRANKLIN = 1,
+    TATTOO_SP_TREVOR = 2,
+    TATTOO_MP_FM = 3,
+    TATTOO_MP_FM_F = 4
 }
 ```
 
@@ -30,22 +30,22 @@ Returned struct properties:
 ```c
 struct sTattooShopItemValues
 {
-	// Lock hash, used with IS_CONTENT_ITEM_LOCKED
-	int LockHash;
-	// Unique ID of this slot. It can also be 0.
-	int Index;
-	// Collection hash of this tattoo
-	int CollectionHash;
-	// Preset hash of this tattoo
-	int PresetHash;
-	// Cost of this tattoo in shops.
-	int Cost;
-	// Secondary placement of this tattoo.
-	int eFacing;
-	// Location of this tattoo on the body (for example, for torso there would be chest upper, stomach, etc)
-	int UpdateGroup;
-	// This tattoo's name in the form of a text label.
-	const char* NameTextLabel;
+    // Lock hash, used with IS_CONTENT_ITEM_LOCKED
+    int LockHash;
+    // Unique ID of this slot. It can also be 0.
+    int Index;
+    // Collection hash of this tattoo
+    int CollectionHash;
+    // Preset hash of this tattoo
+    int PresetHash;
+    // Cost of this tattoo in shops.
+    int Cost;
+    // Secondary placement of this tattoo.
+    int eFacing;
+    // Location of this tattoo on the body (for example, for torso there would be chest upper, stomach, etc)
+    int UpdateGroup;
+    // This tattoo's name in the form of a text label.
+    const char* NameTextLabel;
 };
 ```
 
@@ -85,16 +85,16 @@ local function TattooBlobToTable(blob)
 end
 
 function GetTattooDlcItemDataTable(CharacterType, DecorationIndex)
-	local blob = string.rep('\0\0\0\0\0\0\0\0', 7+16)
-	if not Citizen.InvokeNative(0xFF56381874F82086, CharacterType, DecorationIndex, blob) then return nil end -- Data doesn't exist, return a nil
+    local blob = string.rep('\0\0\0\0\0\0\0\0', 7+16)
+    if not Citizen.InvokeNative(0xFF56381874F82086, CharacterType, DecorationIndex, blob) then return nil end -- Data doesn't exist, return a nil
 
-	return TattooBlobToTable(blob) -- Return the data table
+    return TattooBlobToTable(blob) -- Return the data table
 end
 
 local numberOfTattoos = GetNumTattooShopDlcItems(3) -- get all tattoos for mpmale
 for i = 0, numberOfTattoos - 1 do
-	local tattooData = GetTattooDlcItemDataTable(3, i)
-	-- Do stuff with your tattoo data
+    local tattooData = GetTattooDlcItemDataTable(3, i)
+    -- Do stuff with your tattoo data
 end
 ```
 

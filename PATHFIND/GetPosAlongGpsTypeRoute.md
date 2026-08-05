@@ -15,9 +15,9 @@ This native was previously named `GET_GPS_WAYPOINT_ROUTE_END`, but its named cha
 
 ```c
 enum eGpsSlotType {
-	GPS_SLOT_WAYPOINT = 0,
-	GPS_SLOT_RADAR_BLIP = 1,
-	GPS_SLOT_DISCRETE = 2
+    GPS_SLOT_WAYPOINT = 0,
+    GPS_SLOT_RADAR_BLIP = 1,
+    GPS_SLOT_DISCRETE = 2
 }
 ```
 

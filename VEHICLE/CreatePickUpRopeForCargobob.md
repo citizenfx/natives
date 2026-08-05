@@ -15,8 +15,8 @@ Drops the Hook/Magnet on a cargobob
 ```c
 enum eCargobobHook
 {
-	CARGOBOB_HOOK = 0,
-	CARGOBOB_MAGNET = 1,
+    CARGOBOB_HOOK = 0,
+    CARGOBOB_MAGNET = 1,
 };
 ```
 
