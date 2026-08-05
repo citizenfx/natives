@@ -19,6 +19,6 @@ The mission id can be found on the Social club, for example, 'socialclub.rocksta
 
 ## Parameters
 
-* **contentHash**: 
+* **contentHash**:
 
 ## Return value

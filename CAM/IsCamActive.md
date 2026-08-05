@@ -15,6 +15,6 @@ Returns whether or not the passed camera handle is active.
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

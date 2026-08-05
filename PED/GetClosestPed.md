@@ -42,15 +42,15 @@ Note: PED::GET_PED_NEARBY_PEDS works for more peds.
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **p4**: 
-* **p5**: 
-* **outPed**: 
-* **p7**: 
-* **p8**: 
-* **pedType**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **p4**:
+* **p5**:
+* **outPed**:
+* **p7**:
+* **p8**:
+* **pedType**:
 
 ## Return value

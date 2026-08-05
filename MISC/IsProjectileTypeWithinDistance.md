@@ -12,11 +12,11 @@ BOOL IS_PROJECTILE_TYPE_WITHIN_DISTANCE(float x, float y, float z, Hash projHash
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **projHash**: 
-* **radius**: 
-* **ownedByPlayer**: 
+* **x**:
+* **y**:
+* **z**:
+* **projHash**:
+* **radius**:
+* **ownedByPlayer**:
 
 ## Return value

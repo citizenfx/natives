@@ -17,6 +17,6 @@ At 0 the main rotor will stall.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

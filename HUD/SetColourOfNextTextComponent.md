@@ -12,4 +12,4 @@ void SET_COLOUR_OF_NEXT_TEXT_COMPONENT(int hudColor);
 
 ## Parameters
 
-* **hudColor**: 
+* **hudColor**:

@@ -12,6 +12,6 @@ int GET_REPLAY_STAT_AT_INDEX(int index);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

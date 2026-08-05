@@ -11,6 +11,6 @@ BOOL _IS_VEHICLE_ROCKET_BOOST_ACTIVE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

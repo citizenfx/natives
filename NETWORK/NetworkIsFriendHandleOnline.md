@@ -12,6 +12,6 @@ BOOL _NETWORK_IS_FRIEND_HANDLE_ONLINE(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

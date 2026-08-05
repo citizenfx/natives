@@ -13,8 +13,8 @@ Used to control train speed, can be used to start and stop its movement as well.
 
 ## Parameters
 
-* **train**: 
-* **speed**: 
+* **train**:
+* **speed**:
 
 ## Return value
 

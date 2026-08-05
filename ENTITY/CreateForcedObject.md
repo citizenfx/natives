@@ -11,9 +11,9 @@ void CREATE_FORCED_OBJECT(float x, float y, float z, Any p3, Hash modelHash, BOO
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p3**: 
-* **modelHash**: 
-* **p5**: 
+* **x**:
+* **y**:
+* **z**:
+* **p3**:
+* **modelHash**:
+* **p5**:

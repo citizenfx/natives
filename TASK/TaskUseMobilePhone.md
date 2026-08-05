@@ -22,5 +22,5 @@ NativeDB Added Parameter 3: Any p2
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

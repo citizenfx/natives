@@ -12,6 +12,6 @@ int STAT_GET_SAVE_MIGRATION_STATUS(Any* data);
 
 ## Parameters
 
-* **data**: 
+* **data**:
 
 ## Return value

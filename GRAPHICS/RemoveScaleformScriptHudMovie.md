@@ -12,4 +12,4 @@ void REMOVE_SCALEFORM_SCRIPT_HUD_MOVIE(int hudComponent);
 
 ## Parameters
 
-* **hudComponent**: 
+* **hudComponent**:

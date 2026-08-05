@@ -15,5 +15,5 @@ I named p1 as timeDuration as it is obvious. I'm assuming tho it is ran in ms(Mi
 
 ## Parameters
 
-* **cam**: 
-* **timeDuration**: 
+* **cam**:
+* **timeDuration**:

@@ -21,7 +21,7 @@ if (groupSize >= 1) {
 
 ## Parameters
 
-* **groupID**: 
-* **memberNumber**: 
+* **groupID**:
+* **memberNumber**:
 
 ## Return value

@@ -15,7 +15,7 @@ Scripts verify that towTruck is the first parameter, not the second.
 
 ## Parameters
 
-* **towTruck**: 
-* **vehicle**: 
+* **towTruck**:
+* **vehicle**:
 
 ## Return value

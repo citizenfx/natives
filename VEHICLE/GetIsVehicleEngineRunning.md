@@ -16,6 +16,6 @@ Returns true when in a vehicle, false whilst entering/exiting.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

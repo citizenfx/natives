@@ -11,6 +11,6 @@ float GET_PLAYER_SPRINT_TIME_REMAINING(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

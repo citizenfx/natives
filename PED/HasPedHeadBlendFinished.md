@@ -11,6 +11,6 @@ BOOL HAS_PED_HEAD_BLEND_FINISHED(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

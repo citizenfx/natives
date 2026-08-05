@@ -12,6 +12,6 @@ BOOL IS_HELI_LANDING_AREA_BLOCKED(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -11,7 +11,7 @@ BOOL DECOR_IS_REGISTERED_AS_TYPE(char* propertyName, int type);
 
 ## Parameters
 
-* **propertyName**: 
+* **propertyName**:
 * **type**: See [`DECOR_REGISTER`](#_0x9FD90732F56403CE).
 
 ## Return value

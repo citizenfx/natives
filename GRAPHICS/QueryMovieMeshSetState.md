@@ -12,6 +12,6 @@ Any QUERY_MOVIE_MESH_SET_STATE(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

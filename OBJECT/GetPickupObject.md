@@ -12,6 +12,6 @@ Object GET_PICKUP_OBJECT(Pickup pickup);
 
 ## Parameters
 
-* **pickup**: 
+* **pickup**:
 
 ## Return value

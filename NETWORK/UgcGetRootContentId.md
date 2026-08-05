@@ -16,6 +16,6 @@ Return the root content id of a job.
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

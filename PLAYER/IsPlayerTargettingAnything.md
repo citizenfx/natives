@@ -11,6 +11,6 @@ BOOL IS_PLAYER_TARGETTING_ANYTHING(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

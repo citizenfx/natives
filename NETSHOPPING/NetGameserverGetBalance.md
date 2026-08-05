@@ -16,7 +16,7 @@ Note: only one of the arguments can be set to true at a time
 
 ## Parameters
 
-* **inventory**: 
-* **playerbalance**: 
+* **inventory**:
+* **playerbalance**:
 
 ## Return value

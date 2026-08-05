@@ -11,5 +11,5 @@ void SET_BLIP_HIGH_DETAIL(Blip blip, BOOL toggle);
 
 ## Parameters
 
-* **blip**: 
-* **toggle**: 
+* **blip**:
+* **toggle**:

@@ -11,5 +11,5 @@ void APP_SET_INT(char* property, int value);
 
 ## Parameters
 
-* **property**: 
-* **value**: 
+* **property**:
+* **value**:

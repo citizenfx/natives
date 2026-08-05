@@ -12,4 +12,4 @@ void OVERRIDE_INTERIOR_SMOKE_NAME(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:

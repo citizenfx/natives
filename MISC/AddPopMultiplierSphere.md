@@ -16,13 +16,13 @@ This native is adding a zone, where you can change density settings. For example
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **pedMultiplier**: 
-* **vehicleMultiplier**: 
-* **p6**: 
-* **p7**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **pedMultiplier**:
+* **vehicleMultiplier**:
+* **p6**:
+* **p7**:
 
 ## Return value

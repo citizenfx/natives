@@ -11,6 +11,6 @@ int GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

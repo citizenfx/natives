@@ -15,6 +15,6 @@ https://alloc8or.re/gta5/doc/enums/eVehicleMissionType.txt
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

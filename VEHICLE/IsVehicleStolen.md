@@ -11,6 +11,6 @@ BOOL IS_VEHICLE_STOLEN(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -15,6 +15,6 @@ Returns TRUE if the player ('s ped) is climbing at the moment.
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

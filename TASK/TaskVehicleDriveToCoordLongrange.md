@@ -43,7 +43,7 @@ enum eDriveBehaviorFlags {
 ## Parameters
 
 * **ped**: Ped id for the task.
-* **vehicle**: Vehicle entity id for the task. 
+* **vehicle**: Vehicle entity id for the task.
 * **x**: Destination X coordinate.
 * **y**: Destination Y coordinate.
 * **z**: Destination Z coordinate.

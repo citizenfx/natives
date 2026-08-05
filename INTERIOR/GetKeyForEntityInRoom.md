@@ -15,6 +15,6 @@ Seems to do the exact same as INTERIOR::GET_ROOM_KEY_FROM_ENTITY
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

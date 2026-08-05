@@ -11,4 +11,4 @@ void PAUSE_CLOCK(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

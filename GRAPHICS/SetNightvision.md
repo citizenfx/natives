@@ -21,4 +21,4 @@ false = turns night vision off for your player.
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

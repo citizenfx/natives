@@ -11,7 +11,7 @@ void CHANGE_PLAYER_PED(Player player, Ped ped, BOOL b2, BOOL resetDamage);
 
 ## Parameters
 
-* **player**: 
-* **ped**: 
-* **b2**: 
-* **resetDamage**: 
+* **player**:
+* **ped**:
+* **b2**:
+* **resetDamage**:

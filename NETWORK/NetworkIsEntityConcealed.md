@@ -13,6 +13,6 @@ Note: This only works for vehicles, which appears to be a bug (since the setter 
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

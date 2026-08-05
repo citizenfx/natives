@@ -1,6 +1,6 @@
 ---
 ns: HUD
-aliases: [ "0x41350B4FC28E3941" ]
+aliases: ["0x41350B4FC28E3941"]
 ---
 
 ## SET_PM_WARNINGSCREEN_ACTIVE

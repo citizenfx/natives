@@ -11,6 +11,6 @@ BOOL IS_TENNIS_MODE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

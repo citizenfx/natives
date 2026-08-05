@@ -11,4 +11,4 @@ void RESET_PED_STRAFE_CLIPSET(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

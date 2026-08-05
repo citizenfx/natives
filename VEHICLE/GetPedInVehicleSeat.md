@@ -28,7 +28,7 @@ A handle to a ped in the specified vehicle seat, or 0 if no such ped existed.
 
 ```lua
 -- Checks if the player ped is in the drivers seat of the vehicle they are in.
-if GetPedInVehicleSeat(GetVehiclePedIsIn(PlayerPedId()), -1) == PlayerPedId() then 
+if GetPedInVehicleSeat(GetVehiclePedIsIn(PlayerPedId()), -1) == PlayerPedId() then
   print("The player is the driver of this vehicle.")
 else
   print("The player is not the driver of this vehicle.")

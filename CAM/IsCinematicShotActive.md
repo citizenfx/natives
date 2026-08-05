@@ -11,6 +11,6 @@ BOOL IS_CINEMATIC_SHOT_ACTIVE(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

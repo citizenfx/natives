@@ -18,6 +18,6 @@ Could be suspension related, as in max suspension height and min suspension heig
 
 ## Parameters
 
-* **vehicle**: 
-* **out1**: 
-* **out2**: 
+* **vehicle**:
+* **out1**:
+* **out2**:

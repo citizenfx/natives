@@ -15,6 +15,6 @@ Returns whether the specified ped is reloading.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

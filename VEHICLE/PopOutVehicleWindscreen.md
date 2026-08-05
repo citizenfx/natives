@@ -14,4 +14,4 @@ Detaches the vehicle's windscreen.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

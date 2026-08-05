@@ -11,5 +11,5 @@ void SET_PED_STAY_IN_VEHICLE_WHEN_JACKED(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

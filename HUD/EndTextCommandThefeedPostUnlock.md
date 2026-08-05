@@ -12,8 +12,8 @@ Any END_TEXT_COMMAND_THEFEED_POST_UNLOCK(char* chTitle, int iconType, char* chSu
 
 ## Parameters
 
-* **chTitle**: 
-* **iconType**: 
-* **chSubtitle**: 
+* **chTitle**:
+* **iconType**:
+* **chSubtitle**:
 
 ## Return value

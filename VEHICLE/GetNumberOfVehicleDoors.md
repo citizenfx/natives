@@ -11,6 +11,6 @@ int _GET_NUMBER_OF_VEHICLE_DOORS(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

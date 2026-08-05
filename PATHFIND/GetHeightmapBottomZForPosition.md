@@ -16,7 +16,7 @@ Returns CGameWorldHeightMap's minimum Z value at specified point (grid node).
 
 ## Parameters
 
-* **x**: 
-* **y**: 
+* **x**:
+* **y**:
 
 ## Return value

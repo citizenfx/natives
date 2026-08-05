@@ -12,8 +12,8 @@ BOOL _NET_GAMESERVER_DELETE_CHARACTER_SLOT(int slot, BOOL transfer, cs_type(Any)
 
 ## Parameters
 
-* **slot**: 
-* **transfer**: 
-* **reason**: 
+* **slot**:
+* **transfer**:
+* **reason**:
 
 ## Return value

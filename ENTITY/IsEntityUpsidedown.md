@@ -11,6 +11,6 @@ BOOL IS_ENTITY_UPSIDEDOWN(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

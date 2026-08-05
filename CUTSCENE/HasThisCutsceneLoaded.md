@@ -11,6 +11,6 @@ BOOL HAS_THIS_CUTSCENE_LOADED(char* cutsceneName);
 
 ## Parameters
 
-* **cutsceneName**: 
+* **cutsceneName**:
 
 ## Return value

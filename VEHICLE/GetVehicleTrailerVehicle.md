@@ -15,7 +15,7 @@ Gets the trailer of a vehicle and puts it into the trailer parameter.
 
 ## Parameters
 
-* **vehicle**: 
-* **trailer**: 
+* **vehicle**:
+* **trailer**:
 
 ## Return value

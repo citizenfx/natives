@@ -12,8 +12,8 @@ Object CREATE_PARACHUTE_BAG_OBJECT(Ped ped, BOOL p1, BOOL p2);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
+* **ped**:
+* **p1**:
+* **p2**:
 
 ## Return value

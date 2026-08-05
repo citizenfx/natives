@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-aliases: ["0x77F33F2CCF64B3AA", "_SET_OBJECT_SOMETHING"]
+aliases: ["0x77F33F2CCF64B3AA","_SET_OBJECT_SOMETHING"]
 ---
 
 ## SET_OBJECT_FORCE_VEHICLES_TO_AVOID
@@ -15,5 +15,5 @@ Tested on vehicles that were created by the vehicle generators.
 
 ## Parameters
 
-* **object**: 
-* **toggle**: 
+* **object**:
+* **toggle**:

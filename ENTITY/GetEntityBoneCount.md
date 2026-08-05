@@ -12,6 +12,6 @@ int _GET_ENTITY_BONE_COUNT(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

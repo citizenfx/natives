@@ -12,5 +12,5 @@ void SET_PED_PREFERRED_COVER_SET(Ped ped, Any itemSet);
 
 ## Parameters
 
-* **ped**: 
-* **itemSet**: 
+* **ped**:
+* **itemSet**:

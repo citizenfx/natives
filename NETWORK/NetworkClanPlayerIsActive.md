@@ -11,6 +11,6 @@ BOOL NETWORK_CLAN_PLAYER_IS_ACTIVE(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

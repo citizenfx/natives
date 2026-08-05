@@ -11,4 +11,4 @@ void _0x600F8CB31C7AAB6E(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

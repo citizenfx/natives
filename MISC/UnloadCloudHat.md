@@ -17,5 +17,5 @@ MISC::_A74802FB8D0B7814("CONTRAILS", 0);
 
 ## Parameters
 
-* **name**: 
-* **p1**: 
+* **name**:
+* **p1**:

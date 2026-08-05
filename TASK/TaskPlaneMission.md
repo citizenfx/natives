@@ -46,9 +46,9 @@ enum eVehicleMission {
 * **vehicle**: The `Vehicle` handle for the actual plane that will be flown.
 * **targetVehicle**: The target `Vehicle` handle (in case `eVehicleMission` requires one).
 * **targetPed**: The target `Ped` (in case `eVehicleMission` requires one).
-* **fTargetCoordX**: 
-* **fTargetCoordY**: 
-* **fTargetCoordZ**: 
+* **fTargetCoordX**:
+* **fTargetCoordY**:
+* **fTargetCoordZ**:
 * **iMissionIndex**: The mission to be executed. See `eVehicleMission`.
 * **fCruiseSpeed**: The cruise speed (in m/s).
 * **fTargetReachedDist**: Distance (in meters) (at which the plane thinks it has arrived), this is also used as the hover distance for `MISSION_ATTACK` and `MISSION_CIRCLE`.

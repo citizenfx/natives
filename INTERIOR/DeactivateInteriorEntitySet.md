@@ -12,5 +12,5 @@ void DEACTIVATE_INTERIOR_ENTITY_SET(int interior, char* entitySetName);
 
 ## Parameters
 
-* **interior**: 
-* **entitySetName**: 
+* **interior**:
+* **entitySetName**:

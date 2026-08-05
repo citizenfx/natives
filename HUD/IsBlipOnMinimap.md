@@ -11,6 +11,6 @@ BOOL IS_BLIP_ON_MINIMAP(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

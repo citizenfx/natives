@@ -16,13 +16,13 @@ isMission - if true doesn't return mission objects
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **modelHash**: 
-* **isMission**: 
-* **p6**: 
-* **p7**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **modelHash**:
+* **isMission**:
+* **p6**:
+* **p7**:
 
 ## Return value

@@ -9,7 +9,7 @@ ns: PED
 void _SET_PED_EYE_COLOR(Ped ped, int index);
 ```
 
-Used for freemode (online) characters.  
+Used for freemode (online) characters.
 
 Indices:
 
@@ -46,5 +46,5 @@ Indices:
 
 ## Parameters
 
-* **ped**: 
-* **index**: 
+* **ped**:
+* **index**:

@@ -67,6 +67,6 @@ crimeType:
 
 ## Parameters
 
-* **player**: 
-* **crimeType**: 
-* **wantedLvlThresh**: 
+* **player**:
+* **crimeType**:
+* **wantedLvlThresh**:

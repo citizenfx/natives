@@ -15,7 +15,7 @@ See [`REQUEST_VEHICLE_RECORDING`](#_0xAF514CABE74CBF15).
 
 ## Parameters
 
-* **vehicle**: 
-* **recording**: 
-* **script**: 
-* **p3**: 
+* **vehicle**:
+* **recording**:
+* **script**:
+* **p3**:

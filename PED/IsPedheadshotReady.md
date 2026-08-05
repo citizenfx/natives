@@ -15,6 +15,6 @@ gtaforums.com/topic/885580-ped-headshotmugshot-txd/
 
 ## Parameters
 
-* **id**: 
+* **id**:
 
 ## Return value

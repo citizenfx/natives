@@ -16,5 +16,5 @@ Peds flee attributes must be set to not to flee, first. Else, most of the peds, 
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

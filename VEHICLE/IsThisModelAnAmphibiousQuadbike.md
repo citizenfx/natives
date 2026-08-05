@@ -12,6 +12,6 @@ BOOL _IS_THIS_MODEL_AN_AMPHIBIOUS_QUADBIKE(cs_type(Any) Hash model);
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

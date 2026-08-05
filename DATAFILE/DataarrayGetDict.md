@@ -12,7 +12,7 @@ Any* DATAARRAY_GET_DICT(Any* arrayData, int arrayIndex);
 
 ## Parameters
 
-* **arrayData**: 
-* **arrayIndex**: 
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

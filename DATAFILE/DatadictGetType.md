@@ -23,7 +23,7 @@ Types:
 
 ## Parameters
 
-* **objectData**: 
-* **key**: 
+* **objectData**:
+* **key**:
 
 ## Return value

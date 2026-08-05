@@ -15,4 +15,4 @@ Only works as host.
 
 ## Parameters
 
-* **player**: 
+* **player**:

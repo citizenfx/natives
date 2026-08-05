@@ -12,9 +12,9 @@ BOOL _UGC_QUERY_RECENTLY_CREATED_CONTENT(int offset, int count, char* contentTyp
 
 ## Parameters
 
-* **offset**: 
-* **count**: 
-* **contentTypeName**: 
-* **p3**: 
+* **offset**:
+* **count**:
+* **contentTypeName**:
+* **p3**:
 
 ## Return value

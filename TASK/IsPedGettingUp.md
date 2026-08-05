@@ -11,6 +11,6 @@ BOOL IS_PED_GETTING_UP(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -11,8 +11,8 @@ BOOL STAT_GET_BOOL(Hash statHash, BOOL* outValue, Any p2);
 
 ## Parameters
 
-* **statHash**: 
-* **outValue**: 
-* **p2**: 
+* **statHash**:
+* **outValue**:
+* **p2**:
 
 ## Return value

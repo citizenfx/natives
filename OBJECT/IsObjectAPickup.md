@@ -12,6 +12,6 @@ BOOL IS_OBJECT_A_PICKUP(Object object);
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

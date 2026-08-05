@@ -18,5 +18,5 @@ toggle: true to enable the spawn point, false to disable.
 
 ## Parameters
 
-* **policeIndex**: 
-* **toggle**: 
+* **policeIndex**:
+* **toggle**:

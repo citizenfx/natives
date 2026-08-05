@@ -39,6 +39,6 @@ MAX_SCRIPTED_HUD_COMPONENTS = 141;
 
 ## Parameters
 
-* **id**: 
+* **id**:
 
 ## Return value

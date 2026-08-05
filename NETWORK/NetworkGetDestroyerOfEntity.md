@@ -12,8 +12,8 @@ BOOL _NETWORK_GET_DESTROYER_OF_ENTITY(Any p0, Any p1, Hash* weaponHash);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **weaponHash**: 
+* **p0**:
+* **p1**:
+* **weaponHash**:
 
 ## Return value

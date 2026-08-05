@@ -15,6 +15,6 @@ Despite this function's name, it simply returns whether the specified handle is 
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

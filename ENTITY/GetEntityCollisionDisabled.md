@@ -12,6 +12,6 @@ BOOL GET_ENTITY_COLLISION_DISABLED(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

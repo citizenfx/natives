@@ -11,6 +11,6 @@ BOOL NETWORK_IS_ACTIVITY_SPECTATOR_FROM_HANDLE(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

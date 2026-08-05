@@ -12,6 +12,6 @@ float GET_BOAT_BOOM_POSITION_RATIO(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

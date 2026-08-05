@@ -16,6 +16,6 @@ All music event names found in the b617d scripts: pastebin.com/GnYt0R3P
 
 ## Parameters
 
-* **eventName**: 
+* **eventName**:
 
 ## Return value

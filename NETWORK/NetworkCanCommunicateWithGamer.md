@@ -11,6 +11,6 @@ BOOL NETWORK_CAN_COMMUNICATE_WITH_GAMER(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

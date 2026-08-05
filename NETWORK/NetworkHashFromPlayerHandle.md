@@ -12,6 +12,6 @@ Hash NETWORK_HASH_FROM_PLAYER_HANDLE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

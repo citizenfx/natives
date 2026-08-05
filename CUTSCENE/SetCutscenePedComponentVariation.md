@@ -13,8 +13,8 @@ See [`SET_PED_COMPONENT_VARIATION`](#_0x262B14F48D29DE80)
 
 ## Parameters
 
-* **cutsceneEntName**: 
-* **componentId**: 
-* **drawableId**: 
-* **textureId**: 
-* **modelHash**: 
+* **cutsceneEntName**:
+* **componentId**:
+* **drawableId**:
+* **textureId**:
+* **modelHash**:

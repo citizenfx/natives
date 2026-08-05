@@ -11,6 +11,6 @@ int GET_TIME_SINCE_PLAYER_HIT_PED(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

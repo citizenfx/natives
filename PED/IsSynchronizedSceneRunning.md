@@ -15,6 +15,6 @@ Returns true if a synchronized scene is running
 
 ## Parameters
 
-* **sceneId**: 
+* **sceneId**:
 
 ## Return value

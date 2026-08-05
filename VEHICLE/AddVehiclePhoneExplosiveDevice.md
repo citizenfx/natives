@@ -12,4 +12,4 @@ void ADD_VEHICLE_PHONE_EXPLOSIVE_DEVICE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

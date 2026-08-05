@@ -17,5 +17,5 @@ amount: A value between 0 and 100 indicating the value to set the Ped's armor to
 
 ## Parameters
 
-* **ped**: 
-* **amount**: 
+* **ped**:
+* **amount**:

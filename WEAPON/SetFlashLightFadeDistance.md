@@ -11,6 +11,6 @@ Any SET_FLASH_LIGHT_FADE_DISTANCE(float distance);
 
 ## Parameters
 
-* **distance**: 
+* **distance**:
 
 ## Return value

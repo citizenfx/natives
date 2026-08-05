@@ -19,6 +19,6 @@ if (OBJECT::IS_DOOR_REGISTERED_WITH_SYSTEM(doorHash))
 
 ## Parameters
 
-* **doorHash**: 
+* **doorHash**:
 
 ## Return value

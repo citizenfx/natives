@@ -12,5 +12,5 @@ void _SET_VEHICLE_WEAPONS_DISABLED(Vehicle vehicle, int weaponSlot);
 
 ## Parameters
 
-* **vehicle**: 
-* **weaponSlot**: 
+* **vehicle**:
+* **weaponSlot**:

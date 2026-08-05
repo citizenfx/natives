@@ -11,6 +11,6 @@ BOOL HAS_SCALEFORM_CONTAINER_MOVIE_LOADED_INTO_PARENT(int scaleformHandle);
 
 ## Parameters
 
-* **scaleformHandle**: 
+* **scaleformHandle**:
 
 ## Return value

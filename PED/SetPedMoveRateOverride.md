@@ -22,5 +22,5 @@ Note: According to IDA for the Xbox360 xex, when they check bgt they seem to hav
 
 ## Parameters
 
-* **ped**: 
-* **value**: 
+* **ped**:
+* **value**:

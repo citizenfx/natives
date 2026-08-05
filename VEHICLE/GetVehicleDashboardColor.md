@@ -12,5 +12,5 @@ void _GET_VEHICLE_DASHBOARD_COLOR(Vehicle vehicle, int* color);
 
 ## Parameters
 
-* **vehicle**: 
-* **color**: 
+* **vehicle**:
+* **color**:

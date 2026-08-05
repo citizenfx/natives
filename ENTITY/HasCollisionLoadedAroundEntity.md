@@ -11,6 +11,6 @@ BOOL HAS_COLLISION_LOADED_AROUND_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

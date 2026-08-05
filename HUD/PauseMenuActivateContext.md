@@ -1,6 +1,6 @@
 ---
 ns: HUD
-aliases: ["0xDD564BDD0472C936", "_ADD_FRONTEND_MENU_CONTEXT"]
+aliases: ["0xDD564BDD0472C936","_ADD_FRONTEND_MENU_CONTEXT"]
 ---
 
 ## PAUSE_MENU_ACTIVATE_CONTEXT
@@ -12,7 +12,7 @@ void PAUSE_MENU_ACTIVATE_CONTEXT(Hash hash);
 
 Activates the specified frontend menu context.
 
-pausemenu.xml defines some specific menu options using 'context'. Context is basically a 'condition'. 
+pausemenu.xml defines some specific menu options using 'context'. Context is basically a 'condition'.
 
 The `*ALL*` part of the context means that whatever is being defined, will be active when any or all of those conditions after `*ALL*` are met.
 

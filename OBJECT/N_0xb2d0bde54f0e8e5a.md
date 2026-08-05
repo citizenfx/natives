@@ -11,5 +11,5 @@ void _0xB2D0BDE54F0E8E5A(Object object, BOOL toggle);
 
 ## Parameters
 
-* **object**: 
-* **toggle**: 
+* **object**:
+* **toggle**:

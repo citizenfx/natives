@@ -17,6 +17,6 @@ Used when calling SET_PED_HEAD_BLEND_DATA.
 
 ## Parameters
 
-* **type**: 
+* **type**:
 
 ## Return value

@@ -12,6 +12,6 @@ int _REGISTER_PEDHEADSHOT_3(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

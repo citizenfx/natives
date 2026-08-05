@@ -11,7 +11,7 @@ BOOL IS_ENTITY_UPRIGHT(Entity entity, float angle);
 
 ## Parameters
 
-* **entity**: 
-* **angle**: 
+* **entity**:
+* **angle**:
 
 ## Return value

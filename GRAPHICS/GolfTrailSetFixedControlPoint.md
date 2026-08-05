@@ -20,12 +20,12 @@ Tested but noticed nothing.
 
 ## Parameters
 
-* **type**: 
-* **xPos**: 
-* **yPos**: 
-* **zPos**: 
-* **p4**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
+* **type**:
+* **xPos**:
+* **yPos**:
+* **zPos**:
+* **p4**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

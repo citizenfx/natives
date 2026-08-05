@@ -11,6 +11,6 @@ BOOL IS_ENTITY_ATTACHED_TO_ANY_OBJECT(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

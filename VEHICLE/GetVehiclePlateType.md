@@ -25,7 +25,7 @@ Motorcycles with no visible plates will sometimes return a 2 for unknown reasons
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value
 

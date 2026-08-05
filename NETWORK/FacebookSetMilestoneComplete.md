@@ -23,6 +23,6 @@ milestoneId:
 
 ## Parameters
 
-* **milestoneId**: 
+* **milestoneId**:
 
 ## Return value

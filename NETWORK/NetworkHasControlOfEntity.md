@@ -11,6 +11,6 @@ BOOL NETWORK_HAS_CONTROL_OF_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

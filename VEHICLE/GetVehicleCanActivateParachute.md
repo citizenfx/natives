@@ -12,6 +12,6 @@ BOOL _GET_VEHICLE_CAN_ACTIVATE_PARACHUTE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

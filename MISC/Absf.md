@@ -11,6 +11,6 @@ float ABSF(float value);
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

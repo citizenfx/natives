@@ -11,6 +11,6 @@ BOOL NETWORK_REQUEST_CONTROL_OF_NETWORK_ID(int netId);
 
 ## Parameters
 
-* **netId**: 
+* **netId**:
 
 ## Return value

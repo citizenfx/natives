@@ -16,6 +16,6 @@ It's the default blip you can see on enemies during freeroam in singleplayer (th
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

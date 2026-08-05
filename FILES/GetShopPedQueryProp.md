@@ -11,5 +11,5 @@ void GET_SHOP_PED_QUERY_PROP(int componentId, Any* outProp);
 
 ## Parameters
 
-* **componentId**: 
-* **outProp**: 
+* **componentId**:
+* **outProp**:

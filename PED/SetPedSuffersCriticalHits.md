@@ -15,5 +15,5 @@ Example: Headshotting a player no longer one shots them. Instead they will take 
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

@@ -13,8 +13,8 @@ Sets cutscene location, used for multiplayer apartments/businesses.
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
 * **p4**: Often -1, 0 or 1

@@ -12,6 +12,6 @@ float ROPE_GET_DISTANCE_BETWEEN_ENDS(int ropeId);
 
 ## Parameters
 
-* **ropeId**: 
+* **ropeId**:
 
 ## Return value

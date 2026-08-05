@@ -11,6 +11,6 @@ BOOL NETWORK_IS_PLAYER_CONCEALED(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

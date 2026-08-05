@@ -12,4 +12,4 @@ void WATER_OVERRIDE_SET_RIPPLEMINBUMPINESS(float minBumpiness);
 
 ## Parameters
 
-* **minBumpiness**: 
+* **minBumpiness**:

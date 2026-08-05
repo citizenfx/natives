@@ -11,4 +11,4 @@ void FLASH_ABILITY_BAR(cs_type(BOOL) int millisecondsToFlash);
 
 ## Parameters
 
-* **millisecondsToFlash**: 
+* **millisecondsToFlash**:

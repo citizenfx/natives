@@ -11,4 +11,4 @@ void ENABLE_MOVIE_SUBTITLES(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

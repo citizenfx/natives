@@ -17,13 +17,13 @@ When roads diverge, the position may rapidly change between two or more position
 
 ## Parameters
 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **dirX**: 
-* **dirY**: 
-* **dirZ**: 
-* **distance**: 
-* **spawnPoint**: 
+* **posX**:
+* **posY**:
+* **posZ**:
+* **dirX**:
+* **dirY**:
+* **dirZ**:
+* **distance**:
+* **spawnPoint**:
 
 ## Return value

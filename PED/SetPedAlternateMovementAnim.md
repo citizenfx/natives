@@ -21,9 +21,9 @@ p5 = usually set to true
 
 ## Parameters
 
-* **ped**: 
-* **stance**: 
-* **animDictionary**: 
-* **animationName**: 
-* **p4**: 
-* **p5**: 
+* **ped**:
+* **stance**:
+* **animDictionary**:
+* **animationName**:
+* **p4**:
+* **p5**:

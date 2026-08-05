@@ -12,5 +12,5 @@ void _SET_VEHICLE_RAMP_UPWARDS_LAUNCH_MOTION(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

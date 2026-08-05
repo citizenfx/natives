@@ -32,9 +32,9 @@ local cargobob = GetVehiclePedIsIn(playerPed, false)
 local cargobobModel = GetEntityModel(cargobob)
 
 -- Check if the cargobob exists. If not, terminate the script.
-if not DoesEntityExist(cargobob) or GetHashKey("cargobob") ~= cargobobModel then 
+if not DoesEntityExist(cargobob) or GetHashKey("cargobob") ~= cargobobModel then
     -- If the cargobob does not exist, end the execution of the code here.
-    return 
+    return
 end
 
 local entityID = 15362 -- The entity you want to prevent from being detached from the Cargobob (this is a random entity ID).

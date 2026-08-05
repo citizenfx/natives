@@ -22,7 +22,7 @@ Freezes or unfreezes an entity preventing its coordinates to change by the playe
 -- Freeze the local player.
 
 -- Retrieve the player ped
-local playerPed = PlayerPedId() 
+local playerPed = PlayerPedId()
 
 -- Freeze the ped
 FreezeEntityPosition(playerPed, true)

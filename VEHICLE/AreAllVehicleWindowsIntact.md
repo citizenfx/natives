@@ -16,6 +16,6 @@ Appears to return false if any window is broken.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

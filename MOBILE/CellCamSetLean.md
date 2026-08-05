@@ -17,4 +17,4 @@ if the bool "Toggle" is "false" so the phone is not lean.
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

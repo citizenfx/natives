@@ -12,8 +12,8 @@ BOOL _NETWORK_IS_THIS_SCRIPT_MARKED(Any p0, BOOL p1, Any p2);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
+* **p0**:
+* **p1**:
+* **p2**:
 
 ## Return value

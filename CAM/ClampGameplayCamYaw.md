@@ -18,7 +18,7 @@ Eg. _CLAMP_GAMEPLAY_CAM_YAW(0.0f, 0.0f) will set the horizontal angle directly b
 
 ## Parameters
 
-* **minimum**: 
-* **maximum**: 
+* **minimum**:
+* **maximum**:
 
 ## Return value

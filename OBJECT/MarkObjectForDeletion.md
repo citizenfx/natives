@@ -15,4 +15,4 @@ is this like setting is as no longer needed?
 
 ## Parameters
 
-* **object**: 
+* **object**:

@@ -15,6 +15,6 @@ If Minimap / Radar should be displayed.
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:
 
 ## Return value

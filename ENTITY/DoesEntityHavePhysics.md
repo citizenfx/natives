@@ -11,6 +11,6 @@ BOOL DOES_ENTITY_HAVE_PHYSICS(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

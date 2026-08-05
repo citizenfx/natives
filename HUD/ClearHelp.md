@@ -11,4 +11,4 @@ void CLEAR_HELP(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

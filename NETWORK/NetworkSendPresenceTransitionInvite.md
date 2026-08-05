@@ -16,9 +16,9 @@ String "NETWORK_SEND_PRESENCE_TRANSITION_INVITE" is contained in the function in
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
 
 ## Return value

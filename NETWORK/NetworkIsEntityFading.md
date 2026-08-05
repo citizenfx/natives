@@ -12,6 +12,6 @@ BOOL NETWORK_IS_ENTITY_FADING(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

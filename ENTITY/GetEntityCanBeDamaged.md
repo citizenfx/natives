@@ -12,6 +12,6 @@ BOOL GET_ENTITY_CAN_BE_DAMAGED(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

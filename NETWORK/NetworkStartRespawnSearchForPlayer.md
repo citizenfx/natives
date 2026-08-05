@@ -19,14 +19,14 @@ p5, p6, p7 is another coordinate (or zero), often related to ``GET_BLIP_COORDS``
 
 ## Parameters
 
-* **player**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **p5**: 
-* **p6**: 
-* **p7**: 
-* **flags**: 
+* **player**:
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **p5**:
+* **p6**:
+* **p7**:
+* **flags**:
 
 ## Return value

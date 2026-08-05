@@ -16,6 +16,6 @@ Used by NetBlender
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

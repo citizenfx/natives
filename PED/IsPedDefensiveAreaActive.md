@@ -12,7 +12,7 @@ BOOL IS_PED_DEFENSIVE_AREA_ACTIVE(Ped ped, BOOL p1);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:
 
 ## Return value

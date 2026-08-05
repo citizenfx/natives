@@ -11,6 +11,6 @@ BOOL IS_SCRIPTED_HUD_COMPONENT_ACTIVE(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:
 
 ## Return value

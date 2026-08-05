@@ -25,12 +25,12 @@ Army = 29
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **xRadius**: 
-* **yRadius**: 
-* **zRadius**: 
-* **pedType**: 
+* **x**:
+* **y**:
+* **z**:
+* **xRadius**:
+* **yRadius**:
+* **zRadius**:
+* **pedType**:
 
 ## Return value

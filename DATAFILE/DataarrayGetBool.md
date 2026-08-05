@@ -12,7 +12,7 @@ BOOL DATAARRAY_GET_BOOL(Any* arrayData, int arrayIndex);
 
 ## Parameters
 
-* **arrayData**: 
-* **arrayIndex**: 
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

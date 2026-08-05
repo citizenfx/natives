@@ -11,6 +11,6 @@ BOOL HAS_ACHIEVEMENT_BEEN_PASSED(int achievement);
 
 ## Parameters
 
-* **achievement**: 
+* **achievement**:
 
 ## Return value

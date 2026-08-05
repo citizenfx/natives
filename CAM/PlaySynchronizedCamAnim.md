@@ -19,9 +19,9 @@ CAM::PLAY_SYNCHRONIZED_CAM_ANIM(l_F0D[7/*1*/], l_F4D[15/*1*/], "ah3b_attackheli_
 
 ## Parameters
 
-* **camera**: 
-* **scene**: 
-* **animName**: 
-* **animDictionary**: 
+* **camera**:
+* **scene**:
+* **animName**:
+* **animDictionary**:
 
 ## Return value

@@ -12,6 +12,6 @@ BOOL IS_PED_RUNNING_MELEE_TASK(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

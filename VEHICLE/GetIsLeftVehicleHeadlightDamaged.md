@@ -16,6 +16,6 @@ From the driver's perspective, is the left headlight broken.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

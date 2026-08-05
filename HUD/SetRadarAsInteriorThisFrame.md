@@ -16,8 +16,8 @@ Not for every interior zoom > 0 available.
 
 ## Parameters
 
-* **interior**: 
-* **x**: 
-* **y**: 
-* **heading**: 
-* **zoom**: 
+* **interior**:
+* **x**:
+* **y**:
+* **heading**:
+* **zoom**:

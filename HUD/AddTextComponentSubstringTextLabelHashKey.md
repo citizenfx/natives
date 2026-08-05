@@ -16,4 +16,4 @@ It adds the localized text of the specified GXT entry name. Eg. if the argument 
 
 ## Parameters
 
-* **gxtEntryHash**: 
+* **gxtEntryHash**:

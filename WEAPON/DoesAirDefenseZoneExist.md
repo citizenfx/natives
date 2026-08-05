@@ -12,6 +12,6 @@ BOOL _DOES_AIR_DEFENSE_ZONE_EXIST(int zoneId);
 
 ## Parameters
 
-* **zoneId**: 
+* **zoneId**:
 
 ## Return value

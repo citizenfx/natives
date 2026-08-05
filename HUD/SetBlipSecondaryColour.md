@@ -11,7 +11,7 @@ void SET_BLIP_SECONDARY_COLOUR(Blip blip, cs_type(float) int r, cs_type(float) i
 
 ## Parameters
 
-* **blip**: 
-* **r**: 
-* **g**: 
-* **b**: 
+* **blip**:
+* **r**:
+* **g**:
+* **b**:

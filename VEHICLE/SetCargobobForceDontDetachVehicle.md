@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-aliases: ["0x571FEB383F629926", "_SET_CARGOBOB_HOOK_CAN_DETACH"]
+aliases: ["0x571FEB383F629926","_SET_CARGOBOB_HOOK_CAN_DETACH"]
 ---
 
 ## SET_CARGOBOB_FORCE_DONT_DETACH_VEHICLE
@@ -14,5 +14,5 @@ Stops cargobob from being able to detach the attached vehicle.
 
 ## Parameters
 
-* **cargobob**: 
-* **toggle**: 
+* **cargobob**:
+* **toggle**:

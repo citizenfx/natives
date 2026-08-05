@@ -12,6 +12,6 @@ BOOL UGC_POLICIES_MAKE_PRIVATE(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

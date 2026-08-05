@@ -15,10 +15,10 @@ For a full list of the points, see here: goo.gl/wIH0vn
 
 ## Parameters
 
-* **name**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **point**: 
+* **name**:
+* **x**:
+* **y**:
+* **z**:
+* **point**:
 
 ## Return value

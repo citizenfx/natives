@@ -12,7 +12,7 @@ int GET_VEHICLE_CREW_EMBLEM_REQUEST_STATE(Vehicle vehicle, int p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:
 
 ## Return value

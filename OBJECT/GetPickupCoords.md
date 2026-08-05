@@ -11,6 +11,6 @@ Vector3 GET_PICKUP_COORDS(Pickup pickup);
 
 ## Parameters
 
-* **pickup**: 
+* **pickup**:
 
 ## Return value

@@ -11,5 +11,5 @@ void SET_PLAYER_CAN_LEAVE_PARACHUTE_SMOKE_TRAIL(Player player, BOOL enabled);
 
 ## Parameters
 
-* **player**: 
-* **enabled**: 
+* **player**:
+* **enabled**:

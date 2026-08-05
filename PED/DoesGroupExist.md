@@ -11,6 +11,6 @@ BOOL DOES_GROUP_EXIST(int groupId);
 
 ## Parameters
 
-* **groupId**: 
+* **groupId**:
 
 ## Return value

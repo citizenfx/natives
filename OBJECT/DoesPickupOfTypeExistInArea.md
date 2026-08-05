@@ -14,10 +14,10 @@ Pickup hashes can be found [here](https://gist.github.com/4mmonium/1eabfb6b3996e
 
 ## Parameters
 
-* **pickupHash**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
+* **pickupHash**:
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
 
 ## Return value

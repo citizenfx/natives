@@ -23,6 +23,6 @@ There are 20 flags in total.
 
 ## Parameters
 
-* **flagIndex**: 
+* **flagIndex**:
 
 ## Return value

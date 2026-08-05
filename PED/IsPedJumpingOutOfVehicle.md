@@ -11,6 +11,6 @@ BOOL IS_PED_JUMPING_OUT_OF_VEHICLE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

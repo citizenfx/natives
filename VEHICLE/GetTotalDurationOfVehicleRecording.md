@@ -11,7 +11,7 @@ cs_type(Any) float GET_TOTAL_DURATION_OF_VEHICLE_RECORDING(int recording, cs_typ
 
 ## Parameters
 
-* **recording**: 
-* **script**: 
+* **recording**:
+* **script**:
 
 ## Return value

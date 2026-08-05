@@ -11,5 +11,5 @@ void SHOW_NUMBER_ON_BLIP(Blip blip, int number);
 
 ## Parameters
 
-* **blip**: 
-* **number**: 
+* **blip**:
+* **number**:

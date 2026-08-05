@@ -19,6 +19,6 @@ if that is present it will unlock dev stuff.
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

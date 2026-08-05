@@ -12,4 +12,4 @@ void SET_RENDER_HD_ONLY(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

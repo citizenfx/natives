@@ -15,5 +15,5 @@ See this topic for more details : gtaforums.com/topic/717612-v-scriptnative-docu
 
 ## Parameters
 
-* **blip**: 
-* **priority**: 
+* **blip**:
+* **priority**:

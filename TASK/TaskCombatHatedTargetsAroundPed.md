@@ -16,6 +16,6 @@ p2 seems to be always 0
 
 ## Parameters
 
-* **ped**: 
-* **radius**: 
-* **p2**: 
+* **ped**:
+* **radius**:
+* **p2**:

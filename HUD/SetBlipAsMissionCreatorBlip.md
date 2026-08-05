@@ -11,5 +11,5 @@ void SET_BLIP_AS_MISSION_CREATOR_BLIP(Blip blip, BOOL toggle);
 
 ## Parameters
 
-* **blip**: 
-* **toggle**: 
+* **blip**:
+* **toggle**:

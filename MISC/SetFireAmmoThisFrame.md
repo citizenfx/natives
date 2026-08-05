@@ -11,6 +11,6 @@ cs_type(Any) void SET_FIRE_AMMO_THIS_FRAME(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

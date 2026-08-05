@@ -38,7 +38,7 @@ gist.github.com/alexguirre/f3f47f75ddcf617f416f3c8a55ae2227
 
 ## Parameters
 
-* **ped**: 
-* **damagePack**: 
-* **damage**: 
-* **mult**: 
+* **ped**:
+* **damagePack**:
+* **damage**:
+* **mult**:

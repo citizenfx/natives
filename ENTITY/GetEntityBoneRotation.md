@@ -16,7 +16,7 @@ Gets the world rotation of the specified bone of the specified entity.
 
 ## Parameters
 
-* **entity**: 
-* **boneIndex**: 
+* **entity**:
+* **boneIndex**:
 
 ## Return value

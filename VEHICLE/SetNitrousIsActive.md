@@ -27,7 +27,7 @@ You can clear the nitrous with [`CLEAR_NITROUS`](#_0xC889AE921400E1ED), if you w
 -- Retrieve the player ped
 local playerPed = PlayerPedId()
 
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- Check if the vehicle exists in the game world.

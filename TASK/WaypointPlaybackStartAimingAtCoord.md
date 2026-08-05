@@ -11,8 +11,8 @@ void WAYPOINT_PLAYBACK_START_AIMING_AT_COORD(Any p0, float p1, float p2, float p
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:

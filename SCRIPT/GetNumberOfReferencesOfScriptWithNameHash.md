@@ -20,6 +20,6 @@ return v3;
 
 ## Parameters
 
-* **scriptHash**: 
+* **scriptHash**:
 
 ## Return value

@@ -14,7 +14,7 @@ For example, if your console has two or more users signed in (on different contr
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value
 

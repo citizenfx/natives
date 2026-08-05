@@ -16,10 +16,10 @@ does this send an invite to a player?
 
 ## Parameters
 
-* **networkHandle**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
+* **networkHandle**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
 
 ## Return value

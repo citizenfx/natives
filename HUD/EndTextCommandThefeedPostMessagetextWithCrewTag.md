@@ -31,13 +31,13 @@ iconTypes:
 
 ## Parameters
 
-* **picTxd**: 
-* **picTxn**: 
-* **flash**: 
-* **iconType**: 
-* **nameStr**: 
-* **subtitleStr**: 
-* **duration**: 
-* **crewPackedStr**: 
+* **picTxd**:
+* **picTxn**:
+* **flash**:
+* **iconType**:
+* **nameStr**:
+* **subtitleStr**:
+* **duration**:
+* **crewPackedStr**:
 
 ## Return value

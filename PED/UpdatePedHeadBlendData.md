@@ -13,7 +13,7 @@ See [`SET_PED_HEAD_BLEND_DATA`](#_0x9414E18B9434C2FE)
 
 ## Parameters
 
-* **ped**: 
-* **shapeMix**: 
-* **skinMix**: 
-* **thirdMix**: 
+* **ped**:
+* **shapeMix**:
+* **skinMix**:
+* **thirdMix**:

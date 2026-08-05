@@ -41,6 +41,6 @@ else if (TASK::IS_SCENARIO_GROUP_ENABLED("BLIMP")) {
 
 ## Parameters
 
-* **scenarioGroup**: 
+* **scenarioGroup**:
 
 ## Return value

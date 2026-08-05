@@ -19,6 +19,6 @@ NativeDB Added Parameter 2: Any p1
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

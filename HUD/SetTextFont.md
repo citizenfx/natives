@@ -26,4 +26,4 @@ enum eTextFonts
 
 ## Parameters
 
-* **fontType**: 
+* **fontType**:

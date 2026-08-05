@@ -11,6 +11,6 @@ BOOL IS_VEHICLE_VISIBLE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -16,6 +16,6 @@ Simply checks if the cutscene has loaded and doesn't check via CutSceneManager a
 
 ## Parameters
 
-* **cutsceneName**: 
+* **cutsceneName**:
 
 ## Return value

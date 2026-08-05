@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-aliases: ["_PUSH_SCALEFORM_MOVIE_FUNCTION_PARAMETER_BOOL", "_PUSH_SCALEFORM_MOVIE_METHOD_PARAMETER_BOOL"]
+aliases: ["_PUSH_SCALEFORM_MOVIE_FUNCTION_PARAMETER_BOOL","_PUSH_SCALEFORM_MOVIE_METHOD_PARAMETER_BOOL"]
 ---
 
 ## SCALEFORM_MOVIE_METHOD_ADD_PARAM_BOOL
@@ -16,4 +16,4 @@ Pushes a boolean for the Scaleform function onto the stack.
 
 ## Parameters
 
-* **value**: 
+* **value**:

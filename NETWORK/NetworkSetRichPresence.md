@@ -16,7 +16,7 @@ Now that Discord supports Rich Presence, R* might finally implement this for PC.
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:

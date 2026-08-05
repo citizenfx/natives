@@ -11,7 +11,7 @@ void GET_VEHICLE_MOD_COLOR_1(Vehicle vehicle, int* paintType, int* color, int* p
 
 ## Parameters
 
-* **vehicle**: 
-* **paintType**: 
-* **color**: 
-* **pearlescentColor**: 
+* **vehicle**:
+* **paintType**:
+* **color**:
+* **pearlescentColor**:

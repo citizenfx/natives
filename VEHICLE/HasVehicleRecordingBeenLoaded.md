@@ -11,7 +11,7 @@ BOOL HAS_VEHICLE_RECORDING_BEEN_LOADED(int recording, cs_type(AnyPtr) char* scri
 
 ## Parameters
 
-* **recording**: 
-* **script**: 
+* **recording**:
+* **script**:
 
 ## Return value

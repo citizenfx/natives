@@ -41,7 +41,7 @@ p1:
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:
 
 ## Return value

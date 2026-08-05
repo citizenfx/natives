@@ -17,12 +17,12 @@ yaw to Ped.rotation
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **roll**: 
-* **pitch**: 
-* **yaw**: 
-* **p6**: 
+* **x**:
+* **y**:
+* **z**:
+* **roll**:
+* **pitch**:
+* **yaw**:
+* **p6**:
 
 ## Return value

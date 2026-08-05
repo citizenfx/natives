@@ -19,10 +19,10 @@ OBJECT::_9B12F9A24FABEDB0(${prop_gate_prison_01}, 1845.0, 2605.0, 45.0, 1, 0.0, 
 
 ## Parameters
 
-* **modelHash**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **modelHash**:
+* **x**:
+* **y**:
+* **z**:
 * **locked**: tells the game whether or not the door is locked
 * **xRotMult**: multiplier that specifies how fast the door/gate will rotate in degrees per second.
 * **yRotMult**: multiplier that specifies how fast the door/gate will rotate in degrees per second.

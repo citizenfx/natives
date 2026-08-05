@@ -17,6 +17,6 @@ Return 0 when ped is not on a vehicle.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

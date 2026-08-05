@@ -12,10 +12,10 @@ BOOL GET_COORDS_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Ped ped, Hash weaponHash, flo
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **distance**: 
-* **outCoords**: 
-* **ownedByPlayer**: 
+* **ped**:
+* **weaponHash**:
+* **distance**:
+* **outCoords**:
+* **ownedByPlayer**:
 
 ## Return value

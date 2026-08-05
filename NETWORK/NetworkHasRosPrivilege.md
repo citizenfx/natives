@@ -16,6 +16,6 @@ index is always 18 in scripts
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

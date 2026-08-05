@@ -15,6 +15,6 @@ this returns if you can use the weapon while using a parachute
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

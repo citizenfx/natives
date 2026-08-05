@@ -17,10 +17,10 @@ NativeDB Added Parameter 7: Any p6
 ## Parameters
 
 * **dispatchService**: Refer to [ENABLE_DISPATCH_SERVICE](#_0xDC0F817884CDD856) for dispatch types
-* **ped**: 
-* **numUnits**: 
-* **radius**: 
-* **outIncidentID**: 
+* **ped**:
+* **numUnits**:
+* **radius**:
+* **outIncidentID**:
 
 ## Return value
 

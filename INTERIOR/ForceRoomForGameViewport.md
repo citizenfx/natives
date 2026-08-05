@@ -12,5 +12,5 @@ void FORCE_ROOM_FOR_GAME_VIEWPORT(int interiorID, Hash roomHashKey);
 
 ## Parameters
 
-* **interiorID**: 
-* **roomHashKey**: 
+* **interiorID**:
+* **roomHashKey**:

@@ -49,6 +49,6 @@ enum ePedType
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -16,5 +16,5 @@ name: "MP_FEMALE_ACTION" found multiple times in the b617d scripts.
 
 ## Parameters
 
-* **ped**: 
-* **name**: 
+* **ped**:
+* **name**:

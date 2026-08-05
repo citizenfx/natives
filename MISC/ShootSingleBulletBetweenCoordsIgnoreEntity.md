@@ -20,17 +20,17 @@ NativeDB Added Parameter 15: Any p14
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **damage**: 
-* **p7**: 
-* **weaponHash**: 
-* **ownerPed**: 
-* **isAudible**: 
-* **isInvisible**: 
-* **speed**: 
-* **entity**: 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **damage**:
+* **p7**:
+* **weaponHash**:
+* **ownerPed**:
+* **isAudible**:
+* **isInvisible**:
+* **speed**:
+* **entity**:

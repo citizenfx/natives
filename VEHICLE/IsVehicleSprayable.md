@@ -16,6 +16,6 @@ Returns false if the vehicle has the FLAG_NO_RESPRAY flag set.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

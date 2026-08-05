@@ -15,6 +15,6 @@ Tested on the player's current vehicle. Unless you kill the driver, the vehicle 
 
 ## Parameters
 
-* **vehicle**: 
-* **killDriver**: 
-* **explodeOnImpact**: 
+* **vehicle**:
+* **killDriver**:
+* **explodeOnImpact**:

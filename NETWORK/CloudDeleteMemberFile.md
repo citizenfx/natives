@@ -12,6 +12,6 @@ int CLOUD_DELETE_MEMBER_FILE(char* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

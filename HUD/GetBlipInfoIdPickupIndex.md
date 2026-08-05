@@ -15,6 +15,6 @@ This function is hard-coded to always return 0.
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

@@ -12,5 +12,5 @@ void DATAARRAY_ADD_STRING(Any* arrayData, char* value);
 
 ## Parameters
 
-* **arrayData**: 
-* **value**: 
+* **arrayData**:
+* **value**:

@@ -12,4 +12,4 @@ void _SEETHROUGH_SET_NOISE_AMOUNT_MAX(float amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:

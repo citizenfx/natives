@@ -11,6 +11,6 @@ BOOL IS_BLIP_SHORT_RANGE(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

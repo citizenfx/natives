@@ -25,7 +25,7 @@ Recharges the nitrous system of the specified vehicle to its maximum capacity. T
 -- Retrieve the player ped
 local playerPed = PlayerPedId()
 
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- Check if the vehicle exists in the game world.

@@ -11,7 +11,7 @@ BOOL _0x0EDE326D47CD0F3E(Ped ped, Player player);
 
 ## Parameters
 
-* **ped**: 
-* **player**: 
+* **ped**:
+* **player**:
 
 ## Return value

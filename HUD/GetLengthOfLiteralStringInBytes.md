@@ -12,6 +12,6 @@ int GET_LENGTH_OF_LITERAL_STRING_IN_BYTES(char* string);
 
 ## Parameters
 
-* **string**: 
+* **string**:
 
 ## Return value

@@ -12,17 +12,17 @@ BOOL START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_ENTITY(char* effectName, Entity e
 
 ## Parameters
 
-* **effectName**: 
-* **entity**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
-* **scale**: 
-* **axisX**: 
-* **axisY**: 
-* **axisZ**: 
+* **effectName**:
+* **entity**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
+* **rotX**:
+* **rotY**:
+* **rotZ**:
+* **scale**:
+* **axisX**:
+* **axisY**:
+* **axisZ**:
 
 ## Return value

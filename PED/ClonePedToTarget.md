@@ -16,5 +16,5 @@ Copies ped's components and props to targetPed.
 
 ## Parameters
 
-* **ped**: 
-* **targetPed**: 
+* **ped**:
+* **targetPed**:

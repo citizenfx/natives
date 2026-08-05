@@ -12,4 +12,4 @@ void THEFEED_SET_SCRIPTED_MENU_HEIGHT(float pos);
 
 ## Parameters
 
-* **pos**: 
+* **pos**:

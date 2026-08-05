@@ -1,6 +1,6 @@
 ---
 ns: HUD
-aliases: ["0x7E17BE53E1AAABAF", "_GET_PAUSE_MENU_SELECTION_DATA"]
+aliases: ["0x7E17BE53E1AAABAF","_GET_PAUSE_MENU_SELECTION_DATA"]
 ---
 
 ## GET_MENU_LAYOUT_CHANGED_EVENT_DETAILS
@@ -18,5 +18,5 @@ Layout changed events become active whenever the menu is navigated up or down.
 ## Parameters
 
 * **previousScreen**: Screen id of the last selected item minus 1000. See [`PAUSE_MENUCEPTION_GO_DEEPER`](#_0x77F16B447824DA6C) for a list of screens.
-* **currentScreen**: Current menu it's screen id. 
+* **currentScreen**: Current menu it's screen id.
 * **uniqueId**: Unique ID of the menu item.

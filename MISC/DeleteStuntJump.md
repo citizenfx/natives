@@ -11,4 +11,4 @@ void DELETE_STUNT_JUMP(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

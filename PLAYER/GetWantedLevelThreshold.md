@@ -15,6 +15,6 @@ Drft
 
 ## Parameters
 
-* **wantedLevel**: 
+* **wantedLevel**:
 
 ## Return value

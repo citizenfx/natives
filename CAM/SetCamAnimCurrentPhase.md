@@ -11,5 +11,5 @@ void SET_CAM_ANIM_CURRENT_PHASE(Cam cam, float phase);
 
 ## Parameters
 
-* **cam**: 
-* **phase**: 
+* **cam**:
+* **phase**:

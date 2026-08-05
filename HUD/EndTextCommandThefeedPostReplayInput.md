@@ -28,8 +28,8 @@ Preview:
 
 ## Parameters
 
-* **type**: 
-* **button**: 
-* **text**: 
+* **type**:
+* **button**:
+* **text**:
 
 ## Return value

@@ -16,6 +16,6 @@ Returns true if the vehicle has the FLAG_JUMPING_CAR flag set.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

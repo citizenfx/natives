@@ -11,6 +11,6 @@ BOOL IS_ENTITY_A_VEHICLE(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

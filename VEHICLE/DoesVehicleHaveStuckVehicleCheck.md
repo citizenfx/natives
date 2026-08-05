@@ -15,6 +15,6 @@ Maximum amount of vehicles with vehicle stuck check appears to be 16.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -12,8 +12,8 @@ BOOL NETWORK_HAS_ROS_PRIVILEGE_END_DATE(int privilege, int* banType, Vector3* ti
 
 ## Parameters
 
-* **privilege**: 
-* **banType**: 
-* **timeData**: 
+* **privilege**:
+* **banType**:
+* **timeData**:
 
 ## Return value

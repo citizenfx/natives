@@ -21,6 +21,6 @@ NativeDB Added Parameter 7: float maxUnkHealth
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -16,5 +16,5 @@ Native name labeled within its code
 
 ## Parameters
 
-* **camera**: 
-* **multiplier**: 
+* **camera**:
+* **multiplier**:

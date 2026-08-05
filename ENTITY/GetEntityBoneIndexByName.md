@@ -59,7 +59,7 @@ I doubt that the function is case-sensitive, since I found a "Chassis" and a "ch
 
 ## Parameters
 
-* **entity**: 
-* **boneName**: 
+* **entity**:
+* **boneName**:
 
 ## Return value

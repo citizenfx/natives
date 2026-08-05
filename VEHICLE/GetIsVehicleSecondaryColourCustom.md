@@ -15,6 +15,6 @@ Check if Vehicle Secondary is avaliable for customize
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

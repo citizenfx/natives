@@ -11,6 +11,6 @@ Vehicle CREATE_ITEMSET(cs_type(Vehicle) BOOL distri);
 
 ## Parameters
 
-* **distri**: 
+* **distri**:
 
 ## Return value

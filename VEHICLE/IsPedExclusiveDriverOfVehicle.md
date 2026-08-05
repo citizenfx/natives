@@ -12,8 +12,8 @@ BOOL _IS_PED_EXCLUSIVE_DRIVER_OF_VEHICLE(Ped ped, Vehicle vehicle, int* outIndex
 
 ## Parameters
 
-* **ped**: 
-* **vehicle**: 
-* **outIndex**: 
+* **ped**:
+* **vehicle**:
+* **outIndex**:
 
 ## Return value

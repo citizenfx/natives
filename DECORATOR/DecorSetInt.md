@@ -15,8 +15,8 @@ Sets property to int.
 
 ## Parameters
 
-* **entity**: 
-* **propertyName**: 
-* **value**: 
+* **entity**:
+* **propertyName**:
+* **value**:
 
 ## Return value

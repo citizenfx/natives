@@ -24,7 +24,7 @@ Lockstates not applied and CNetObjDoor's not created until [DOOR_SYSTEM_GET_IS_P
 
 ## Parameters
 
-* **doorHash**: 
-* **state**: 
+* **doorHash**:
+* **state**:
 * **requestDoor**: On true, and when door system is configured to, i.e., "persists w/o netobj", generate a CRequestDoorEvent.
 * **forceUpdate**: On true, forces an update on the door system (same path as netObjDoor_applyDoorStuff)

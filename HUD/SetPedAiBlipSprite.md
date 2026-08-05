@@ -12,5 +12,5 @@ void _SET_PED_AI_BLIP_SPRITE(Ped ped, int spriteId);
 
 ## Parameters
 
-* **ped**: 
-* **spriteId**: 
+* **ped**:
+* **spriteId**:

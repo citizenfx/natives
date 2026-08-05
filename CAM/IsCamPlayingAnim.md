@@ -13,8 +13,8 @@ BOOL IS_CAM_PLAYING_ANIM(Cam cam, char* animName, char* animDictionary);
 
 ## Parameters
 
-* **cam**: 
-* **animName**: 
-* **animDictionary**: 
+* **cam**:
+* **animName**:
+* **animDictionary**:
 
 ## Return value

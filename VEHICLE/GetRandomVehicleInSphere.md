@@ -21,11 +21,11 @@ flags: The bitwise flags that modifies the behaviour of this function.
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **modelHash**: 
-* **flags**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **modelHash**:
+* **flags**:
 
 ## Return value

@@ -19,5 +19,5 @@ MISC::IS_BIT_SET(bitAddress, 1); // will return 0 afterwards
 
 ## Parameters
 
-* **address**: 
-* **offset**: 
+* **address**:
+* **offset**:

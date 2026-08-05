@@ -12,6 +12,6 @@ void SEETHROUGH_SET_COLOR_NEAR(int red, int green, int blue);
 
 ## Parameters
 
-* **red**: 
-* **green**: 
-* **blue**: 
+* **red**:
+* **green**:
+* **blue**:

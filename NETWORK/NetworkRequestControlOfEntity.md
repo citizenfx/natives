@@ -11,6 +11,6 @@ BOOL NETWORK_REQUEST_CONTROL_OF_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

@@ -12,9 +12,9 @@ BOOL _NET_GAMESERVER_BASKET_START(cs_type(AnyPtr) int* transactionId, cs_type(in
 
 ## Parameters
 
-* **transactionId**: 
-* **categoryHash**: 
-* **actionHash**: 
-* **flags**: 
+* **transactionId**:
+* **categoryHash**:
+* **actionHash**:
+* **flags**:
 
 ## Return value

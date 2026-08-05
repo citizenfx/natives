@@ -9,7 +9,7 @@ ns: PED
 void _SET_PED_FACE_FEATURE(Ped ped, int index, float scale);
 ```
 
-Sets the various freemode face features, e.g. nose length, chin shape.  
+Sets the various freemode face features, e.g. nose length, chin shape.
 
 **Indexes (From 0 to 19):**
 

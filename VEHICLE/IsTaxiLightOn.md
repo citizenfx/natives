@@ -11,6 +11,6 @@ BOOL IS_TAXI_LIGHT_ON(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

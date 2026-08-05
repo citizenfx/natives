@@ -11,4 +11,4 @@ void TASK_EVERYONE_LEAVE_VEHICLE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

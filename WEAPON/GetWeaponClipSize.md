@@ -27,6 +27,6 @@ if (WEAPON::GET_CURRENT_PED_WEAPON(playerPed, &cur, 1))
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

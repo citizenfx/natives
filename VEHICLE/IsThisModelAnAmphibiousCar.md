@@ -11,6 +11,6 @@ BOOL _IS_THIS_MODEL_AN_AMPHIBIOUS_CAR(Hash model);
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

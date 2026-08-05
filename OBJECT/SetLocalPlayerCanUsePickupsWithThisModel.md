@@ -17,5 +17,5 @@ SET_LOCAL_PLAYER_*
 
 ## Parameters
 
-* **modelHash**: 
-* **toggle**: 
+* **modelHash**:
+* **toggle**:

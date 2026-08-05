@@ -12,6 +12,6 @@ BOOL _IS_DAMAGE_TRACKER_ACTIVE_ON_PLAYER(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

@@ -15,6 +15,6 @@ GET_*
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

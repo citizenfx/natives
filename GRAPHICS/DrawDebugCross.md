@@ -15,11 +15,11 @@ NOTE: Debugging functions are not present in the retail version of the game.
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **size**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
+* **x**:
+* **y**:
+* **z**:
+* **size**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

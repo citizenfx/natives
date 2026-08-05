@@ -11,6 +11,6 @@ BOOL NETWORK_IS_PLAYER_IN_MP_CUTSCENE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

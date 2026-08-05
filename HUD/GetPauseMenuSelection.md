@@ -12,5 +12,5 @@ void _GET_PAUSE_MENU_SELECTION(cs_type(AnyPtr) int* lastItemMenuId, cs_type(AnyP
 
 ## Parameters
 
-* **lastItemMenuId**: 
-* **selectedItemUniqueId**: 
+* **lastItemMenuId**:
+* **selectedItemUniqueId**:

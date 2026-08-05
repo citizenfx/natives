@@ -25,13 +25,13 @@ cs_trev1_dirt
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 * **damageZone**: Refer to `ePedDecorationZone` in [GET_PED_DECORATION_ZONE_FROM_HASHES](#_0x9FD452BFBE7A7A8B)
-* **xOffset**: 
-* **yOffset**: 
-* **heading**: 
-* **scale**: 
-* **alpha**: 
-* **variation**: 
-* **fadeIn**: 
-* **decalName**: 
+* **xOffset**:
+* **yOffset**:
+* **heading**:
+* **scale**:
+* **alpha**:
+* **variation**:
+* **fadeIn**:
+* **decalName**:

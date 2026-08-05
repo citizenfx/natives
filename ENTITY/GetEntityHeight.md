@@ -11,11 +11,11 @@ float GET_ENTITY_HEIGHT(Entity entity, float X, float Y, float Z, BOOL atTop, BO
 
 ## Parameters
 
-* **entity**: 
-* **X**: 
-* **Y**: 
-* **Z**: 
-* **atTop**: 
-* **inWorldCoords**: 
+* **entity**:
+* **X**:
+* **Y**:
+* **Z**:
+* **atTop**:
+* **inWorldCoords**:
 
 ## Return value

@@ -12,5 +12,5 @@ void _DISABLE_VEHICLE_NEON_LIGHTS(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

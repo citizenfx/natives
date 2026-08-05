@@ -16,17 +16,17 @@ p11 seems to be always 0
 
 ## Parameters
 
-* **effectName**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **scale**: 
-* **xAxis**: 
-* **yAxis**: 
-* **zAxis**: 
-* **p11**: 
+* **effectName**:
+* **x**:
+* **y**:
+* **z**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **scale**:
+* **xAxis**:
+* **yAxis**:
+* **zAxis**:
+* **p11**:
 
 ## Return value

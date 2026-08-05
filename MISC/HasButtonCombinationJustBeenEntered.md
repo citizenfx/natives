@@ -17,7 +17,7 @@ INT_SCORES_SCORTED was a hash collision
 
 ## Parameters
 
-* **hash**: 
-* **amount**: 
+* **hash**:
+* **amount**:
 
 ## Return value

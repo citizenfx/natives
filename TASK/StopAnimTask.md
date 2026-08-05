@@ -13,7 +13,7 @@ void STOP_ANIM_TASK(Ped ped, char* animDictionary, char* animationName, float an
 
 ## Parameters
 
-* **ped**: 
-* **animDictionary**: 
-* **animationName**: 
+* **ped**:
+* **animDictionary**:
+* **animationName**:
 * **animExitSpeed**: Greater than `0.0`, higher is faster. Setting to `0.0` or using an integer, will cause animation lockout - requiring the animation to be played again or the player be killed.

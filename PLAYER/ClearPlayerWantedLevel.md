@@ -16,4 +16,4 @@ PLAYER::GET_PLAYER_WANTED_LEVEL(player); executes in less than half the time. Wh
 
 ## Parameters
 
-* **player**: 
+* **player**:

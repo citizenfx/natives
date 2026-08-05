@@ -11,6 +11,6 @@ cs_type(Any) void START_VEHICLE_ALARM(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

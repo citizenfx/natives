@@ -16,5 +16,5 @@ parachuteModel = 230075693
 
 ## Parameters
 
-* **vehicle**: 
-* **modelHash**: 
+* **vehicle**:
+* **modelHash**:

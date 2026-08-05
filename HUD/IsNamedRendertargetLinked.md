@@ -11,6 +11,6 @@ BOOL IS_NAMED_RENDERTARGET_LINKED(Hash modelHash);
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

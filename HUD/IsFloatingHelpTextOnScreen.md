@@ -12,6 +12,6 @@ BOOL IS_FLOATING_HELP_TEXT_ON_SCREEN(int hudIndex);
 
 ## Parameters
 
-* **hudIndex**: 
+* **hudIndex**:
 
 ## Return value

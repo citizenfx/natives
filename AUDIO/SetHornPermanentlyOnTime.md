@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-aliases: [ "0x9D3AF56E94C9AE98" ]
+aliases: ["0x9D3AF56E94C9AE98"]
 ---
 
 ## SET_HORN_PERMANENTLY_ON_TIME

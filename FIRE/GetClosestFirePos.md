@@ -15,9 +15,9 @@ Returns TRUE if it found something. FALSE if not.
 
 ## Parameters
 
-* **outPosition**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **outPosition**:
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

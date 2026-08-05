@@ -11,7 +11,7 @@ BOOL NETWORK_ADD_FRIEND(int* networkHandle, char* message);
 
 ## Parameters
 
-* **networkHandle**: 
-* **message**: 
+* **networkHandle**:
+* **message**:
 
 ## Return value

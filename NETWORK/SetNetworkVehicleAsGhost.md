@@ -12,5 +12,5 @@ void SET_NETWORK_VEHICLE_AS_GHOST(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

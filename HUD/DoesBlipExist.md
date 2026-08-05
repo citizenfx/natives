@@ -11,6 +11,6 @@ BOOL DOES_BLIP_EXIST(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

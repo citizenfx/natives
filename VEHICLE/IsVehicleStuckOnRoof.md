@@ -11,6 +11,6 @@ BOOL IS_VEHICLE_STUCK_ON_ROOF(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

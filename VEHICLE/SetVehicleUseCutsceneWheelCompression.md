@@ -12,9 +12,9 @@ Any SET_VEHICLE_USE_CUTSCENE_WHEEL_COMPRESSION(Vehicle p0, BOOL p1, BOOL p2, BOO
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
 
 ## Return value

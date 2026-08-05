@@ -29,7 +29,7 @@ enum eFiringPatternHashes {
 
 ## Parameters
 
-* **ped**: Ped to task 
+* **ped**: Ped to task
 * **x**: Destination X position
 * **y**: Destination Y position
 * **z**: Destination Z position
@@ -38,8 +38,8 @@ enum eFiringPatternHashes {
 * **shoot**: If true ped will shoot; false - will not
 * **targetRadius**: Usually 0.5f
 * **slowDistance**: Usually 4f
-* **useNavMesh**: 
+* **useNavMesh**:
 * **navFlags**: Usually 0 or 64
-* **instantBlendAtAim**: 
+* **instantBlendAtAim**:
 * **firingPattern**: The firing pattern to use, refer to `eFiringPatternHashes`
 * **time**: Usually 20000 (ms)

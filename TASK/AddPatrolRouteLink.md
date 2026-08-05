@@ -9,8 +9,10 @@ ns: TASK
 void ADD_PATROL_ROUTE_LINK(int id1, int id2);
 ```
 
-connects/links 2 [route nodes](#_0x8EDF950167586B7C)  
-image representing the cyclic example below:  
+connects/links 2 [route nodes](#_0x8EDF950167586B7C)
+
+image representing the cyclic example below:
+
 ![image](https://user-images.githubusercontent.com/55803068/188470866-c32c6a9f-a25d-4772-9b18-5be46e2c14a1.png)
 
 ## Parameters

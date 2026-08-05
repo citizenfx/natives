@@ -27,7 +27,7 @@ Ids
 
 ## Parameters
 
-* **ped**: 
-* **componentId**: 
+* **ped**:
+* **componentId**:
 
 ## Return value

@@ -11,4 +11,4 @@ void SET_REDUCE_PED_MODEL_BUDGET(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

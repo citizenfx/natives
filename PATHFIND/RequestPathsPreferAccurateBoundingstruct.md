@@ -16,9 +16,9 @@ Used internally for long range tasks
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **x2**: 
-* **y2**: 
+* **x1**:
+* **y1**:
+* **x2**:
+* **y2**:
 
 ## Return value

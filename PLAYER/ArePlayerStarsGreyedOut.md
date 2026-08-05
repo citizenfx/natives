@@ -11,6 +11,6 @@ BOOL ARE_PLAYER_STARS_GREYED_OUT(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

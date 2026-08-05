@@ -11,9 +11,9 @@ Hash GET_HASH_NAME_FOR_COMPONENT(Entity entity, int componentId, int drawableVar
 
 ## Parameters
 
-* **entity**: 
-* **componentId**: 
-* **drawableVariant**: 
-* **textureVariant**: 
+* **entity**:
+* **componentId**:
+* **drawableVariant**:
+* **textureVariant**:
 
 ## Return value

@@ -12,14 +12,14 @@ Ped GET_FOCUS_PED_ON_SCREEN(float p0, int p1, float p2, float p3, float p4, floa
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
-* **p6**: 
-* **p7**: 
-* **p8**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:
+* **p6**:
+* **p7**:
+* **p8**:
 
 ## Return value

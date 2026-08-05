@@ -18,5 +18,5 @@ wouldnt the flag be the seatIndex?
 
 ## Parameters
 
-* **player**: 
-* **flags**: 
+* **player**:
+* **flags**:

@@ -16,6 +16,6 @@ Checks if model is a boat, then checks for FLAG_IS_JETSKI.
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

@@ -47,7 +47,7 @@ Unknown bool value
 
 ## Parameters
 
-* **index**: 
-* **context**: 
-* **reason**: 
-* **unk**: 
+* **index**:
+* **context**:
+* **reason**:
+* **unk**:

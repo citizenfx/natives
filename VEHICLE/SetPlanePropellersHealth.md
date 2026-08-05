@@ -12,7 +12,7 @@ void _SET_PLANE_PROPELLERS_HEALTH(Vehicle plane, float health);
 
 ## Parameters
 
-* **plane**: 
-* **health**: 
+* **plane**:
+* **health**:
 
 ## Return value

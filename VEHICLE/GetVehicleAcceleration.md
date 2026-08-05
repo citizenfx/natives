@@ -35,8 +35,8 @@ local playerPed = PlayerPedId()
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- If the vehicle does not exist, end the execution of the code here.
-if not DoesEntityExist(vehicle) then 
-    return 
+if not DoesEntityExist(vehicle) then
+    return
 end
 
 -- Retrieve the acceleration of the vehicle.

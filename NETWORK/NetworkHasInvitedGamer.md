@@ -11,6 +11,6 @@ BOOL NETWORK_HAS_INVITED_GAMER(Any* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

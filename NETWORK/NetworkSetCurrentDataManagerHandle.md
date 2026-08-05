@@ -12,6 +12,6 @@ BOOL _NETWORK_SET_CURRENT_DATA_MANAGER_HANDLE(Any* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

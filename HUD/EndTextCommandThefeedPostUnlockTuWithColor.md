@@ -12,11 +12,11 @@ Any END_TEXT_COMMAND_THEFEED_POST_UNLOCK_TU_WITH_COLOR(char* chTitle, int iconTy
 
 ## Parameters
 
-* **chTitle**: 
-* **iconType**: 
-* **chSubtitle**: 
-* **isImportant**: 
-* **titleColor**: 
-* **p5**: 
+* **chTitle**:
+* **iconType**:
+* **chSubtitle**:
+* **isImportant**:
+* **titleColor**:
+* **p5**:
 
 ## Return value

@@ -12,4 +12,4 @@ void _SEETHROUGH_SET_FADE_START_DISTANCE(float distance);
 
 ## Parameters
 
-* **distance**: 
+* **distance**:

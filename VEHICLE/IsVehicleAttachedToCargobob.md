@@ -11,7 +11,7 @@ BOOL IS_VEHICLE_ATTACHED_TO_CARGOBOB(Vehicle cargobob, Vehicle vehicleAttached);
 
 ## Parameters
 
-* **cargobob**: 
-* **vehicleAttached**: 
+* **cargobob**:
+* **vehicleAttached**:
 
 ## Return value

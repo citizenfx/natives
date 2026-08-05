@@ -12,6 +12,6 @@ int GET_PED_DECORATIONS_STATE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -16,10 +16,10 @@ p2 is true 3/4 of the occurrences I found.
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **players**: 
-* **p4**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **players**:
+* **p4**:
 
 ## Return value

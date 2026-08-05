@@ -14,6 +14,6 @@ Does not work for vehicle of type: CBike, CBmx, CBoat, CTrain, CSubmarine.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

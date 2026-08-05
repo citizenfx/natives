@@ -11,6 +11,6 @@ BOOL IS_ENTITY_IN_WATER(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

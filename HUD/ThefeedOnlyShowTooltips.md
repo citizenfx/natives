@@ -12,4 +12,4 @@ void THEFEED_ONLY_SHOW_TOOLTIPS(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

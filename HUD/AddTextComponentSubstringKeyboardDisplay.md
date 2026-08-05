@@ -14,4 +14,4 @@ Certain characters like `<` will have to be escaped using html entities (e.g. `&
 
 ## Parameters
 
-* **string**: 
+* **string**:

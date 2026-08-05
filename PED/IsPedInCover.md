@@ -15,7 +15,7 @@ p1 is nearly always 0 in the scripts.
 
 ## Parameters
 
-* **ped**: 
-* **exceptUseWeapon**: 
+* **ped**:
+* **exceptUseWeapon**:
 
 ## Return value

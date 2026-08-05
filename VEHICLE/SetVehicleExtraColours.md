@@ -15,6 +15,6 @@ They use the same color indexs as SET_VEHICLE_COLOURS.
 
 ## Parameters
 
-* **vehicle**: 
-* **pearlescentColor**: 
-* **wheelColor**: 
+* **vehicle**:
+* **pearlescentColor**:
+* **wheelColor**:

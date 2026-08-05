@@ -12,4 +12,4 @@ void _BEGIN_TEXT_COMMAND_OBJECTIVE(char* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

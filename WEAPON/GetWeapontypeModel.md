@@ -17,6 +17,6 @@ sub_6663a(&l_115B, WEAPON::GET_WEAPONTYPE_MODEL(${ammo_rpg}));
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

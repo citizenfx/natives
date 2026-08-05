@@ -21,8 +21,8 @@ Example:
 
 ## Parameters
 
-* **entity**: 
-* **animDict**: 
-* **animName**: 
+* **entity**:
+* **animDict**:
+* **animName**:
 
 ## Return value

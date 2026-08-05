@@ -16,6 +16,6 @@ Prevents the ped from going limp.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

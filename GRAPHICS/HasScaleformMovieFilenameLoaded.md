@@ -20,6 +20,6 @@ Only values used in the scripts are:
 
 ## Parameters
 
-* **scaleformName**: 
+* **scaleformName**:
 
 ## Return value

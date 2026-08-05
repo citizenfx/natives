@@ -17,5 +17,5 @@ profileSetting seems to only be 936, 937 and 938 in scripts
 
 ## Parameters
 
-* **profileSetting**: 
-* **value**: 
+* **profileSetting**:
+* **value**:

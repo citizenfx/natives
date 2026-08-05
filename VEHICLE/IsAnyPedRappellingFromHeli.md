@@ -12,6 +12,6 @@ BOOL IS_ANY_PED_RAPPELLING_FROM_HELI(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

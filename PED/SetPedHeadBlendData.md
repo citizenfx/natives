@@ -33,7 +33,7 @@ This native function is often called prior to calling natives such as:
 * **skinThirdID**: Controls the third id's skin tone
 * **shapeMix**: 0.0 - 1.0 Of whose characteristics to take Mother -> Father (shapeFirstID and shapeSecondID)
 * **skinMix**: 0.0 - 1.0 Of whose characteristics to take Mother -> Father (skinFirstID and skinSecondID)
-* **thirdMix**: Overrides the others in favor of the third IDs. 
+* **thirdMix**: Overrides the others in favor of the third IDs.
 * **isParent**: IsParent is set for "children" of the player character's grandparents during old-gen character creation. It has unknown effect otherwise.
 
 ## Examples

@@ -11,10 +11,10 @@ BOOL IS_OBJECT_NEAR_POINT(Hash objectHash, float x, float y, float z, float rang
 
 ## Parameters
 
-* **objectHash**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **range**: 
+* **objectHash**:
+* **x**:
+* **y**:
+* **z**:
+* **range**:
 
 ## Return value

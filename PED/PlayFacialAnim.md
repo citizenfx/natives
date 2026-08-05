@@ -11,6 +11,6 @@ void PLAY_FACIAL_ANIM(Ped ped, char* animName, char* animDict);
 
 ## Parameters
 
-* **ped**: 
-* **animName**: 
-* **animDict**: 
+* **ped**:
+* **animName**:
+* **animDict**:

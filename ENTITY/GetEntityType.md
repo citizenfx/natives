@@ -19,6 +19,6 @@ Returns:
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

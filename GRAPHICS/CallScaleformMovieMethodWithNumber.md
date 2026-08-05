@@ -17,10 +17,10 @@ The number of parameters passed to the function varies, so the end of the parame
 
 ## Parameters
 
-* **scaleform**: 
-* **methodName**: 
-* **param1**: 
-* **param2**: 
-* **param3**: 
-* **param4**: 
-* **param5**: 
+* **scaleform**:
+* **methodName**:
+* **param1**:
+* **param2**:
+* **param3**:
+* **param4**:
+* **param5**:

@@ -11,6 +11,6 @@ BOOL IS_MOVE_BLEND_RATIO_STILL(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -1,6 +1,6 @@
 ---
 ns: HUD
-aliases: ["0x2B7E9A4EAAA93C89", "_SET_NOTIFICATION_MESSAGE_2"]
+aliases: ["0x2B7E9A4EAAA93C89","_SET_NOTIFICATION_MESSAGE_2"]
 ---
 
 ## END_TEXT_COMMAND_THEFEED_POST_STATS
@@ -18,13 +18,13 @@ Example result:
 
 ## Parameters
 
-* **statTitle**: 
-* **iconEnum**: 
-* **stepVal**: 
-* **barValue**: 
-* **isImportant**: 
-* **picTxd**: 
-* **picTxn**: 
+* **statTitle**:
+* **iconEnum**:
+* **stepVal**:
+* **barValue**:
+* **isImportant**:
+* **picTxd**:
+* **picTxn**:
 
 ## Return value
 
@@ -57,7 +57,7 @@ Citizen.CreateThread(function()
     local showInBrief = true
     local blink = false -- blink doesn't work when using icon notifications.
     EndTextCommandThefeedPostTicker(blink, showInBrief)
-    
+
     -- Cleanup after yourself!
     UnregisterPedheadshot(handle)
 end)

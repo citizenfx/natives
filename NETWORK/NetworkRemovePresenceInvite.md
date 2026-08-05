@@ -12,6 +12,6 @@ BOOL NETWORK_REMOVE_PRESENCE_INVITE(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -11,4 +11,4 @@ void SET_FAR_DRAW_VEHICLES(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

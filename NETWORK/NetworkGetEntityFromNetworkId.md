@@ -27,10 +27,10 @@ The local entity handle of the network id
 local entity = NetworkGetEntityFromNetworkId(netId)
 ```
 
-```js  
+```js
 const entity = NetworkGetEntityFromNetworkId(netId);
 ```
 
-```cs  
+```cs
 int entity = NetworkGetEntityFromNetworkId(netId);
 ```

@@ -12,6 +12,6 @@ BOOL REFILL_AMMO_INSTANTLY(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

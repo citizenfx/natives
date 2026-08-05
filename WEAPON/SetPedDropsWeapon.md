@@ -11,4 +11,4 @@ void SET_PED_DROPS_WEAPON(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

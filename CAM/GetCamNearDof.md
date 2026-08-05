@@ -1,11 +1,11 @@
 ---
-ns: CAM 
+ns: CAM
 ---
 
 ## _GET_CAM_NEAR_DOF
 
 ```c
-// 0xC2612D223D915A1C 
+// 0xC2612D223D915A1C
 float _GET_CAM_NEAR_DOF(Cam cam);
 ```
 

@@ -11,6 +11,6 @@ float GET_CAM_ANIM_CURRENT_PHASE(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

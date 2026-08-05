@@ -35,7 +35,7 @@ SetBlipColour(blip, 1)
 SetBlipAlpha(blip, 128)
 ```
 
-```js  
+```js
 const blip = AddBlipForRadius(0.0, 0.0, 0.0, 100.0);
 SetBlipColour(blip, 1);
 SetBlipAlpha(blip, 128);

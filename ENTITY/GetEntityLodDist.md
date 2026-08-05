@@ -15,6 +15,6 @@ Returns the LOD distance of an entity.
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

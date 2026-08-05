@@ -17,7 +17,7 @@ In the "agency_heist3b" script, p1 - p3 are always under 100 - usually they are 
 
 ## Parameters
 
-* **ped**: 
-* **r**: 
-* **g**: 
-* **b**: 
+* **ped**:
+* **r**:
+* **g**:
+* **b**:

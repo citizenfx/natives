@@ -28,11 +28,11 @@ NativeDB Added Parameter 9: BOOL p8
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **width**: 
-* **height**: 
-* **r**: 
-* **g**: 
-* **b**: 
-* **a**: 
+* **x**:
+* **y**:
+* **width**:
+* **height**:
+* **r**:
+* **g**:
+* **b**:
+* **a**:

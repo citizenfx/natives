@@ -14,4 +14,4 @@ Set the player's current team.
 ## Parameters
 
 * **player**: The player index.
-* **team**: 
+* **team**:

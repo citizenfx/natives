@@ -15,8 +15,8 @@ angle is ped's view cone
 
 ## Parameters
 
-* **ped**: 
-* **otherPed**: 
-* **angle**: 
+* **ped**:
+* **otherPed**:
+* **angle**:
 
 ## Return value

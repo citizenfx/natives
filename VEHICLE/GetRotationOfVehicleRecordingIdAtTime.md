@@ -12,7 +12,7 @@ Vector3 GET_ROTATION_OF_VEHICLE_RECORDING_ID_AT_TIME(int id, float time);
 
 ## Parameters
 
-* **id**: 
-* **time**: 
+* **id**:
+* **time**:
 
 ## Return value

@@ -12,6 +12,6 @@ BOOL PAUSE_MENU_IS_CONTEXT_ACTIVE(Hash contextHash);
 
 ## Parameters
 
-* **contextHash**: 
+* **contextHash**:
 
 ## Return value

@@ -16,9 +16,9 @@ p4 and p5 are always 0 in scripts
 
 ## Parameters
 
-* **player**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p4**: 
-* **p5**: 
+* **player**:
+* **x**:
+* **y**:
+* **z**:
+* **p4**:
+* **p5**:

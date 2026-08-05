@@ -12,6 +12,6 @@ char* UGC_GET_CONTENT_USER_ID(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

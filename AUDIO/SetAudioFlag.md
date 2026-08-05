@@ -13,7 +13,7 @@ Generic interface to toggle audio functionality, with auto-reset on script termi
 
 Flags used in game scripts:
 
-| Flag Name | Description of Usage | 
+| Flag Name | Description of Usage |
 | ----- | -------- |
 | ActivateSwitchWheelAudio | |
 | AllowAmbientSpeechInSlowMo | |

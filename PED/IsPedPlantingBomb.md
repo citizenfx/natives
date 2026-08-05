@@ -11,6 +11,6 @@ BOOL IS_PED_PLANTING_BOMB(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

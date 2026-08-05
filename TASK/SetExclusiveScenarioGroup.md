@@ -20,4 +20,4 @@ Groups found in the scripts used with this native:
 
 ## Parameters
 
-* **scenarioGroup**: 
+* **scenarioGroup**:

@@ -12,6 +12,6 @@ BOOL TEXTURE_DOWNLOAD_HAS_FAILED(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -24,10 +24,10 @@ get door info: pastebin.com/i14rbekD
 
 ## Parameters
 
-* **type**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **locked**: 
-* **heading**: 
-* **p6**: 
+* **type**:
+* **x**:
+* **y**:
+* **z**:
+* **locked**:
+* **heading**:
+* **p6**:

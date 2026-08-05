@@ -20,9 +20,9 @@ NativeDB Added Parameter 8: Any p7
 
 ## Parameters
 
-* **shootingPed**: 
-* **targetPed**: 
-* **targetVehicle**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **shootingPed**:
+* **targetPed**:
+* **targetVehicle**:
+* **x**:
+* **y**:
+* **z**:

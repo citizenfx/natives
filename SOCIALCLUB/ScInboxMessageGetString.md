@@ -12,6 +12,6 @@ char* _SC_INBOX_MESSAGE_GET_STRING(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

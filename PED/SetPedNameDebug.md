@@ -16,5 +16,5 @@ NOTE: Debugging functions are not present in the retail version of the game.
 
 ## Parameters
 
-* **ped**: 
-* **name**: 
+* **ped**:
+* **name**:

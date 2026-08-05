@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-aliases: ["0xA1DD82F3CCF9A01E", "_ATTACH_ENTITY_TO_CARGOBOB"]
+aliases: ["0xA1DD82F3CCF9A01E","_ATTACH_ENTITY_TO_CARGOBOB"]
 ---
 
 ## ATTACH_ENTITY_TO_CARGOBOB
@@ -12,9 +12,9 @@ void ATTACH_ENTITY_TO_CARGOBOB(Vehicle vehicle, Entity entity, int p2, float x, 
 
 ## Parameters
 
-* **vehicle**: 
-* **entity**: 
-* **p2**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **vehicle**:
+* **entity**:
+* **p2**:
+* **x**:
+* **y**:
+* **z**:

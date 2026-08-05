@@ -12,6 +12,6 @@ BOOL _IS_PED_BLUSH_COLOR_VALID_2(int colorId);
 
 ## Parameters
 
-* **colorId**: 
+* **colorId**:
 
 ## Return value

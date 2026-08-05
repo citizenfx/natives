@@ -16,8 +16,8 @@ For some vehicles it returns true if the current speed is <= 0.00039999999.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value
 
-True if the vehicle's speed is equal to, or less than 0.02 meters per second, or 0.05 meters per second, if the vehicle's handbrake is engaged. 
+True if the vehicle's speed is equal to, or less than 0.02 meters per second, or 0.05 meters per second, if the vehicle's handbrake is engaged.

@@ -69,7 +69,7 @@ Natives from the CFX namespace can be found in the [FiveM source][cfx-natives].
 - Descriptions should not be code fenced.
 - Mind your grammar. Everyone benefits from correct English.
 - Don't add any markdown files that aren't natives.
-- Don't use double hashes to declare new markdown headers in description blocks (it's not supported), use triple hashes instead. 
+- Don't use double hashes to declare new markdown headers in description blocks (it's not supported), use triple hashes instead.
 - Try to avoid entering values that other readers won't be able to understand. Research the value on a site such as [Wolfram Alpha](https://wolframalpha.com) to see if there's an underlying reason for it, for example a value of `0.017453292`, would be `π/180` or simply `3.14159265359/180`.
 
 Submitting a pull request

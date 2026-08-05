@@ -12,6 +12,6 @@ void START_SAVE_ARRAY_WITH_SIZE(Any* p0, int size, char* arrayName);
 
 ## Parameters
 
-* **p0**: 
-* **size**: 
-* **arrayName**: 
+* **p0**:
+* **size**:
+* **arrayName**:

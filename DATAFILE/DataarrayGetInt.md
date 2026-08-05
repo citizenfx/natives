@@ -12,7 +12,7 @@ int DATAARRAY_GET_INT(Any* arrayData, int arrayIndex);
 
 ## Parameters
 
-* **arrayData**: 
-* **arrayIndex**: 
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

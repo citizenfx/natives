@@ -16,8 +16,8 @@ Add a BLIP_GALLERY at the specific coordinate. Used in fm_maintain_transition_pl
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

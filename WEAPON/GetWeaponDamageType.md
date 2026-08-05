@@ -27,6 +27,6 @@ int GET_WEAPON_DAMAGE_TYPE(Hash weaponHash);
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

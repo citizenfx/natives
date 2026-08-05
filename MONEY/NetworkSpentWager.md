@@ -12,6 +12,6 @@ void _NETWORK_SPENT_WAGER(Any p0, Any p1, int amount);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **amount**: 
+* **p0**:
+* **p1**:
+* **amount**:

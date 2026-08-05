@@ -16,6 +16,6 @@ SET_VEHICLE_AL*
 
 ## Parameters
 
-* **vehicle**: 
-* **canBeLockedOn**: 
-* **unk**: 
+* **vehicle**:
+* **canBeLockedOn**:
+* **unk**:

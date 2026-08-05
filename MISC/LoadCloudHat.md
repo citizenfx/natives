@@ -36,5 +36,5 @@ Wispy
 
 ## Parameters
 
-* **name**: 
-* **transitionTime**: 
+* **name**:
+* **transitionTime**:

@@ -16,11 +16,11 @@ If you can re-word this so it makes more sense, please do. I'm horrible with wor
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
 
 ## Return value

@@ -19,5 +19,5 @@ PED::SET_PED_GESTURE_GROUP(PLAYER::PLAYER_PED_ID(),
 
 ## Parameters
 
-* **ped**: 
-* **animGroupGesture**: 
+* **ped**:
+* **animGroupGesture**:

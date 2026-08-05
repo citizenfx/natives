@@ -11,5 +11,5 @@ void SET_SEQUENCE_TO_REPEAT(int taskSequenceId, BOOL repeat);
 
 ## Parameters
 
-* **taskSequenceId**: 
-* **repeat**: 
+* **taskSequenceId**:
+* **repeat**:

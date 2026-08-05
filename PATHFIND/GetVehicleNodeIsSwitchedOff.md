@@ -17,6 +17,6 @@ Normal roads where plenty of Peds spawn will return false
 
 ## Parameters
 
-* **nodeID**: 
+* **nodeID**:
 
 ## Return value

@@ -16,4 +16,4 @@ Requires GAME_STREAM_ENUMS.MSGTEXT. Default sounds: "DPAD_WEAPON_SCROLL" and "HU
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

@@ -24,11 +24,11 @@ EDIT:  This is being discussed in more detail at http://gtaforums.com/topic/8185
 
 ## Parameters
 
-* **ped**: 
-* **vehicle**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **speed**: 
-* **behaviorFlag**: 
-* **stoppingRange**: 
+* **ped**:
+* **vehicle**:
+* **x**:
+* **y**:
+* **z**:
+* **speed**:
+* **behaviorFlag**:
+* **stoppingRange**:

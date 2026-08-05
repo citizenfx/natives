@@ -21,6 +21,6 @@ Character types:
 
 ## Parameters
 
-* **character**: 
+* **character**:
 
 ## Return value

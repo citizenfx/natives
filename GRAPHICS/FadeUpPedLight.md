@@ -12,4 +12,4 @@ void FADE_UP_PED_LIGHT(float p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

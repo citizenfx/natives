@@ -11,17 +11,17 @@ void SET_CAM_PARAMS(Cam cam, float posX, float posY, float posZ, float rotX, flo
 
 ## Parameters
 
-* **cam**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
-* **fieldOfView**: 
+* **cam**:
+* **posX**:
+* **posY**:
+* **posZ**:
+* **rotX**:
+* **rotY**:
+* **rotZ**:
+* **fieldOfView**:
 * **transitionSpeed**: The speed of transition/interpolation to these new values
-* **p9**: 
-* **p10**: 
+* **p9**:
+* **p10**:
 * **rotationOrder**: The order of rotation, see [`GET_ENTITY_ROTATION`](#_0xAFBD61CC738D9EB9)
 
 ### Examples

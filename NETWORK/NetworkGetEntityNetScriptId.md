@@ -12,6 +12,6 @@ int _NETWORK_GET_ENTITY_NET_SCRIPT_ID(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

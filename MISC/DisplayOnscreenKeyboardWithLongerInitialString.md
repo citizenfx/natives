@@ -18,11 +18,11 @@ Displays the text input box with support for input with 500 characters.
 * **windowTitle**: Text label of the window title.
 * **description**: Unused on PC.
 * **defaultText**: Default text that is written in the input field.
-* **defaultConcat1**: 
-* **defaultConcat2**: 
-* **defaultConcat3**: 
-* **defaultConcat4**: 
-* **defaultConcat5**: 
-* **defaultConcat6**: 
-* **defaultConcat7**: 
+* **defaultConcat1**:
+* **defaultConcat2**:
+* **defaultConcat3**:
+* **defaultConcat4**:
+* **defaultConcat5**:
+* **defaultConcat6**:
+* **defaultConcat7**:
 * **maxInputLength**: Value between 2 - 500.

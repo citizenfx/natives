@@ -12,18 +12,18 @@ BOOL START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_PED_BONE(char* effectName, Ped pe
 
 ## Parameters
 
-* **effectName**: 
-* **ped**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
-* **boneIndex**: 
-* **scale**: 
-* **axisX**: 
-* **axisY**: 
-* **axisZ**: 
+* **effectName**:
+* **ped**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
+* **rotX**:
+* **rotY**:
+* **rotZ**:
+* **boneIndex**:
+* **scale**:
+* **axisX**:
+* **axisY**:
+* **axisZ**:
 
 ## Return value

@@ -11,5 +11,5 @@ void GIVE_WEAPON_OBJECT_TO_PED(Object weaponObject, Ped ped);
 
 ## Parameters
 
-* **weaponObject**: 
-* **ped**: 
+* **weaponObject**:
+* **ped**:

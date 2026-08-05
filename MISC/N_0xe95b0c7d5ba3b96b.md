@@ -13,6 +13,6 @@ Related to tennis mode. Checks for `0x0FCED5ADF = swung`
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

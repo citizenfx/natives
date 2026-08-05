@@ -11,5 +11,5 @@ void SET_MISSION_NAME(BOOL p0, char* name);
 
 ## Parameters
 
-* **p0**: 
-* **name**: 
+* **p0**:
+* **name**:

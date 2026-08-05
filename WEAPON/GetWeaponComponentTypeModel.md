@@ -11,6 +11,6 @@ Hash GET_WEAPON_COMPONENT_TYPE_MODEL(Hash componentHash);
 
 ## Parameters
 
-* **componentHash**: 
+* **componentHash**:
 
 ## Return value

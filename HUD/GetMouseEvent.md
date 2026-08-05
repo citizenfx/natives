@@ -1,10 +1,10 @@
 ---
 ns: HUD
-aliases: ["0x632B2940C67F4EA9", "_GET_SCALEFORM_MOVIE_CURSOR_SELECTION"]
+aliases: ["0x632B2940C67F4EA9","_GET_SCALEFORM_MOVIE_CURSOR_SELECTION"]
 ---
 
 ## GET_MOUSE_EVENT
- 
+
 ```c
 // 0x632B2940C67F4EA9
 BOOL GET_MOUSE_EVENT(int scaleformHandle, cs_type(Any*) bool* received, cs_type(Any*) int* selectionType, cs_type(Any*) int* context, int* slotIndex);
@@ -25,8 +25,8 @@ MOUSE_ROLL_OUT = 8;
 MOUSE_ROLL_OVER = 9;
 MOUSE_WHEEL_UP = 10;
 MOUSE_WHEEL_DOWN = 11;
- 
-Scaleforms that this works with: 
+
+Scaleforms that this works with:
 
 - COLOUR_SWITCHER_02
 - MP_RESULTS_PANEL

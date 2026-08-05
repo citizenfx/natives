@@ -22,6 +22,6 @@ void __fastcall ped__get_mount(NativeContext *a1)
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

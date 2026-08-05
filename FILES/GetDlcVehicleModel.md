@@ -15,6 +15,6 @@ dlcVehicleIndex is 0 to GET_NUM_DLC_VEHICLS()
 
 ## Parameters
 
-* **dlcVehicleIndex**: 
+* **dlcVehicleIndex**:
 
 ## Return value

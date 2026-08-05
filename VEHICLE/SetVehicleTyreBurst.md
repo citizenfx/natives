@@ -25,7 +25,7 @@ p3 seems to be how much damage it has taken. 0 doesn't deflate them, 1000 comple
 
 ## Parameters
 
-* **vehicle**: 
-* **index**: 
-* **onRim**: 
-* **p3**: 
+* **vehicle**:
+* **index**:
+* **onRim**:
+* **p3**:

@@ -15,11 +15,11 @@ p5 is usually 0.
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **hash**: 
-* **p5**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **hash**:
+* **p5**:
 
 ## Return value

@@ -55,7 +55,7 @@ if success then
     local intersectX = startX + (endX - startX) * intersectionParameter
     local intersectY = startY + (endY - startY) * intersectionParameter
     local intersectZ = startZ + (endZ - startZ) * intersectionParameter
-    
+
     print("Intersection point at: (" .. intersectX .. ", " .. intersectY .. ", " .. intersectZ .. ")")
 else
     print("No intersection found.")
@@ -79,7 +79,7 @@ if (success) {
     const intersectX = startX + (endX - startX) * intersectionParameter;
     const intersectY = startY + (endY - startY) * intersectionParameter;
     const intersectZ = startZ + (endZ - startZ) * intersectionParameter;
-    
+
     console.log(`Intersection point at: (${intersectX}, ${intersectY}, ${intersectZ})`);
 } else {
     console.log("No intersection found.");
@@ -105,7 +105,7 @@ if (success) {
     float intersectX = startX + (endX - startX) * intersectionParameter;
     float intersectY = startY + (endY - startY) * intersectionParameter;
     float intersectZ = startZ + (endZ - startZ) * intersectionParameter;
-    
+
     Debug.WriteLine($"Intersection point at: ({intersectX}, {intersectY}, {intersectZ})");
 } else {
     Debug.WriteLine("No intersection found.");

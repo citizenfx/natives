@@ -12,6 +12,6 @@ float GET_VEHICLE_CLASS_ESTIMATED_MAX_SPEED(int vehicleClass);
 
 ## Parameters
 
-* **vehicleClass**: 
+* **vehicleClass**:
 
 ## Return value

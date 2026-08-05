@@ -11,6 +11,6 @@ int GET_PED_COMBAT_RANGE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

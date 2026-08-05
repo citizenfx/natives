@@ -15,5 +15,5 @@ Default is 100. Use player id and not ped id. For instance: PLAYER::SET_PLAYER_M
 
 ## Parameters
 
-* **player**: 
-* **value**: 
+* **player**:
+* **value**:

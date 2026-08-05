@@ -12,8 +12,8 @@ void UPDATE_UNLOCKABLE_DJ_RADIO_TRACKS(BOOL allowTrackReprioritization);
 
 Unlocks any available DJ radio tracks based on the tuneable status
 
-```	
-NativeDB Introduced: v1493	
+```
+NativeDB Introduced: v1493
 ```
 
 ## Parameters

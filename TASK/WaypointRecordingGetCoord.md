@@ -15,8 +15,8 @@ For a full list of the points, see here: goo.gl/wIH0vn
 
 ## Parameters
 
-* **name**: 
-* **point**: 
-* **coord**: 
+* **name**:
+* **point**:
+* **coord**:
 
 ## Return value

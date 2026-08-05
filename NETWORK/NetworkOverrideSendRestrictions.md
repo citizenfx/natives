@@ -17,5 +17,5 @@ This is used alongside the native,
 
 ## Parameters
 
-* **player**: 
-* **toggle**: 
+* **player**:
+* **toggle**:

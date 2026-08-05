@@ -12,10 +12,10 @@ int UGC_REQUEST_CONTENT_DATA_FROM_PARAMS(char* contentTypeName, char* contentId,
 
 ## Parameters
 
-* **contentTypeName**: 
-* **contentId**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
+* **contentTypeName**:
+* **contentId**:
+* **p2**:
+* **p3**:
+* **p4**:
 
 ## Return value

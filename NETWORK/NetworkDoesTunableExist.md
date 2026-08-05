@@ -11,7 +11,7 @@ BOOL NETWORK_DOES_TUNABLE_EXIST(char* tunableContext, char* tunableName);
 
 ## Parameters
 
-* **tunableContext**: 
-* **tunableName**: 
+* **tunableContext**:
+* **tunableName**:
 
 ## Return value

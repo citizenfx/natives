@@ -11,6 +11,6 @@ BOOL HAS_PLAYER_LEFT_THE_WORLD(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

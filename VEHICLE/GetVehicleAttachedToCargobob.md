@@ -15,6 +15,6 @@ Returns attached vehicle (Vehicle in parameter must be cargobob)
 
 ## Parameters
 
-* **cargobob**: 
+* **cargobob**:
 
 ## Return value

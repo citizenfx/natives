@@ -12,6 +12,6 @@ void NETWORK_APPLY_TRANSITION_PARAMETER_STRING(int p0, char* string, BOOL p2);
 
 ## Parameters
 
-* **p0**: 
-* **string**: 
-* **p2**: 
+* **p0**:
+* **string**:
+* **p2**:

@@ -12,6 +12,6 @@ BOOL REFRESH_PLAYER_LIST_STATS(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

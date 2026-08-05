@@ -12,6 +12,6 @@ int SC_PROFANITY_GET_STRING_STATUS(int token);
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

@@ -16,6 +16,6 @@ Returns the weapon hash active in a specific weapon wheel slotList
 
 ## Parameters
 
-* **weaponTypeIndex**: 
+* **weaponTypeIndex**:
 
 ## Return value

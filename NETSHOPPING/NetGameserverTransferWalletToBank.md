@@ -12,7 +12,7 @@ BOOL _NET_GAMESERVER_TRANSFER_WALLET_TO_BANK(int charSlot, int amount);
 
 ## Parameters
 
-* **charSlot**: 
-* **amount**: 
+* **charSlot**:
+* **amount**:
 
 ## Return value

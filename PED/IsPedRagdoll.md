@@ -15,6 +15,6 @@ If the ped handle passed through the parenthesis is in a ragdoll state this will
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

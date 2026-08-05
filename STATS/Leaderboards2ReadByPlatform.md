@@ -12,8 +12,8 @@ BOOL _LEADERBOARDS2_READ_BY_PLATFORM(Any* p0, char* gamerHandleCsv, char* platfo
 
 ## Parameters
 
-* **p0**: 
-* **gamerHandleCsv**: 
-* **platformName**: 
+* **p0**:
+* **gamerHandleCsv**:
+* **platformName**:
 
 ## Return value

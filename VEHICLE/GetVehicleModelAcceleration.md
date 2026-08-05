@@ -13,6 +13,6 @@ Returns the acceleration of the specified model.
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

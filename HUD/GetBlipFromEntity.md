@@ -15,6 +15,6 @@ Returns the Blip handle of given Entity.
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

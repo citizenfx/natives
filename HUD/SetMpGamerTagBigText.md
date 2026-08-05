@@ -12,5 +12,5 @@ void SET_MP_GAMER_TAG_BIG_TEXT(int gamerTagId, char* string);
 
 ## Parameters
 
-* **gamerTagId**: 
-* **string**: 
+* **gamerTagId**:
+* **string**:

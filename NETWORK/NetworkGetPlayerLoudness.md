@@ -11,6 +11,6 @@ float NETWORK_GET_PLAYER_LOUDNESS(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

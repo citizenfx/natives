@@ -15,5 +15,5 @@ Enables diving motion when underwater.
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

@@ -12,10 +12,10 @@ void SET_PED_DEFENSIVE_SPHERE_ATTACHED_TO_PED(Ped ped, Ped target, float xOffset
 
 ## Parameters
 
-* **ped**: 
-* **target**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **radius**: 
-* **p6**: 
+* **ped**:
+* **target**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **radius**:
+* **p6**:

@@ -31,7 +31,7 @@ NOTE: You may need to set the vehicle's modKit to 0 by using this function [SET_
 
 ## Parameters
 
-* **vehicle**: 
-* **liveryIndex**: 
+* **vehicle**:
+* **liveryIndex**:
 
 ## Return value

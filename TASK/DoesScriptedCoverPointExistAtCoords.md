@@ -15,8 +15,8 @@ Checks if there is a cover point at position
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

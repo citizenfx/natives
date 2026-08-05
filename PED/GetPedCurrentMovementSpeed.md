@@ -12,8 +12,8 @@ BOOL _GET_PED_CURRENT_MOVEMENT_SPEED(Ped ped, float* speedX, float* speedY);
 
 ## Parameters
 
-* **ped**: 
-* **speedX**: 
-* **speedY**: 
+* **ped**:
+* **speedX**:
+* **speedY**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL NETWORK_PLAYER_HAS_HEADSET(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

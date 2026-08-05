@@ -12,8 +12,8 @@ void GET_FORCED_PROP(cs_type(Any) Hash componentHash, int forcedPropIndex, cs_ty
 
 ## Parameters
 
-* **componentHash**: 
-* **forcedPropIndex**: 
-* **nameHash**: 
-* **enumValue**: 
-* **anchorPoint**: 
+* **componentHash**:
+* **forcedPropIndex**:
+* **nameHash**:
+* **enumValue**:
+* **anchorPoint**:

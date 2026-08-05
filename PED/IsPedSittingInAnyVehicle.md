@@ -16,6 +16,6 @@ Detect if ped is in any vehicle
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

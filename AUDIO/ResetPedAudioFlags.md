@@ -11,4 +11,4 @@ void RESET_PED_AUDIO_FLAGS(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

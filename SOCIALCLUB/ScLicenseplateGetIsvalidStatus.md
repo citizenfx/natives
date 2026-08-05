@@ -14,6 +14,6 @@ Gets the status of the is valid license plate request
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

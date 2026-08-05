@@ -12,7 +12,7 @@ void _FIRE_AIR_DEFENSE_WEAPON(int zoneId, float x, float y, float z);
 
 ## Parameters
 
-* **zoneId**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **zoneId**:
+* **x**:
+* **y**:
+* **z**:

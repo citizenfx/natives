@@ -11,6 +11,6 @@ Ped GET_MELEE_TARGET_FOR_PED(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

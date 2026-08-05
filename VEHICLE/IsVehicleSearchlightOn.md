@@ -15,6 +15,6 @@ Possibly: Returns whether the searchlight (found on police vehicles) is toggled 
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

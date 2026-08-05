@@ -11,4 +11,4 @@ void SET_DISPATCH_IDEAL_SPAWN_DISTANCE(float p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

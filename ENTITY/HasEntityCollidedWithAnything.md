@@ -17,6 +17,6 @@ Note: for vehicles, the wheels can touch the ground and it will still return fal
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

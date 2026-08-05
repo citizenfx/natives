@@ -9,7 +9,7 @@ ns: PLAYER
 void DISABLE_PLAYER_VEHICLE_REWARDS(Player player);
 ```
 
-Disables vehicle rewards for the current frame.  
+Disables vehicle rewards for the current frame.
 
 ## Parameters
 

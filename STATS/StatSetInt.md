@@ -11,9 +11,9 @@ BOOL STAT_SET_INT(Hash statName, int value, BOOL save);
 
 ## Parameters
 
-* **statName**: 
-* **value**: 
-* **save**: 
+* **statName**:
+* **value**:
+* **save**:
 
 ## Return value
 

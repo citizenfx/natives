@@ -12,5 +12,5 @@ void SET_PLANE_RESIST_TO_EXPLOSION(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

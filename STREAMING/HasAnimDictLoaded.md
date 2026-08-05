@@ -11,6 +11,6 @@ BOOL HAS_ANIM_DICT_LOADED(char* animDict);
 
 ## Parameters
 
-* **animDict**: 
+* **animDict**:
 
 ## Return value

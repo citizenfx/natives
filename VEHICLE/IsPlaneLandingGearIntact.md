@@ -12,6 +12,6 @@ BOOL IS_PLANE_LANDING_GEAR_INTACT(Vehicle plane);
 
 ## Parameters
 
-* **plane**: 
+* **plane**:
 
 ## Return value

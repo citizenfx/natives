@@ -11,5 +11,5 @@ void SET_PED_MODEL_IS_SUPPRESSED(cs_type(int) Hash model, BOOL toggle);
 
 ## Parameters
 
-* **model**: 
-* **toggle**: 
+* **model**:
+* **toggle**:

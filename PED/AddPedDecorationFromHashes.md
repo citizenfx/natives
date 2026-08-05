@@ -37,6 +37,6 @@ PED::_0x5F5D1665E352A839(PLAYER::PLAYER_PED_ID(), MISC::GET_HASH_KEY("mpbeach_ov
 
 ## Parameters
 
-* **ped**: 
-* **collection**: 
-* **overlay**: 
+* **ped**:
+* **collection**:
+* **overlay**:

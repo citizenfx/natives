@@ -16,10 +16,10 @@ Network players do not see changes done with this.
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **originalModel**: 
-* **newModel**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **originalModel**:
+* **newModel**:
 * **bSurviveMapReload**:

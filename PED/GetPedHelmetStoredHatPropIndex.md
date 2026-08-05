@@ -12,6 +12,6 @@ int GET_PED_HELMET_STORED_HAT_PROP_INDEX(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

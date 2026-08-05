@@ -17,4 +17,4 @@ APP::APP_SET_APP("dog");
 
 ## Parameters
 
-* **appName**: 
+* **appName**:

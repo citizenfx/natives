@@ -11,7 +11,7 @@ BOOL HAS_PED_RECEIVED_EVENT(Ped ped, int eventId);
 
 ## Parameters
 
-* **ped**: 
-* **eventId**: 
+* **ped**:
+* **eventId**:
 
 ## Return value

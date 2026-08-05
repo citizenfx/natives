@@ -12,6 +12,6 @@ BOOL IS_FLASH_LIGHT_ON(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

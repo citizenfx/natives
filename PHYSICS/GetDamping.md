@@ -16,6 +16,6 @@ NativeDB Introduced: v3407
 ## Parameters
 
 * **entity**:
-* **type**: 
+* **type**:
 
 ## Return value

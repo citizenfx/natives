@@ -11,6 +11,6 @@ BOOL NETWORK_IS_GAMER_TALKING(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

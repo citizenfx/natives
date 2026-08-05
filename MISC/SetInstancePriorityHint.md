@@ -16,4 +16,4 @@ Sets an unknown flag used by CScene in determining which entities from CMapData 
 
 ## Parameters
 
-* **flag**: 
+* **flag**:

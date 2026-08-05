@@ -14,6 +14,6 @@ Returns true if the add license plate text request is still pending.
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

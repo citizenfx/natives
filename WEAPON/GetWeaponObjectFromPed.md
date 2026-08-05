@@ -16,7 +16,7 @@ Unknown behavior when unarmed.
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:
 
 ## Return value

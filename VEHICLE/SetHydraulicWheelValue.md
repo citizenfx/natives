@@ -16,6 +16,6 @@ Works only on vehicles that support hydraulic.
 
 ## Parameters
 
-* **vehicle**: 
-* **wheelId**: 
-* **value**: 
+* **vehicle**:
+* **wheelId**:
+* **value**:

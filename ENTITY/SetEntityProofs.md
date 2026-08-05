@@ -17,12 +17,12 @@ p7 is to to '1' in am_mp_property_ext/int: entity::set_entity_proofs(uParam0->f_
 
 ## Parameters
 
-* **entity**: 
-* **bulletProof**: 
-* **fireProof**: 
-* **explosionProof**: 
-* **collisionProof**: 
-* **meleeProof**: 
-* **steamProof**: 
-* **p7**: 
-* **drownProof**: 
+* **entity**:
+* **bulletProof**:
+* **fireProof**:
+* **explosionProof**:
+* **collisionProof**:
+* **meleeProof**:
+* **steamProof**:
+* **p7**:
+* **drownProof**:

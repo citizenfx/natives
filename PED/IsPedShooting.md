@@ -15,6 +15,6 @@ Returns whether the specified ped is shooting.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

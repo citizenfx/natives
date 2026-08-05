@@ -19,6 +19,6 @@ NETWORK_JOIN_TRANSITION(uVar2);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

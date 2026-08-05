@@ -14,7 +14,7 @@ float GET_ANIM_DURATION(char* animDict, char* animName);
 
 ## Parameters
 
-* **animDict**: 
-* **animName**: 
+* **animDict**:
+* **animName**:
 
 ## Return value

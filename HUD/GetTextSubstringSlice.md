@@ -20,8 +20,8 @@ subStr = HUD::_GET_TEXT_SUBSTRING_SLICE("MY_STRING", 3, 10); // "STRING_"?
 
 ## Parameters
 
-* **text**: 
-* **startPosition**: 
-* **endPosition**: 
+* **text**:
+* **startPosition**:
+* **endPosition**:
 
 ## Return value

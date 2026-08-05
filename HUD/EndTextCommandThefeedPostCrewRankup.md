@@ -12,10 +12,10 @@ int END_TEXT_COMMAND_THEFEED_POST_CREW_RANKUP(char* chTitle, char* clanTxd, char
 
 ## Parameters
 
-* **chTitle**: 
-* **clanTxd**: 
-* **clanTxn**: 
-* **isImportant**: 
-* **showSubtitle**: 
+* **chTitle**:
+* **clanTxd**:
+* **clanTxn**:
+* **isImportant**:
+* **showSubtitle**:
 
 ## Return value

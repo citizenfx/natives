@@ -12,4 +12,4 @@ void _PLAYSTATS_DEFEND_CONTRABAND(Any* data);
 
 ## Parameters
 
-* **data**: 
+* **data**:

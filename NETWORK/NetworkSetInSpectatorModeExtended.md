@@ -12,6 +12,6 @@ void NETWORK_SET_IN_SPECTATOR_MODE_EXTENDED(BOOL toggle, Ped playerPed, BOOL p2)
 
 ## Parameters
 
-* **toggle**: 
-* **playerPed**: 
-* **p2**: 
+* **toggle**:
+* **playerPed**:
+* **p2**:

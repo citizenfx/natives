@@ -11,10 +11,10 @@ void SET_PED_SPHERE_DEFENSIVE_AREA(Ped ped, float x, float y, float z, float rad
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **p5**: 
-* **p6**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **p5**:
+* **p6**:

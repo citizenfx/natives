@@ -11,6 +11,6 @@ BOOL DOES_PICKUP_OBJECT_EXIST(Object pickupObject);
 
 ## Parameters
 
-* **pickupObject**: 
+* **pickupObject**:
 
 ## Return value

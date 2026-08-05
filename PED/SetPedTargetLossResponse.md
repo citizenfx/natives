@@ -15,5 +15,5 @@ Only 1 and 2 appear in the scripts. combatbehaviour.meta seems to only have TLR_
 
 ## Parameters
 
-* **ped**: 
-* **responseType**: 
+* **ped**:
+* **responseType**:

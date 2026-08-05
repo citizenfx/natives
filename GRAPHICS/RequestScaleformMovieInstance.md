@@ -13,6 +13,6 @@ Same as [REQUEST_SCALEFORM_MOVIE](#_0x11FE353CF9733E6F), except it seems to fix 
 
 ## Parameters
 
-* **scaleformName**: 
+* **scaleformName**:
 
 ## Return value

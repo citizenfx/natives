@@ -11,6 +11,6 @@ BOOL IS_PED_GOING_INTO_COVER(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -15,6 +15,6 @@ Gets ID of vehicle player using. It means it can get ID at any interaction with 
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

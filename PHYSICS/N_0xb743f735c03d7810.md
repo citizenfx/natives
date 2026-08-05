@@ -15,5 +15,5 @@ ROPE_*
 
 ## Parameters
 
-* **ropeId**: 
-* **p1**: 
+* **ropeId**:
+* **p1**:

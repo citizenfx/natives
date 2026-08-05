@@ -21,5 +21,5 @@ NativeDB Added Parameter 3: BOOL p2
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

@@ -11,6 +11,6 @@ BOOL DETACH_VEHICLE_FROM_ANY_CARGOBOB(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

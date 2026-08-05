@@ -15,7 +15,7 @@ This can only be run once [`CAN_REQUEST_ASSETS_FOR_CUTSCENE_ENTITY`](#_0xB56BBBC
 
 * **cutsceneEntity**: Entity to put into the cutscene.
 * **cutsceneEntName**: cHandle of cutscene entity, i.e Michael, MP_1, MP_4, Lamar
-* **p2**: 
+* **p2**:
 * **modelHash**: Not strictly neccasary, often 0 in R* scripts
 * **p4**: 0 for SP, 64 for MP seemingly
 

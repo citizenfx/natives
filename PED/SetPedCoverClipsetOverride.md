@@ -18,5 +18,5 @@ SET_PED_MO*
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

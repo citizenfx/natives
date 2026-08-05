@@ -11,6 +11,6 @@ int NETWORK_GET_ACTIVITY_PLAYER_NUM(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

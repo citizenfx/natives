@@ -12,4 +12,4 @@ void SET_RADIO_FRONTEND_FADE_TIME(float fadeTime);
 
 ## Parameters
 
-* **fadeTime**: 
+* **fadeTime**:

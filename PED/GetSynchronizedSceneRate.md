@@ -11,6 +11,6 @@ float GET_SYNCHRONIZED_SCENE_RATE(int sceneID);
 
 ## Parameters
 
-* **sceneID**: 
+* **sceneID**:
 
 ## Return value

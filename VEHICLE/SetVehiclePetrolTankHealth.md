@@ -16,5 +16,5 @@ Begins leaking gas at around 650 health
 
 ## Parameters
 
-* **vehicle**: 
-* **health**: 
+* **vehicle**:
+* **health**:

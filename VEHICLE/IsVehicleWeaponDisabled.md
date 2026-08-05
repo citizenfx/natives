@@ -12,8 +12,8 @@ BOOL _IS_VEHICLE_WEAPON_DISABLED(cs_type(Any) Hash weaponHash, Vehicle vehicle, 
 
 ## Parameters
 
-* **weaponHash**: 
-* **vehicle**: 
-* **owner**: 
+* **weaponHash**:
+* **vehicle**:
+* **owner**:
 
 ## Return value

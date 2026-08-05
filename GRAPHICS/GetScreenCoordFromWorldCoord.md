@@ -36,10 +36,10 @@ I thought we lost you from the scene forever. It does seem however that calling 
 
 ## Parameters
 
-* **worldX**: 
-* **worldY**: 
-* **worldZ**: 
-* **screenX**: 
-* **screenY**: 
+* **worldX**:
+* **worldY**:
+* **worldZ**:
+* **screenX**:
+* **screenY**:
 
 ## Return value

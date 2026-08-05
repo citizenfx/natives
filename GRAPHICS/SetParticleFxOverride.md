@@ -12,5 +12,5 @@ void SET_PARTICLE_FX_OVERRIDE(char* oldAsset, char* newAsset);
 
 ## Parameters
 
-* **oldAsset**: 
-* **newAsset**: 
+* **oldAsset**:
+* **newAsset**:

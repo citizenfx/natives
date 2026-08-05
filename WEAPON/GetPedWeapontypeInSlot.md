@@ -11,7 +11,7 @@ Hash GET_PED_WEAPONTYPE_IN_SLOT(Ped ped, Hash weaponSlot);
 
 ## Parameters
 
-* **ped**: 
-* **weaponSlot**: 
+* **ped**:
+* **weaponSlot**:
 
 ## Return value

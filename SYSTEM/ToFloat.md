@@ -11,6 +11,6 @@ float TO_FLOAT(int value);
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

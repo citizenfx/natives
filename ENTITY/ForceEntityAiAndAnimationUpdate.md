@@ -15,4 +15,4 @@ Based on carmod_shop script decompile this takes a vehicle parameter. It is call
 
 ## Parameters
 
-* **entity**: 
+* **entity**:

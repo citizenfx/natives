@@ -69,7 +69,7 @@ using static CitizenFX.Core.Native.API;
 
 private int currentPed = 0;
 
-public Main() 
+public Main()
 {
     Tick += OnTick;
 }

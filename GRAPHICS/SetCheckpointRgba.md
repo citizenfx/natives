@@ -15,8 +15,8 @@ Sets the checkpoint color.
 
 ## Parameters
 
-* **checkpoint**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
+* **checkpoint**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

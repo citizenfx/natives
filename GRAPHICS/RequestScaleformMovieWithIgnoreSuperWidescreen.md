@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-aliases: ["0x65E7E78842E74CDB", "_REQUEST_SCALEFORM_MOVIE_2"]
+aliases: ["0x65E7E78842E74CDB","_REQUEST_SCALEFORM_MOVIE_2"]
 ---
 
 ## REQUEST_SCALEFORM_MOVIE_WITH_IGNORE_SUPER_WIDESCREEN
@@ -14,6 +14,6 @@ Requests a scaleform movie, which has no widescreen adjustments while rendering 
 
 ## Parameters
 
-* **scaleformName**: 
+* **scaleformName**:
 
 ## Return value

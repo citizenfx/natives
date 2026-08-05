@@ -12,6 +12,6 @@ BOOL CLOUD_DID_REQUEST_SUCCEED(int handle);
 
 ## Parameters
 
-* **handle**: 
+* **handle**:
 
 ## Return value

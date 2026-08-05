@@ -42,6 +42,6 @@ char* className = UI::_GET_LABEL_TEXT(buffer);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

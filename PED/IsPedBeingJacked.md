@@ -11,6 +11,6 @@ BOOL IS_PED_BEING_JACKED(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

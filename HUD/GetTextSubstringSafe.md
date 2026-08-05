@@ -31,9 +31,9 @@ BOOL sub_8e5aa(char *text, int length) {
 
 ## Parameters
 
-* **text**: 
-* **position**: 
-* **length**: 
-* **maxLength**: 
+* **text**:
+* **position**:
+* **length**:
+* **maxLength**:
 
 ## Return value

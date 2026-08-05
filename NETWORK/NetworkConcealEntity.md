@@ -11,5 +11,5 @@ void _NETWORK_CONCEAL_ENTITY(Entity entity, BOOL toggle);
 
 ## Parameters
 
-* **entity**: 
-* **toggle**: 
+* **entity**:
+* **toggle**:

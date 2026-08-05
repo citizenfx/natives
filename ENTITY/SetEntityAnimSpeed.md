@@ -11,7 +11,7 @@ void SET_ENTITY_ANIM_SPEED(Entity entity, char* animDictionary, char* animName, 
 
 ## Parameters
 
-* **entity**: 
-* **animDictionary**: 
-* **animName**: 
-* **speedMultiplier**: 
+* **entity**:
+* **animDictionary**:
+* **animName**:
+* **speedMultiplier**:

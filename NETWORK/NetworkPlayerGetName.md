@@ -15,6 +15,6 @@ Returns the name of a given player. Returns "**Invalid**" if CPlayerInfo of the 
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

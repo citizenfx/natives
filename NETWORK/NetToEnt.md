@@ -15,6 +15,6 @@ gets the entity id of a network id
 
 ## Parameters
 
-* **netHandle**: 
+* **netHandle**:
 
 ## Return value

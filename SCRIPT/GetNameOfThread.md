@@ -12,6 +12,6 @@ char* _GET_NAME_OF_THREAD(int threadId);
 
 ## Parameters
 
-* **threadId**: 
+* **threadId**:
 
 ## Return value

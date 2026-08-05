@@ -11,10 +11,10 @@ BOOL STAT_SET_POS(Hash statName, float x, float y, float z, BOOL save);
 
 ## Parameters
 
-* **statName**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **save**: 
+* **statName**:
+* **x**:
+* **y**:
+* **z**:
+* **save**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL IS_CONVERSATION_PED_DEAD(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -16,6 +16,6 @@ Also includes some "turnOffBones" when vehicle mods are installed.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

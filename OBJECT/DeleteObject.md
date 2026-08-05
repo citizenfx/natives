@@ -20,7 +20,7 @@ NativeDB Introduced: v323
 ## Parameters
 
 * **object**: The object you want to delete.
- 
+
 ## Examples
 
 ```lua

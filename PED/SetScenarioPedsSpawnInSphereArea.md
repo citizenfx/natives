@@ -11,8 +11,8 @@ void SET_SCENARIO_PEDS_SPAWN_IN_SPHERE_AREA(float x, float y, float z, float ran
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **range**: 
-* **p4**: 
+* **x**:
+* **y**:
+* **z**:
+* **range**:
+* **p4**:

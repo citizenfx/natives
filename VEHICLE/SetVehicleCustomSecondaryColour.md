@@ -15,7 +15,7 @@ p1, p2, p3 are RGB values for color (255,0,0 for Red, ect)
 
 ## Parameters
 
-* **vehicle**: 
-* **r**: 
-* **g**: 
-* **b**: 
+* **vehicle**:
+* **r**:
+* **g**:
+* **b**:

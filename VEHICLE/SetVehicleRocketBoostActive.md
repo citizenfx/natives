@@ -11,5 +11,5 @@ void _SET_VEHICLE_ROCKET_BOOST_ACTIVE(Vehicle vehicle, BOOL active);
 
 ## Parameters
 
-* **vehicle**: 
-* **active**: 
+* **vehicle**:
+* **active**:

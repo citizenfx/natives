@@ -15,13 +15,13 @@ void TASK_SYNCHRONIZED_SCENE(Ped ped, int scene, char* animDictionary, char* ani
 
 ## Parameters
 
-* **ped**: 
-* **scene**: 
-* **animDictionary**: 
-* **animationName**: 
-* **speed**: 
-* **speedMultiplier**: 
-* **duration**: 
-* **flag**: 
-* **playbackRate**: 
-* **p9**: 
+* **ped**:
+* **scene**:
+* **animDictionary**:
+* **animationName**:
+* **speed**:
+* **speedMultiplier**:
+* **duration**:
+* **flag**:
+* **playbackRate**:
+* **p9**:

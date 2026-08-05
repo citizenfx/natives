@@ -11,6 +11,6 @@ BOOL IS_PLAYER_IN_CUTSCENE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

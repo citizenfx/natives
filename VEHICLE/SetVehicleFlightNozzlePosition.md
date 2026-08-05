@@ -12,5 +12,5 @@ void SET_VEHICLE_FLIGHT_NOZZLE_POSITION(Vehicle vehicle, float angleRatio);
 
 ## Parameters
 
-* **vehicle**: 
-* **angleRatio**: 
+* **vehicle**:
+* **angleRatio**:

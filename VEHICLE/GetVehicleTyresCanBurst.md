@@ -11,6 +11,6 @@ BOOL GET_VEHICLE_TYRES_CAN_BURST(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

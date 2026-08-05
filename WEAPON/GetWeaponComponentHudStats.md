@@ -11,7 +11,7 @@ BOOL GET_WEAPON_COMPONENT_HUD_STATS(Hash componentHash, int* outData);
 
 ## Parameters
 
-* **componentHash**: 
-* **outData**: 
+* **componentHash**:
+* **outData**:
 
 ## Return value

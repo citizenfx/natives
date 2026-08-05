@@ -12,6 +12,6 @@ BOOL NETWORK_ENTITY_AREA_DOES_EXIST(int areaHandle);
 
 ## Parameters
 
-* **areaHandle**: 
+* **areaHandle**:
 
 ## Return value

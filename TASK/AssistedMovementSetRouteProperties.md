@@ -11,5 +11,5 @@ void ASSISTED_MOVEMENT_SET_ROUTE_PROPERTIES(char* route, int props);
 
 ## Parameters
 
-* **route**: 
-* **props**: 
+* **route**:
+* **props**:

@@ -12,13 +12,13 @@ void SPAWNPOINTS_START_SEARCH_IN_ANGLED_AREA(float x, float y, float z, float p3
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
-* **p6**: 
-* **interiorFlags**: 
-* **scale**: 
-* **duration**: 
+* **x**:
+* **y**:
+* **z**:
+* **p3**:
+* **p4**:
+* **p5**:
+* **p6**:
+* **interiorFlags**:
+* **scale**:
+* **duration**:

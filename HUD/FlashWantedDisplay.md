@@ -11,6 +11,6 @@ cs_type(Any) void FLASH_WANTED_DISPLAY(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

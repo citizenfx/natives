@@ -11,6 +11,6 @@ int GET_NAMED_RENDERTARGET_RENDER_ID(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:
 
 ## Return value

@@ -11,8 +11,8 @@ void SET_PED_BLEND_FROM_PARENTS(Ped ped, Ped father, Ped mother, float fathersSi
 
 ## Parameters
 
-* **ped**: 
-* **father**: 
-* **mother**: 
-* **fathersSide**: 
-* **mothersSide**: 
+* **ped**:
+* **father**:
+* **mother**:
+* **fathersSide**:
+* **mothersSide**:

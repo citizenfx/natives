@@ -11,6 +11,6 @@ float GET_CAM_NEAR_CLIP(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

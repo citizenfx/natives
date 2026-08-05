@@ -17,7 +17,7 @@ Bone indexes are usually given by this native [GET_ENTITY_BONE_INDEX_BY_NAME](#_
 
 * **cam**: The camera handle.
 * **vehicle**: The vehicle handle.
-* **boneIndex**: 
+* **boneIndex**:
 * **relativeRotation**: Whether or not the camera rotation will relative the vehicle rotation.
 * **rotX**: The X rotation.
 * **rotY**: The Y rotation.

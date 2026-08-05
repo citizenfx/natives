@@ -12,5 +12,5 @@ void SET_PED_CLOTH_PACKAGE_INDEX(Ped ped, int p1);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

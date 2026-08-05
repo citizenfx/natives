@@ -17,6 +17,6 @@ Is best to check if the Ped is dead before asking for its killer.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

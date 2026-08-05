@@ -13,6 +13,6 @@ Flags are the same flags used in [`TASK_LEAVE_VEHICLE`](#_0xD3DBCE61A490BE02)
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **flags**: 
+* **ped**:
+* **p1**:
+* **flags**:

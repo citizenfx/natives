@@ -58,6 +58,6 @@ Took those in IDA Pro.Not sure in which order they go
 
 ## Parameters
 
-* **padIndex**: 
-* **control**: 
-* **enable**: 
+* **padIndex**:
+* **control**:
+* **enable**:

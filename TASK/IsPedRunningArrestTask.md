@@ -11,6 +11,6 @@ BOOL IS_PED_RUNNING_ARREST_TASK(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

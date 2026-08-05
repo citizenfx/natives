@@ -18,6 +18,6 @@ The higher the value the lower the suspension. Each 0.002 corresponds with one m
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

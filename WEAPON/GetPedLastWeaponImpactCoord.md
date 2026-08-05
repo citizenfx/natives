@@ -17,7 +17,7 @@ The return will determine whether there was a coord found or not.
 
 ## Parameters
 
-* **ped**: 
-* **coords**: 
+* **ped**:
+* **coords**:
 
 ## Return value

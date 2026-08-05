@@ -15,6 +15,6 @@ Do note this is an expensive function.
 
 ## Parameters
 
-* **ped**: 
-* **forceAiPreCameraUpdate**: 
-* **forceZeroTimestep**: 
+* **ped**:
+* **forceAiPreCameraUpdate**:
+* **forceZeroTimestep**:

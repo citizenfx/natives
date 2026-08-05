@@ -12,7 +12,7 @@ BOOL IS_INTERIOR_ENTITY_SET_ACTIVE(int interior, char* entitySetName);
 
 ## Parameters
 
-* **interior**: 
-* **entitySetName**: 
+* **interior**:
+* **entitySetName**:
 
 ## Return value

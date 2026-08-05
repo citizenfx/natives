@@ -11,6 +11,6 @@ Vector3 GET_BLIP_COORDS(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

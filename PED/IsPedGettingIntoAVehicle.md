@@ -11,6 +11,6 @@ BOOL IS_PED_GETTING_INTO_A_VEHICLE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -15,7 +15,7 @@ p2 is usually -1 in the scripts. action is either 0 or "DEFAULT_ACTION".
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
-* **action**: 
+* **ped**:
+* **p1**:
+* **p2**:
+* **action**:

@@ -12,6 +12,6 @@ BOOL NETWORK_HAVE_USER_CONTENT_PRIVILEGES(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

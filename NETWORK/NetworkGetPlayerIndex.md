@@ -11,6 +11,6 @@ int NETWORK_GET_PLAYER_INDEX(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

@@ -18,8 +18,8 @@ pastebin.com/cSZniHak
 
 ## Parameters
 
-* **clanDesc**: 
-* **bufferSize**: 
-* **networkHandle**: 
+* **clanDesc**:
+* **bufferSize**:
+* **networkHandle**:
 
 ## Return value

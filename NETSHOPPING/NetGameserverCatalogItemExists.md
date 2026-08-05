@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_CATALOG_ITEM_EXISTS(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:
 
 ## Return value

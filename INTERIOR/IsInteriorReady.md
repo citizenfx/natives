@@ -11,6 +11,6 @@ BOOL IS_INTERIOR_READY(int interiorID);
 
 ## Parameters
 
-* **interiorID**: 
+* **interiorID**:
 
 ## Return value

@@ -16,10 +16,10 @@ NativeDB Added Parameter 6: Any p5
 
 ## Parameters
 
-* **contentName**: 
-* **description**: 
-* **tagsCsv**: 
-* **contentTypeName**: 
-* **publish**: 
+* **contentName**:
+* **description**:
+* **tagsCsv**:
+* **contentTypeName**:
+* **publish**:
 
 ## Return value

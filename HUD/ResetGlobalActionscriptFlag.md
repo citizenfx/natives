@@ -12,4 +12,4 @@ void RESET_GLOBAL_ACTIONSCRIPT_FLAG(int flagIndex);
 
 ## Parameters
 
-* **flagIndex**: 
+* **flagIndex**:

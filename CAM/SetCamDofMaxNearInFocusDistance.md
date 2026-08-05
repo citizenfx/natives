@@ -16,5 +16,5 @@ This native has a name defined inside its code
 
 ## Parameters
 
-* **camera**: 
-* **p1**: 
+* **camera**:
+* **p1**:

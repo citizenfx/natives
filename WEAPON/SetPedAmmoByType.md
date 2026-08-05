@@ -11,6 +11,6 @@ void SET_PED_AMMO_BY_TYPE(Ped ped, cs_type(Any) Hash ammoType, int ammo);
 
 ## Parameters
 
-* **ped**: 
-* **ammoType**: 
-* **ammo**: 
+* **ped**:
+* **ammoType**:
+* **ammo**:

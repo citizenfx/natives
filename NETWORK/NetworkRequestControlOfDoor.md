@@ -11,6 +11,6 @@ BOOL NETWORK_REQUEST_CONTROL_OF_DOOR(int doorID);
 
 ## Parameters
 
-* **doorID**: 
+* **doorID**:
 
 ## Return value

@@ -16,6 +16,6 @@ Sets flag's sprite transparency. 0-255.
 
 ## Parameters
 
-* **gamerTagId**: 
-* **component**: 
-* **alpha**: 
+* **gamerTagId**:
+* **component**:
+* **alpha**:

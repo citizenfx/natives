@@ -16,5 +16,5 @@ Does not require whole number/integer rotations.
 
 ## Parameters
 
-* **blip**: 
-* **heading**: 
+* **blip**:
+* **heading**:

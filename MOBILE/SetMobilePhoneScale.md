@@ -15,4 +15,4 @@ The minimum/default is 500.0f. If you plan to make it bigger set it's position a
 
 ## Parameters
 
-* **scale**: 
+* **scale**:

@@ -11,10 +11,10 @@ void TASK_AIM_GUN_AT_COORD(Ped ped, float x, float y, float z, int time, BOOL bI
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **time**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **time**:
 * **bInstantBlendToAim**:
 * **bPlayAimIntro**:

@@ -12,6 +12,6 @@ BOOL IS_TASK_MOVE_NETWORK_ACTIVE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

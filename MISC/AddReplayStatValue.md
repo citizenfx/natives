@@ -12,4 +12,4 @@ void ADD_REPLAY_STAT_VALUE(Any value);
 
 ## Parameters
 
-* **value**: 
+* **value**:

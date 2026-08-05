@@ -18,6 +18,6 @@ Search radius: 0.5
 * **y**: The Y coordinate of the door object
 * **z**: The Z coordinate of the door object
 * **modelHash**: Entity model hash
-* **doorOutPointer**: 
+* **doorOutPointer**:
 
 ## Return value

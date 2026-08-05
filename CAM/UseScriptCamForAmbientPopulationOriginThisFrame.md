@@ -15,5 +15,5 @@ This will prevent vehicles from being created close to the camera and/or on-scre
 
 ## Parameters
 
-* **vehicles**: 
-* **peds**: 
+* **vehicles**:
+* **peds**:

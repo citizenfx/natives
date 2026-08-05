@@ -12,8 +12,8 @@ BOOL IS_OBJECT_PARTIALLY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, Entity enti
 
 ## Parameters
 
-* **garageHash**: 
-* **entity**: 
-* **p2**: 
+* **garageHash**:
+* **entity**:
+* **p2**:
 
 ## Return value

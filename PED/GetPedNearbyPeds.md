@@ -15,8 +15,8 @@ For Cfx/FiveM use-cases refer to: [`GET_GAME_POOL`](#_0x2B9D4F50).
 
 ## Parameters
 
-* **ped**: 
-* **sizeAndPeds**: 
+* **ped**:
+* **sizeAndPeds**:
 * **ignore**: Ped type to ignore
 
 ## Return value

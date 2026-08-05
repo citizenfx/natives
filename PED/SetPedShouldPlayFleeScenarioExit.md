@@ -12,9 +12,9 @@ Any SET_PED_SHOULD_PLAY_FLEE_SCENARIO_EXIT(Ped ped, Any p1, Any p2, Any p3);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **ped**:
+* **p1**:
+* **p2**:
+* **p3**:
 
 ## Return value

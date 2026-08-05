@@ -12,5 +12,5 @@ void SET_CARGOBOB_PICKUP_MAGNET_FALLOFF(Vehicle vehicle, float p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:

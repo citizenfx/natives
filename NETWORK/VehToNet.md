@@ -15,6 +15,6 @@ calls from vehicle to net.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

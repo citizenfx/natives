@@ -11,7 +11,7 @@ Ped CREATE_RANDOM_PED_AS_DRIVER(Vehicle vehicle, BOOL returnHandle);
 
 ## Parameters
 
-* **vehicle**: 
-* **returnHandle**: 
+* **vehicle**:
+* **returnHandle**:
 
 ## Return value

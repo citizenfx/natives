@@ -20,8 +20,8 @@ UI::_0xD202B92CBF1D816F(1, 20, "Who you trynna get crazy with, ese? Don't you kn
 
 ## Parameters
 
-* **eType**: 
-* **iIcon**: 
-* **sTitle**: 
+* **eType**:
+* **iIcon**:
+* **sTitle**:
 
 ## Return value

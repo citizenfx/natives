@@ -12,6 +12,6 @@ BOOL _ARE_PLANE_WINGS_INTACT(Vehicle plane);
 
 ## Parameters
 
-* **plane**: 
+* **plane**:
 
 ## Return value

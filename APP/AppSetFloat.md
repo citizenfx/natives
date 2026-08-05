@@ -11,5 +11,5 @@ void APP_SET_FLOAT(char* property, float value);
 
 ## Parameters
 
-* **property**: 
-* **value**: 
+* **property**:
+* **value**:

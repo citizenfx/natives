@@ -12,5 +12,5 @@ void _SET_VEHICLE_UNK_DAMAGE_MULTIPLIER(Vehicle vehicle, float multiplier);
 
 ## Parameters
 
-* **vehicle**: 
-* **multiplier**: 
+* **vehicle**:
+* **multiplier**:

@@ -11,6 +11,6 @@ int GET_DLC_VEHICLE_FLAGS(int dlcVehicleIndex);
 
 ## Parameters
 
-* **dlcVehicleIndex**: 
+* **dlcVehicleIndex**:
 
 ## Return value

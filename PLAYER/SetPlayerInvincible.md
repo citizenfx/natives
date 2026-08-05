@@ -14,4 +14,4 @@ Make the player impervious to all forms of damage.
 ## Parameters
 
 * **player**: The player index.
-* **bInvincible**: 
+* **bInvincible**:

@@ -11,6 +11,6 @@ BOOL IS_IPL_ACTIVE(char* iplName);
 
 ## Parameters
 
-* **iplName**: 
+* **iplName**:
 
 ## Return value

@@ -11,7 +11,7 @@ BOOL NETWORK_CLAN_GET_MEMBERSHIP_DESC(int* memberDesc, int p1);
 
 ## Parameters
 
-* **memberDesc**: 
-* **p1**: 
+* **memberDesc**:
+* **p1**:
 
 ## Return value

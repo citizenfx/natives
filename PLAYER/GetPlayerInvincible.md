@@ -15,7 +15,7 @@ You should use [`GET_PLAYER_INVINCIBLE_2`](#_0xF2E3912B) to get both [`SET_PLAYE
 
 ## Parameters
 
-* **player**: The player index 
+* **player**: The player index
 
 ## Return value
 

@@ -68,7 +68,7 @@ enum eVehicleModType
 
 ## Parameters
 
-* **vehicle**: 
-* **modType**: 
-* **modIndex**: 
-* **customTires**: 
+* **vehicle**:
+* **modType**:
+* **modIndex**:
+* **customTires**:

@@ -12,6 +12,6 @@ float GET_FINAL_RENDERED_IN_WHEN_FRIENDLY_FOV(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

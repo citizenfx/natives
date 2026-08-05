@@ -15,6 +15,6 @@ I'm pretty sure the parameter is the camera as usual, but I am not certain so I'
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

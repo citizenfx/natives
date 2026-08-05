@@ -11,6 +11,6 @@ void NETWORK_HANDLE_FROM_FRIEND(int friendIndex, int* networkHandle, int bufferS
 
 ## Parameters
 
-* **friendIndex**: 
-* **networkHandle**: 
-* **bufferSize**: 
+* **friendIndex**:
+* **networkHandle**:
+* **bufferSize**:

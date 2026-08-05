@@ -12,5 +12,5 @@ void NETWORK_INITIALIZE_CASH(int wallet, int bank);
 
 ## Parameters
 
-* **wallet**: 
-* **bank**: 
+* **wallet**:
+* **bank**:

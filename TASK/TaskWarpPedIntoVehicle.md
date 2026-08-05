@@ -38,7 +38,7 @@ if not IsModelInCdimage(modelHash) then
 end
 
 -- Request the model and wait for it to load
-RequestModel(modelHash)  
+RequestModel(modelHash)
 repeat
     Wait(0)
 until HasModelLoaded(modelHash)
@@ -48,7 +48,7 @@ local coordsPlayer, heading = GetEntityCoords(playerPed), 0.0
 local vehicle = CreateVehicle(modelHash, coordsPlayer, heading, true, false)
 
 -- Define the seat index for the Ped (e.g., -1 for the driver's seat)
-local seatIndex = -1  
+local seatIndex = -1
 
 -- Check if the vehicle exists and the player is alive
 if not DoesEntityExist(vehicle) or IsEntityDead(playerPed) then

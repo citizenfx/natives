@@ -21,6 +21,6 @@ NativeDB Added Parameter 4: Any p3
 
 ## Parameters
 
-* **player**: 
-* **normalizedValue**: 
-* **p2**: 
+* **player**:
+* **normalizedValue**:
+* **p2**:

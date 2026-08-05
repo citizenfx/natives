@@ -23,7 +23,7 @@ typedef struct
 
 ## Parameters
 
-* **ped**: 
-* **headBlendData**: 
+* **ped**:
+* **headBlendData**:
 
 ## Return value

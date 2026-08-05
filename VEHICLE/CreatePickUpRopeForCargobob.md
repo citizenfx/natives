@@ -10,17 +10,17 @@ aliases: ["_ENABLE_CARGOBOB_HOOK"]
 void CREATE_PICK_UP_ROPE_FOR_CARGOBOB(Vehicle cargobob, int state);
 ```
 
-Drops the Hook/Magnet on a cargobob  
+Drops the Hook/Magnet on a cargobob
 
 ```c
-enum eCargobobHook  
-{  
-	CARGOBOB_HOOK = 0,  
-	CARGOBOB_MAGNET = 1,  
-};  
+enum eCargobobHook
+{
+	CARGOBOB_HOOK = 0,
+	CARGOBOB_MAGNET = 1,
+};
 ```
 
 ## Parameters
 
-* **cargobob**: 
-* **state**: 
+* **cargobob**:
+* **state**:

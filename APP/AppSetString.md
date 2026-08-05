@@ -11,5 +11,5 @@ void APP_SET_STRING(char* property, char* value);
 
 ## Parameters
 
-* **property**: 
-* **value**: 
+* **property**:
+* **value**:

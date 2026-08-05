@@ -16,7 +16,7 @@ Returns true if bank balance + wallet balance >= amount.
 
 ## Parameters
 
-* **amount**: 
-* **characterSlot**: 
+* **amount**:
+* **characterSlot**:
 
 ## Return value

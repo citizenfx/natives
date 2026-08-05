@@ -11,6 +11,6 @@ BOOL IS_VALID_INTERIOR(int interior);
 
 ## Parameters
 
-* **interior**: 
+* **interior**:
 
 ## Return value

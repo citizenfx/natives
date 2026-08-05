@@ -12,6 +12,6 @@ int _GET_WEAPON_COMPONENT_VARIANT_EXTRA_COMPONENT_COUNT(cs_type(Any) Hash compon
 
 ## Parameters
 
-* **componentHash**: 
+* **componentHash**:
 
 ## Return value

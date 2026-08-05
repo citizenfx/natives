@@ -15,5 +15,5 @@ This has not yet been tested - it's just an assumption of what the types could b
 
 ## Parameters
 
-* **vehicle**: 
-* **state**: 
+* **vehicle**:
+* **state**:

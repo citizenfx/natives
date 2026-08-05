@@ -14,6 +14,6 @@ Disables selecting the given weapon. Ped isn't forced to put the gun away. Howev
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **toggle**: 
+* **ped**:
+* **weaponHash**:
+* **toggle**:

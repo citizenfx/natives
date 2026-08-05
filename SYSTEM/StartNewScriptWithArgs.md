@@ -16,9 +16,9 @@ Pass pointer to struct of args in p1, size of struct goes into p2
 
 ## Parameters
 
-* **scriptName**: 
-* **args**: 
-* **argCount**: 
-* **stackSize**: 
+* **scriptName**:
+* **args**:
+* **argCount**:
+* **stackSize**:
 
 ## Return value

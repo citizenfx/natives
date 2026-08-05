@@ -11,5 +11,5 @@ void SET_PED_STEERS_AROUND_OBJECTS(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

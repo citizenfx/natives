@@ -16,7 +16,7 @@ bufferSize is 35 in the scripts.
 
 ## Parameters
 
-* **clanDesc**: 
-* **bufferSize**: 
+* **clanDesc**:
+* **bufferSize**:
 
 ## Return value

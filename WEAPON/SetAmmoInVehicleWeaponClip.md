@@ -15,6 +15,6 @@ NativeDB Introduced: v3407
 
 ## Parameters
 
-* **vehicle**: 
-* **seat**: 
-* **ammo**: 
+* **vehicle**:
+* **seat**:
+* **ammo**:

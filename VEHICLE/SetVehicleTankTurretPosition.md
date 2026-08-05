@@ -12,6 +12,6 @@ void SET_VEHICLE_TANK_TURRET_POSITION(Vehicle vehicle, float position, BOOL p2);
 
 ## Parameters
 
-* **vehicle**: 
-* **position**: 
-* **p2**: 
+* **vehicle**:
+* **position**:
+* **p2**:

@@ -11,6 +11,6 @@ int GET_ROPE_VERTEX_COUNT(int ropeId);
 
 ## Parameters
 
-* **ropeId**: 
+* **ropeId**:
 
 ## Return value

@@ -11,6 +11,6 @@ Vector3 GET_CAM_COORD(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

@@ -12,6 +12,6 @@ Any* DATAARRAY_ADD_DICT(Any* arrayData);
 
 ## Parameters
 
-* **arrayData**: 
+* **arrayData**:
 
 ## Return value

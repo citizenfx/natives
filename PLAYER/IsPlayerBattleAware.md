@@ -16,6 +16,6 @@ Returns true if an unk value is greater than 0.0f
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

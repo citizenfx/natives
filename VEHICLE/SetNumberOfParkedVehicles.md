@@ -11,6 +11,6 @@ cs_type(Any) void SET_NUMBER_OF_PARKED_VEHICLES(int value);
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

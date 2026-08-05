@@ -15,6 +15,6 @@ For any vehicles without the above flags, the native seems to only return `1` if
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

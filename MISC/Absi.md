@@ -11,6 +11,6 @@ int ABSI(int value);
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

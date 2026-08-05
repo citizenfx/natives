@@ -12,8 +12,8 @@ BOOL GET_MINIMAP_FOW_COORDINATE_IS_REVEALED(float x, float y, float z);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

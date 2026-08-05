@@ -20,5 +20,5 @@ last param isnt a toggle
 
 ## Parameters
 
-* **textureDict**: 
-* **p1**: 
+* **textureDict**:
+* **p1**:

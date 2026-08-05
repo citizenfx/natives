@@ -16,6 +16,6 @@ All presets can be found in common\data\ui\uiscenes.meta
 
 ## Parameters
 
-* **presetName**: 
+* **presetName**:
 
 ## Return value

@@ -25,6 +25,6 @@ Calling this will also set the last saved string hash to zero.
 
 ## Parameters
 
-* **hash**: 
+* **hash**:
 
 ## Return value

@@ -12,5 +12,5 @@ void PLAYSTATS_BACKGROUND_SCRIPT_ACTION(char* action, int value);
 
 ## Parameters
 
-* **action**: 
-* **value**: 
+* **action**:
+* **value**:

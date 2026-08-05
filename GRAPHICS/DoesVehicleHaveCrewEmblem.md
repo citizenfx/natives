@@ -12,7 +12,7 @@ BOOL DOES_VEHICLE_HAVE_CREW_EMBLEM(Vehicle vehicle, int p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:
 
 ## Return value

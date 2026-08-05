@@ -12,6 +12,6 @@ BOOL IS_MP_GAMER_TAG_FREE(int gamerTagId);
 
 ## Parameters
 
-* **gamerTagId**: 
+* **gamerTagId**:
 
 ## Return value

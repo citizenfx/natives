@@ -12,6 +12,6 @@ void SET_GPS_CUSTOM_ROUTE_RENDER(BOOL toggle, int radarThickness, int mapThickne
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:
 * **radarThickness**: The width of the GPS route on the radar
 * **mapThickness**: The width of the GPS route on the map

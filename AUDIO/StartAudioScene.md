@@ -16,6 +16,6 @@ List of all usable scene names found in b617d. Sorted alphabetically and identic
 
 ## Parameters
 
-* **scene**: 
+* **scene**:
 
 ## Return value

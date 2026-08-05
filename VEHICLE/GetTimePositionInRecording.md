@@ -15,6 +15,6 @@ Can be used with GET_TOTAL_DURATION_OF_VEHICLE_RECORDING{_ID} to compute a perce
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

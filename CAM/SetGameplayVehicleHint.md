@@ -13,11 +13,11 @@ Focuses the camera on the specified vehicle.
 
 ## Parameters
 
-* **vehicle**: The vehicle to focus on. 
+* **vehicle**: The vehicle to focus on.
 * **offsetX**: Position offset X
 * **offsetY**: Position offset Y
 * **offsetZ**: Position offset Z
-* **p4**: 
+* **p4**:
 * **time**: Effect duration
 * **easeInTime**: Effect fade in duration
 * **easeOutTime**: EFfect fade out duration

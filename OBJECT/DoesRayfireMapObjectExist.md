@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-aliases: ["0x52AF537A0C5B8AAD", "_DOES_DES_OBJECT_EXIST"]
+aliases: ["0x52AF537A0C5B8AAD","_DOES_DES_OBJECT_EXIST"]
 ---
 
 ## DOES_RAYFIRE_MAP_OBJECT_EXIST
@@ -16,6 +16,6 @@ Returns true if a destructible object with this handle exists, false otherwise.
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

@@ -12,6 +12,6 @@ float GET_LOCKON_DISTANCE_OF_CURRENT_PED_WEAPON(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

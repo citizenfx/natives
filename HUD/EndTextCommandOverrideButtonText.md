@@ -12,4 +12,4 @@ void END_TEXT_COMMAND_OVERRIDE_BUTTON_TEXT(cs_type(BOOL) int buttonIndex);
 
 ## Parameters
 
-* **buttonIndex**: Index of the instructional button 
+* **buttonIndex**: Index of the instructional button

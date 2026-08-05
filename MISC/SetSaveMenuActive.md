@@ -15,4 +15,4 @@ ignoreVehicle - bypasses vehicle check of the local player (it will not open if 
 
 ## Parameters
 
-* **ignoreVehicle**: 
+* **ignoreVehicle**:

@@ -11,8 +11,8 @@ void TASK_VEHICLE_SHOOT_AT_COORD(Ped ped, float x, float y, float z, float p4);
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p4**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **p4**:

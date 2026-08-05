@@ -12,6 +12,6 @@ BOOL DATAFILE_UPDATE_SAVE_TO_CLOUD(BOOL* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

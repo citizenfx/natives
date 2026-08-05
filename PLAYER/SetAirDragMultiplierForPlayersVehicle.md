@@ -17,5 +17,5 @@ On PC the multiplier can be between 0.0f and 50.0f (inclusive).
 
 ## Parameters
 
-* **player**: 
-* **multiplier**: 
+* **player**:
+* **multiplier**:

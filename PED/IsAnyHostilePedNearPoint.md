@@ -12,10 +12,10 @@ BOOL IS_ANY_HOSTILE_PED_NEAR_POINT(Ped ped, float x, float y, float z, float rad
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
 
 ## Return value

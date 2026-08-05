@@ -11,5 +11,5 @@ void SET_DISABLE_AMBIENT_MELEE_MOVE(Player player, BOOL toggle);
 
 ## Parameters
 
-* **player**: 
-* **toggle**: 
+* **player**:
+* **toggle**:

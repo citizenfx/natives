@@ -20,7 +20,7 @@ This native requires more research - all information can be found inside of 'hud
 
 ## Parameters
 
-* **hudComponent**: 
-* **methodName**: 
+* **hudComponent**:
+* **methodName**:
 
 ## Return value

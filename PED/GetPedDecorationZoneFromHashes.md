@@ -26,8 +26,8 @@ enum ePedDecorationZone
 
 ## Parameters
 
-* **collection**: 
-* **overlay**: 
+* **collection**:
+* **overlay**:
 
 ## Return value
 

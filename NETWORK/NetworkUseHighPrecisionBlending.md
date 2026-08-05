@@ -16,5 +16,5 @@ Old name: _NETWORK_SET_NETWORK_ID_DYNAMIC
 
 ## Parameters
 
-* **netID**: 
-* **toggle**: 
+* **netID**:
+* **toggle**:

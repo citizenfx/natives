@@ -11,6 +11,6 @@ BOOL IS_VEHICLE_ATTACHED_TO_TRAILER(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

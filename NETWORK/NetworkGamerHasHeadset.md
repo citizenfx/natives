@@ -11,6 +11,6 @@ BOOL NETWORK_GAMER_HAS_HEADSET(Any* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

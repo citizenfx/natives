@@ -12,4 +12,4 @@ void SET_CAR_BOOT_OPEN(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

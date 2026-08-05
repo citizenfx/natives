@@ -12,5 +12,5 @@ void _SET_CHECKPOINT_ICON_SCALE(int checkpoint, float scale);
 
 ## Parameters
 
-* **checkpoint**: 
-* **scale**: 
+* **checkpoint**:
+* **scale**:

@@ -11,5 +11,5 @@ void NETWORK_RECEIVE_PLAYER_JOBSHARE_CASH(int value, int* networkHandle);
 
 ## Parameters
 
-* **value**: 
-* **networkHandle**: 
+* **value**:
+* **networkHandle**:

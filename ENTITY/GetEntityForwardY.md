@@ -15,6 +15,6 @@ Gets the Y-component of the entity's forward vector.
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

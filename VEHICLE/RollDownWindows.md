@@ -15,4 +15,4 @@ Roll down all the windows of the vehicle passed through the first parameter.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

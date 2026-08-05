@@ -19,6 +19,6 @@ Public Function isVehicleInBurnout(vh As Vehicle) As Boolean
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

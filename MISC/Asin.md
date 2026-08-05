@@ -11,7 +11,7 @@ float ASIN(float value);
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value
 

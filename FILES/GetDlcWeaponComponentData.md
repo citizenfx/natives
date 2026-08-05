@@ -32,8 +32,8 @@ char descLabel[64];
 
 ## Parameters
 
-* **dlcWeaponIndex**: 
-* **dlcWeapCompIndex**: 
-* **ComponentDataPtr**: 
+* **dlcWeaponIndex**:
+* **dlcWeapCompIndex**:
+* **ComponentDataPtr**:
 
 ## Return value

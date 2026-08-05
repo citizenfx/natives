@@ -16,8 +16,8 @@ Overriding ped badge texture to a passed texture. It's synced between players (e
 
 ## Parameters
 
-* **ped**: 
-* **txd**: 
-* **txn**: 
+* **ped**:
+* **txd**:
+* **txn**:
 
 ## Return value

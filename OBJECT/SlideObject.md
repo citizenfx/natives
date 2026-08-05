@@ -18,13 +18,13 @@ Has to be looped until it returns true.
 
 ## Parameters
 
-* **object**: 
-* **toX**: 
-* **toY**: 
-* **toZ**: 
-* **speedX**: 
-* **speedY**: 
-* **speedZ**: 
-* **collision**: 
+* **object**:
+* **toX**:
+* **toY**:
+* **toZ**:
+* **speedX**:
+* **speedY**:
+* **speedZ**:
+* **collision**:
 
 ## Return value

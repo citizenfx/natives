@@ -16,7 +16,7 @@ Sets the color of HUD_COLOUR_SCRIPT_VARIABLE
 
 ## Parameters
 
-* **r**: 
-* **g**: 
-* **b**: 
-* **a**: 
+* **r**:
+* **g**:
+* **b**:
+* **a**:

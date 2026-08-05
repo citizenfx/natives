@@ -11,6 +11,6 @@ BOOL IS_STREAMING_ADDITIONAL_TEXT(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

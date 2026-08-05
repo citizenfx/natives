@@ -12,14 +12,14 @@ BOOL GET_COORDS_OF_PROJECTILE_TYPE_IN_AREA(float x1, float y1, float z1, float x
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **projectileHash**: 
-* **projectilePos**: 
-* **ownedByPlayer**: 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **projectileHash**:
+* **projectilePos**:
+* **ownedByPlayer**:
 
 ## Return value

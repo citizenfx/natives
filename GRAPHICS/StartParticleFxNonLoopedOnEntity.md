@@ -21,17 +21,17 @@ however it uses -1 for the specified bone index, so it should be possible to sta
 
 ## Parameters
 
-* **effectName**: 
-* **entity**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
-* **scale**: 
-* **axisX**: 
-* **axisY**: 
-* **axisZ**: 
+* **effectName**:
+* **entity**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
+* **rotX**:
+* **rotY**:
+* **rotZ**:
+* **scale**:
+* **axisX**:
+* **axisY**:
+* **axisZ**:
 
 ## Return value

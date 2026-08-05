@@ -15,6 +15,6 @@ Gets the room hash key from the room that the specified entity is in. Each room 
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

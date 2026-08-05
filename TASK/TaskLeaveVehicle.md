@@ -23,6 +23,6 @@ Others to be tried out: 320, 512, 131072.
 
 ## Parameters
 
-* **ped**: 
-* **vehicle**: 
-* **flags**: 
+* **ped**:
+* **vehicle**:
+* **flags**:

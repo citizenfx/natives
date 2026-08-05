@@ -12,9 +12,9 @@ void _ATTACH_ENTITY_BONE_TO_ENTITY_BONE_PHYSICALLY(Entity entity1, Entity entity
 
 ## Parameters
 
-* **entity1**: 
-* **entity2**: 
-* **entityBone**: 
-* **entityBone2**: 
-* **p4**: 
-* **p5**: 
+* **entity1**:
+* **entity2**:
+* **entityBone**:
+* **entityBone2**:
+* **p4**:
+* **p5**:

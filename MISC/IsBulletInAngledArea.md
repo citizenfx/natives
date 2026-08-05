@@ -22,7 +22,7 @@ For projectiles, see: [`IS_PROJECTILE_TYPE_IN_ANGLED_AREA`](#_0xF0BC12401061DEA0
 * **y2**: Y dimension of the angled area 'extent'
 * **z2**: Z dimension of the angled area 'extent'
 * **width**: Width of the angled area
-* **ownedByPlayer**: 
+* **ownedByPlayer**:
 
 ## Return value
 

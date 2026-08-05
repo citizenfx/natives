@@ -20,5 +20,5 @@ struct Outfit_s
 
 ## Parameters
 
-* **outfitIndex**: 
-* **outfit**: 
+* **outfitIndex**:
+* **outfit**:

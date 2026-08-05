@@ -12,5 +12,5 @@ void ADD_TCMODIFIER_OVERRIDE(char* modifierName1, char* modifierName2);
 
 ## Parameters
 
-* **modifierName1**: 
-* **modifierName2**: 
+* **modifierName1**:
+* **modifierName2**:

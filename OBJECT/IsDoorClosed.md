@@ -11,6 +11,6 @@ BOOL IS_DOOR_CLOSED(Hash doorHash);
 
 ## Parameters
 
-* **doorHash**: 
+* **doorHash**:
 
 ## Return value

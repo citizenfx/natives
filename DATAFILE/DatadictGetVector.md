@@ -12,7 +12,7 @@ Vector3 DATADICT_GET_VECTOR(Any* objectData, char* key);
 
 ## Parameters
 
-* **objectData**: 
-* **key**: 
+* **objectData**:
+* **key**:
 
 ## Return value

@@ -15,7 +15,7 @@ currently in the process of entering a vehicle (a specific stage check for `CTas
 ## Parameters
 
 * **ped**: The ped to check.
-* **atGetIn**: `true` to also consider attempting to enter a vehicle. 
+* **atGetIn**: `true` to also consider attempting to enter a vehicle.
 
 ## Return value
 

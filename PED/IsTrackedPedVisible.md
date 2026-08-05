@@ -16,6 +16,6 @@ Target needs to be tracked.. won't work otherwise.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

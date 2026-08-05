@@ -10,7 +10,7 @@ aliases: ["_ENABLE_MP_DLC_MAPS","_USE_FREEMODE_MAP_BEHAVIOR","_LOWER_MAP_PROP_DE
 void SET_INSTANCE_PRIORITY_MODE(cs_type(BOOL) int toggle);
 ```
 
-Sets the maximum prop density and changes a loading screen flag from 'loading story mode' to 'loading GTA Online'. It causes a loading screen to show as it reloads map data.  
+Sets the maximum prop density and changes a loading screen flag from 'loading story mode' to 'loading GTA Online'. It causes a loading screen to show as it reloads map data.
 
 ## Parameters
 

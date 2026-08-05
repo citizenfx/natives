@@ -11,8 +11,8 @@ void FADE_DECALS_IN_RANGE(cs_type(Any) float x, cs_type(Any) float y, cs_type(An
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
 * **duration**: A duration in seconds.

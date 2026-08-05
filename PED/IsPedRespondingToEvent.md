@@ -11,7 +11,7 @@ BOOL IS_PED_RESPONDING_TO_EVENT(Ped ped, Any event);
 
 ## Parameters
 
-* **ped**: 
-* **event**: 
+* **ped**:
+* **event**:
 
 ## Return value

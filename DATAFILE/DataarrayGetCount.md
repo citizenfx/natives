@@ -12,6 +12,6 @@ int DATAARRAY_GET_COUNT(Any* arrayData);
 
 ## Parameters
 
-* **arrayData**: 
+* **arrayData**:
 
 ## Return value

@@ -15,7 +15,7 @@ makes ped parachute to coords x y z. Works well with PATHFIND::GET_SAFE_COORD_FO
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:

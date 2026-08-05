@@ -12,7 +12,7 @@ float DATADICT_GET_FLOAT(Any* objectData, char* key);
 
 ## Parameters
 
-* **objectData**: 
-* **key**: 
+* **objectData**:
+* **key**:
 
 ## Return value

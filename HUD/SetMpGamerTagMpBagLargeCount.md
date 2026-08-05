@@ -16,5 +16,5 @@ displays wanted star above head
 
 ## Parameters
 
-* **gamerTagId**: 
-* **count**: 
+* **gamerTagId**:
+* **count**:

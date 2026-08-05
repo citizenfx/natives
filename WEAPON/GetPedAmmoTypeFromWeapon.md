@@ -20,7 +20,7 @@ Use 0xF489B44DD5AF4BD9 if you always want AMMO_PISTOL.
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
+* **ped**:
+* **weaponHash**:
 
 ## Return value

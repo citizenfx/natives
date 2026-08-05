@@ -11,7 +11,7 @@ BOOL IS_ENTITY_TOUCHING_ENTITY(Entity entity, Entity targetEntity);
 
 ## Parameters
 
-* **entity**: 
-* **targetEntity**: 
+* **entity**:
+* **targetEntity**:
 
 ## Return value

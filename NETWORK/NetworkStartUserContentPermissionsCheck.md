@@ -16,6 +16,6 @@ Always returns -1. Seems to be XB1 specific.
 
 ## Parameters
 
-* **netHandle**: 
+* **netHandle**:
 
 ## Return value

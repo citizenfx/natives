@@ -21,5 +21,5 @@ STREAMING::REQUEST_MODELS_IN_ROOM(l_13BC, "limbo");
 
 ## Parameters
 
-* **interior**: 
-* **roomName**: 
+* **interior**:
+* **roomName**:

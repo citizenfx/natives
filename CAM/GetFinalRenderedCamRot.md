@@ -12,6 +12,6 @@ Vector3 GET_FINAL_RENDERED_CAM_ROT(int rotationOrder);
 
 ## Parameters
 
-* **rotationOrder**: 
+* **rotationOrder**:
 
 ## Return value

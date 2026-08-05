@@ -11,4 +11,4 @@ void PULSE_BLIP(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:

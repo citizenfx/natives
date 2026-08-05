@@ -16,11 +16,11 @@ This function returns the value 100000.0 over long distances, seems to be a fail
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
 
 ## Return value

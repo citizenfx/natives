@@ -14,7 +14,7 @@ Checks if the friendDataIndex in the friend data manager contains the data for t
 
 ## Parameters
 
-* **friendDataIndex**: 
-* **networkHandle**: 
+* **friendDataIndex**:
+* **networkHandle**:
 
 ## Return value

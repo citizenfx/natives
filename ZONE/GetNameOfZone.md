@@ -108,8 +108,8 @@ ISHeist = Cayo Perico Island
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

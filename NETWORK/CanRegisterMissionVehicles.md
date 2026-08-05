@@ -11,6 +11,6 @@ BOOL CAN_REGISTER_MISSION_VEHICLES(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:
 
 ## Return value

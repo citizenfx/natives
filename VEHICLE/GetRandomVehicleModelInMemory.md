@@ -18,6 +18,6 @@ successIndicator: 0 if success, -1 if failed
 
 ## Parameters
 
-* **p0**: 
-* **modelHash**: 
-* **successIndicator**: 
+* **p0**:
+* **modelHash**:
+* **successIndicator**:

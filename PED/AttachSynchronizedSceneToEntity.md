@@ -11,6 +11,6 @@ void ATTACH_SYNCHRONIZED_SCENE_TO_ENTITY(int sceneID, Entity entity, int boneInd
 
 ## Parameters
 
-* **sceneID**: 
-* **entity**: 
-* **boneIndex**: 
+* **sceneID**:
+* **entity**:
+* **boneIndex**:

@@ -11,6 +11,6 @@ int FLOOR(float value);
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

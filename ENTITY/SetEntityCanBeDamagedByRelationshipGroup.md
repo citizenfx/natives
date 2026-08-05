@@ -11,6 +11,6 @@ void SET_ENTITY_CAN_BE_DAMAGED_BY_RELATIONSHIP_GROUP(Entity entity, BOOL bCanBeD
 
 ## Parameters
 
-* **entity**: 
-* **bCanBeDamaged**: 
-* **relGroup**: 
+* **entity**:
+* **bCanBeDamaged**:
+* **relGroup**:

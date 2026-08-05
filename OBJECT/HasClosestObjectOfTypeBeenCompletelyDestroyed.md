@@ -12,11 +12,11 @@ BOOL HAS_CLOSEST_OBJECT_OF_TYPE_BEEN_COMPLETELY_DESTROYED(float x, float y, floa
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **modelHash**: 
-* **p5**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **modelHash**:
+* **p5**:
 
 ## Return value

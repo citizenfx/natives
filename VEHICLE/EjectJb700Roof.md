@@ -12,7 +12,7 @@ void _EJECT_JB700_ROOF(Vehicle vehicle, float x, float y, float z);
 
 ## Parameters
 
-* **vehicle**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **vehicle**:
+* **x**:
+* **y**:
+* **z**:

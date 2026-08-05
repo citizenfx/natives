@@ -15,7 +15,7 @@ gadgetHash - was always 0xFBAB5776 ("GADGET_PARACHUTE").
 
 ## Parameters
 
-* **ped**: 
-* **gadgetHash**: 
+* **ped**:
+* **gadgetHash**:
 
 ## Return value

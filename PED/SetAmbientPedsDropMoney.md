@@ -12,4 +12,4 @@ void SET_AMBIENT_PEDS_DROP_MONEY(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

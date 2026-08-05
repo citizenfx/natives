@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-aliases: ["0x1FD09E7390A74D54", "_SET_VEHICLE_LIGHTS_MODE"]
+aliases: ["0x1FD09E7390A74D54","_SET_VEHICLE_LIGHTS_MODE"]
 ---
 
 ## SET_VEHICLE_HEADLIGHT_SHADOWS
@@ -24,7 +24,7 @@ enum eVehicleHeadlightShadowFlags {
     HEADLIGHTS_CAST_DYNAMIC_SHADOWS = 1,
     // Always On (Lights can be toggled between normal and high beams)
     HEADLIGHTS_CAST_STATIC_SHADOWS = 2,
-    HEADLIGHTS_CAST_FULL_SHADOWS = 3 
+    HEADLIGHTS_CAST_FULL_SHADOWS = 3
 };
 ```
 

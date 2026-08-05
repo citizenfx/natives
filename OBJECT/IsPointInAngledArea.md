@@ -9,9 +9,9 @@ ns: OBJECT
 BOOL IS_POINT_IN_ANGLED_AREA(float xPos, float yPos, float zPos, float x1, float y1, float z1, float x2, float y2, float z2, float width, BOOL p10, BOOL includez);
 ```
 
-An **angled area** is an X-Z oriented rectangle with three parameters: 
+An **angled area** is an X-Z oriented rectangle with three parameters:
 
-1. **origin**: the mid-point along a base edge of the rectangle; 
+1. **origin**: the mid-point along a base edge of the rectangle;
 2. **extent**: the mid-point of opposite base edge on the other Z;
 3. **width**: the length of the base edge; (named derived from logging strings ``CNetworkRoadNodeWorldStateData``).
 

@@ -11,4 +11,4 @@ void ADD_VEHICLE_UPSIDEDOWN_CHECK(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

@@ -16,9 +16,9 @@ An alternative to TASK::TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP. Makes the ped w
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **distance**: 
-* **duration**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **distance**:
+* **duration**:

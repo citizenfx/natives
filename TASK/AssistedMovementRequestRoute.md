@@ -15,4 +15,4 @@ Routes: "1_FIBStairs", "2_FIBStairs", "3_FIBStairs", "4_FIBStairs", "5_FIBStairs
 
 ## Parameters
 
-* **route**: 
+* **route**:

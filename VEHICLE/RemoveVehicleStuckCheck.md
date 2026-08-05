@@ -11,4 +11,4 @@ void REMOVE_VEHICLE_STUCK_CHECK(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

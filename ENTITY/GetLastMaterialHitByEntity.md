@@ -11,6 +11,6 @@ Hash GET_LAST_MATERIAL_HIT_BY_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

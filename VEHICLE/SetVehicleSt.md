@@ -26,5 +26,5 @@ void func_1338(int iParam0)//Position
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

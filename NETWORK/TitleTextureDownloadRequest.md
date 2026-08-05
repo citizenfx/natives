@@ -12,8 +12,8 @@ int TITLE_TEXTURE_DOWNLOAD_REQUEST(char* FilePath, char* Name, BOOL p2);
 
 ## Parameters
 
-* **FilePath**: 
-* **Name**: 
-* **p2**: 
+* **FilePath**:
+* **Name**:
+* **p2**:
 
 ## Return value

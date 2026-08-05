@@ -12,7 +12,7 @@ BOOL NETWORK_ACCESS_TUNABLE_BOOL_HASH(Hash tunableContext, Hash tunableName);
 
 ## Parameters
 
-* **tunableContext**: 
-* **tunableName**: 
+* **tunableContext**:
+* **tunableName**:
 
 ## Return value

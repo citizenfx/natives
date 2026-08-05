@@ -12,6 +12,6 @@ int GET_SHOP_PED_APPAREL_VARIANT_COMPONENT_COUNT(Hash componentHash);
 
 ## Parameters
 
-* **componentHash**: 
+* **componentHash**:
 
 ## Return value

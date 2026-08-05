@@ -17,6 +17,6 @@ GET_VEHICLE_*
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

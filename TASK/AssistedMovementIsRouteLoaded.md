@@ -11,6 +11,6 @@ BOOL ASSISTED_MOVEMENT_IS_ROUTE_LOADED(char* route);
 
 ## Parameters
 
-* **route**: 
+* **route**:
 
 ## Return value

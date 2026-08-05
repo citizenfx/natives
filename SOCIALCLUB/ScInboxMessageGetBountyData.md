@@ -12,7 +12,7 @@ BOOL _SC_INBOX_MESSAGE_GET_BOUNTY_DATA(int index, int* outData);
 
 ## Parameters
 
-* **index**: 
-* **outData**: 
+* **index**:
+* **outData**:
 
 ## Return value

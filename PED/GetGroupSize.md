@@ -15,6 +15,6 @@ p1 may be a BOOL representing whether or not the group even exists
 
 ## Parameters
 
-* **groupID**: 
-* **unknown**: 
-* **sizeInMembers**: 
+* **groupID**:
+* **unknown**:
+* **sizeInMembers**:

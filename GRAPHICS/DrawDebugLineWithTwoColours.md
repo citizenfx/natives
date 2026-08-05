@@ -15,17 +15,17 @@ NOTE: Debugging functions are not present in the retail version of the game.
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **r1**: 
-* **g1**: 
-* **b1**: 
-* **r2**: 
-* **g2**: 
-* **b2**: 
-* **alpha1**: 
-* **alpha2**: 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **r1**:
+* **g1**:
+* **b1**:
+* **r2**:
+* **g2**:
+* **b2**:
+* **alpha1**:
+* **alpha2**:

@@ -11,6 +11,6 @@ BOOL NETWORK_HAS_CONTROL_OF_DOOR(Hash doorHash);
 
 ## Parameters
 
-* **doorHash**: 
+* **doorHash**:
 
 ## Return value

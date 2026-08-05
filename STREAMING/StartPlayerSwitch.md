@@ -10,13 +10,13 @@ void START_PLAYER_SWITCH(Ped from, Ped to, int flags, int switchType);
 ```
 
 ```c
-enum ePlayerSwitchType  
-{  
+enum ePlayerSwitchType
+{
 	SWITCH_TYPE_AUTO = 0,
 	SWITCH_TYPE_LONG = 1,
 	SWITCH_TYPE_MEDIUM = 2,
 	SWITCH_TYPE_SHORT = 3
-};  
+};
 ```
 
 ```c
@@ -42,7 +42,7 @@ enum eSwitchFlags {
 
 ## Parameters
 
-* **from**: 
-* **to**: 
+* **from**:
+* **to**:
 * **flags**: Refer to `eSwitchFlags`
 * **switchType**: Refer to `ePlayerSwitchType`

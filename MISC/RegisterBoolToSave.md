@@ -11,5 +11,5 @@ void REGISTER_BOOL_TO_SAVE(Any* p0, char* name);
 
 ## Parameters
 
-* **p0**: 
-* **name**: 
+* **p0**:
+* **name**:

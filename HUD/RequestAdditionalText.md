@@ -15,5 +15,5 @@ Request a gxt into the passed slot.
 
 ## Parameters
 
-* **gxt**: 
-* **slot**: 
+* **gxt**:
+* **slot**:

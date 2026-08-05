@@ -11,6 +11,6 @@ BOOL _0xAE3FEE8709B39DCB(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

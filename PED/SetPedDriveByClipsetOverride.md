@@ -11,5 +11,5 @@ void SET_PED_DRIVE_BY_CLIPSET_OVERRIDE(Ped ped, char* clipset);
 
 ## Parameters
 
-* **ped**: 
-* **clipset**: 
+* **ped**:
+* **clipset**:

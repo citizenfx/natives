@@ -12,8 +12,8 @@ BOOL _NETWORK_REGISTER_TUNABLE_BOOL_HASH(cs_type(Any) Hash contextHash, cs_type(
 
 ## Parameters
 
-* **contextHash**: 
-* **nameHash**: 
-* **value**: 
+* **contextHash**:
+* **nameHash**:
+* **value**:
 
 ## Return value

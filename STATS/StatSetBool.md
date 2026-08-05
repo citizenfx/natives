@@ -16,8 +16,8 @@ Example:
 
 ## Parameters
 
-* **statName**: 
-* **value**: 
-* **save**: 
+* **statName**:
+* **value**:
+* **save**:
 
 ## Return value

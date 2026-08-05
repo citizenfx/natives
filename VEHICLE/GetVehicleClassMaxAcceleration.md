@@ -11,6 +11,6 @@ float GET_VEHICLE_CLASS_MAX_ACCELERATION(int vehicleClass);
 
 ## Parameters
 
-* **vehicleClass**: 
+* **vehicleClass**:
 
 ## Return value

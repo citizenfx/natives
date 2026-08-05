@@ -20,4 +20,4 @@ Right-Justify requires SET_TEXT_WRAP, otherwise it will draw to the far right of
 
 ## Parameters
 
-* **justifyType**: 
+* **justifyType**:

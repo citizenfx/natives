@@ -12,6 +12,6 @@ BOOL NETWORK_HAS_CACHED_PLAYER_HEAD_BLEND_DATA(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

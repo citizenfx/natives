@@ -1,6 +1,6 @@
 ---
 ns: PED
-aliases: [ "0xB8B52E498014F5B0" ]
+aliases: ["0xB8B52E498014F5B0"]
 ---
 
 ## IS_PED_SHELTERED

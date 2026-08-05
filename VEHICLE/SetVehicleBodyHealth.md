@@ -15,5 +15,5 @@ p2 often set to 1000.0 in the decompiled scripts.
 
 ## Parameters
 
-* **vehicle**: 
-* **value**: 
+* **vehicle**:
+* **value**:

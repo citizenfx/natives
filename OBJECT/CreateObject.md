@@ -44,7 +44,7 @@ end
 local obj = CreateObject(modelHash, vector3(0.0, 0.0, 0.0), true)
 ```
 
-```js  
+```js
 async function Main() {
     const modelHash = GetHashKey("prop_weed_01");
 

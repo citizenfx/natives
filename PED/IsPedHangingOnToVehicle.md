@@ -11,6 +11,6 @@ BOOL IS_PED_HANGING_ON_TO_VEHICLE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

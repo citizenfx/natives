@@ -11,4 +11,4 @@ void _0x03300B57FCAC6DDB(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

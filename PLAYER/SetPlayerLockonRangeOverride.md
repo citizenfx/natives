@@ -15,5 +15,5 @@ Affects the range of auto aim target.
 
 ## Parameters
 
-* **player**: 
-* **range**: 
+* **player**:
+* **range**:

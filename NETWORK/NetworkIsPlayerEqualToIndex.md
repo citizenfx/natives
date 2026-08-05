@@ -16,7 +16,7 @@ NETWORK_ARE_*
 
 ## Parameters
 
-* **player**: 
-* **index**: 
+* **player**:
+* **index**:
 
 ## Return value

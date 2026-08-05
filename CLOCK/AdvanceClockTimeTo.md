@@ -11,6 +11,6 @@ void ADVANCE_CLOCK_TIME_TO(int hour, int minute, int second);
 
 ## Parameters
 
-* **hour**: 
-* **minute**: 
-* **second**: 
+* **hour**:
+* **minute**:
+* **second**:

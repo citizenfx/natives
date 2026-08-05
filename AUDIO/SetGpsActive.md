@@ -11,4 +11,4 @@ void SET_GPS_ACTIVE(BOOL active);
 
 ## Parameters
 
-* **active**: 
+* **active**:

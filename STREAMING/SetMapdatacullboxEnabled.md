@@ -18,5 +18,5 @@ Possible p0 values:
 
 ## Parameters
 
-* **name**: 
-* **toggle**: 
+* **name**:
+* **toggle**:

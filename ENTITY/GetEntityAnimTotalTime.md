@@ -20,8 +20,8 @@ return 20800.000000
 
 ## Parameters
 
-* **entity**: 
-* **animDict**: 
-* **animName**: 
+* **entity**:
+* **animDict**:
+* **animName**:
 
 ## Return value

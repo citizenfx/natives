@@ -12,4 +12,4 @@ void _NETWORK_EARN_FROM_GANG_PICKUP(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:

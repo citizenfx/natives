@@ -19,5 +19,5 @@ NativeDB Added Parameter 3: Any p2
 
 ## Parameters
 
-* **player**: 
-* **p2**: 
+* **player**:
+* **p2**:

@@ -11,15 +11,15 @@ BOOL IS_ENTITY_IN_AREA(Entity entity, float x1, float y1, float z1, float x2, fl
 
 ## Parameters
 
-* **entity**: 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **p7**: 
-* **p8**: 
-* **p9**: 
+* **entity**:
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **p7**:
+* **p8**:
+* **p9**:
 
 ## Return value

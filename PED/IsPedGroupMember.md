@@ -11,7 +11,7 @@ BOOL IS_PED_GROUP_MEMBER(Ped ped, int groupId);
 
 ## Parameters
 
-* **ped**: 
-* **groupId**: 
+* **ped**:
+* **groupId**:
 
 ## Return value

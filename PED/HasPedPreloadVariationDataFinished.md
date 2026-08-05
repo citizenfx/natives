@@ -12,6 +12,6 @@ BOOL HAS_PED_PRELOAD_VARIATION_DATA_FINISHED(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

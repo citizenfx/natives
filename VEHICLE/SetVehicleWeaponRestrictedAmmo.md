@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-aliases: ["0x44CD1F493DB2A0A6", "_SET_VEHICLE_WEAPON_CAPACITY"]
+aliases: ["0x44CD1F493DB2A0A6","_SET_VEHICLE_WEAPON_CAPACITY"]
 ---
 
 ## SET_VEHICLE_WEAPON_RESTRICTED_AMMO
@@ -10,9 +10,9 @@ aliases: ["0x44CD1F493DB2A0A6", "_SET_VEHICLE_WEAPON_CAPACITY"]
 void SET_VEHICLE_WEAPON_RESTRICTED_AMMO(Vehicle vehicle, int weaponIndex, int ammoCount);
 ```
 
-Sets a limited number of ammo for a particular vehicle weapon index on a vehicle.  
+Sets a limited number of ammo for a particular vehicle weapon index on a vehicle.
 
-Information about weapon indexes can be found in `handling.meta`. 
+Information about weapon indexes can be found in `handling.meta`.
 
 In the example given below, `uWeaponHash` defines weapon hashes for the vehicle. Each `<Item>` corresponds to an index starting from `0`.
 

@@ -11,6 +11,6 @@ Vector3 GET_HUD_COMPONENT_POSITION(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:
 
 ## Return value

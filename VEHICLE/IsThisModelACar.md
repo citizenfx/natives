@@ -15,6 +15,6 @@ To check if the model is an amphibious car, see gtaforums.com/topic/717612-v-scr
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

@@ -11,6 +11,6 @@ float GET_VEHICLE_MAX_TRACTION(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

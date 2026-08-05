@@ -44,7 +44,7 @@ All native script names: pastebin.com/K9adDsu4 and pastebin.com/yLNWicUi
 
 ## Parameters
 
-* **scriptName**: 
-* **stackSize**: 
+* **scriptName**:
+* **stackSize**:
 
 ## Return value

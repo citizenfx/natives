@@ -16,9 +16,9 @@ Gets current UTC time
 
 ## Parameters
 
-* **year**: 
-* **month**: 
-* **day**: 
-* **hour**: 
-* **minute**: 
-* **second**: 
+* **year**:
+* **month**:
+* **day**:
+* **hour**:
+* **minute**:
+* **second**:

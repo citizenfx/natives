@@ -16,7 +16,7 @@ min: 1.9f, max: 100.0f
 
 ## Parameters
 
-* **cargobob**: 
-* **length1**: 
-* **length2**: 
-* **state**: 
+* **cargobob**:
+* **length1**:
+* **length2**:
+* **state**:

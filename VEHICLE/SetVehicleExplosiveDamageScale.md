@@ -15,8 +15,8 @@ NativeDB Introduced: v3407
 
 ## Parameters
 
-* **vehicle**: 
-* **scale**: 
+* **vehicle**:
+* **scale**:
 
 ## Return value
 

@@ -12,8 +12,8 @@ BOOL UGC_QUERY_BY_CONTENT_ID(char* contentId, BOOL latestVersion, char* contentT
 
 ## Parameters
 
-* **contentId**: 
-* **latestVersion**: 
-* **contentTypeName**: 
+* **contentId**:
+* **latestVersion**:
+* **contentTypeName**:
 
 ## Return value

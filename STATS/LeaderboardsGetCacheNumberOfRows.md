@@ -12,6 +12,6 @@ int LEADERBOARDS_GET_CACHE_NUMBER_OF_ROWS(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

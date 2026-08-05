@@ -19,6 +19,6 @@ You don't have to be holding the melee-targetting button to be in this stance; y
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

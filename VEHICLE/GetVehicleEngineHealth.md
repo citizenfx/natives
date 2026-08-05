@@ -21,6 +21,6 @@ Maximum: 1000
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -16,6 +16,6 @@ Does nothing in singleplayer.
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

@@ -12,5 +12,5 @@ void _SET_CAMBERED_WHEELS_DISABLED(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

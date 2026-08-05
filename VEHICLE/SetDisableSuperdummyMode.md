@@ -12,5 +12,5 @@ void _SET_DISABLE_SUPERDUMMY_MODE(Vehicle vehicle, BOOL p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:

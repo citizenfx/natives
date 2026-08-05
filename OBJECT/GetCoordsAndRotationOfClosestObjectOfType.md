@@ -12,13 +12,13 @@ Any GET_COORDS_AND_ROTATION_OF_CLOSEST_OBJECT_OF_TYPE(float x, float y, float z,
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **modelHash**: 
-* **outPosition**: 
-* **outRotation**: 
-* **rotationOrder**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **modelHash**:
+* **outPosition**:
+* **outRotation**:
+* **rotationOrder**:
 
 ## Return value

@@ -12,5 +12,5 @@ void SET_CARGOBOB_PICKUP_MAGNET_STRENGTH(Vehicle cargobob, float strength);
 
 ## Parameters
 
-* **cargobob**: 
-* **strength**: 
+* **cargobob**:
+* **strength**:

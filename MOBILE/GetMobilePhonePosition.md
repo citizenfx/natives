@@ -11,4 +11,4 @@ void GET_MOBILE_PHONE_POSITION(Vector3* position);
 
 ## Parameters
 
-* **position**: 
+* **position**:

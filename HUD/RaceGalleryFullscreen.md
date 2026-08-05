@@ -17,4 +17,4 @@ If toggle is false, the map is shown in normal mode
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

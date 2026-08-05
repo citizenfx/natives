@@ -17,4 +17,4 @@ Works only ~200 meters around the player.
 
 ## Parameters
 
-* **intensity**: 
+* **intensity**:

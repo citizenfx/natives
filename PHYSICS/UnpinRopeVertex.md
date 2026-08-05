@@ -11,7 +11,7 @@ cs_type(Any) void UNPIN_ROPE_VERTEX(int ropeId, int vertex);
 
 ## Parameters
 
-* **ropeId**: 
-* **vertex**: 
+* **ropeId**:
+* **vertex**:
 
 ## Return value

@@ -17,6 +17,6 @@ The result is a value from 0-1, where 0 is fresh paint.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

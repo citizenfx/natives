@@ -11,6 +11,6 @@ BOOL NETWORK_IS_FRIEND(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

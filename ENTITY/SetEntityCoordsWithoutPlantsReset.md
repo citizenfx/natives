@@ -12,11 +12,11 @@ void SET_ENTITY_COORDS_WITHOUT_PLANTS_RESET(Entity entity, float xPos, float yPo
 
 ## Parameters
 
-* **entity**: 
-* **xPos**: 
-* **yPos**: 
-* **zPos**: 
-* **alive**: 
-* **deadFlag**: 
-* **ragdollFlag**: 
-* **clearArea**: 
+* **entity**:
+* **xPos**:
+* **yPos**:
+* **zPos**:
+* **alive**:
+* **deadFlag**:
+* **ragdollFlag**:
+* **clearArea**:

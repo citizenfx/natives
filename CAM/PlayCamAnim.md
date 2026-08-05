@@ -19,16 +19,16 @@ p10 throughout all the X360 Scripts is always 2.
 
 ## Parameters
 
-* **cam**: 
-* **animName**: 
-* **animDictionary**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **p9**: 
-* **p10**: 
+* **cam**:
+* **animName**:
+* **animDictionary**:
+* **x**:
+* **y**:
+* **z**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **p9**:
+* **p10**:
 
 ## Return value

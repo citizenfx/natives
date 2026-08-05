@@ -12,7 +12,7 @@ BOOL CAN_PED_SEE_HATED_PED(Ped ped1, Ped ped2);
 
 ## Parameters
 
-* **ped1**: 
-* **ped2**: 
+* **ped1**:
+* **ped2**:
 
 ## Return value

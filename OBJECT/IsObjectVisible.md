@@ -11,6 +11,6 @@ BOOL IS_OBJECT_VISIBLE(Object object);
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

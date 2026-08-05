@@ -12,4 +12,4 @@ void SET_GAMEPLAY_CAM_FOLLOW_PED_THIS_UPDATE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

@@ -11,6 +11,6 @@ int GET_WEAPON_OBJECT_TINT_INDEX(Object weapon);
 
 ## Parameters
 
-* **weapon**: 
+* **weapon**:
 
 ## Return value

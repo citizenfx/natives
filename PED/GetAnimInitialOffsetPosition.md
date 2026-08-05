@@ -13,15 +13,15 @@ Vector3 GET_ANIM_INITIAL_OFFSET_POSITION(char* animDict, char* animName, float x
 
 ## Parameters
 
-* **animDict**: 
-* **animName**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **p8**: 
-* **p9**: 
+* **animDict**:
+* **animName**:
+* **x**:
+* **y**:
+* **z**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **p8**:
+* **p9**:
 
 ## Return value

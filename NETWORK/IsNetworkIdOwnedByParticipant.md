@@ -12,6 +12,6 @@ BOOL IS_NETWORK_ID_OWNED_BY_PARTICIPANT(int netId);
 
 ## Parameters
 
-* **netId**: 
+* **netId**:
 
 ## Return value

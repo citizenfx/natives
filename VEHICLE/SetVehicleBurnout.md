@@ -15,5 +15,5 @@ On accelerating, spins the driven wheels with the others braked, so you don't go
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

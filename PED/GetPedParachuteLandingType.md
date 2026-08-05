@@ -19,6 +19,6 @@ int GET_PED_PARACHUTE_LANDING_TYPE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

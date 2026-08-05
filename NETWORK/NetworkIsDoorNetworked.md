@@ -12,6 +12,6 @@ BOOL NETWORK_IS_DOOR_NETWORKED(Hash doorHash);
 
 ## Parameters
 
-* **doorHash**: 
+* **doorHash**:
 
 ## Return value

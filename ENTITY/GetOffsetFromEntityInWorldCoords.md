@@ -18,9 +18,9 @@ z = up/down
 
 ## Parameters
 
-* **entity**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
+* **entity**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
 
 ## Return value

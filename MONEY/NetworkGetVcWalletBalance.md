@@ -12,6 +12,6 @@ int NETWORK_GET_VC_WALLET_BALANCE(int characterSlot);
 
 ## Parameters
 
-* **characterSlot**: 
+* **characterSlot**:
 
 ## Return value

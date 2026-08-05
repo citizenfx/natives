@@ -16,6 +16,6 @@ more achievements came with update 1.29 (freemode events update), I'd say that t
 
 ## Parameters
 
-* **achievement**: 
+* **achievement**:
 
 ## Return value

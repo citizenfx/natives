@@ -12,6 +12,6 @@ BOOL UGC_IS_LANGUAGE_SUPPORTED(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

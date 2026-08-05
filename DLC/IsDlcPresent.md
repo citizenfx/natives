@@ -20,6 +20,6 @@ bruteforce these:
 
 ## Parameters
 
-* **dlcHash**: 
+* **dlcHash**:
 
 ## Return value

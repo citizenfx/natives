@@ -16,6 +16,6 @@ slow - transition like when you walk into a mission
 
 ## Parameters
 
-* **entity**: 
-* **normal**: 
-* **slow**: 
+* **entity**:
+* **normal**:
+* **slow**:

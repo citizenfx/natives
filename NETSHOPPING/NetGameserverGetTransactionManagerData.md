@@ -12,7 +12,7 @@ BOOL _NET_GAMESERVER_GET_TRANSACTION_MANAGER_DATA(cs_type(AnyPtr) int* p0, BOOL*
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
+* **p0**:
+* **p1**:
 
 ## Return value

@@ -12,5 +12,5 @@ void SET_HELI_TURBULENCE_SCALAR(Vehicle vehicle, float p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:

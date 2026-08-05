@@ -27,6 +27,6 @@ std::vector<UINT64> GetPlayerNetworkHandle(Player player) {
 
 ## Parameters
 
-* **player**: 
-* **networkHandle**: 
-* **bufferSize**: 
+* **player**:
+* **networkHandle**:
+* **bufferSize**:

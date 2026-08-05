@@ -15,6 +15,6 @@ Actually number of color combinations
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

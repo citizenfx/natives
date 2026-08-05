@@ -11,6 +11,6 @@ BOOL IS_VEHICLE_ALARM_ACTIVATED(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

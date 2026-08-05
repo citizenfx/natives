@@ -12,6 +12,6 @@ BOOL IS_MP_GAMER_TAG_ACTIVE(int gamerTagId);
 
 ## Parameters
 
-* **gamerTagId**: 
+* **gamerTagId**:
 
 ## Return value

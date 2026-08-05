@@ -14,4 +14,4 @@ This native it's a debug native. Won't do anything.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

@@ -12,6 +12,6 @@ BOOL SC_INBOX_MESSAGE_DO_APPLY(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

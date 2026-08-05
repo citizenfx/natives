@@ -11,5 +11,5 @@ void EXPLODE_VEHICLE_IN_CUTSCENE(Vehicle vehicle, BOOL p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:

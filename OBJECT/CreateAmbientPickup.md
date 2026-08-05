@@ -13,14 +13,14 @@ Creates an ambient pickup given the hash. Pickup hashes can be found [here](http
 
 ## Parameters
 
-* **pickupHash**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **flags**: 
-* **value**: 
-* **modelHash**: 
-* **returnHandle**: 
-* **p8**: 
+* **pickupHash**:
+* **posX**:
+* **posY**:
+* **posZ**:
+* **flags**:
+* **value**:
+* **modelHash**:
+* **returnHandle**:
+* **p8**:
 
 ## Return value

@@ -12,6 +12,6 @@ int _STAT_GET_SAVE_MIGRATION_CONSUME_CONTENT_UNLOCK_STATUS(cs_type(AnyPtr) int* 
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

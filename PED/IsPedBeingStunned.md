@@ -15,7 +15,7 @@ p1 is always 0
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:
 
 ## Return value

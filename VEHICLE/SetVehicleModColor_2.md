@@ -23,6 +23,6 @@ color: number of the color
 
 ## Parameters
 
-* **vehicle**: 
-* **paintType**: 
-* **color**: 
+* **vehicle**:
+* **paintType**:
+* **color**:

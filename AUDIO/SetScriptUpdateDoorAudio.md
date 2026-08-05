@@ -12,5 +12,5 @@ void SET_SCRIPT_UPDATE_DOOR_AUDIO(cs_type(Any) Hash doorHash, BOOL toggle);
 
 ## Parameters
 
-* **doorHash**: 
-* **toggle**: 
+* **doorHash**:
+* **toggle**:

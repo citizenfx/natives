@@ -14,6 +14,6 @@ Returns a status for adding the license plate
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

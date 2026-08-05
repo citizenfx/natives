@@ -18,8 +18,8 @@ NOTE: If the pilot finds enemies, it will engage them, then remain there idle, n
 
 ## Parameters
 
-* **pilot**: 
-* **entityToFollow**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **pilot**:
+* **entityToFollow**:
+* **x**:
+* **y**:
+* **z**:

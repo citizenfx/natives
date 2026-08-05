@@ -12,8 +12,8 @@ void NETWORK_OVERRIDE_COORDS_AND_HEADING(Entity entity, float x, float y, float 
 
 ## Parameters
 
-* **entity**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
+* **entity**:
+* **x**:
+* **y**:
+* **z**:
+* **heading**:

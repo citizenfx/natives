@@ -12,6 +12,6 @@ BOOL IS_PED_PERFORMING_DEPENDENT_COMBO_LIMIT(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -11,6 +11,6 @@ float GET_PED_DESIRED_MOVE_BLEND_RATIO(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

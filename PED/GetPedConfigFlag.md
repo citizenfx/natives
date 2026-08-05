@@ -13,8 +13,8 @@ See [`SET_PED_CONFIG_FLAG`](#_0x1913FE4CBF41C463).
 
 ## Parameters
 
-* **ped**: 
-* **flagId**: 
-* **p2**: 
+* **ped**:
+* **flagId**:
+* **p2**:
 
 ## Return value

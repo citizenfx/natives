@@ -12,12 +12,12 @@ void SET_PLAYER_SWITCH_OUTRO(float cameraCoordX, float cameraCoordY, float camer
 
 ## Parameters
 
-* **cameraCoordX**: 
-* **cameraCoordY**: 
-* **cameraCoordZ**: 
-* **camRotationX**: 
-* **camRotationY**: 
-* **camRotationZ**: 
-* **camFov**: 
-* **camFarClip**: 
-* **rotationOrder**: 
+* **cameraCoordX**:
+* **cameraCoordY**:
+* **cameraCoordZ**:
+* **camRotationX**:
+* **camRotationY**:
+* **camRotationZ**:
+* **camFov**:
+* **camFarClip**:
+* **rotationOrder**:

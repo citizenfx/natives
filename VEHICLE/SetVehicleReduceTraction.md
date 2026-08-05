@@ -18,5 +18,5 @@ NativeDB Introduced: v1604
 
 ## Parameters
 
-* **vehicle**: 
-* **val**: 
+* **vehicle**:
+* **val**:

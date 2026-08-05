@@ -12,6 +12,6 @@ char* GET_TASK_MOVE_NETWORK_STATE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

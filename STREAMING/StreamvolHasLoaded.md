@@ -12,6 +12,6 @@ BOOL STREAMVOL_HAS_LOADED(Any unused);
 
 ## Parameters
 
-* **unused**: 
+* **unused**:
 
 ## Return value

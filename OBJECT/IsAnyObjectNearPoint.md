@@ -11,10 +11,10 @@ BOOL IS_ANY_OBJECT_NEAR_POINT(float x, float y, float z, float range, BOOL p4);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **range**: 
-* **p4**: 
+* **x**:
+* **y**:
+* **z**:
+* **range**:
+* **p4**:
 
 ## Return value

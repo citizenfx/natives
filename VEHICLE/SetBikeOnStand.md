@@ -20,6 +20,6 @@ Example with X -1/Y 1:
 
 ## Parameters
 
-* **vehicle**: 
-* **x**: 
-* **y**: 
+* **vehicle**:
+* **x**:
+* **y**:

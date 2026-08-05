@@ -12,6 +12,6 @@ BOOL SAVE_HIGH_QUALITY_PHOTO(int unused);
 
 ## Parameters
 
-* **unused**: 
+* **unused**:
 
 ## Return value

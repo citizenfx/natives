@@ -12,4 +12,4 @@ void _SET_GAMEPLAY_HINT_ANIM_CLOSEUP(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

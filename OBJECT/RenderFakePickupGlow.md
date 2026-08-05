@@ -23,7 +23,7 @@ draws circular marker at pos
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **colorIndex**: 
+* **x**:
+* **y**:
+* **z**:
+* **colorIndex**:

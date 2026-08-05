@@ -12,5 +12,5 @@ void SET_PED_CAN_TORSO_VEHICLE_IK(Ped ped, BOOL p1);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

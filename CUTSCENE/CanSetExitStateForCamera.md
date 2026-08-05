@@ -14,6 +14,6 @@ as the camera is now no longer being used by the cutscene.
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

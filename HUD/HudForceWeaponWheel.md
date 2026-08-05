@@ -16,4 +16,4 @@ Forces the weapon wheel to show/hide.
 
 ## Parameters
 
-* **show**: 
+* **show**:

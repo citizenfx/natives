@@ -12,6 +12,6 @@ BOOL REMOVE_ROAD_NODE_SPEED_ZONE(int speedzone);
 
 ## Parameters
 
-* **speedzone**: 
+* **speedzone**:
 
 ## Return value

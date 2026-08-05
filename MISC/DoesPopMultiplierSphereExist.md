@@ -12,6 +12,6 @@ BOOL DOES_POP_MULTIPLIER_SPHERE_EXIST(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:
 
 ## Return value

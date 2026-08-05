@@ -16,7 +16,7 @@ Takes a 24 char buffer. Returns the buffer or "**Invalid**" if CPlayerInfo of th
 
 ## Parameters
 
-* **player**: 
-* **userID**: 
+* **player**:
+* **userID**:
 
 ## Return value

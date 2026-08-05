@@ -11,6 +11,6 @@ int GET_TIME_SINCE_PLAYER_DROVE_AGAINST_TRAFFIC(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

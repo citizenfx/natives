@@ -15,11 +15,11 @@ When `focusOnModel` set to `true`, the damage sphere will travel towards the veh
 
 ## Parameters
 
-* **vehicle**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **damage**: 
+* **vehicle**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **damage**:
 * **radius**: the size of the damage sphere to apply
 * **focusOnModel**: when set to `true`, the damage sphere will travel towards the vehicle from the given point, thus guaranteeing an impact
 

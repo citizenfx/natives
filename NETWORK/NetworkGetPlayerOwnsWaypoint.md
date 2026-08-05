@@ -12,6 +12,6 @@ BOOL NETWORK_GET_PLAYER_OWNS_WAYPOINT(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

@@ -12,9 +12,9 @@ BOOL IS_PLAYER_ENTIRELY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, Player playe
 
 ## Parameters
 
-* **garageHash**: 
-* **player**: 
-* **p2**: 
-* **p3**: 
+* **garageHash**:
+* **player**:
+* **p2**:
+* **p3**:
 
 ## Return value

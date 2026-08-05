@@ -11,6 +11,6 @@ int GET_BLIP_COLOUR(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

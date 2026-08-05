@@ -11,6 +11,6 @@ float GET_PED_ENVEFF_SCALE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

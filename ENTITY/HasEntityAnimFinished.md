@@ -17,9 +17,9 @@ P3 is always 3 as far as i cant tell
 
 ## Parameters
 
-* **entity**: 
-* **animDict**: 
-* **animName**: 
-* **p3**: 
+* **entity**:
+* **animDict**:
+* **animName**:
+* **p3**:
 
 ## Return value

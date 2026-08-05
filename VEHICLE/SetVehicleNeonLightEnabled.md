@@ -20,6 +20,6 @@ Indices:
 
 ## Parameters
 
-* **vehicle**: 
-* **index**: 
-* **toggle**: 
+* **vehicle**:
+* **index**:
+* **toggle**:

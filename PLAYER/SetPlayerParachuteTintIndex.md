@@ -30,5 +30,5 @@ Sunrise = 13,
 
 ## Parameters
 
-* **player**: 
-* **tintIndex**: 
+* **player**:
+* **tintIndex**:

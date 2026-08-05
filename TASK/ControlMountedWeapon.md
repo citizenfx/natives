@@ -16,6 +16,6 @@ Returns false if task is not possible.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

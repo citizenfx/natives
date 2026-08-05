@@ -11,6 +11,6 @@ BOOL IS_INTERIOR_CAPPED(int interiorID);
 
 ## Parameters
 
-* **interiorID**: 
+* **interiorID**:
 
 ## Return value

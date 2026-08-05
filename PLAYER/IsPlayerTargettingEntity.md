@@ -11,7 +11,7 @@ BOOL IS_PLAYER_TARGETTING_ENTITY(Player player, Entity entity);
 
 ## Parameters
 
-* **player**: 
-* **entity**: 
+* **player**:
+* **entity**:
 
 ## Return value

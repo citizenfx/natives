@@ -15,5 +15,5 @@ value between 0.0 and 1.0
 
 ## Parameters
 
-* **helicopter**: 
-* **multiplier**: 
+* **helicopter**:
+* **multiplier**:

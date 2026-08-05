@@ -16,6 +16,6 @@ GET_*
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

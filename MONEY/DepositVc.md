@@ -16,6 +16,6 @@ Does nothing and always returns false.
 
 ## Parameters
 
-* **amount**: 
+* **amount**:
 
 ## Return value

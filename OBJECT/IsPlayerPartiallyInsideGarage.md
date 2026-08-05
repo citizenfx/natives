@@ -12,8 +12,8 @@ BOOL IS_PLAYER_PARTIALLY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, Player play
 
 ## Parameters
 
-* **garageHash**: 
-* **player**: 
-* **p2**: 
+* **garageHash**:
+* **player**:
+* **p2**:
 
 ## Return value

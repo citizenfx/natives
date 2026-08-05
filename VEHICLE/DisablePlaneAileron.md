@@ -11,6 +11,6 @@ void DISABLE_PLANE_AILERON(Vehicle vehicle, BOOL p1, BOOL p2);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
-* **p2**: 
+* **vehicle**:
+* **p1**:
+* **p2**:

@@ -11,9 +11,9 @@ BOOL IS_SPHERE_VISIBLE(float x, float y, float z, float radius);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
 
 ## Return value

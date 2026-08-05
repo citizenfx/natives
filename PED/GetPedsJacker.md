@@ -11,6 +11,6 @@ Ped GET_PEDS_JACKER(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

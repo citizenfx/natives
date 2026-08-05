@@ -18,6 +18,6 @@ Everything seems to be in meters, probably this too.
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

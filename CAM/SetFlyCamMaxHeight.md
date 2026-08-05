@@ -12,5 +12,5 @@ void SET_FLY_CAM_MAX_HEIGHT(Cam cam, float height);
 
 ## Parameters
 
-* **cam**: 
-* **height**: 
+* **cam**:
+* **height**:

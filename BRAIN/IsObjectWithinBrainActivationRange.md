@@ -11,6 +11,6 @@ BOOL IS_OBJECT_WITHIN_BRAIN_ACTIVATION_RANGE(Object object);
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

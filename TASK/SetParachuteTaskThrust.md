@@ -11,5 +11,5 @@ void SET_PARACHUTE_TASK_THRUST(Ped ped, float thrust);
 
 ## Parameters
 
-* **ped**: 
-* **thrust**: 
+* **ped**:
+* **thrust**:

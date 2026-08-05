@@ -11,6 +11,6 @@ BOOL HAS_NAMED_PTFX_ASSET_LOADED(char* fxName);
 
 ## Parameters
 
-* **fxName**: 
+* **fxName**:
 
 ## Return value

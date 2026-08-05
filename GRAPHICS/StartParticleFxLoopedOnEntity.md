@@ -11,17 +11,17 @@ int START_PARTICLE_FX_LOOPED_ON_ENTITY(char* effectName, Entity entity, float xO
 
 ## Parameters
 
-* **effectName**: 
-* **entity**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **scale**: 
-* **xAxis**: 
-* **yAxis**: 
-* **zAxis**: 
+* **effectName**:
+* **entity**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **scale**:
+* **xAxis**:
+* **yAxis**:
+* **zAxis**:
 
 ## Return value

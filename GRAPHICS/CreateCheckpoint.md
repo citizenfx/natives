@@ -50,18 +50,18 @@ If using type 42-44, reserved sets number / number and shape to display
 
 ## Parameters
 
-* **type**: 
-* **posX1**: 
-* **posY1**: 
-* **posZ1**: 
-* **posX2**: 
-* **posY2**: 
-* **posZ2**: 
-* **diameter**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
-* **reserved**: 
+* **type**:
+* **posX1**:
+* **posY1**:
+* **posZ1**:
+* **posX2**:
+* **posY2**:
+* **posZ2**:
+* **diameter**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:
+* **reserved**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL NETWORK_IS_TRANSITION_HOST_FROM_HANDLE(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

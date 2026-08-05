@@ -11,6 +11,6 @@ BOOL IS_INTERIOR_DISABLED(int interior);
 
 ## Parameters
 
-* **interior**: 
+* **interior**:
 
 ## Return value

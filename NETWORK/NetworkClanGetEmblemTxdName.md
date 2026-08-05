@@ -12,7 +12,7 @@ BOOL NETWORK_CLAN_GET_EMBLEM_TXD_NAME(Any* netHandle, cs_type(AnyPtr) char* txdN
 
 ## Parameters
 
-* **netHandle**: 
-* **txdName**: 
+* **netHandle**:
+* **txdName**:
 
 ## Return value

@@ -12,6 +12,6 @@ int _GET_NUM_DISPATCHED_UNITS_FOR_PLAYER(int dispatchService);
 
 ## Parameters
 
-* **dispatchService**: 
+* **dispatchService**:
 
 ## Return value

@@ -13,6 +13,6 @@ See eDoorId declared in [`SET_VEHICLE_DOOR_SHUT`](#_0x93D9BD300D7789E5)
 
 ## Parameters
 
-* **vehicle**: 
-* **doorIndex**: 
-* **deleteDoor**: 
+* **vehicle**:
+* **doorIndex**:
+* **deleteDoor**:

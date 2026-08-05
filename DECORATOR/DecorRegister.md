@@ -22,5 +22,5 @@ enum eDecorType
 
 ## Parameters
 
-* **propertyName**: 
-* **type**: 
+* **propertyName**:
+* **type**:

@@ -11,6 +11,6 @@ BOOL DOES_ANIM_DICT_EXIST(char* animDict);
 
 ## Parameters
 
-* **animDict**: 
+* **animDict**:
 
 ## Return value

@@ -12,6 +12,6 @@ float _GET_PLAYER_HEALTH_RECHARGE_LIMIT(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

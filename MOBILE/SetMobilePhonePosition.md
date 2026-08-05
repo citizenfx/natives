@@ -11,6 +11,6 @@ void SET_MOBILE_PHONE_POSITION(float posX, float posY, float posZ);
 
 ## Parameters
 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
+* **posX**:
+* **posY**:
+* **posZ**:

@@ -16,7 +16,7 @@ Note: Most texture resolutions are doubled compared to the console version of th
 
 ## Parameters
 
-* **textureDict**: 
-* **textureName**: 
+* **textureDict**:
+* **textureName**:
 
 ## Return value

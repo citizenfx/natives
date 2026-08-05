@@ -14,10 +14,10 @@ Used one time in fmmc_launcher.c instead of CLONE_PED because ?
 
 ## Parameters
 
-* **ped**: 
-* **heading**: 
-* **isNetwork**: 
-* **bScriptHostPed**: 
-* **p4**: 
+* **ped**:
+* **heading**:
+* **isNetwork**:
+* **bScriptHostPed**:
+* **p4**:
 
 ## Return value

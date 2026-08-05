@@ -11,7 +11,7 @@ float GET_RANDOM_FLOAT_IN_RANGE(float startRange, float endRange);
 
 ## Parameters
 
-* **startRange**: 
-* **endRange**: 
+* **startRange**:
+* **endRange**:
 
 ## Return value

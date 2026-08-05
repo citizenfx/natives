@@ -17,6 +17,6 @@ GET_VEHICLE_MODEL_*
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

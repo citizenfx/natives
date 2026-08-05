@@ -12,6 +12,6 @@ BOOL ADD_MODEL_TO_CREATOR_BUDGET(Hash modelHash);
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

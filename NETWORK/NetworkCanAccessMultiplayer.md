@@ -18,6 +18,6 @@ Returns 1 if the multiplayer is loaded, otherwhise 0.
 
 ## Parameters
 
-* **loadingState**: 
+* **loadingState**:
 
 ## Return value

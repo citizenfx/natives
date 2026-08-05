@@ -15,6 +15,6 @@ SET_CLOCK_TIME(12, 34, 56);
 
 ## Parameters
 
-* **hour**: 
-* **minute**: 
-* **second**: 
+* **hour**:
+* **minute**:
+* **second**:

@@ -11,7 +11,7 @@ void SET_PLAYER_PARACHUTE_SMOKE_TRAIL_COLOR(Player player, int r, int g, int b);
 
 ## Parameters
 
-* **player**: 
-* **r**: 
-* **g**: 
-* **b**: 
+* **player**:
+* **r**:
+* **g**:
+* **b**:

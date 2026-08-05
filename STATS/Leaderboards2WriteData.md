@@ -11,6 +11,6 @@ BOOL LEADERBOARDS2_WRITE_DATA(Any* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -23,5 +23,5 @@ void SET_GROUP_FORMATION(int groupId, int formationType);
 
 ## Parameters
 
-* **groupId**: 
-* **formationType**: 
+* **groupId**:
+* **formationType**:

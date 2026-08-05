@@ -11,6 +11,6 @@ BOOL IS_WAYPOINT_PLAYBACK_GOING_ON_FOR_PED(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

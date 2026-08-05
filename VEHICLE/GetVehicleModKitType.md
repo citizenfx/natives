@@ -11,6 +11,6 @@ int GET_VEHICLE_MOD_KIT_TYPE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

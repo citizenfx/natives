@@ -16,6 +16,6 @@ returns a string which is the codename of the vehicle's currently selected secon
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

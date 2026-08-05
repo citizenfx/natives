@@ -11,6 +11,6 @@ float GET_DECAL_WASH_LEVEL(int decal);
 
 ## Parameters
 
-* **decal**: 
+* **decal**:
 
 ## Return value

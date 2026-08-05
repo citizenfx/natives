@@ -12,6 +12,6 @@ cs_type(int) BOOL SC_PROFANITY_GET_CHECK_IS_PENDING(int token);
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-aliases: ["_SET_SCREEN_DRAW_POSITION", "_SCREEN_DRAW_POSITION_BEGIN"]
+aliases: ["_SET_SCREEN_DRAW_POSITION","_SCREEN_DRAW_POSITION_BEGIN"]
 ---
 
 ## SET_SCRIPT_GFX_ALIGN
@@ -15,7 +15,7 @@ independent of the player's safe zone configuration.
 
 These values are equivalent to `alignX` and `alignY` in `common:/data/ui/frontend.xml`, which can be used as a baseline
 for default alignment.
-  
+
 Valid values for `horizontalAlign`, from original documentation:
 
 * **C (67)** - Center: DRAW_TEXT starts in the middle of the screen, while DRAW_RECT starts on the right; both move with
@@ -24,7 +24,7 @@ Valid values for `horizontalAlign`, from original documentation:
   centered.
 * **R (82)** - Right: DRAW_TEXT starts on the left side (normal 0,0), while DRAW_RECT starts some short distance away
   from the right side of the screen, both move with the right side of the screen.
-  
+
 Valid values for `verticalAlign`, from original documentation:
 
 * **B (66)** - Bottom: DRAW_RECT starts about as far as the middle of the map from the bottom, while DRAW_TEXT is about

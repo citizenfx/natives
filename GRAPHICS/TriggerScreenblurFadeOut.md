@@ -12,6 +12,6 @@ BOOL TRIGGER_SCREENBLUR_FADE_OUT(float transitionTime);
 
 ## Parameters
 
-* **transitionTime**: 
+* **transitionTime**:
 
 ## Return value

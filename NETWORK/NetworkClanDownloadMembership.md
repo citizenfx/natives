@@ -11,6 +11,6 @@ BOOL NETWORK_CLAN_DOWNLOAD_MEMBERSHIP(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

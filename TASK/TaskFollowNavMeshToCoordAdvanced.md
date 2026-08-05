@@ -11,15 +11,15 @@ void TASK_FOLLOW_NAV_MESH_TO_COORD_ADVANCED(Ped ped, float x, float y, float z, 
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **speed**: 
-* **timeout**: 
-* **unkFloat**: 
-* **unkInt**: 
-* **unkX**: 
-* **unkY**: 
-* **unkZ**: 
-* **unk_40000f**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **speed**:
+* **timeout**:
+* **unkFloat**:
+* **unkInt**:
+* **unkX**:
+* **unkY**:
+* **unkZ**:
+* **unk_40000f**:

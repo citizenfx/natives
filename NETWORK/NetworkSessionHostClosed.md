@@ -12,7 +12,7 @@ BOOL NETWORK_SESSION_HOST_CLOSED(int p0, int maxPlayers);
 
 ## Parameters
 
-* **p0**: 
-* **maxPlayers**: 
+* **p0**:
+* **maxPlayers**:
 
 ## Return value

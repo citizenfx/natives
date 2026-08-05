@@ -12,6 +12,6 @@ void USE_WAYPOINT_RECORDING_AS_ASSISTED_MOVEMENT_ROUTE(char* name, BOOL p1, floa
 ## Parameters
 
 * **name**: Waypoint recording name.
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **p1**:
+* **p2**:
+* **p3**:

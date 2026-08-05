@@ -11,4 +11,4 @@ void USE_PLAYER_COLOUR_INSTEAD_OF_TEAM_COLOUR(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

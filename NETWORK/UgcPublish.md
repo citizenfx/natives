@@ -12,8 +12,8 @@ BOOL UGC_PUBLISH(char* contentId, char* baseContentId, char* contentTypeName);
 
 ## Parameters
 
-* **contentId**: 
-* **baseContentId**: 
-* **contentTypeName**: 
+* **contentId**:
+* **baseContentId**:
+* **contentTypeName**:
 
 ## Return value

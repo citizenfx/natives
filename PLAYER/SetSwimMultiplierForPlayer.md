@@ -18,5 +18,5 @@ Note: At least the IDA method if you change the max float multiplier from 1.5 it
 
 ## Parameters
 
-* **player**: 
-* **multiplier**: 
+* **player**:
+* **multiplier**:

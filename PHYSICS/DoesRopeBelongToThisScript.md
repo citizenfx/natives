@@ -14,6 +14,6 @@ Return if the rope was generated or not by the script where the native is called
 
 ## Parameters
 
-* **ropeId**: 
+* **ropeId**:
 
 ## Return value

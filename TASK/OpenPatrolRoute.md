@@ -37,4 +37,4 @@ The patrol route name must starts with "miss_" to be properly created.
 
 ## Parameters
 
-* **patrolRoute**: 
+* **patrolRoute**:

@@ -45,7 +45,7 @@ void func_134(int iParam0, int iParam1, float fParam2) cippalippo
 	var uVar6[4];
 	var uVar7[4];
 	float fVar8;
-	
+
 	iVar0 = func_47(iParam1);
 	iVar1 = iParam1;
 	iVar2 = func_48(iParam1);

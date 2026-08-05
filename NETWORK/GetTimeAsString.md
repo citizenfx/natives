@@ -12,6 +12,6 @@ char* GET_TIME_AS_STRING(int time);
 
 ## Parameters
 
-* **time**: 
+* **time**:
 
 ## Return value

@@ -11,7 +11,7 @@ Hash GET_SELECTED_PED_WEAPON(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value
 

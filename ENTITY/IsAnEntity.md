@@ -11,6 +11,6 @@ BOOL IS_AN_ENTITY(int handle);
 
 ## Parameters
 
-* **handle**: 
+* **handle**:
 
 ## Return value

@@ -11,6 +11,6 @@ void SET_CLOCK_DATE(int day, int month, int year);
 
 ## Parameters
 
-* **day**: 
-* **month**: 
-* **year**: 
+* **day**:
+* **month**:
+* **year**:

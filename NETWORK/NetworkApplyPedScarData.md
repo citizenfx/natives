@@ -12,5 +12,5 @@ void NETWORK_APPLY_PED_SCAR_DATA(Ped ped, int p1);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

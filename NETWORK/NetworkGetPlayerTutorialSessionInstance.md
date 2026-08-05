@@ -12,6 +12,6 @@ int NETWORK_GET_PLAYER_TUTORIAL_SESSION_INSTANCE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

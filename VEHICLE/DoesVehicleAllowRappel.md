@@ -16,6 +16,6 @@ Returns true if the vehicle has the FLAG_ALLOWS_RAPPEL flag set.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

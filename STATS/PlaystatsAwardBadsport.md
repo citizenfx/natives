@@ -12,4 +12,4 @@ void _PLAYSTATS_AWARD_BADSPORT(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:

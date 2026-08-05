@@ -15,5 +15,5 @@ Does something similar to INTERIOR::DISABLE_INTERIOR
 
 ## Parameters
 
-* **interiorID**: 
-* **toggle**: 
+* **interiorID**:
+* **toggle**:

@@ -12,7 +12,7 @@ BOOL IS_VEHICLE_BUMPER_BOUNCING(Vehicle vehicle, BOOL frontBumper);
 
 ## Parameters
 
-* **vehicle**: 
-* **frontBumper**: 
+* **vehicle**:
+* **frontBumper**:
 
 ## Return value

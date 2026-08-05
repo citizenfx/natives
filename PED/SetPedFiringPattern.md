@@ -31,5 +31,5 @@ if anyone is interested firing pattern info: pastebin.com/Px036isB
 
 ## Parameters
 
-* **ped**: 
-* **patternHash**: 
+* **ped**:
+* **patternHash**:

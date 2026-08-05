@@ -11,4 +11,4 @@ void SET_GPS_FLASHES(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

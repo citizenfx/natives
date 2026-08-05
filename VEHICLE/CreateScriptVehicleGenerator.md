@@ -28,22 +28,22 @@ Vector3 coords = GET_ENTITY_COORDS(PLAYER_PED_ID(), 0);	CREATE_SCRIPT_VEHICLE_GE
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
-* **p4**: 
-* **p5**: 
-* **modelHash**: 
-* **p7**: 
-* **p8**: 
-* **p9**: 
-* **p10**: 
-* **p11**: 
-* **p12**: 
-* **p13**: 
-* **p14**: 
-* **p15**: 
-* **p16**: 
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
+* **p4**:
+* **p5**:
+* **modelHash**:
+* **p7**:
+* **p8**:
+* **p9**:
+* **p10**:
+* **p11**:
+* **p12**:
+* **p13**:
+* **p14**:
+* **p15**:
+* **p16**:
 
 ## Return value

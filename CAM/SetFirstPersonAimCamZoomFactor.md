@@ -12,4 +12,4 @@ void SET_FIRST_PERSON_AIM_CAM_ZOOM_FACTOR(float zoomFactor);
 
 ## Parameters
 
-* **zoomFactor**: 
+* **zoomFactor**:

@@ -11,6 +11,6 @@ BOOL IS_SYNCHRONIZED_SCENE_LOOPED(int sceneID);
 
 ## Parameters
 
-* **sceneID**: 
+* **sceneID**:
 
 ## Return value

@@ -24,8 +24,8 @@ gtaforums.com/topic/819070-c-draw-instructional-buttons-scaleform-movie/#entry10
 
 ## Parameters
 
-* **padIndex**: 
-* **control**: 
-* **p2**: 
+* **padIndex**:
+* **control**:
+* **p2**:
 
 ## Return value

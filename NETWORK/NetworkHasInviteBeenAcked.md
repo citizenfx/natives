@@ -12,6 +12,6 @@ BOOL NETWORK_HAS_INVITE_BEEN_ACKED(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

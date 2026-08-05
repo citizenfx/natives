@@ -12,9 +12,9 @@ Any END_TEXT_COMMAND_THEFEED_POST_UNLOCK_TU(char* chTitle, int iconType, char* c
 
 ## Parameters
 
-* **chTitle**: 
-* **iconType**: 
-* **chSubtitle**: 
-* **isImportant**: 
+* **chTitle**:
+* **iconType**:
+* **chSubtitle**:
+* **isImportant**:
 
 ## Return value

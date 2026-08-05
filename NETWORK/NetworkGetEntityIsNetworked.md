@@ -12,6 +12,6 @@ BOOL NETWORK_GET_ENTITY_IS_NETWORKED(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

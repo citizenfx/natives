@@ -16,5 +16,5 @@ Could possibly bypass being muted or automatically muted
 
 ## Parameters
 
-* **player**: 
-* **toggle**: 
+* **player**:
+* **toggle**:

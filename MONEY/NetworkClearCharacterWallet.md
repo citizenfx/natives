@@ -12,4 +12,4 @@ void NETWORK_CLEAR_CHARACTER_WALLET(int characterSlot);
 
 ## Parameters
 
-* **characterSlot**: 
+* **characterSlot**:

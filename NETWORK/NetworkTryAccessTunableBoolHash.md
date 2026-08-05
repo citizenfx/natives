@@ -16,8 +16,8 @@ Returns defaultValue if the tunable doesn't exist.
 
 ## Parameters
 
-* **tunableContext**: 
-* **tunableName**: 
-* **defaultValue**: 
+* **tunableContext**:
+* **tunableName**:
+* **defaultValue**:
 
 ## Return value

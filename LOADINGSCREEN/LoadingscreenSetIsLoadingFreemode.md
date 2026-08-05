@@ -12,4 +12,4 @@ void _LOADINGSCREEN_SET_IS_LOADING_FREEMODE(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

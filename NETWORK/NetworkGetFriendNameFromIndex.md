@@ -12,6 +12,6 @@ char* _NETWORK_GET_FRIEND_NAME_FROM_INDEX(int friendIndex);
 
 ## Parameters
 
-* **friendIndex**: 
+* **friendIndex**:
 
 ## Return value

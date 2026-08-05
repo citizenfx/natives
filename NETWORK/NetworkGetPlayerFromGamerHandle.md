@@ -11,6 +11,6 @@ Player NETWORK_GET_PLAYER_FROM_GAMER_HANDLE(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

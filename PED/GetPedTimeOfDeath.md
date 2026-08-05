@@ -12,6 +12,6 @@ int GET_PED_TIME_OF_DEATH(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL APP_DELETE_APP_DATA(char* appName);
 
 ## Parameters
 
-* **appName**: 
+* **appName**:
 
 ## Return value

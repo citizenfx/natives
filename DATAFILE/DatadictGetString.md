@@ -12,7 +12,7 @@ char* DATADICT_GET_STRING(Any* objectData, char* key);
 
 ## Parameters
 
-* **objectData**: 
-* **key**: 
+* **objectData**:
+* **key**:
 
 ## Return value

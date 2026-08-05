@@ -15,7 +15,7 @@ You can use the [inverse lerp](https://www.gamedev.net/articles/programming/gene
 
 ## Parameters
 
-* **ptfxHandle**: 
+* **ptfxHandle**:
 * **r**: range from 0.0 to 1.0
 * **g**: range from 0.0 to 1.0
 * **b**: range from 0.0 to 1.0

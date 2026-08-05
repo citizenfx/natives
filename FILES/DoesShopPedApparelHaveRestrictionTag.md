@@ -12,8 +12,8 @@ BOOL DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(Hash componentHash, Hash restric
 
 ## Parameters
 
-* **componentHash**: 
-* **restrictionTagHash**: 
-* **componentId**: 
+* **componentHash**:
+* **restrictionTagHash**:
+* **componentId**:
 
 ## Return value

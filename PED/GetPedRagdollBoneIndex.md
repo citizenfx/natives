@@ -11,7 +11,7 @@ int GET_PED_RAGDOLL_BONE_INDEX(Ped ped, int bone);
 
 ## Parameters
 
-* **ped**: 
-* **bone**: 
+* **ped**:
+* **bone**:
 
 ## Return value

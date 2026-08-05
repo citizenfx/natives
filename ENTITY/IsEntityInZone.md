@@ -11,7 +11,7 @@ BOOL IS_ENTITY_IN_ZONE(Entity entity, char* zone);
 
 ## Parameters
 
-* **entity**: 
-* **zone**: 
+* **entity**:
+* **zone**:
 
 ## Return value

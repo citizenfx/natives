@@ -11,6 +11,6 @@ BOOL NETWORK_HAS_PLAYER_STARTED_TRANSITION(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

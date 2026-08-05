@@ -16,4 +16,4 @@ This is the native that is used to hide the exterior of GTA Online apartment bui
 
 ## Parameters
 
-* **mapObjectHash**: 
+* **mapObjectHash**:

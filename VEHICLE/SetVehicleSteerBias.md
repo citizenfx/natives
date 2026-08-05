@@ -20,5 +20,5 @@ Steer bias:
 
 ## Parameters
 
-* **vehicle**: 
-* **value**: 
+* **vehicle**:
+* **value**:

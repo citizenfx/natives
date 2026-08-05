@@ -11,13 +11,13 @@ void NETWORK_BUY_ITEM(int amount, Hash item, Any p2, Any p3, BOOL p4, char* item
 
 ## Parameters
 
-* **amount**: 
-* **item**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **item_name**: 
-* **p6**: 
-* **p7**: 
-* **p8**: 
-* **p9**: 
+* **amount**:
+* **item**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **item_name**:
+* **p6**:
+* **p7**:
+* **p8**:
+* **p9**:

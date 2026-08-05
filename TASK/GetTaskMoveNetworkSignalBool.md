@@ -12,7 +12,7 @@ BOOL GET_TASK_MOVE_NETWORK_SIGNAL_BOOL(Ped ped, char* signalName);
 
 ## Parameters
 
-* **ped**: 
-* **signalName**: 
+* **ped**:
+* **signalName**:
 
 ## Return value

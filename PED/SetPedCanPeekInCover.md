@@ -11,5 +11,5 @@ void SET_PED_CAN_PEEK_IN_COVER(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

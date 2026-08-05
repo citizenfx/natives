@@ -48,4 +48,4 @@ These are some localized strings used in the loading spinner.
 
 ## Parameters
 
-* **string**: 
+* **string**:

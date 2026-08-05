@@ -14,7 +14,7 @@ For FiveM, use [`GET_GAME_POOL`](#_0x2B9D4F50).
 
 ## Parameters
 
-* **vehArray**: 
+* **vehArray**:
 
 ## Return value
 

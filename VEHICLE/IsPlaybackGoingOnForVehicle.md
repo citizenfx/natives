@@ -11,6 +11,6 @@ BOOL IS_PLAYBACK_GOING_ON_FOR_VEHICLE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

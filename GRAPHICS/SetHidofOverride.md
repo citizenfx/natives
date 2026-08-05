@@ -12,9 +12,9 @@ void SET_HIDOF_OVERRIDE(BOOL p0, BOOL p1, float nearplaneOut, float nearplaneIn,
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **nearplaneOut**: 
-* **nearplaneIn**: 
-* **farplaneOut**: 
-* **farplaneIn**: 
+* **p0**:
+* **p1**:
+* **nearplaneOut**:
+* **nearplaneIn**:
+* **farplaneOut**:
+* **farplaneIn**:

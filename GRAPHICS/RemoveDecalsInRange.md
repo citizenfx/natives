@@ -15,7 +15,7 @@ Removes all decals in range from a position, it includes the bullet holes, blood
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **range**: 
+* **x**:
+* **y**:
+* **z**:
+* **range**:

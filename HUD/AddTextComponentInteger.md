@@ -11,4 +11,4 @@ void ADD_TEXT_COMPONENT_INTEGER(int value);
 
 ## Parameters
 
-* **value**: 
+* **value**:

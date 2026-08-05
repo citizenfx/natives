@@ -12,6 +12,6 @@ BOOL _IS_ENTITY_GHOSTED_TO_LOCAL_PLAYER(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

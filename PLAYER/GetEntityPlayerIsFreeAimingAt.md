@@ -16,7 +16,7 @@ Returns false if no entity found.
 
 ## Parameters
 
-* **player**: 
-* **entity**: 
+* **player**:
+* **entity**:
 
 ## Return value

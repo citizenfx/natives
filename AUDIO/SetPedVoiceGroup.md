@@ -20,5 +20,5 @@ AUDIO::_SET_PED_VOICE_GROUP(PLAYER::PLAYER_PED_ID(), MISC::GET_HASH_KEY("FEMALE_
 
 ## Parameters
 
-* **ped**: 
-* **voiceGroupHash**: 
+* **ped**:
+* **voiceGroupHash**:

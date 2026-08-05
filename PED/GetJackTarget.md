@@ -11,6 +11,6 @@ Ped GET_JACK_TARGET(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

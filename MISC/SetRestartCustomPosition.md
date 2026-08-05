@@ -12,7 +12,7 @@ void _SET_RESTART_CUSTOM_POSITION(float x, float y, float z, float heading);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
+* **x**:
+* **y**:
+* **z**:
+* **heading**:

@@ -15,7 +15,7 @@ if (ENTITY::HAS_ANIM_EVENT_FIRED(PLAYER::PLAYER_PED_ID(), MISC::GET_HASH_KEY("Cr
 
 ## Parameters
 
-* **entity**: 
-* **actionHash**: 
+* **entity**:
+* **actionHash**:
 
 ## Return value

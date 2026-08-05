@@ -11,6 +11,6 @@ BOOL HAS_SCALEFORM_MOVIE_LOADED(int scaleformHandle);
 
 ## Parameters
 
-* **scaleformHandle**: 
+* **scaleformHandle**:
 
 ## Return value

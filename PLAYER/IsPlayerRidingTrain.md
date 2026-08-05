@@ -15,6 +15,6 @@ Returns true if the player is riding a train.
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

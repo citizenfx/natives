@@ -15,7 +15,7 @@ Gets a value indicating whether the specified player is currently aiming freely 
 
 ## Parameters
 
-* **player**: 
-* **entity**: 
+* **player**:
+* **entity**:
 
 ## Return value

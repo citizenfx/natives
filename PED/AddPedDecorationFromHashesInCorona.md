@@ -12,6 +12,6 @@ void ADD_PED_DECORATION_FROM_HASHES_IN_CORONA(Ped ped, Hash collection, Hash ove
 
 ## Parameters
 
-* **ped**: 
-* **collection**: 
-* **overlay**: 
+* **ped**:
+* **collection**:
+* **overlay**:

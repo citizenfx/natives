@@ -14,8 +14,8 @@ Returns true if the collision at the specified coords is marked as being outside
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

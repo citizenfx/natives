@@ -12,6 +12,6 @@ int STAT_GET_NUMBER_OF_SECONDS(Hash statName);
 
 ## Parameters
 
-* **statName**: 
+* **statName**:
 
 ## Return value

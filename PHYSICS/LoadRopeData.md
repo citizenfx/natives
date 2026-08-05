@@ -15,7 +15,7 @@ Rope presets can be found in the gamefiles. One example is "ropeFamily3", it is 
 
 ## Parameters
 
-* **ropeId**: 
-* **rope_preset**: 
+* **ropeId**:
+* **rope_preset**:
 
 ## Return value

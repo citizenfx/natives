@@ -11,4 +11,4 @@ void REMOVE_VEHICLE_HIGH_DETAIL_MODEL(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

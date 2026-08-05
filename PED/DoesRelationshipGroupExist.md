@@ -12,6 +12,6 @@ BOOL _DOES_RELATIONSHIP_GROUP_EXIST(cs_type(Any) Hash groupHash);
 
 ## Parameters
 
-* **groupHash**: 
+* **groupHash**:
 
 ## Return value

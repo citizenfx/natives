@@ -11,6 +11,6 @@ void CLEAR_PED_ALTERNATE_MOVEMENT_ANIM(Ped ped, int stance, float p2);
 
 ## Parameters
 
-* **ped**: 
-* **stance**: 
-* **p2**: 
+* **ped**:
+* **stance**:
+* **p2**:

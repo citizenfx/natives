@@ -15,6 +15,6 @@ Distance traveled in the vehicles current recording.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

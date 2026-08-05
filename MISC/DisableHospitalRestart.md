@@ -15,5 +15,5 @@ The game by default has 5 hospital respawn points. Disabling them all will cause
 
 ## Parameters
 
-* **hospitalIndex**: 
-* **toggle**: 
+* **hospitalIndex**:
+* **toggle**:

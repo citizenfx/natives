@@ -31,7 +31,7 @@ RGB values and colour names taken from the decompiled scripts:
 
 ## Parameters
 
-* **vehicle**: 
-* **r**: 
-* **g**: 
-* **b**: 
+* **vehicle**:
+* **r**:
+* **g**:
+* **b**:

@@ -14,7 +14,7 @@ Native name: GET_I*
 
 ## Parameters
 
-* **vehicle**: 
-* **seatIndex**: 
+* **vehicle**:
+* **seatIndex**:
 
 ## Return value

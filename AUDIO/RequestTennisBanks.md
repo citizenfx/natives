@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-aliases: ["0x4ADA3F19BE4A6047", "_SET_PED_TALK"]
+aliases: ["0x4ADA3F19BE4A6047","_SET_PED_TALK"]
 ---
 
 ## REQUEST_TENNIS_BANKS

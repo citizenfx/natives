@@ -14,7 +14,7 @@ The Native returns a hash of the session id as string from the specific invite i
 
 ## Parameters
 
-* **inviteIndex**: 
+* **inviteIndex**:
 
 ## Return value
 

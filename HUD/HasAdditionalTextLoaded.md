@@ -11,6 +11,6 @@ BOOL HAS_ADDITIONAL_TEXT_LOADED(int slot);
 
 ## Parameters
 
-* **slot**: 
+* **slot**:
 
 ## Return value

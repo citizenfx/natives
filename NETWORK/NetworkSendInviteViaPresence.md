@@ -12,9 +12,9 @@ BOOL NETWORK_SEND_INVITE_VIA_PRESENCE(int* networkHandle, Any* p1, Any p2, Any p
 
 ## Parameters
 
-* **networkHandle**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **networkHandle**:
+* **p1**:
+* **p2**:
+* **p3**:
 
 ## Return value

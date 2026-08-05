@@ -11,4 +11,4 @@ void SET_NOISINESSOVERIDE(float value);
 
 ## Parameters
 
-* **value**: 
+* **value**:

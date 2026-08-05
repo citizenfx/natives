@@ -12,6 +12,6 @@ BOOL WAS_PED_KNOCKED_OUT(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

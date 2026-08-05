@@ -12,8 +12,8 @@ void _GET_VARIANT_PROP(cs_type(Any) Hash componentHash, int variantPropIndex, cs
 
 ## Parameters
 
-* **componentHash**: 
-* **variantPropIndex**: 
-* **nameHash**: 
-* **enumValue**: 
-* **anchorPoint**: 
+* **componentHash**:
+* **variantPropIndex**:
+* **nameHash**:
+* **enumValue**:
+* **anchorPoint**:

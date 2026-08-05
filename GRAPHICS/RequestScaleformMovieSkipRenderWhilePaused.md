@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-aliases: ["_REQUEST_SCALEFORM_MOVIE3", "_REQUEST_SCALEFORM_MOVIE_INTERACTIVE"]
+aliases: ["_REQUEST_SCALEFORM_MOVIE3","_REQUEST_SCALEFORM_MOVIE_INTERACTIVE"]
 ---
 
 ## REQUEST_SCALEFORM_MOVIE_SKIP_RENDER_WHILE_PAUSED
@@ -14,6 +14,6 @@ Requests a scaleform movie that doesn't render when the game is paused (With [`S
 
 ## Parameters
 
-* **scaleformName**: 
+* **scaleformName**:
 
 ## Return value

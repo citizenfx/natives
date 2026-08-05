@@ -16,7 +16,7 @@ int GET_PLAYER_SWITCH_STATE();
 
 ## Examples
 
-```lua	
+```lua
 local stateSwitch = GetPlayerSwitchState()
 if stateSwitch == 5 then
     -- Player is in the air

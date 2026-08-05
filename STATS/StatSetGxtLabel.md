@@ -78,8 +78,8 @@ The following values have been found in the decompiled scripts:
 
 ## Parameters
 
-* **statName**: 
-* **value**: 
-* **save**: 
+* **statName**:
+* **value**:
+* **save**:
 
 ## Return value

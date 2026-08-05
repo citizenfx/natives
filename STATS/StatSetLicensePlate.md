@@ -11,7 +11,7 @@ BOOL STAT_SET_LICENSE_PLATE(Hash statName, char* str);
 
 ## Parameters
 
-* **statName**: 
-* **str**: 
+* **statName**:
+* **str**:
 
 ## Return value

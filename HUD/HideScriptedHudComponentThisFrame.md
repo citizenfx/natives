@@ -11,4 +11,4 @@ void HIDE_SCRIPTED_HUD_COMPONENT_THIS_FRAME(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:

@@ -11,6 +11,6 @@ cs_type(Any) void SET_GARBAGE_TRUCKS(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:
 
 ## Return value

@@ -15,5 +15,5 @@ can't seem to enable radio on cop cars etc
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

@@ -16,5 +16,5 @@ Retrieves the local player's NetworkHandle* and stores it in the given buffer.
 
 ## Parameters
 
-* **networkHandle**: 
-* **bufferSize**: 
+* **networkHandle**:
+* **bufferSize**:

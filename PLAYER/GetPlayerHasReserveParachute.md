@@ -11,6 +11,6 @@ BOOL GET_PLAYER_HAS_RESERVE_PARACHUTE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

@@ -16,6 +16,6 @@ Returns true only when the magnet is active, will return false if the hook is ac
 
 ## Parameters
 
-* **cargobob**: 
+* **cargobob**:
 
 ## Return value

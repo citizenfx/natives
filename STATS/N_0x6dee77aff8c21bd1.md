@@ -11,7 +11,7 @@ BOOL _0x6DEE77AFF8C21BD1(cs_type(AnyPtr) int* playerAccountId, cs_type(AnyPtr) i
 
 ## Parameters
 
-* **playerAccountId**: 
-* **posixTime**: 
+* **playerAccountId**:
+* **posixTime**:
 
 ## Return value

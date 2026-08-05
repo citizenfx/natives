@@ -57,12 +57,12 @@ Alt = {
 }
 ```
 
-**Result of the example code:** 
+**Result of the example code:**
 ![](https://i.imgur.com/Cw5GoGs.png)
 
 ## Parameters
 
-* **labelTitle**: Label of the alert's title. 
+* **labelTitle**: Label of the alert's title.
 * **labelMsg**: Label of the alert's message.
 * **p2**: This is an enum, check the description for a list.
 * **p3**: This is an enum, check the description for a list.

@@ -11,6 +11,6 @@ BOOL IS_PED_ON_ANY_BIKE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

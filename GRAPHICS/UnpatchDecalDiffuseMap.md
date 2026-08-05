@@ -17,4 +17,4 @@ GRAPHICS::SET_STREAMED_TEXTURE_DICT_AS_NO_LONGER_NEEDED("MPMissMarkers256");
 
 ## Parameters
 
-* **decalType**: 
+* **decalType**:

@@ -19,7 +19,7 @@ indices:
 
 ## Parameters
 
-* **vehicle**: 
-* **index**: 
+* **vehicle**:
+* **index**:
 
 ## Return value

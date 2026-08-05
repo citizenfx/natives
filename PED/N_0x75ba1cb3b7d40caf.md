@@ -15,5 +15,5 @@ REQUEST_*
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

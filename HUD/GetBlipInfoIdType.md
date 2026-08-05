@@ -22,6 +22,6 @@ Returns a value based on what the blip is attached to
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

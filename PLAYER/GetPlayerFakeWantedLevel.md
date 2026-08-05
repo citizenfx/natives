@@ -12,6 +12,6 @@ int GET_PLAYER_FAKE_WANTED_LEVEL(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

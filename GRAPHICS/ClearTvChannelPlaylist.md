@@ -12,4 +12,4 @@ void CLEAR_TV_CHANNEL_PLAYLIST(int tvChannel);
 
 ## Parameters
 
-* **tvChannel**: 
+* **tvChannel**:

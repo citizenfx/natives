@@ -16,4 +16,4 @@ Sounds the horn for the specified vehicle. Note that if a player is in the vehic
 * **vehicle**: Vehicle id
 * **duration**: The duration to sound the horn, in milliseconds.
 * **mode**: The hash of "NORMAL" or "HELDDOWN". Can be 0.
-* **forever**: 
+* **forever**:

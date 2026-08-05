@@ -12,6 +12,6 @@ BOOL NETWORK_GET_PRESENCE_INVITE_FROM_ADMIN(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

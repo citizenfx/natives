@@ -16,6 +16,6 @@ The number of milliseconds since last padIndex registered pressed
 
 ## Parameters
 
-* **padIndex**: 
+* **padIndex**:
 
 ## Return value

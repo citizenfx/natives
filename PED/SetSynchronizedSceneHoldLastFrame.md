@@ -12,5 +12,5 @@ void SET_SYNCHRONIZED_SCENE_HOLD_LAST_FRAME(int sceneID, BOOL toggle);
 
 ## Parameters
 
-* **sceneID**: 
-* **toggle**: 
+* **sceneID**:
+* **toggle**:

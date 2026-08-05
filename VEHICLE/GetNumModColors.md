@@ -21,7 +21,7 @@ paintType:
 
 ## Parameters
 
-* **paintType**: 
-* **p1**: 
+* **paintType**:
+* **p1**:
 
 ## Return value

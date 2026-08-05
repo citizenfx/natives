@@ -16,5 +16,5 @@ NativeDB Added Parameter 4: Any p3
 
 ## Parameters
 
-* **netId**: 
-* **time**: 
+* **netId**:
+* **time**:

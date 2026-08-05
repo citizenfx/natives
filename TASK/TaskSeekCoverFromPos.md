@@ -11,9 +11,9 @@ void TASK_SEEK_COVER_FROM_POS(Ped ped, float x, float y, float z, int duration, 
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **duration**: 
-* **p5**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **duration**:
+* **p5**:

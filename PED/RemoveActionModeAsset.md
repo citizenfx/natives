@@ -11,4 +11,4 @@ void REMOVE_ACTION_MODE_ASSET(char* asset);
 
 ## Parameters
 
-* **asset**: 
+* **asset**:

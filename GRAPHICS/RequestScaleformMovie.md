@@ -11,6 +11,6 @@ int REQUEST_SCALEFORM_MOVIE(char* scaleformName);
 
 ## Parameters
 
-* **scaleformName**: 
+* **scaleformName**:
 
 ## Return value

@@ -40,23 +40,23 @@ RegisterCommand("fixobject", function(source, args, rawCommand)
     -- Set argument 1 to 0 if you wish to see what occurs when fragments aren't fixed.
     -- i.e. /fixobject 0
     local shouldFixFragments = tonumber(args[1]) or true
-    
+
     local entity = CreateObject(modelHash, GetEntityCoords(PlayerPedId()), true, false, false)
     AttachEntityToEntity(
         entity,
         PlayerPedId(),
         GetPedBoneIndex(PlayerPedId(), 0x796E), --0x796E
         0.0, 0.0, 0.1, -- offset attachment for the first entity
-        0.0, 0.0, 0.0, 
-        false, 
-        false, 
-        false, 
-        false, 
+        0.0, 0.0, 0.0,
+        false,
+        false,
+        false,
+        false,
         1, -- rotation order
-        true, 
+        true,
         false
     )
-    
+
     Citizen.SetTimeout(5000, function()
         DetachEntity(entity, true, true)
         Citizen.Trace("Detaching entity...")

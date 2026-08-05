@@ -12,6 +12,6 @@ BOOL REQUEST_PEDHEADSHOT_IMG_UPLOAD(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:
 
 ## Return value

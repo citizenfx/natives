@@ -11,6 +11,6 @@ BOOL DOES_VEHICLE_EXIST_WITH_DECORATOR(char* decorator);
 
 ## Parameters
 
-* **decorator**: 
+* **decorator**:
 
 ## Return value

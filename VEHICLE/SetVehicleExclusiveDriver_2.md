@@ -14,6 +14,6 @@ The **actual** [`SET_VEHICLE_EXCLUSIVE_DRIVER`](#_0x41062318F23ED854) native.
 
 ## Parameters
 
-* **vehicle**: 
-* **ped**: 
-* **index**: 
+* **vehicle**:
+* **ped**:
+* **index**:

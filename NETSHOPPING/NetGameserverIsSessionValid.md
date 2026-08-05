@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_IS_SESSION_VALID(int charSlot);
 
 ## Parameters
 
-* **charSlot**: 
+* **charSlot**:
 
 ## Return value

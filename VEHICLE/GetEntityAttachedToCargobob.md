@@ -12,6 +12,6 @@ Entity _GET_ENTITY_ATTACHED_TO_CARGOBOB(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

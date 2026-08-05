@@ -11,6 +11,6 @@ Any GET_ITEMSET_SIZE(ScrHandle x);
 
 ## Parameters
 
-* **x**: 
+* **x**:
 
 ## Return value

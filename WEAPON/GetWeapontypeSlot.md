@@ -11,6 +11,6 @@ Hash GET_WEAPONTYPE_SLOT(Hash weaponHash);
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

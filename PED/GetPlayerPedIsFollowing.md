@@ -11,6 +11,6 @@ Player GET_PLAYER_PED_IS_FOLLOWING(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

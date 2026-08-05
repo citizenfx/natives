@@ -16,5 +16,5 @@ Calls the Scaleform function.
 
 ## Parameters
 
-* **scaleform**: 
-* **method**: 
+* **scaleform**:
+* **method**:

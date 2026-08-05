@@ -17,4 +17,4 @@ When switching with a controller, the icons update and become the controller's i
 
 ## Parameters
 
-* **string**: 
+* **string**:

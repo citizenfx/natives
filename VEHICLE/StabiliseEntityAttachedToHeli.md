@@ -12,6 +12,6 @@ void STABILISE_ENTITY_ATTACHED_TO_HELI(Vehicle vehicle, Entity entity, float p2)
 
 ## Parameters
 
-* **vehicle**: 
-* **entity**: 
-* **p2**: 
+* **vehicle**:
+* **entity**:
+* **p2**:

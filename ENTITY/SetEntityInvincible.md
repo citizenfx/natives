@@ -28,5 +28,5 @@ return false;
 
 ## Parameters
 
-* **entity**: 
-* **toggle**: 
+* **entity**:
+* **toggle**:

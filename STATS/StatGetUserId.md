@@ -15,6 +15,6 @@ Needs more research. Seems to return "STAT_UNKNOWN" if no such user id exists.
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -11,6 +11,6 @@ Entity GET_ENTITY_ATTACHED_TO(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

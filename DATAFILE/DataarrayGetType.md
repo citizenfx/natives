@@ -23,7 +23,7 @@ Types:
 
 ## Parameters
 
-* **arrayData**: 
-* **arrayIndex**: 
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

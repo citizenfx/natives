@@ -12,4 +12,4 @@ void NETWORK_SESSION_VOICE_SET_TIMEOUT(int timeout);
 
 ## Parameters
 
-* **timeout**: 
+* **timeout**:

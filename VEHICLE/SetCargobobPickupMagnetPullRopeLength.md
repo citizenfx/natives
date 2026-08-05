@@ -12,5 +12,5 @@ void SET_CARGOBOB_PICKUP_MAGNET_PULL_ROPE_LENGTH(Vehicle cargobob, float p1);
 
 ## Parameters
 
-* **cargobob**: 
-* **p1**: 
+* **cargobob**:
+* **p1**:

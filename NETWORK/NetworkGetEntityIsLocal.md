@@ -11,6 +11,6 @@ BOOL NETWORK_GET_ENTITY_IS_LOCAL(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

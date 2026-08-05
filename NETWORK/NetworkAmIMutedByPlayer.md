@@ -11,6 +11,6 @@ BOOL NETWORK_AM_I_MUTED_BY_PLAYER(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

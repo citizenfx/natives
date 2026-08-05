@@ -15,6 +15,6 @@ Returns the group ID of the specified interior. For example, regular interiors h
 
 ## Parameters
 
-* **interior**: 
+* **interior**:
 
 ## Return value

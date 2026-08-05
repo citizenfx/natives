@@ -11,4 +11,4 @@ void DISPLAY_AREA_NAME(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

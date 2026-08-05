@@ -16,9 +16,9 @@ TASK::TASK_PUT_PED_DIRECTLY_INTO_MELEE(PlayerPed, armenianPed, 0.0, -1.0, 0.0, 0
 
 ## Parameters
 
-* **ped**: 
-* **meleeTarget**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
+* **ped**:
+* **meleeTarget**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:

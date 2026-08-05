@@ -12,6 +12,6 @@ cs_type(int) Hash GET_DLC_VEHICLE_MOD_LOCK_HASH(cs_type(int) Hash hash);
 
 ## Parameters
 
-* **hash**: 
+* **hash**:
 
 ## Return value

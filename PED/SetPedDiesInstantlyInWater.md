@@ -11,5 +11,5 @@ void SET_PED_DIES_INSTANTLY_IN_WATER(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

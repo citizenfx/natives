@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-aliases: ["0xB48FCED898292E52", "_GET_DES_OBJECT"]
+aliases: ["0xB48FCED898292E52","_GET_DES_OBJECT"]
 ---
 
 ## GET_RAYFIRE_MAP_OBJECT
@@ -17,10 +17,10 @@ OBJECT::GET_RAYFIRE_MAP_OBJECT(-809.9619750976562, 170.919, 75.7406997680664, 3.
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **name**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **name**:
 
 ## Return value

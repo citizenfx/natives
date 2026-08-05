@@ -16,6 +16,6 @@ Returns the current AI BLIP for the specified ped
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -12,4 +12,4 @@ void REMOVE_OBJECT_HIGH_DETAIL_MODEL(Object object);
 
 ## Parameters
 
-* **object**: 
+* **object**:

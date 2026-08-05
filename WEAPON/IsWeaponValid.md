@@ -11,6 +11,6 @@ BOOL IS_WEAPON_VALID(Hash weaponHash);
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

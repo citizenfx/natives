@@ -59,7 +59,7 @@ setTick(() => {
 using static CitizenFX.Core.Native.API;
 // ...
 
-public Main() 
+public Main()
 {
     Tick += OnTick;
 }

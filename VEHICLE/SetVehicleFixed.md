@@ -26,7 +26,7 @@ local playerPed = PlayerPedId()
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- If the player is not in a vehicle, return
-if (vehicle == 0) then return end 
+if (vehicle == 0) then return end
 
 -- Fix the vehicle
 SetVehicleFixed(vehicle)
@@ -57,7 +57,7 @@ int playerPed = PlayerPedId();
 int vehicle = GetVehiclePedIsIn(playerPed, false);
 
 // If the player is not in a vehicle, return
-if (vehicle == 0) return; 
+if (vehicle == 0) return;
 
 // Fix the vehicle
 SetVehicleFixed(vehicle);

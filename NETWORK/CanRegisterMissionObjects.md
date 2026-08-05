@@ -11,6 +11,6 @@ BOOL CAN_REGISTER_MISSION_OBJECTS(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:
 
 ## Return value

@@ -15,8 +15,8 @@ This function sets metadata of type bool to specified entity.
 
 ## Parameters
 
-* **entity**: 
-* **propertyName**: 
-* **value**: 
+* **entity**:
+* **propertyName**:
+* **value**:
 
 ## Return value

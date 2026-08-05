@@ -19,4 +19,4 @@ If you're looking to:
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

@@ -32,7 +32,7 @@ This native`s first return value (retval) will return true if the ground elevati
 
 ```lua
 local ped = PlayerPedId()
-local pedCoords = GetEntityCoords(ped) 
+local pedCoords = GetEntityCoords(ped)
 local retval, groundZ = GetGroundZFor_3dCoord(pedCoords.x, pedCoords.y, pedCoords.z, true)
 
 if retval then

@@ -37,18 +37,18 @@ TASK::TASK_GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD(pedHandle, goToLocat
 
 ## Parameters
 
-* **pedHandle**: 
-* **goToLocationX**: 
-* **goToLocationY**: 
-* **goToLocationZ**: 
-* **focusLocationX**: 
-* **focusLocationY**: 
-* **focusLocationZ**: 
-* **speed**: 
-* **shootAtEnemies**: 
-* **distanceToStopAt**: 
-* **noRoadsDistance**: 
-* **unkTrue**: 
-* **unkFlag**: 
-* **aimingFlag**: 
-* **firingPattern**: 
+* **pedHandle**:
+* **goToLocationX**:
+* **goToLocationY**:
+* **goToLocationZ**:
+* **focusLocationX**:
+* **focusLocationY**:
+* **focusLocationZ**:
+* **speed**:
+* **shootAtEnemies**:
+* **distanceToStopAt**:
+* **noRoadsDistance**:
+* **unkTrue**:
+* **unkFlag**:
+* **aimingFlag**:
+* **firingPattern**:

@@ -11,6 +11,6 @@ Vehicle NET_TO_VEH(int netHandle);
 
 ## Parameters
 
-* **netHandle**: 
+* **netHandle**:
 
 ## Return value

@@ -15,7 +15,7 @@ Returns the coordinates of an entity-bone.
 
 ## Parameters
 
-* **entity**: 
-* **boneIndex**: 
+* **entity**:
+* **boneIndex**:
 
 ## Return value

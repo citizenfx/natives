@@ -15,9 +15,9 @@ scenarioName example: "WORLD_HUMAN_GUARD_STAND"
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
-* **scenarioName**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
+* **scenarioName**:

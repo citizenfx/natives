@@ -11,6 +11,6 @@ BOOL NETWORK_IS_GAMER_IN_MY_SESSION(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

@@ -12,6 +12,6 @@ BOOL NETWORK_IS_FRIEND_INDEX_ONLINE(int friendIndex);
 
 ## Parameters
 
-* **friendIndex**: 
+* **friendIndex**:
 
 ## Return value

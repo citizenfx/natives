@@ -14,6 +14,6 @@ Checks if the "is valid license plate" request is still pending.
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

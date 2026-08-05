@@ -13,6 +13,6 @@ Forces a ped to reload only if they are able to; if they have a full magazine, t
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

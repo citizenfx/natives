@@ -11,4 +11,4 @@ void SET_STREAMING(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

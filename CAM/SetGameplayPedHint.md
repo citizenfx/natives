@@ -11,11 +11,11 @@ void SET_GAMEPLAY_PED_HINT(Ped p0, float x1, float y1, float z1, BOOL p4, int du
 
 ## Parameters
 
-* **p0**: 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **p4**: 
-* **duration**: 
-* **blendOutDuration**: 
-* **blendInDuration**: 
+* **p0**:
+* **x1**:
+* **y1**:
+* **z1**:
+* **p4**:
+* **duration**:
+* **blendOutDuration**:
+* **blendInDuration**:

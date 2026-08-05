@@ -16,6 +16,6 @@ IS_*
 
 ## Parameters
 
-* **videoCliphash**: 
+* **videoCliphash**:
 
 ## Return value

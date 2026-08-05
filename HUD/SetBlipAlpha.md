@@ -19,5 +19,5 @@ HUD::SET_BLIP_ALPHA(blip , 64);
 
 ## Parameters
 
-* **blip**: 
-* **alpha**: 
+* **blip**:
+* **alpha**:

@@ -17,9 +17,9 @@ p3, p4 and p5 are usually set to 0.0
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
+* **x**:
+* **y**:
+* **z**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:

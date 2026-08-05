@@ -11,6 +11,6 @@ int GET_BLIP_ALPHA(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

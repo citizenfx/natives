@@ -12,6 +12,6 @@ BOOL IS_TASK_MOVE_NETWORK_READY_FOR_TRANSITION(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -11,7 +11,7 @@ BOOL HAS_WEAPON_GOT_WEAPON_COMPONENT(Object weapon, Hash addonHash);
 
 ## Parameters
 
-* **weapon**: 
-* **addonHash**: 
+* **weapon**:
+* **addonHash**:
 
 ## Return value

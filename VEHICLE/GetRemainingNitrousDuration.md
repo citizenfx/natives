@@ -47,7 +47,7 @@ end)
 setTick(async () => {
     // Retrieve the player ped.
     let playerPed = PlayerPedId();
-    
+
     // Retrieve the vehicle the player is currently in.
     let vehicle = GetVehiclePedIsIn(playerPed, false);
 

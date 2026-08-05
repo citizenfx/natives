@@ -12,6 +12,6 @@ Any NETWORK_GET_PRESENCE_INVITE_ID(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

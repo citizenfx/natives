@@ -11,6 +11,6 @@ BOOL IS_PED_ON_FOOT(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

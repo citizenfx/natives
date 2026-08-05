@@ -11,6 +11,6 @@ Vector3 GET_PLAYER_WANTED_CENTRE_POSITION(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

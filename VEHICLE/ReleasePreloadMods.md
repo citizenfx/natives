@@ -11,4 +11,4 @@ void RELEASE_PRELOAD_MODS(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

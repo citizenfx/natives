@@ -15,8 +15,8 @@ p2 is mostly 1 in the scripts.
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **p2**: 
+* **ped**:
+* **weaponHash**:
+* **p2**:
 
 ## Return value

@@ -12,7 +12,7 @@ char* DATAARRAY_GET_STRING(Any* arrayData, int arrayIndex);
 
 ## Parameters
 
-* **arrayData**: 
-* **arrayIndex**: 
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

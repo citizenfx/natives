@@ -12,7 +12,7 @@ void _SET_PED_HELMET_UNK(Ped ped, BOOL p1, int p2, int p3);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **ped**:
+* **p1**:
+* **p2**:
+* **p3**:

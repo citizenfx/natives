@@ -25,10 +25,10 @@ Both v_A and v_B are seemingly used to contain both Vector3's and floats, so I c
 
 ## Parameters
 
-* **animDictionary**: 
-* **animName**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
+* **animDictionary**:
+* **animName**:
+* **p2**:
+* **p3**:
+* **p4**:
 
 ## Return value

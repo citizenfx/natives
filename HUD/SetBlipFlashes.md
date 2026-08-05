@@ -11,5 +11,5 @@ void SET_BLIP_FLASHES(Blip blip, BOOL toggle);
 
 ## Parameters
 
-* **blip**: 
-* **toggle**: 
+* **blip**:
+* **toggle**:

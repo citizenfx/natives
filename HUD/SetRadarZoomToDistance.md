@@ -12,4 +12,4 @@ void SET_RADAR_ZOOM_TO_DISTANCE(float zoom);
 
 ## Parameters
 
-* **zoom**: 
+* **zoom**:

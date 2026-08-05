@@ -11,6 +11,6 @@ Hash GET_PED_RELATIONSHIP_GROUP_DEFAULT_HASH(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

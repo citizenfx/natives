@@ -12,8 +12,8 @@ BOOL SCRIPT_RACE_GET_PLAYER_SPLIT_TIME(Player player, int* p1, int* p2);
 
 ## Parameters
 
-* **player**: 
-* **p1**: 
-* **p2**: 
+* **player**:
+* **p1**:
+* **p2**:
 
 ## Return value

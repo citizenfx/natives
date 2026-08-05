@@ -23,5 +23,5 @@ tyreIndex = 0 to 4 on normal vehicles
 
 ## Parameters
 
-* **vehicle**: 
-* **tyreIndex**: 
+* **vehicle**:
+* **tyreIndex**:

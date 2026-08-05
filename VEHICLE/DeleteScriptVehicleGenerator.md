@@ -13,4 +13,4 @@ Removes a scripted vehicle generator.
 
 ## Parameters
 
-* **vehicleGenerator**: 
+* **vehicleGenerator**:

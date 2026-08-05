@@ -11,6 +11,6 @@ BOOL NETWORK_HAS_INVITED_GAMER_TO_TRANSITION(Any* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

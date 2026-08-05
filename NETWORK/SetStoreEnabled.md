@@ -15,4 +15,4 @@ Access to the store for shark cards etc...
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

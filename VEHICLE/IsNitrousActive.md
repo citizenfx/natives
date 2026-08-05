@@ -29,7 +29,7 @@ Returns `true` if nitrous is active, otherwise `false`.
 -- Retrieve the player ped
 local playerPed = PlayerPedId()
 
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- Check if the vehicle exists in the game world.

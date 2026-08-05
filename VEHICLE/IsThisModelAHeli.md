@@ -11,6 +11,6 @@ BOOL IS_THIS_MODEL_A_HELI(Hash model);
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

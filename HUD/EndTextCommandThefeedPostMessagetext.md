@@ -76,7 +76,7 @@ Citizen.CreateThread(function()
     local showInBrief = true
     local blink = false -- blink doesn't work when using icon notifications.
     EndTextCommandThefeedPostTicker(blink, showInBrief)
-    
+
     -- Cleanup after yourself!
     UnregisterPedheadshot(handle)
 end)

@@ -16,5 +16,5 @@ VEHICLE::SET_VEHICLE_MODEL_IS_SUPPRESSED(GAMEPLAY::GET_HASH_KEY("taco"), true);
 
 ## Parameters
 
-* **model**: 
-* **suppressed**: 
+* **model**:
+* **suppressed**:

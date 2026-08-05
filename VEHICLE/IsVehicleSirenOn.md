@@ -13,7 +13,7 @@ Returns whether the vehicle's lights and sirens are on.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value
 

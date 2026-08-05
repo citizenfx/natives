@@ -11,7 +11,7 @@ BOOL NETWORK_IS_HANDLE_VALID(int* networkHandle, int bufferSize);
 
 ## Parameters
 
-* **networkHandle**: 
-* **bufferSize**: 
+* **networkHandle**:
+* **bufferSize**:
 
 ## Return value

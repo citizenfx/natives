@@ -14,6 +14,6 @@ Examines whether the ped is engaged in combat; when given a target ped index, it
 ## Parameters
 
 * **ped**: Ped index.
-* **target**: 
+* **target**:
 
 ## Return value

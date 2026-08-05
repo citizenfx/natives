@@ -16,6 +16,6 @@ Only works in singleplayer
 
 ## Parameters
 
-* **pedHandle**: 
-* **groupHandle**: 
-* **toggle**: 
+* **pedHandle**:
+* **groupHandle**:
+* **toggle**:

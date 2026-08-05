@@ -11,6 +11,6 @@ void SET_VEHICLE_DOORS_LOCKED_FOR_PLAYER(Vehicle vehicle, Player player, BOOL to
 
 ## Parameters
 
-* **vehicle**: 
-* **player**: 
-* **toggle**: 
+* **vehicle**:
+* **player**:
+* **toggle**:

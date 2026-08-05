@@ -11,6 +11,6 @@ BOOL DOES_PICKUP_EXIST(Pickup pickup);
 
 ## Parameters
 
-* **pickup**: 
+* **pickup**:
 
 ## Return value

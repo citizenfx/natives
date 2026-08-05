@@ -17,10 +17,10 @@ this world to screen will keep the text on screen. it will keep it in the screen
 
 ## Parameters
 
-* **worldX**: 
-* **worldY**: 
-* **worldZ**: 
-* **screenX**: 
-* **screenY**: 
+* **worldX**:
+* **worldY**:
+* **worldZ**:
+* **screenX**:
+* **screenY**:
 
 ## Return value

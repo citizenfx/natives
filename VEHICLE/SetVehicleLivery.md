@@ -11,5 +11,5 @@ void SET_VEHICLE_LIVERY(Vehicle vehicle, int livery);
 
 ## Parameters
 
-* **vehicle**: 
-* **livery**: 
+* **vehicle**:
+* **livery**:

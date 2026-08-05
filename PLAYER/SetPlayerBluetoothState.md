@@ -12,5 +12,5 @@ void SET_PLAYER_BLUETOOTH_STATE(cs_type(BOOL) Player player, cs_type(ScrHandle) 
 
 ## Parameters
 
-* **player**: 
-* **state**: 
+* **player**:
+* **state**:

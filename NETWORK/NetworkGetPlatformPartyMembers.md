@@ -12,7 +12,7 @@ int NETWORK_GET_PLATFORM_PARTY_MEMBERS(Any* data, int dataSize);
 
 ## Parameters
 
-* **data**: 
-* **dataSize**: 
+* **data**:
+* **dataSize**:
 
 ## Return value

@@ -19,7 +19,7 @@ NativeDB Introduced: v323
 ## Parameters
 
 * **vehicle**: The target vehicle.
-* **toggle**: Set the lights' breakability `true` makes lights unbreakable, `false` allows them to break. 
+* **toggle**: Set the lights' breakability `true` makes lights unbreakable, `false` allows them to break.
 
 ## Examples
 

@@ -12,5 +12,5 @@ void _TASK_AGITATED_ACTION(Ped ped, Ped ped2);
 
 ## Parameters
 
-* **ped**: 
-* **ped2**: 
+* **ped**:
+* **ped2**:

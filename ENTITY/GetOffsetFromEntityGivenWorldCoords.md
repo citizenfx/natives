@@ -21,9 +21,9 @@ All three returned coords will then be in range of [-20,20] depending on rotatio
 
 ## Parameters
 
-* **entity**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
+* **entity**:
+* **posX**:
+* **posY**:
+* **posZ**:
 
 ## Return value

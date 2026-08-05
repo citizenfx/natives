@@ -12,6 +12,6 @@ BOOL ARE_PLANE_PROPELLERS_INTACT(Vehicle plane);
 
 ## Parameters
 
-* **plane**: 
+* **plane**:
 
 ## Return value

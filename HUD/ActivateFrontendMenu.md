@@ -54,6 +54,6 @@ Below is a list of all known Frontend Menu Hashes.
 
 ## Parameters
 
-* **menuhash**: 
-* **togglePause**: 
-* **component**: 
+* **menuhash**:
+* **togglePause**:
+* **component**:

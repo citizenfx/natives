@@ -15,6 +15,6 @@ Returns the total number of DLC weapon components.
 
 ## Parameters
 
-* **dlcWeaponIndex**: 
+* **dlcWeaponIndex**:
 
 ## Return value

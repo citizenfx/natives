@@ -18,6 +18,6 @@ const char* className = HUD::_GET_LABEL_TEXT(buffer);
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

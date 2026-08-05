@@ -11,6 +11,6 @@ BOOL _CAN_REGISTER_MISSION_PICKUPS(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:
 
 ## Return value

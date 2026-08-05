@@ -11,6 +11,6 @@ BOOL REMOVE_SHOCKING_EVENT(ScrHandle event);
 
 ## Parameters
 
-* **event**: 
+* **event**:
 
 ## Return value

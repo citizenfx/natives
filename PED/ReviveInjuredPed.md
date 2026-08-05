@@ -17,4 +17,4 @@ This function is well suited there.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

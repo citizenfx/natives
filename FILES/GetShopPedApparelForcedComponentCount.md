@@ -16,6 +16,6 @@ Returns number of possible values of the forcedComponentIndex argument of GET_FO
 
 ## Parameters
 
-* **componentHash**: 
+* **componentHash**:
 
 ## Return value

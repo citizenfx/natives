@@ -18,6 +18,6 @@ NETWORK_CAN_*
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

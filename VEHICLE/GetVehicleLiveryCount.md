@@ -15,6 +15,6 @@ Returns -1 if the vehicle has no livery
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

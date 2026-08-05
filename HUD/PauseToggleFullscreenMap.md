@@ -14,4 +14,4 @@ Toggles pause menu map rendering.
 
 ## Parameters
 
-* **enabled**: 
+* **enabled**:

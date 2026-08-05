@@ -12,5 +12,5 @@ void NETWORK_EARN_FROM_BEND_JOB(int amount, char* heistHash);
 
 ## Parameters
 
-* **amount**: 
-* **heistHash**: 
+* **amount**:
+* **heistHash**:

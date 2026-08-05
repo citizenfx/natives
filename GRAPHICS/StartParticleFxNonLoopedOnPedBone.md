@@ -17,18 +17,18 @@ list: pastebin.com/N9unUFWY
 
 ## Parameters
 
-* **effectName**: 
-* **ped**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
-* **boneIndex**: 
-* **scale**: 
-* **axisX**: 
-* **axisY**: 
-* **axisZ**: 
+* **effectName**:
+* **ped**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
+* **rotX**:
+* **rotY**:
+* **rotZ**:
+* **boneIndex**:
+* **scale**:
+* **axisX**:
+* **axisY**:
+* **axisZ**:
 
 ## Return value

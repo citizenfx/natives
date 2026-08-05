@@ -15,6 +15,6 @@ Alias for HAS_ANIM_SET_LOADED.
 
 ## Parameters
 
-* **clipSet**: 
+* **clipSet**:
 
 ## Return value

@@ -12,4 +12,4 @@ void NETWORK_SET_PLAYER_IS_PASSIVE(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

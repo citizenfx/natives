@@ -12,6 +12,6 @@ BOOL _REMOVE_AIR_DEFENSE_ZONE(int zoneId);
 
 ## Parameters
 
-* **zoneId**: 
+* **zoneId**:
 
 ## Return value

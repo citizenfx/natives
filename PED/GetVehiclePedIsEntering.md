@@ -12,6 +12,6 @@ Vehicle GET_VEHICLE_PED_IS_ENTERING(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

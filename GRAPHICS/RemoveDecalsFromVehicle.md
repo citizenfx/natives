@@ -11,4 +11,4 @@ void REMOVE_DECALS_FROM_VEHICLE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

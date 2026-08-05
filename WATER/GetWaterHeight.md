@@ -9,7 +9,7 @@ ns: WATER
 BOOL GET_WATER_HEIGHT(float x, float y, float z, float* height);
 ```
 
-Retrieves the depth of the water beneath the specified position, accounting for the waves. 
+Retrieves the depth of the water beneath the specified position, accounting for the waves.
 
 **Note:** The result might vary depending on the specific frame when this command is executed due to wave fluctuations.
 

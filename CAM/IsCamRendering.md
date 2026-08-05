@@ -11,6 +11,6 @@ BOOL IS_CAM_RENDERING(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

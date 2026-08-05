@@ -12,6 +12,6 @@ BOOL NETWORK_FIND_GAMERS_IN_CREW(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

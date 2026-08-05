@@ -11,6 +11,6 @@ BOOL CAN_CREATE_RANDOM_PED(BOOL unk);
 
 ## Parameters
 
-* **unk**: 
+* **unk**:
 
 ## Return value

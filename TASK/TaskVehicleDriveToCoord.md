@@ -20,14 +20,14 @@ Function.Call(Hash.TASK_VEHICLE_DRIVE_TO_COORD, Ped, Vehicle, Cor X, Cor Y, Cor 
 
 ## Parameters
 
-* **ped**: 
-* **vehicle**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **speed**: 
-* **p6**: 
-* **vehicleModel**: 
-* **drivingMode**: 
-* **stopRange**: 
-* **p10**: 
+* **ped**:
+* **vehicle**:
+* **x**:
+* **y**:
+* **z**:
+* **speed**:
+* **p6**:
+* **vehicleModel**:
+* **drivingMode**:
+* **stopRange**:
+* **p10**:

@@ -21,5 +21,5 @@ landing gear states:
 
 ## Parameters
 
-* **vehicle**: 
-* **state**: 
+* **vehicle**:
+* **state**:

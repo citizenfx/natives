@@ -11,4 +11,4 @@ void STOP_ENTITY_FIRE(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:

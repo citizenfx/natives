@@ -11,6 +11,6 @@ BOOL PLACE_OBJECT_ON_GROUND_PROPERLY(Object object);
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

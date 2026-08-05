@@ -35,7 +35,7 @@ RegisterCommand('360', function()
         print("You are not in a vehicle")
         return
     end
-    
+
     local rot = GetEntityRotation(vehicle, 2)
     local roll, pitch, yaw = rot.x, rot.y, rot.z
     local finalYaw = yaw + 360

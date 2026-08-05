@@ -12,9 +12,9 @@ void PLAY_TENNIS_SWING_ANIM(Ped ped, char* animDict, char* animName, float p3, f
 
 ## Parameters
 
-* **ped**: 
-* **animDict**: 
-* **animName**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
+* **ped**:
+* **animDict**:
+* **animName**:
+* **p3**:
+* **p4**:
+* **p5**:

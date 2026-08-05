@@ -12,6 +12,6 @@ int NETWORK_SESSION_GET_MATCHMAKING_GROUP_FREE(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -12,10 +12,10 @@ int _CREATE_SYNCHRONIZED_SCENE_2(float x, float y, float z, float radius, Hash o
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **object**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **object**:
 
 ## Return value

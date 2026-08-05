@@ -481,6 +481,6 @@ enum ePedConfigFlags {
 
 ## Parameters
 
-* **ped**: 
-* **flagId**: 
-* **value**: 
+* **ped**:
+* **flagId**:
+* **value**:

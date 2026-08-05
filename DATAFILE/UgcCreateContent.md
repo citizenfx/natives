@@ -16,12 +16,12 @@ NativeDB Added Parameter 8: Any p7
 
 ## Parameters
 
-* **data**: 
-* **dataCount**: 
-* **contentName**: 
-* **description**: 
-* **tagsCsv**: 
-* **contentTypeName**: 
-* **publish**: 
+* **data**:
+* **dataCount**:
+* **contentName**:
+* **description**:
+* **tagsCsv**:
+* **contentTypeName**:
+* **publish**:
 
 ## Return value

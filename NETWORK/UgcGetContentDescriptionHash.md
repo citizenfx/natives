@@ -12,6 +12,6 @@ int UGC_GET_CONTENT_DESCRIPTION_HASH(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -17,6 +17,6 @@ Example:
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

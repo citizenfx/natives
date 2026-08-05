@@ -11,6 +11,6 @@ int GET_VEHICLE_COLOUR_COMBINATION(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -14,7 +14,7 @@ Returns status of gallery photo fetch, which was requested by [`QUEUE_OPERATION_
 
 ## Parameters
 
-* **scanForSaving**: 
+* **scanForSaving**:
 
 ## Return value
 

@@ -16,4 +16,4 @@ Set the active slotIndex in the wheel weapon to the slot associated with the pro
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:

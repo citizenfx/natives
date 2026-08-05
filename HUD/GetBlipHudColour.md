@@ -11,6 +11,6 @@ int GET_BLIP_HUD_COLOUR(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

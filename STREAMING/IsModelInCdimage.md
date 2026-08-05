@@ -15,6 +15,6 @@ Check if model is in cdimage(rpf)
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

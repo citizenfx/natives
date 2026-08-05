@@ -12,8 +12,8 @@ BOOL DECOR_SET_FLOAT(Entity entity, char* propertyName, float value);
 
 ## Parameters
 
-* **entity**: 
-* **propertyName**: 
-* **value**: 
+* **entity**:
+* **propertyName**:
+* **value**:
 
 ## Return value

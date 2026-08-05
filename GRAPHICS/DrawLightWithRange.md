@@ -11,11 +11,11 @@ void DRAW_LIGHT_WITH_RANGE(float posX, float posY, float posZ, int colorR, int c
 
 ## Parameters
 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **colorR**: 
-* **colorG**: 
-* **colorB**: 
-* **range**: 
-* **intensity**: 
+* **posX**:
+* **posY**:
+* **posZ**:
+* **colorR**:
+* **colorG**:
+* **colorB**:
+* **range**:
+* **intensity**:

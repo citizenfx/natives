@@ -23,4 +23,4 @@ enum eBusySpinnerType
 
 ## Parameters
 
-* **busySpinnerType**: 
+* **busySpinnerType**:

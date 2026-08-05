@@ -22,5 +22,5 @@ The code above removes the knife from the player.
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
+* **ped**:
+* **weaponHash**:

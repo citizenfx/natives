@@ -11,7 +11,7 @@ void TASK_SEEK_COVER_FROM_PED(Ped ped, Ped target, int duration, BOOL p3);
 
 ## Parameters
 
-* **ped**: 
-* **target**: 
-* **duration**: 
-* **p3**: 
+* **ped**:
+* **target**:
+* **duration**:
+* **p3**:

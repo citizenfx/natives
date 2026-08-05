@@ -11,6 +11,6 @@ BOOL IS_MOVE_BLEND_RATIO_WALKING(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

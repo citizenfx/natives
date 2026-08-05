@@ -11,6 +11,6 @@ int NETWORK_GET_PARTICIPANT_INDEX(int index);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

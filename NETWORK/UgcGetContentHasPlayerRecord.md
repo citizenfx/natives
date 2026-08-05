@@ -12,6 +12,6 @@ BOOL UGC_GET_CONTENT_HAS_PLAYER_RECORD(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

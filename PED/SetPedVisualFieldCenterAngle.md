@@ -11,5 +11,5 @@ void SET_PED_VISUAL_FIELD_CENTER_ANGLE(Ped ped, float angle);
 
 ## Parameters
 
-* **ped**: 
-* **angle**: 
+* **ped**:
+* **angle**:

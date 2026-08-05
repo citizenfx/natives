@@ -15,8 +15,8 @@ w is the correct parameter name!
 
 ## Parameters
 
-* **entity**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **w**: 
+* **entity**:
+* **x**:
+* **y**:
+* **z**:
+* **w**:

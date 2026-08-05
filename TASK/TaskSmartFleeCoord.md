@@ -15,11 +15,11 @@ Makes the specified ped flee the specified distance from the specified position.
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **distance**: 
-* **time**: 
-* **p6**: 
-* **p7**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **distance**:
+* **time**:
+* **p6**:
+* **p7**:

@@ -11,4 +11,4 @@ void REMOVE_VEHICLE_ASSET(int vehicleAsset);
 
 ## Parameters
 
-* **vehicleAsset**: 
+* **vehicleAsset**:

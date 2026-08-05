@@ -17,8 +17,8 @@ Always returns 0 in retail version of the game.
 
 ## Parameters
 
-* **achievement**: 
+* **achievement**:
 
 ## Return value
 
-Returns the progression of an achievement; 0 if the achievement cannot be progressed.  
+Returns the progression of an achievement; 0 if the achievement cannot be progressed.

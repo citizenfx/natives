@@ -16,5 +16,5 @@ Overrides the climbing/blocking flags of the object, used in the native scripts 
 
 ## Parameters
 
-* **object**: 
-* **toggle**: 
+* **object**:
+* **toggle**:

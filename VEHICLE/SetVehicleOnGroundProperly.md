@@ -19,6 +19,6 @@ NativeDB Added Parameter 2: float p1
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -12,8 +12,8 @@ void TRIGGER_SONAR_BLIP(float posX, float posY, float posZ, float radius, int p4
 
 ## Parameters
 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **radius**: 
-* **p4**: 
+* **posX**:
+* **posY**:
+* **posZ**:
+* **radius**:
+* **p4**:

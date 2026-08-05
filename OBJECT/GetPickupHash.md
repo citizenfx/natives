@@ -16,6 +16,6 @@ returns pickup hash.
 
 ## Parameters
 
-* **pickupHash**: 
+* **pickupHash**:
 
 ## Return value

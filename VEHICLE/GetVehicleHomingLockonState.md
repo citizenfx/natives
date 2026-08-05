@@ -19,6 +19,6 @@ Returns a value depending on the lock-on state of vehicle weapons.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

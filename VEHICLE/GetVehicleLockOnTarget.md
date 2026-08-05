@@ -12,7 +12,7 @@ BOOL GET_VEHICLE_LOCK_ON_TARGET(Vehicle vehicle, Entity* entity);
 
 ## Parameters
 
-* **vehicle**: 
-* **entity**: 
+* **vehicle**:
+* **entity**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL IS_PLAYER_FREE_FOR_AMBIENT_TASK(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

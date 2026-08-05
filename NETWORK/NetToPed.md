@@ -15,6 +15,6 @@ gets the ped id of a network id
 
 ## Parameters
 
-* **netHandle**: 
+* **netHandle**:
 
 ## Return value

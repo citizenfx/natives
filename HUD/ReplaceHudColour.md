@@ -16,5 +16,5 @@ HUD colors can be found [here](https://docs.fivem.net/docs/game-references/hud-c
 
 ## Parameters
 
-* **hudColorIndex**: 
-* **hudColorIndex2**: 
+* **hudColorIndex**:
+* **hudColorIndex2**:

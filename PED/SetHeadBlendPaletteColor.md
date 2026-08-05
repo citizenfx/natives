@@ -14,8 +14,8 @@ Preview: https://gfycat.com/MaleRareAmazonparrot
 
 ## Parameters
 
-* **ped**: 
-* **r**: 
-* **g**: 
-* **b**: 
+* **ped**:
+* **r**:
+* **g**:
+* **b**:
 * **id**: From 0 to 3.

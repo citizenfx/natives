@@ -11,8 +11,8 @@ BOOL SET_AMMO_IN_CLIP(Ped ped, Hash weaponHash, int ammo);
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **ammo**: 
+* **ped**:
+* **weaponHash**:
+* **ammo**:
 
 ## Return value

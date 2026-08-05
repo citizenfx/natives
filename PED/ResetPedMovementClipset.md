@@ -11,5 +11,5 @@ void RESET_PED_MOVEMENT_CLIPSET(Ped ped, float transitionSpeed);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 * **transitionSpeed**:

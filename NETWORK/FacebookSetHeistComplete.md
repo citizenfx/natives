@@ -12,8 +12,8 @@ BOOL _FACEBOOK_SET_HEIST_COMPLETE(char* heistName, int cashEarned, int xpEarned)
 
 ## Parameters
 
-* **heistName**: 
-* **cashEarned**: 
-* **xpEarned**: 
+* **heistName**:
+* **cashEarned**:
+* **xpEarned**:
 
 ## Return value

@@ -11,7 +11,7 @@ BOOL IS_ENTITY_ATTACHED_TO_ENTITY(Entity from, Entity to);
 
 ## Parameters
 
-* **from**: 
-* **to**: 
+* **from**:
+* **to**:
 
 ## Return value

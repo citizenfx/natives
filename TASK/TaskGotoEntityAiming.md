@@ -20,7 +20,7 @@ StartAimingDist = distance where the ped should start to aim.
 
 ## Parameters
 
-* **ped**: 
-* **target**: 
-* **distanceToStopAt**: 
-* **StartAimingDist**: 
+* **ped**:
+* **target**:
+* **distanceToStopAt**:
+* **StartAimingDist**:

@@ -44,10 +44,10 @@ SetFocusPosAndVel(casino.x, casino.y, casino.z, 0.0, 0.0, 0.0)
  -- We wait 5 seconds + 2 extra for the transition
 Wait(7000)
 -- Remove the cam, we no longer need it
-DestroyCam(cam) 
+DestroyCam(cam)
 
 -- reset streaming focus to be at the local player ped
 ClearFocus()
 -- Stop rendering the script camera and interpolate back to their player ped
-RenderScriptCams(false, true, 2000, false, false) 
+RenderScriptCams(false, true, 2000, false, false)
 ```

@@ -11,6 +11,6 @@ BOOL NETWORK_CLAN_JOIN(int clanDesc);
 
 ## Parameters
 
-* **clanDesc**: 
+* **clanDesc**:
 
 ## Return value

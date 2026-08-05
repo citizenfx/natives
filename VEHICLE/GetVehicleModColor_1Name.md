@@ -17,7 +17,7 @@ p1 is always 0
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:
 
 ## Return value

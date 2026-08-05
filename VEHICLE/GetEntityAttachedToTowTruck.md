@@ -11,6 +11,6 @@ Entity GET_ENTITY_ATTACHED_TO_TOW_TRUCK(Vehicle towTruck);
 
 ## Parameters
 
-* **towTruck**: 
+* **towTruck**:
 
 ## Return value

@@ -14,7 +14,7 @@ This native does not return damages of weapons from the melee and explosive grou
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 * **componentHash**: 0 in the decompiled scripts.
 
 ## Return value

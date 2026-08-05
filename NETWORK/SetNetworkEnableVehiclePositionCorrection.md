@@ -16,5 +16,5 @@ Enables a periodic ShapeTest within the NetBlender and invokes rage::netBlenderL
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

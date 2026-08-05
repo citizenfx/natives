@@ -11,7 +11,7 @@ Player GET_NEAREST_PLAYER_TO_ENTITY_ON_TEAM(Entity entity, int team);
 
 ## Parameters
 
-* **entity**: 
-* **team**: 
+* **entity**:
+* **team**:
 
 ## Return value

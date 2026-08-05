@@ -16,4 +16,4 @@ Resets the effect of SET_PARTICLE_FX_OVERRIDE
 
 ## Parameters
 
-* **name**: 
+* **name**:

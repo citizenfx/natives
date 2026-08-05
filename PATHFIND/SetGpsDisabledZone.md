@@ -11,9 +11,9 @@ void SET_GPS_DISABLED_ZONE(cs_type(Any) float x1, cs_type(Any) float y1, cs_type
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:

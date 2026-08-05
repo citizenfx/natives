@@ -12,7 +12,7 @@ BOOL GET_TASK_MOVE_NETWORK_EVENT(Ped ped, char* eventName);
 
 ## Parameters
 
-* **ped**: 
-* **eventName**: 
+* **ped**:
+* **eventName**:
 
 ## Return value

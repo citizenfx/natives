@@ -15,6 +15,6 @@ Checks if the passed gxt name exists in the game files.
 
 ## Parameters
 
-* **gxt**: 
+* **gxt**:
 
 ## Return value

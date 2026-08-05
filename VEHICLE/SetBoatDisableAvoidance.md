@@ -12,5 +12,5 @@ void SET_BOAT_DISABLE_AVOIDANCE(Vehicle vehicle, BOOL p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:

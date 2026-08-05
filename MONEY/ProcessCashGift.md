@@ -12,8 +12,8 @@ char* PROCESS_CASH_GIFT(int* p0, int* p1, char* p2);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
+* **p0**:
+* **p1**:
+* **p2**:
 
 ## Return value

@@ -11,6 +11,6 @@ char* TEXTURE_DOWNLOAD_GET_NAME(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

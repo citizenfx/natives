@@ -12,6 +12,6 @@ int GET_SIZE_OF_SAVE_DATA(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -11,7 +11,7 @@ Hash GET_BEST_PED_WEAPON(Ped ped, BOOL ignoreAmmoCount);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 * **ignoreAmmoCount**: If set to true, the best weapon can have no ammo, otherwise, it will return the best weapon with ammo. Default value is `0`.
 
 ## Return value

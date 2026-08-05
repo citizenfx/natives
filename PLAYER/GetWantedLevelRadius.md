@@ -15,6 +15,6 @@ Remnant from GTA IV. Does nothing in GTA V.
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

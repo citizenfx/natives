@@ -12,5 +12,5 @@ void SET_RADAR_ZOOM_TO_BLIP(Blip blip, float zoom);
 
 ## Parameters
 
-* **blip**: 
-* **zoom**: 
+* **blip**:
+* **zoom**:

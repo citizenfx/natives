@@ -15,4 +15,4 @@ TOGGLE_*
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

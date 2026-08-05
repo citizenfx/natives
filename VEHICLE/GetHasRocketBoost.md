@@ -12,6 +12,6 @@ BOOL _GET_HAS_ROCKET_BOOST(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

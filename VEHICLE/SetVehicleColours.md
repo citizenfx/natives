@@ -9,12 +9,12 @@ ns: VEHICLE
 void SET_VEHICLE_COLOURS(Vehicle vehicle, int colorPrimary, int colorSecondary);
 ```
 
-colorPrimary & colorSecondary are the paint indexes for the vehicle.  
+colorPrimary & colorSecondary are the paint indexes for the vehicle.
 
-For a list of valid paint indexes, view: pastebin.com/pwHci0xK  
+For a list of valid paint indexes, view: pastebin.com/pwHci0xK
 
 ## Parameters
 
-* **vehicle**: 
-* **colorPrimary**: 
-* **colorSecondary**: 
+* **vehicle**:
+* **colorPrimary**:
+* **colorSecondary**:

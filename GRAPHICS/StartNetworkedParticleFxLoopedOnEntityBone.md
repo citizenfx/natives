@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-aliases: ["0xDDE23F30CC5A0F03", "_START_PARTICLE_FX_LOOPED_ON_ENTITY_BONE_2"]
+aliases: ["0xDDE23F30CC5A0F03","_START_PARTICLE_FX_LOOPED_ON_ENTITY_BONE_2"]
 ---
 
 ## START_NETWORKED_PARTICLE_FX_LOOPED_ON_ENTITY_BONE
@@ -23,18 +23,18 @@ NativeDB Added Parameter 17: Any p16
 
 ## Parameters
 
-* **effectName**: 
-* **entity**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **boneIndex**: 
-* **scale**: 
-* **xAxis**: 
-* **yAxis**: 
-* **zAxis**: 
+* **effectName**:
+* **entity**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **boneIndex**:
+* **scale**:
+* **xAxis**:
+* **yAxis**:
+* **zAxis**:
 
 ## Return value

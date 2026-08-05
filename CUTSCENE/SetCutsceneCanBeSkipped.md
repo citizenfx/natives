@@ -12,4 +12,4 @@ void SET_CUTSCENE_CAN_BE_SKIPPED(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

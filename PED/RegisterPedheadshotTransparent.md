@@ -42,7 +42,7 @@ CreateThread(function()
 
     -- Draw the notification
     DrawNotificationAward(txd, txd, 200, 0, "FM_GEN_UNLOCK")
-    
+
     -- Cleanup after yourself!
     UnregisterPedheadshot(handle)
 end)

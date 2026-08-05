@@ -15,6 +15,6 @@ gets the network id of a ped
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

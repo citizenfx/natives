@@ -1,6 +1,6 @@
 ---
 ns: MISC
-aliases: ["0x9E82F0F362881B29", "_GET_GROUND_Z_FOR_3D_COORD_2"]
+aliases: ["0x9E82F0F362881B29","_GET_GROUND_Z_FOR_3D_COORD_2"]
 ---
 
 ## GET_GROUND_Z_EXCLUDING_OBJECTS_FOR_3D_COORD
@@ -13,7 +13,7 @@ BOOL GET_GROUND_Z_EXCLUDING_OBJECTS_FOR_3D_COORD(float x, float y, float z, floa
 Determines the highest ground Z-coordinate directly below a specified 3D coordinate, excluding any objects at that point. Optionally, water can be considered as ground when determining the highest point.
 
 ```
-NativeDB Added Parameter 6: BOOL ignoreDistToWaterLevelCheck - If set to true, the distance to the water level will be ignored when checking for water as ground. 
+NativeDB Added Parameter 6: BOOL ignoreDistToWaterLevelCheck - If set to true, the distance to the water level will be ignored when checking for water as ground.
 ```
 
 ```

@@ -12,6 +12,6 @@ cs_type(Any) char* GET_COMMERCE_PRODUCT_PRICE(int index);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

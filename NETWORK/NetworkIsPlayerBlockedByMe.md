@@ -11,6 +11,6 @@ BOOL NETWORK_IS_PLAYER_BLOCKED_BY_ME(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

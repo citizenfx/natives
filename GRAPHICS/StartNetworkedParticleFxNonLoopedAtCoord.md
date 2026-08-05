@@ -22,17 +22,17 @@ NativeDB Added Parameter 12: BOOL p11
 
 ## Parameters
 
-* **effectName**: 
-* **xPos**: 
-* **yPos**: 
-* **zPos**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **scale**: 
-* **xAxis**: 
-* **yAxis**: 
-* **zAxis**: 
+* **effectName**:
+* **xPos**:
+* **yPos**:
+* **zPos**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **scale**:
+* **xAxis**:
+* **yAxis**:
+* **zAxis**:
 
 ## Return value
 

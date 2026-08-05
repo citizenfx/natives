@@ -12,11 +12,11 @@ BOOL _NET_GAMESERVER_BEGIN_SERVICE(int* transactionId, Hash categoryHash, Hash i
 
 ## Parameters
 
-* **transactionId**: 
-* **categoryHash**: 
-* **itemHash**: 
-* **actionTypeHash**: 
-* **value**: 
-* **flags**: 
+* **transactionId**:
+* **categoryHash**:
+* **itemHash**:
+* **actionTypeHash**:
+* **value**:
+* **flags**:
 
 ## Return value

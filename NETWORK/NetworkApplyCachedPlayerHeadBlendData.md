@@ -12,7 +12,7 @@ BOOL NETWORK_APPLY_CACHED_PLAYER_HEAD_BLEND_DATA(Ped ped, Player player);
 
 ## Parameters
 
-* **ped**: 
-* **player**: 
+* **ped**:
+* **player**:
 
 ## Return value

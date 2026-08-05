@@ -11,6 +11,6 @@ cs_type(Any) void NETWORK_EARN_FROM_PICKUP(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:
 
 ## Return value

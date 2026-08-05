@@ -11,6 +11,6 @@ BOOL IS_TRACKED_POINT_VISIBLE(int point);
 
 ## Parameters
 
-* **point**: 
+* **point**:
 
 ## Return value

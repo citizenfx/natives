@@ -15,8 +15,8 @@ duration in milliseconds
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **duration**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **duration**:

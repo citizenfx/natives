@@ -11,8 +11,8 @@ BOOL HAS_PED_GOT_WEAPON_COMPONENT(Ped ped, Hash weaponHash, Hash componentHash);
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **componentHash**: 
+* **ped**:
+* **weaponHash**:
+* **componentHash**:
 
 ## Return value

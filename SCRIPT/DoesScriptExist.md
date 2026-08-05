@@ -11,6 +11,6 @@ BOOL DOES_SCRIPT_EXIST(char* scriptName);
 
 ## Parameters
 
-* **scriptName**: 
+* **scriptName**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL IS_PED_AIMING_FROM_COVER(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

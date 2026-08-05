@@ -12,9 +12,9 @@ Hash GET_PACKED_TU_BOOL_STAT_KEY(int index, BOOL spStat, BOOL charStat, int char
 
 ## Parameters
 
-* **index**: 
-* **spStat**: 
-* **charStat**: 
-* **character**: 
+* **index**:
+* **spStat**:
+* **charStat**:
+* **character**:
 
 ## Return value

@@ -12,4 +12,4 @@ void SET_LAST_DRIVEN_VEHICLE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

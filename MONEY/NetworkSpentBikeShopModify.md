@@ -1,11 +1,11 @@
 ---
-ns: MONEY 
+ns: MONEY
 ---
 
 ## _NETWORK_SPENT_BIKE_SHOP_MODIFY
 
 ```c
-// 0x923AEA8E78F8DF0B 
+// 0x923AEA8E78F8DF0B
 void _NETWORK_SPENT_BIKE_SHOP_MODIFY(Any p0, Any p1, Any p2, Any p3);
 ```
 

@@ -12,6 +12,6 @@ int GET_STATUS_OF_LOAD_MISSION_CREATOR_PHOTO(char* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

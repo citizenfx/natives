@@ -16,7 +16,7 @@ Detect if ped is sitting in the specified vehicle
 
 ## Parameters
 
-* **ped**: 
-* **vehicle**: 
+* **ped**:
+* **vehicle**:
 
 ## Return value

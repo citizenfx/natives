@@ -16,6 +16,6 @@ Ped ped = The ped whose weapon you want to check.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

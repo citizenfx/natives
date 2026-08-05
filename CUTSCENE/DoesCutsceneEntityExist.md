@@ -11,7 +11,7 @@ BOOL DOES_CUTSCENE_ENTITY_EXIST(char* cutsceneEntName, Hash modelHash);
 
 ## Parameters
 
-* **cutsceneEntName**: 
-* **modelHash**: 
+* **cutsceneEntName**:
+* **modelHash**:
 
 ## Return value

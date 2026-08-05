@@ -12,6 +12,6 @@ void ADD_POINT_TO_GPS_CUSTOM_ROUTE(float x, float y, float z);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:

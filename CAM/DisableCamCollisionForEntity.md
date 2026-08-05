@@ -12,4 +12,4 @@ void _DISABLE_CAM_COLLISION_FOR_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:

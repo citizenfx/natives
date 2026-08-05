@@ -12,5 +12,5 @@ void SET_FORCE_FOOTSTEP_UPDATE(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

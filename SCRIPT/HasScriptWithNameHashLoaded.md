@@ -12,6 +12,6 @@ BOOL HAS_SCRIPT_WITH_NAME_HASH_LOADED(Hash scriptHash);
 
 ## Parameters
 
-* **scriptHash**: 
+* **scriptHash**:
 
 ## Return value

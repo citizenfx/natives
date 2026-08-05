@@ -17,5 +17,5 @@ See gtaforums.com/topic/884370-native-research-ai-blips for further information.
 
 ## Parameters
 
-* **ped**: 
-* **hasCone**: 
+* **ped**:
+* **hasCone**:

@@ -15,6 +15,6 @@ NativeDB Added Parameter 4: BOOL p3
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **ammo**: 
+* **ped**:
+* **weaponHash**:
+* **ammo**:

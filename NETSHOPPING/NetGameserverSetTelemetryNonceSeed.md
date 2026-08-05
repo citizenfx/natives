@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_SET_TELEMETRY_NONCE_SEED(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

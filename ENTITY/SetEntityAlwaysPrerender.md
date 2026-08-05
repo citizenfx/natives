@@ -11,5 +11,5 @@ void SET_ENTITY_ALWAYS_PRERENDER(Entity entity, BOOL toggle);
 
 ## Parameters
 
-* **entity**: 
-* **toggle**: 
+* **entity**:
+* **toggle**:

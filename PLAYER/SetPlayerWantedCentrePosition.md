@@ -20,7 +20,7 @@ P2: Not set by any call
 
 ## Parameters
 
-* **player**: 
-* **position**: 
-* **p2**: 
-* **p3**: 
+* **player**:
+* **position**:
+* **p2**:
+* **p3**:

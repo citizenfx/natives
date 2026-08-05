@@ -11,6 +11,6 @@ float GET_PED_WAYPOINT_DISTANCE(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

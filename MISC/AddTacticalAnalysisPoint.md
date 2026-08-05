@@ -16,6 +16,6 @@ Adds a point related to CTacticalAnalysis
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:

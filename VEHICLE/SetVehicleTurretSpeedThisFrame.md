@@ -12,5 +12,5 @@ void SET_VEHICLE_TURRET_SPEED_THIS_FRAME(Vehicle vehicle, float speed);
 
 ## Parameters
 
-* **vehicle**: 
-* **speed**: 
+* **vehicle**:
+* **speed**:

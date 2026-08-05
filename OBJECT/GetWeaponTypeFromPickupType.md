@@ -12,6 +12,6 @@ Hash GET_WEAPON_TYPE_FROM_PICKUP_TYPE(cs_type(Pickup) Hash pickupHash);
 
 ## Parameters
 
-* **pickupHash**: 
+* **pickupHash**:
 
 ## Return value

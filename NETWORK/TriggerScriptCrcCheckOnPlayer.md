@@ -16,8 +16,8 @@ p1 = 6
 
 ## Parameters
 
-* **player**: 
-* **p1**: 
-* **scriptHash**: 
+* **player**:
+* **p1**:
+* **scriptHash**:
 
 ## Return value

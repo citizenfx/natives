@@ -15,6 +15,6 @@ returns true if someone is screaming or talking in a microphone
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

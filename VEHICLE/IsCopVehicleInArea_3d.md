@@ -19,11 +19,11 @@ public bool isCopInRange(Vector3 Location, float Range)
 
 ## Parameters
 
-* **x1**: 
-* **x2**: 
-* **y1**: 
-* **y2**: 
-* **z1**: 
-* **z2**: 
+* **x1**:
+* **x2**:
+* **y1**:
+* **y2**:
+* **z1**:
+* **z2**:
 
 ## Return value

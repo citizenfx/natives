@@ -17,5 +17,5 @@ SET_BLIP_AS_*
 
 ## Parameters
 
-* **blip**: 
-* **toggle**: 
+* **blip**:
+* **toggle**:

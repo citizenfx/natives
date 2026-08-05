@@ -11,14 +11,14 @@ BOOL GET_RANDOM_VEHICLE_NODE(float x, float y, float z, float radius, BOOL p4, B
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **p4**: 
-* **p5**: 
-* **p6**: 
-* **outPosition**: 
-* **nodeId**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **p4**:
+* **p5**:
+* **p6**:
+* **outPosition**:
+* **nodeId**:
 
 ## Return value

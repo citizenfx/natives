@@ -17,11 +17,11 @@ NativeDB Added Parameter 8: int hudColorIndex2
 
 ## Parameters
 
-* **ch1TXD**: 
-* **ch1TXN**: 
-* **val1**: 
-* **ch2TXD**: 
-* **ch2TXN**: 
-* **val2**: 
+* **ch1TXD**:
+* **ch1TXN**:
+* **val1**:
+* **ch2TXD**:
+* **ch2TXN**:
+* **val2**:
 
 ## Return value

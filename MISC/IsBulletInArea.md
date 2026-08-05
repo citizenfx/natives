@@ -11,10 +11,10 @@ BOOL IS_BULLET_IN_AREA(float x, float y, float z, float radius, BOOL ownedByPlay
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **ownedByPlayer**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **ownedByPlayer**:
 
 ## Return value

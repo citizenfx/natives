@@ -12,4 +12,4 @@ void DISABLE_HEAD_BLEND_PALETTE_COLOR(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

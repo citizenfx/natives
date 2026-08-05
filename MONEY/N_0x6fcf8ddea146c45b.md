@@ -15,4 +15,4 @@ This function is hard-coded to always return 1.
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

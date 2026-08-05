@@ -11,6 +11,6 @@ float GET_PHONE_GESTURE_ANIM_TOTAL_TIME(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -17,7 +17,7 @@ Always returns true.
 
 ## Parameters
 
-* **variable**: 
-* **unused**: 
+* **variable**:
+* **unused**:
 
 ## Return value

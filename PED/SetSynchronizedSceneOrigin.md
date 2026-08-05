@@ -11,11 +11,11 @@ void SET_SYNCHRONIZED_SCENE_ORIGIN(int sceneID, float x, float y, float z, float
 
 ## Parameters
 
-* **sceneID**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **roll**: 
-* **pitch**: 
-* **yaw**: 
-* **p7**: 
+* **sceneID**:
+* **x**:
+* **y**:
+* **z**:
+* **roll**:
+* **pitch**:
+* **yaw**:
+* **p7**:

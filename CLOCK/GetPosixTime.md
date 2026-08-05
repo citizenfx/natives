@@ -23,9 +23,9 @@ Example usage:
 
 ## Parameters
 
-* **year**: 
-* **month**: 
-* **day**: 
-* **hour**: 
-* **minute**: 
-* **second**: 
+* **year**:
+* **month**:
+* **day**:
+* **hour**:
+* **minute**:
+* **second**:

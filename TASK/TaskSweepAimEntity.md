@@ -18,12 +18,12 @@ p5: no idea what it does but is usually -1
 
 ## Parameters
 
-* **ped**: 
-* **anim**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
-* **vehicle**: 
-* **p7**: 
-* **p8**: 
+* **ped**:
+* **anim**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:
+* **vehicle**:
+* **p7**:
+* **p8**:

@@ -11,8 +11,8 @@ void TASK_PLANE_CHASE(Ped pilot, Entity entityToFollow, float x, float y, float 
 
 ## Parameters
 
-* **pilot**: 
-* **entityToFollow**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **pilot**:
+* **entityToFollow**:
+* **x**:
+* **y**:
+* **z**:

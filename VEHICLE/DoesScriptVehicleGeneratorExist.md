@@ -11,6 +11,6 @@ BOOL DOES_SCRIPT_VEHICLE_GENERATOR_EXIST(int vehicleGenerator);
 
 ## Parameters
 
-* **vehicleGenerator**: 
+* **vehicleGenerator**:
 
 ## Return value

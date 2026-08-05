@@ -11,7 +11,7 @@ BOOL DECOR_REMOVE(Entity entity, char* propertyName);
 
 ## Parameters
 
-* **entity**: 
-* **propertyName**: 
+* **entity**:
+* **propertyName**:
 
 ## Return value

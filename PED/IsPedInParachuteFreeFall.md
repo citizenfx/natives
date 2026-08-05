@@ -11,6 +11,6 @@ BOOL IS_PED_IN_PARACHUTE_FREE_FALL(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

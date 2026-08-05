@@ -20,6 +20,6 @@ https://i.imgur.com/6QTCRj2.png
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

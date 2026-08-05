@@ -15,6 +15,6 @@ Returns the license plate text from a vehicle.  8 chars maximum.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -16,5 +16,5 @@ Sets how much the crane on the tow truck is raised, where 0.0 is fully lowered a
 
 ## Parameters
 
-* **vehicle**: 
-* **position**: 
+* **vehicle**:
+* **position**:

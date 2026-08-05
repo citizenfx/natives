@@ -11,6 +11,6 @@ BOOL IS_PLAYER_DEAD(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

@@ -17,7 +17,7 @@ Old name: _GET_TEXT_SCALE_HEIGHT
 
 ## Parameters
 
-* **size**: 
-* **font**: 
+* **size**:
+* **font**:
 
 ## Return value

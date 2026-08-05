@@ -13,6 +13,6 @@ Converts the hash of a street name into a readable string. To retrieve a hash fo
 
 ## Parameters
 
-* **hash**: 
+* **hash**:
 
 ## Return value

@@ -11,6 +11,6 @@ cs_type(Any) void RESET_ENTITY_ALPHA(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

@@ -14,8 +14,8 @@ Changes the license plate for the user (no insert).
 
 ## Parameters
 
-* **oldPlateText**: 
-* **newPlateText**: 
-* **plateData**: 
+* **oldPlateText**:
+* **newPlateText**:
+* **plateData**:
 
 ## Return value

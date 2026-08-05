@@ -15,6 +15,6 @@ Only works during nighttime.
 
 ## Parameters
 
-* **heli**: 
-* **toggle**: 
-* **canBeUsedByAI**: 
+* **heli**:
+* **toggle**:
+* **canBeUsedByAI**:

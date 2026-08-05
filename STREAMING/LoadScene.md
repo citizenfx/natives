@@ -11,6 +11,6 @@ void LOAD_SCENE(float x, float y, float z);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:

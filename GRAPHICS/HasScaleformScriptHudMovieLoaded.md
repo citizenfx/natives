@@ -12,6 +12,6 @@ BOOL HAS_SCALEFORM_SCRIPT_HUD_MOVIE_LOADED(int hudComponent);
 
 ## Parameters
 
-* **hudComponent**: 
+* **hudComponent**:
 
 ## Return value

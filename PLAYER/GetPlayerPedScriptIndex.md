@@ -15,6 +15,6 @@ Does the same like PLAYER::GET_PLAYER_PED
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

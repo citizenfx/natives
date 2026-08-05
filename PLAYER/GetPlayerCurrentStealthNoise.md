@@ -11,6 +11,6 @@ float GET_PLAYER_CURRENT_STEALTH_NOISE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

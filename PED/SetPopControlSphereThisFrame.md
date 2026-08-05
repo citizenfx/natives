@@ -16,8 +16,8 @@ Min and max are usually 100.0 and 200.0
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **min**: 
-* **max**: 
+* **x**:
+* **y**:
+* **z**:
+* **min**:
+* **max**:

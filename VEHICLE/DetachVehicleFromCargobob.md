@@ -11,5 +11,5 @@ void DETACH_VEHICLE_FROM_CARGOBOB(Vehicle cargobob, Vehicle vehicle);
 
 ## Parameters
 
-* **cargobob**: 
-* **vehicle**: 
+* **cargobob**:
+* **vehicle**:

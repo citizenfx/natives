@@ -30,10 +30,10 @@ section - values used in the decompiled scripts:
 
 ## Parameters
 
-* **index**: 
-* **spStat**: 
-* **charStat**: 
-* **character**: 
-* **section**: 
+* **index**:
+* **spStat**:
+* **charStat**:
+* **character**:
+* **section**:
 
 ## Return value

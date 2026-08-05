@@ -16,6 +16,6 @@ A static ped will not react to natives like "APPLY_FORCE_TO_ENTITY" or "SET_ENTI
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

@@ -15,7 +15,7 @@ Note that the third parameter(denoted as z) is "up and down" with positive numbe
 
 ## Parameters
 
-* **entity**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **entity**:
+* **x**:
+* **y**:
+* **z**:

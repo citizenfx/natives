@@ -11,13 +11,13 @@ void DRAW_SCALEFORM_MOVIE(int scaleformHandle, float x, float y, float width, fl
 
 ## Parameters
 
-* **scaleformHandle**: 
-* **x**: 
-* **y**: 
-* **width**: 
-* **height**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
-* **unk**: 
+* **scaleformHandle**:
+* **x**:
+* **y**:
+* **width**:
+* **height**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:
+* **unk**:

@@ -11,6 +11,6 @@ BOOL IS_PLAYER_PRESSING_HORN(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

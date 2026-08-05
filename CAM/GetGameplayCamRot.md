@@ -9,7 +9,7 @@ ns: CAM
 Vector3 GET_GAMEPLAY_CAM_ROT(int rotationOrder);
 ```
 
-This function takes a rotation order and outputs a `Vector3` in degrees. 
+This function takes a rotation order and outputs a `Vector3` in degrees.
 
 It first calls a game function to calculate these values given the rotation order and effectively multiplies those values by `180/PI`, hence degrees since the function it calls outputs radians which are then converted to degrees.
 

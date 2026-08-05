@@ -1,6 +1,6 @@
 ---
 ns: GRAPHICS
-aliases: ["_GET_SCREEN_ACTIVE_RESOLUTION", "_GET_ACTIVE_SCREEN_RESOLUTION"]
+aliases: ["_GET_SCREEN_ACTIVE_RESOLUTION","_GET_ACTIVE_SCREEN_RESOLUTION"]
 ---
 
 ## GET_ACTUAL_SCREEN_RESOLUTION
@@ -18,5 +18,5 @@ NativeDB Introduced: v323
 
 ## Parameters
 
-* **x**: 
-* **y**: 
+* **x**:
+* **y**:

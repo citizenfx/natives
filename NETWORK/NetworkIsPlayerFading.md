@@ -12,6 +12,6 @@ BOOL NETWORK_IS_PLAYER_FADING(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

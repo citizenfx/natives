@@ -11,4 +11,4 @@ void REMOVE_WAYPOINT_RECORDING(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:

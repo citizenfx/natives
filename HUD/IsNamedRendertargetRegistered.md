@@ -11,6 +11,6 @@ BOOL IS_NAMED_RENDERTARGET_REGISTERED(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:
 
 ## Return value

@@ -16,6 +16,6 @@ Returns max speed (without mods) of the specified vehicle model in m/s.
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

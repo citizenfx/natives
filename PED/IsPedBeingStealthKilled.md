@@ -11,6 +11,6 @@ BOOL IS_PED_BEING_STEALTH_KILLED(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

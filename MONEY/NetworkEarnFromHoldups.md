@@ -11,4 +11,4 @@ void NETWORK_EARN_FROM_HOLDUPS(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:

@@ -11,7 +11,7 @@ Entity NETWORK_GET_ENTITY_KILLER_OF_PLAYER(Player player, Hash* weaponHash);
 
 ## Parameters
 
-* **player**: 
-* **weaponHash**: 
+* **player**:
+* **weaponHash**:
 
 ## Return value

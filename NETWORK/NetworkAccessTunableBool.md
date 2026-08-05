@@ -12,7 +12,7 @@ BOOL NETWORK_ACCESS_TUNABLE_BOOL(char* tunableContext, char* tunableName);
 
 ## Parameters
 
-* **tunableContext**: 
-* **tunableName**: 
+* **tunableContext**:
+* **tunableName**:
 
 ## Return value

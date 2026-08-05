@@ -11,6 +11,6 @@ char* APP_GET_STRING(char* property);
 
 ## Parameters
 
-* **property**: 
+* **property**:
 
 ## Return value

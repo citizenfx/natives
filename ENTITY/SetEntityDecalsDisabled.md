@@ -16,5 +16,5 @@ SET_ENTITY_*
 
 ## Parameters
 
-* **entity**: 
-* **p1**: 
+* **entity**:
+* **p1**:

@@ -11,6 +11,6 @@ void SET_PED_INFINITE_AMMO(Ped ped, BOOL toggle, Hash weaponHash);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
-* **weaponHash**: 
+* **ped**:
+* **toggle**:
+* **weaponHash**:

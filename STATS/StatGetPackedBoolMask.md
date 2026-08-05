@@ -16,6 +16,6 @@ Needs more research. Possibly used to calculate the "mask" when calling "STAT_SE
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

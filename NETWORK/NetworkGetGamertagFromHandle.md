@@ -11,6 +11,6 @@ char* NETWORK_GET_GAMERTAG_FROM_HANDLE(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

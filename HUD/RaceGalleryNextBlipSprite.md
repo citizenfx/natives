@@ -16,4 +16,4 @@ Sets the sprite of the next BLIP_GALLERY blip, values used in the native scripts
 
 ## Parameters
 
-* **spriteId**: 
+* **spriteId**:

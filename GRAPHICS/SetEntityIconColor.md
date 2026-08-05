@@ -11,8 +11,8 @@ void SET_ENTITY_ICON_COLOR(Entity entity, int red, int green, int blue, int alph
 
 ## Parameters
 
-* **entity**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
+* **entity**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

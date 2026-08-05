@@ -12,7 +12,7 @@ BOOL SC_PRESENCE_ATTR_SET_INT(Hash attrHash, int value);
 
 ## Parameters
 
-* **attrHash**: 
-* **value**: 
+* **attrHash**:
+* **value**:
 
 ## Return value

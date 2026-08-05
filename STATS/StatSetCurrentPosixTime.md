@@ -15,7 +15,7 @@ p1 always true.
 
 ## Parameters
 
-* **statName**: 
-* **p1**: 
+* **statName**:
+* **p1**:
 
 ## Return value

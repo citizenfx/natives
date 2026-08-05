@@ -11,9 +11,9 @@ void TASK_PED_SLIDE_TO_COORD(Ped ped, float x, float y, float z, float heading, 
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
-* **duration**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
+* **duration**:

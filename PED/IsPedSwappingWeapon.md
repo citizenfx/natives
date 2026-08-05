@@ -12,6 +12,6 @@ BOOL _IS_PED_SWAPPING_WEAPON(Ped Ped);
 
 ## Parameters
 
-* **Ped**: 
+* **Ped**:
 
 ## Return value

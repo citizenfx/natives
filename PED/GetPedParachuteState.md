@@ -21,6 +21,6 @@ Normal means no parachute?
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

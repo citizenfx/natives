@@ -14,7 +14,7 @@ Fires a weapon at a coordinate using a ped.
 ## Parameters
 
 * **ped**: Ped index.
-* **x**: 
-* **y**: 
-* **z**: 
-* **toggle**: 
+* **x**:
+* **y**:
+* **z**:
+* **toggle**:

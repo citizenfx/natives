@@ -12,4 +12,4 @@ void _NETWORK_EARN_FROM_DESTROYING_CONTRABAND(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

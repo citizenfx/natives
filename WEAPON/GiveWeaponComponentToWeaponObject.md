@@ -17,5 +17,5 @@ ${component_at_ar_flsh}, ${component_at_ar_supp}, ${component_at_pi_flsh}, ${com
 
 ## Parameters
 
-* **weaponObject**: 
-* **addonHash**: 
+* **weaponObject**:
+* **addonHash**:

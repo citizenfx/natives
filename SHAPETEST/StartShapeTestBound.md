@@ -14,8 +14,8 @@ See [`START_SHAPE_TEST_LOS_PROBE`](#_0x7EE9F5D83DD4F90E) for flags.
 
 ## Parameters
 
-* **entity**: 
-* **flags1**: 
-* **flags2**: 
+* **entity**:
+* **flags1**:
+* **flags2**:
 
 ## Return value

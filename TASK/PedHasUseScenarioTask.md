@@ -11,6 +11,6 @@ BOOL PED_HAS_USE_SCENARIO_TASK(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

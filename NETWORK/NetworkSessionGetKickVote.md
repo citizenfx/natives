@@ -12,6 +12,6 @@ BOOL NETWORK_SESSION_GET_KICK_VOTE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

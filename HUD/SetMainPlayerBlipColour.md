@@ -12,4 +12,4 @@ void _SET_MAIN_PLAYER_BLIP_COLOUR(int color);
 
 ## Parameters
 
-* **color**: 
+* **color**:

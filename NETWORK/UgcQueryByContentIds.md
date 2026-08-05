@@ -12,9 +12,9 @@ BOOL UGC_QUERY_BY_CONTENT_IDS(Any* data, int count, BOOL latestVersion, char* co
 
 ## Parameters
 
-* **data**: 
-* **count**: 
-* **latestVersion**: 
-* **contentTypeName**: 
+* **data**:
+* **count**:
+* **latestVersion**:
+* **contentTypeName**:
 
 ## Return value

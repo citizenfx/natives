@@ -12,4 +12,4 @@ void REMOVE_NAMED_PTFX_ASSET(char* fxName);
 
 ## Parameters
 
-* **fxName**: 
+* **fxName**:

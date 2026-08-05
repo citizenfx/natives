@@ -24,9 +24,9 @@ enum eCamSplineSmoothingFlags {
 	// No smoothing just moves at a constant rate
 	CAM_SPLINE_NO_SMOOTH = 0,
 	// Decelerates when approaching a node
-	CAM_SPLINE_SLOW_IN_SMOOTH = 1, 
+	CAM_SPLINE_SLOW_IN_SMOOTH = 1,
 	// Accelerates slowly when leaving a node
-	CAM_SPLINE_SLOW_OUT_SMOOTH = 2,    
+	CAM_SPLINE_SLOW_OUT_SMOOTH = 2,
 	// Decelerates when approaching a node and accelerates slowly when leaving a node
 	CAM_SPLINE_SLOW_IN_OUT_SMOOTH = 3,
 	CAM_SPLINE_VERY_SLOW_IN = 4,
@@ -50,7 +50,7 @@ enum eCamSplineSmoothingFlags {
 	CAM_SPLINE_QUINTIC_EASE_IN_OUT = 22,
 	CAM_SPLINE_CIRCULAR_EASE_IN = 23,
 	CAM_SPLINE_CIRCULAR_EASE_OUT = 24,
-	CAM_SPLINE_CIRCULAR_EASE_IN_OUT = 25 
+	CAM_SPLINE_CIRCULAR_EASE_IN_OUT = 25
 };
 ```
 

@@ -21,6 +21,6 @@ If the Ped does not exist, returns -1.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -11,18 +11,18 @@ int START_PARTICLE_FX_LOOPED_ON_ENTITY_BONE(char* effectName, Entity entity, flo
 
 ## Parameters
 
-* **effectName**: 
-* **entity**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **boneIndex**: 
-* **scale**: 
-* **xAxis**: 
-* **yAxis**: 
-* **zAxis**: 
+* **effectName**:
+* **entity**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **boneIndex**:
+* **scale**:
+* **xAxis**:
+* **yAxis**:
+* **zAxis**:
 
 ## Return value

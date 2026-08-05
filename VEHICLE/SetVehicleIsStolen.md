@@ -11,7 +11,7 @@ cs_type(Any) void SET_VEHICLE_IS_STOLEN(Vehicle vehicle, BOOL isStolen);
 
 ## Parameters
 
-* **vehicle**: 
-* **isStolen**: 
+* **vehicle**:
+* **isStolen**:
 
 ## Return value

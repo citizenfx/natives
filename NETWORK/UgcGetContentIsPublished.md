@@ -12,6 +12,6 @@ BOOL UGC_GET_CONTENT_IS_PUBLISHED(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

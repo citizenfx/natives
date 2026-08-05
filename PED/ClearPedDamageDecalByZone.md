@@ -17,6 +17,6 @@ p2: "blushing" and "ALL" found in the b617d scripts.
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
+* **ped**:
+* **p1**:
+* **p2**:

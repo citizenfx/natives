@@ -12,5 +12,5 @@ void _SET_HYDRAULIC_RAISED(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

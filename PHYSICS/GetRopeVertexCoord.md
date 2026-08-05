@@ -11,7 +11,7 @@ Vector3 GET_ROPE_VERTEX_COORD(int ropeId, int vertex);
 
 ## Parameters
 
-* **ropeId**: 
-* **vertex**: 
+* **ropeId**:
+* **vertex**:
 
 ## Return value

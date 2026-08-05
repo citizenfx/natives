@@ -16,7 +16,7 @@ index2 is unused
 
 ## Parameters
 
-* **index**: 
-* **index2**: 
+* **index**:
+* **index2**:
 
 ## Return value

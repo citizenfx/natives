@@ -24,5 +24,5 @@ Maximum: 1000
 
 ## Parameters
 
-* **vehicle**: 
-* **health**: 
+* **vehicle**:
+* **health**:

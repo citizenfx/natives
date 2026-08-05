@@ -15,5 +15,5 @@ p1: Only "CODE_HUMAN_STAND_COWER" found in the b617d scripts.
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

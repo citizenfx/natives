@@ -11,6 +11,6 @@ BOOL IS_ENTITY_WAITING_FOR_WORLD_COLLISION(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

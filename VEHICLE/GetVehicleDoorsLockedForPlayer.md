@@ -11,7 +11,7 @@ BOOL GET_VEHICLE_DOORS_LOCKED_FOR_PLAYER(Vehicle vehicle, Player player);
 
 ## Parameters
 
-* **vehicle**: 
-* **player**: 
+* **vehicle**:
+* **player**:
 
 ## Return value

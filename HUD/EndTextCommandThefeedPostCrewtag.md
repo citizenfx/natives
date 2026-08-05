@@ -47,15 +47,15 @@ iVar3 = 1;
 
 ## Parameters
 
-* **crewTypeIsPrivate**: 
-* **crewTagContainsRockstar**: 
-* **crewTag**: 
-* **rank**: 
-* **hasFounderStatus**: 
-* **isImportant**: 
-* **clanHandle**: 
-* **r**: 
-* **g**: 
-* **b**: 
+* **crewTypeIsPrivate**:
+* **crewTagContainsRockstar**:
+* **crewTag**:
+* **rank**:
+* **hasFounderStatus**:
+* **isImportant**:
+* **clanHandle**:
+* **r**:
+* **g**:
+* **b**:
 
 ## Return value

@@ -12,7 +12,7 @@ float DATAARRAY_GET_FLOAT(Any* arrayData, int arrayIndex);
 
 ## Parameters
 
-* **arrayData**: 
-* **arrayIndex**: 
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

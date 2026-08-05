@@ -12,6 +12,6 @@ int _GET_VEHICLE_NUMBER_OF_BROKEN_BONES(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -11,6 +11,6 @@ void NETWORK_ATTACH_SYNCHRONISED_SCENE_TO_ENTITY(int netScene, Entity entity, in
 
 ## Parameters
 
-* **netScene**: 
-* **entity**: 
-* **bone**: 
+* **netScene**:
+* **entity**:
+* **bone**:

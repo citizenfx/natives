@@ -16,4 +16,4 @@ Sets a global that disables many weapon input tasks (shooting, aiming, etc.). Do
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

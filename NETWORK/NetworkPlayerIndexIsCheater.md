@@ -12,6 +12,6 @@ BOOL NETWORK_PLAYER_INDEX_IS_CHEATER(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

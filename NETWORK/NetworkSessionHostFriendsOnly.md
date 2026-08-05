@@ -15,7 +15,7 @@ Does nothing in online but in offline it will cause the screen to fade to black.
 
 ## Parameters
 
-* **p0**: 
-* **maxPlayers**: 
+* **p0**:
+* **maxPlayers**:
 
 ## Return value

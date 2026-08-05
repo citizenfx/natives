@@ -12,6 +12,6 @@ void _ORDERED_BOSS_VEHICLE(Any p0, Any p1, cs_type(Any) Hash vehicleHash);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **vehicleHash**: 
+* **p0**:
+* **p1**:
+* **vehicleHash**:

@@ -28,13 +28,13 @@ The vehicle id. Returns 0 if the ped is/was not in a vehicle.
 -- Retrieve the LocalPlayer.
 local playerPed = PlayerPedId()
 
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- Check if the vehicle exists in the game world.
-if not DoesEntityExist(vehicle) then 
+if not DoesEntityExist(vehicle) then
     -- If the vehicle does not exist, end the execution of the code here.
-    return 
+    return
 end
 
 -- Print the vehicle id

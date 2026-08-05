@@ -12,11 +12,11 @@ Object CREATE_NON_NETWORKED_PORTABLE_PICKUP(Hash pickupHash, float x, float y, f
 
 ## Parameters
 
-* **pickupHash**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **placeOnGround**: 
-* **modelHash**: 
+* **pickupHash**:
+* **x**:
+* **y**:
+* **z**:
+* **placeOnGround**:
+* **modelHash**:
 
 ## Return value

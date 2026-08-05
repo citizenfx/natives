@@ -12,7 +12,7 @@ BOOL _IS_VEHICLE_SLIPSTREAM_LEADER(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value
 

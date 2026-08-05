@@ -11,6 +11,6 @@ BOOL IS_BIG_VEHICLE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

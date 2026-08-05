@@ -37,6 +37,6 @@ https://pastebin.com/zUzGB6h7
 
 ## Parameters
 
-* **tvChannel**: 
-* **playlistName**: 
-* **restart**: 
+* **tvChannel**:
+* **playlistName**:
+* **restart**:

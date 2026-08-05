@@ -15,5 +15,5 @@ NativeDB Added Parameter 3: BOOL p2
 
 ## Parameters
 
-* **player**: 
-* **modifier**: 
+* **player**:
+* **modifier**:

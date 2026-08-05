@@ -16,6 +16,6 @@ REQUEST_WEAPON_ASSET(iLocal_1888, 31, 26);
 
 ## Parameters
 
-* **weaponHash**: 
-* **p1**: 
-* **p2**: 
+* **weaponHash**:
+* **p1**:
+* **p2**:

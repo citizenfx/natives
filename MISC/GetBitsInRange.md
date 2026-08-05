@@ -11,8 +11,8 @@ int GET_BITS_IN_RANGE(int var, int rangeStart, int rangeEnd);
 
 ## Parameters
 
-* **var**: 
-* **rangeStart**: 
-* **rangeEnd**: 
+* **var**:
+* **rangeStart**:
+* **rangeEnd**:
 
 ## Return value

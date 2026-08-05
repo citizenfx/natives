@@ -11,6 +11,6 @@ float APP_GET_FLOAT(char* property);
 
 ## Parameters
 
-* **property**: 
+* **property**:
 
 ## Return value

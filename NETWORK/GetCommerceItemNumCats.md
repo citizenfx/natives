@@ -12,6 +12,6 @@ int GET_COMMERCE_ITEM_NUM_CATS(int index);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

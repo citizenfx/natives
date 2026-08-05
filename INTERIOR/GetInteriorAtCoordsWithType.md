@@ -19,9 +19,9 @@ Not a very useful native as you could just use GET_INTERIOR_AT_COORDS instead an
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **interiorType**: 
+* **x**:
+* **y**:
+* **z**:
+* **interiorType**:
 
 ## Return value

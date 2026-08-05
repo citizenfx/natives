@@ -16,5 +16,5 @@ void SET_FORKLIFT_FORK_HEIGHT(Vehicle vehicle, float height);
 
 ## Parameters
 
-* **vehicle**: 
-* **height**: 
+* **vehicle**:
+* **height**:

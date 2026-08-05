@@ -12,5 +12,5 @@ void SET_VEHICLE_BRAKE(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

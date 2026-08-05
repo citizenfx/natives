@@ -12,9 +12,9 @@ void POINT_CAM_AT_COORD(Cam cam, float x, float y, float z);
 ## Parameters
 
 * **cam**:
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Examples
 

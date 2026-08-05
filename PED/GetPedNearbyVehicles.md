@@ -39,7 +39,7 @@ pastebin.com/SsFej963
 
 ## Parameters
 
-* **ped**: 
-* **sizeAndVehs**: 
+* **ped**:
+* **sizeAndVehs**:
 
 ## Return value

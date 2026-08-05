@@ -15,7 +15,7 @@ See [`SET_PED_PROP_INDEX`](#_0x93376B65A266EB5F)
 ## Parameters
 
 * **cutsceneEntName**: i.e Michael, Trevor, MP_1, MP_4
-* **componentId**: 
-* **drawableId**: 
-* **textureId**: 
-* **modelHash**: 
+* **componentId**:
+* **drawableId**:
+* **textureId**:
+* **modelHash**:

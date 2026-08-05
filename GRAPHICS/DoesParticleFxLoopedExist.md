@@ -11,6 +11,6 @@ BOOL DOES_PARTICLE_FX_LOOPED_EXIST(int ptfxHandle);
 
 ## Parameters
 
-* **ptfxHandle**: 
+* **ptfxHandle**:
 
 ## Return value

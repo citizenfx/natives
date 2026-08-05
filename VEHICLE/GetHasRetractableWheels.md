@@ -12,6 +12,6 @@ BOOL _GET_HAS_RETRACTABLE_WHEELS(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

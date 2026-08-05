@@ -12,6 +12,6 @@ BOOL _IS_PED_SHADER_EFFECT_VALID(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

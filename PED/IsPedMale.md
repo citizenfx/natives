@@ -15,6 +15,6 @@ Returns true/false if the ped is/isn't male.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

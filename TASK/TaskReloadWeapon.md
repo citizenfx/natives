@@ -20,5 +20,5 @@ The only occurrence I found in a R* script ("assassin_construction.ysc.c4"):
 
 ## Parameters
 
-* **ped**: 
-* **unused**: 
+* **ped**:
+* **unused**:

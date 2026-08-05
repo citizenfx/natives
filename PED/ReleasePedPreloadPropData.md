@@ -12,4 +12,4 @@ void RELEASE_PED_PRELOAD_PROP_DATA(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

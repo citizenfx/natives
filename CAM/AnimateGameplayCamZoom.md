@@ -24,5 +24,5 @@ CAM::_ANIMATE_GAMEPLAY_CAM_ZOOM(1f, 1f);
 
 ## Parameters
 
-* **p0**: 
-* **distance**: 
+* **p0**:
+* **distance**:

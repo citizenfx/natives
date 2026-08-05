@@ -12,7 +12,7 @@ BOOL GET_MENU_PED_FLOAT_STAT(Any p0, float* p1);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
+* **p0**:
+* **p1**:
 
 ## Return value

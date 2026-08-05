@@ -12,6 +12,6 @@ BOOL _IS_PED_DOING_BEAST_JUMP(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

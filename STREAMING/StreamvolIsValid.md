@@ -12,6 +12,6 @@ BOOL STREAMVOL_IS_VALID(Any unused);
 
 ## Parameters
 
-* **unused**: 
+* **unused**:
 
 ## Return value

@@ -14,7 +14,7 @@ It is advised you use the `<<` operator instead of this native. It does the same
 
 ## Parameters
 
-* **value**: 
-* **bitShift**: 
+* **value**:
+* **bitShift**:
 
 ## Return value

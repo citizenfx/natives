@@ -12,7 +12,7 @@ BOOL NETWORK_HAVE_COMMUNICATION_PRIVILEGES(int p0, Player player);
 
 ## Parameters
 
-* **p0**: 
-* **player**: 
+* **p0**:
+* **player**:
 
 ## Return value

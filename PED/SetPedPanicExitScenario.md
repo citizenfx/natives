@@ -12,9 +12,9 @@ Any SET_PED_PANIC_EXIT_SCENARIO(Ped ped, float x, float y, float z);
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

@@ -15,7 +15,7 @@ garageName example "Michael - Beverly Hills"
 
 ## Parameters
 
-* **garageName**: 
-* **vehicle**: 
+* **garageName**:
+* **vehicle**:
 
 ## Return value

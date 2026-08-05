@@ -12,4 +12,4 @@ void WATER_OVERRIDE_SET_OCEANWAVEMINAMPLITUDE(float minAmplitude);
 
 ## Parameters
 
-* **minAmplitude**: 
+* **minAmplitude**:

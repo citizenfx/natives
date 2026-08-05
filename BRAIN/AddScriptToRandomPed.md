@@ -18,7 +18,7 @@ Hardcoded to not work in Multiplayer.
 
 ## Parameters
 
-* **name**: 
-* **model**: 
-* **p2**: 
-* **p3**: 
+* **name**:
+* **model**:
+* **p2**:
+* **p3**:

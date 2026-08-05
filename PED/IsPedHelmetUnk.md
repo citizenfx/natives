@@ -12,6 +12,6 @@ BOOL _IS_PED_HELMET_UNK(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

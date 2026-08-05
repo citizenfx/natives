@@ -11,6 +11,6 @@ BOOL IS_PLAYER_SCRIPT_CONTROL_ON(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

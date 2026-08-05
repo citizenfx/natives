@@ -11,6 +11,6 @@ BOOL NETWORK_GET_TRANSITION_HOST(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

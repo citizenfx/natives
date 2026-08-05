@@ -15,7 +15,7 @@ This function is coded to not work on vehicles of type: `CBike`, `Bmx`, `CBoat`,
 
 ## Parameters
 
-* **vehicle**: 
-* **windowIndex**: 
+* **vehicle**:
+* **windowIndex**:
 
 ## Return value

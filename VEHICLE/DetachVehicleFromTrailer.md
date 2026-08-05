@@ -11,4 +11,4 @@ void DETACH_VEHICLE_FROM_TRAILER(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

@@ -16,4 +16,4 @@ Toggles the North Yankton map
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

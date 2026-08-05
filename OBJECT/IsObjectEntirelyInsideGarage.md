@@ -12,9 +12,9 @@ BOOL IS_OBJECT_ENTIRELY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, Entity entit
 
 ## Parameters
 
-* **garageHash**: 
-* **entity**: 
-* **p2**: 
-* **p3**: 
+* **garageHash**:
+* **entity**:
+* **p2**:
+* **p3**:
 
 ## Return value

@@ -12,6 +12,6 @@ void SET_NETWORK_ID_ALWAYS_EXISTS_FOR_PLAYER(int netId, Player player, BOOL togg
 
 ## Parameters
 
-* **netId**: 
-* **player**: 
-* **toggle**: 
+* **netId**:
+* **player**:
+* **toggle**:

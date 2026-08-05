@@ -11,4 +11,4 @@ void RESET_PLAYER_STAMINA(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:

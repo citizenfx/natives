@@ -39,15 +39,15 @@ int IconNotification(char *text, char *text2, char *Subject)
 
 ## Parameters
 
-* **picTxd**: 
-* **picTxn**: 
-* **flash**: 
-* **iconType1**: 
-* **nameStr**: 
-* **subtitleStr**: 
-* **duration**: 
-* **crewPackedStr**: 
-* **iconType2**: 
-* **textColor**: 
+* **picTxd**:
+* **picTxn**:
+* **flash**:
+* **iconType1**:
+* **nameStr**:
+* **subtitleStr**:
+* **duration**:
+* **crewPackedStr**:
+* **iconType2**:
+* **textColor**:
 
 ## Return value

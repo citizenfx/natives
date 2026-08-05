@@ -21,5 +21,5 @@ This needs to be called every frame to take effect.
 
 ## Parameters
 
-* **vehicle**: 
-* **value**: 
+* **vehicle**:
+* **value**:

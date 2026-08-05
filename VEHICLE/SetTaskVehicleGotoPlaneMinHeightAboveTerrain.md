@@ -12,5 +12,5 @@ void SET_TASK_VEHICLE_GOTO_PLANE_MIN_HEIGHT_ABOVE_TERRAIN(Vehicle plane, int hei
 
 ## Parameters
 
-* **plane**: 
-* **height**: 
+* **plane**:
+* **height**:

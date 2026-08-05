@@ -1,6 +1,6 @@
 ---
 ns: HUD
-aliases: ["_ENABLE_DEATHBLOOD_SEETHROUGH", "0x4895BDEA16E7C080"]
+aliases: ["_ENABLE_DEATHBLOOD_SEETHROUGH","0x4895BDEA16E7C080"]
 ---
 
 ## PAUSE_MENU_REDRAW_INSTRUCTIONAL_BUTTONS
@@ -14,4 +14,4 @@ Updates instructional buttons in Pause Menu after menu contexts have been toggle
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

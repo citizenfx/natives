@@ -12,4 +12,4 @@ void CASCADE_SHADOWS_SET_ENTITY_TRACKER_SCALE(float p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

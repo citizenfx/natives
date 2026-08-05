@@ -12,4 +12,4 @@ void SET_GAMEPLAY_HINT_FOLLOW_DISTANCE_SCALAR(float value);
 
 ## Parameters
 
-* **value**: 
+* **value**:

@@ -16,8 +16,8 @@ CAM::ANIMATED_SHAKE_CAM(l_5069, "shake_cam_all@", "light", "", 1f);
 
 ## Parameters
 
-* **cam**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **amplitude**: 
+* **cam**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **amplitude**:

@@ -12,4 +12,4 @@ void NETWORK_SESSION_MARK_VISIBLE(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

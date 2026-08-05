@@ -14,8 +14,8 @@ Social Club native to add license plate for the user
 
 ## Parameters
 
-* **plateText**: 
-* **plateData**: 
-* **tokenOut**: 
+* **plateText**:
+* **plateData**:
+* **tokenOut**:
 
 ## Return value

@@ -52,7 +52,7 @@ Citizen.CreateThread(function()
 
     -- Draw the notification
     EndTextCommandThefeedPostAward(txd, txd, 200, 0, "FM_GEN_UNLOCK")
-    
+
     -- Cleanup after yourself!
     UnregisterPedheadshot(handle)
 end)

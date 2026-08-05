@@ -12,6 +12,6 @@ int _GET_CUT_FILE_NUM_SECTIONS(char* cutsceneName);
 
 ## Parameters
 
-* **cutsceneName**: 
+* **cutsceneName**:
 
 ## Return value

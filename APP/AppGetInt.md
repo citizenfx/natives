@@ -11,4 +11,4 @@ cs_type(void) int APP_GET_INT(cs_type(ScrHandle) char* property);
 
 ## Parameters
 
-* **property**: 
+* **property**:

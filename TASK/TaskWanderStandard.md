@@ -16,6 +16,6 @@ set p1 to 10.0f and p2 to 10 if you want the ped to walk anywhere without a dura
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
+* **ped**:
+* **p1**:
+* **p2**:

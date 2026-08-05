@@ -12,6 +12,6 @@ float GET_VEHICLE_MODEL_MAX_BRAKING_MAX_MODS(Hash modelHash);
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

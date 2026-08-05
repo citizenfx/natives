@@ -11,6 +11,6 @@ void SET_VARIABLE_ON_SOUND(int soundId, char* variableName, float value);
 
 ## Parameters
 
-* **soundId**: 
-* **variableName**: 
-* **value**: 
+* **soundId**:
+* **variableName**:
+* **value**:

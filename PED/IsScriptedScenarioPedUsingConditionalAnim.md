@@ -13,8 +13,8 @@ BOOL IS_SCRIPTED_SCENARIO_PED_USING_CONDITIONAL_ANIM(Ped ped, char* animDict, ch
 
 ## Parameters
 
-* **ped**: 
-* **animDict**: 
-* **anim**: 
+* **ped**:
+* **animDict**:
+* **anim**:
 
 ## Return value

@@ -12,6 +12,6 @@ BOOL IS_CUTSCENE_PLAYBACK_FLAG_SET(int flag);
 
 ## Parameters
 
-* **flag**: 
+* **flag**:
 
 ## Return value

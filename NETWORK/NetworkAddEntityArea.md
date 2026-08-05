@@ -11,11 +11,11 @@ Any NETWORK_ADD_ENTITY_AREA(float p0, float p1, float p2, float p3, float p4, fl
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:
 
 ## Return value

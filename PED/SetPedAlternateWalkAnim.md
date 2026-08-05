@@ -13,8 +13,8 @@ void SET_PED_ALTERNATE_WALK_ANIM(Ped ped, char* animDict, char* animName, float 
 
 ## Parameters
 
-* **ped**: 
-* **animDict**: 
-* **animName**: 
-* **p3**: 
-* **p4**: 
+* **ped**:
+* **animDict**:
+* **animName**:
+* **p3**:
+* **p4**:

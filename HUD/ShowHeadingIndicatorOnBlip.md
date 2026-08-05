@@ -16,5 +16,5 @@ Adds the GTA: Online player heading indicator to a blip.
 
 ## Parameters
 
-* **blip**: 
-* **toggle**: 
+* **blip**:
+* **toggle**:

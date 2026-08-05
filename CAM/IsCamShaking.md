@@ -11,6 +11,6 @@ BOOL IS_CAM_SHAKING(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

@@ -38,4 +38,4 @@ Possible values:
 
 ## Parameters
 
-* **type**: 
+* **type**:

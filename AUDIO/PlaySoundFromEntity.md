@@ -17,9 +17,9 @@ gtaforums.com/topic/795622-audio-for-mods
 
 ## Parameters
 
-* **soundId**: 
-* **audioName**: 
-* **entity**: 
-* **audioRef**: 
-* **isNetwork**: 
-* **p5**: 
+* **soundId**:
+* **audioName**:
+* **entity**:
+* **audioRef**:
+* **isNetwork**:
+* **p5**:

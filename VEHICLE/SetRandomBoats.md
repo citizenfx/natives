@@ -11,6 +11,6 @@ cs_type(Any) void SET_RANDOM_BOATS(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:
 
 ## Return value

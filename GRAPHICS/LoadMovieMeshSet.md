@@ -11,6 +11,6 @@ int LOAD_MOVIE_MESH_SET(char* movieMeshSetName);
 
 ## Parameters
 
-* **movieMeshSetName**: 
+* **movieMeshSetName**:
 
 ## Return value

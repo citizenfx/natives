@@ -11,5 +11,5 @@ void SET_VEHICLE_GRAVITY(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

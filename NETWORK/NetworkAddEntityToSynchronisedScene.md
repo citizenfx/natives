@@ -13,7 +13,7 @@ Adds an entity to a network synchronised scene.
 
 ## Parameters
 
-* **entity**: Entity handle to add to the scene. 
+* **entity**: Entity handle to add to the scene.
 * **netScene**: Which network scene to add this entity to (Returned by [`NETWORK_CREATE_SYNCHRONISED_SCENE`](#_0x7CD6BC4C2BBDD526))
 * **animDict**: Animation dictionary to play on this entity.
 * **animName**: Animation clip from the dictionary to play on this entity.

@@ -11,8 +11,8 @@ int GET_INTERIOR_FROM_COLLISION(float x, float y, float z);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

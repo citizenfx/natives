@@ -11,6 +11,6 @@ BOOL IS_PLAYER_READY_FOR_CUTSCENE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

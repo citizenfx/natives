@@ -14,7 +14,7 @@ p8, p9, p10 is another coordinate, or zero, often related to ``GET_BLIP_COORDS``
 
 ## Parameters
 
-* **player**: 
+* **player**:
 * **x1**: X dimension of the angled area 'origin'
 * **y1**: Y dimension of the angled area 'origin'
 * **z1**: Z dimension of the angled area 'origin'
@@ -22,9 +22,9 @@ p8, p9, p10 is another coordinate, or zero, often related to ``GET_BLIP_COORDS``
 * **y2**: Y dimension of the angled area 'extent'
 * **z2**: Z dimension of the angled area 'extent'
 * **width**: Width of the angled area
-* **p8**: 
-* **p9**: 
-* **p10**: 
-* **flags**: 
+* **p8**:
+* **p9**:
+* **p10**:
+* **flags**:
 
 ## Return value

@@ -16,7 +16,7 @@ This might be the once removed native GET_PED_HEAD_OVERLAY.
 
 ## Parameters
 
-* **ped**: 
-* **overlayID**: 
+* **ped**:
+* **overlayID**:
 
 ## Return value

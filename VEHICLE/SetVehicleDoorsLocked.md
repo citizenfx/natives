@@ -38,7 +38,7 @@ enum eVehicleLockState {
     // Vehicle is locked and does not allow passengers, except for the driver.
     VEHICLELOCK_LOCKED_NO_PASSENGERS = 9,
     // Vehicle is completely locked, preventing entry entirely, even if previously inside.
-    VEHICLELOCK_CANNOT_ENTER = 10 
+    VEHICLELOCK_CANNOT_ENTER = 10
 };
 ```
 

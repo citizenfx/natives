@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_START_SESSION(int charSlot);
 
 ## Parameters
 
-* **charSlot**: 
+* **charSlot**:
 
 ## Return value

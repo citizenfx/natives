@@ -21,7 +21,7 @@ characters
 
 ## Parameters
 
-* **character**: 
-* **p1**: 
+* **character**:
+* **p1**:
 
 ## Return value

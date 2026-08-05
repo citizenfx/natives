@@ -12,8 +12,8 @@ BOOL UGC_SET_BOOKMARKED(char* contentId, BOOL bookmarked, char* contentTypeName)
 
 ## Parameters
 
-* **contentId**: 
-* **bookmarked**: 
-* **contentTypeName**: 
+* **contentId**:
+* **bookmarked**:
+* **contentTypeName**:
 
 ## Return value

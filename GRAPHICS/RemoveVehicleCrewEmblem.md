@@ -12,5 +12,5 @@ void REMOVE_VEHICLE_CREW_EMBLEM(Vehicle vehicle, int p1);
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:

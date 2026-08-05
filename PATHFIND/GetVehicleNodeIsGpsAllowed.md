@@ -18,6 +18,6 @@ Nodes in Fort Zancudo and LSIA are false
 
 ## Parameters
 
-* **nodeID**: 
+* **nodeID**:
 
 ## Return value

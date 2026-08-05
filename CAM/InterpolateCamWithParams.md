@@ -17,16 +17,16 @@ NativeDB Introduced: v3258
 
 ## Parameters
 
-* **camera**: 
-* **camPosX**: 
-* **camPosY**: 
-* **camPosZ**: 
-* **camRotX**: 
-* **camRotY**: 
-* **camRotZ**: 
-* **fov**: 
-* **duration**: 
-* **posCurveType**: 
-* **rotCurveType**: 
-* **rotOrder**: 
-* **fovCurveType**: 
+* **camera**:
+* **camPosX**:
+* **camPosY**:
+* **camPosZ**:
+* **camRotX**:
+* **camRotY**:
+* **camRotZ**:
+* **fov**:
+* **duration**:
+* **posCurveType**:
+* **rotCurveType**:
+* **rotOrder**:
+* **fovCurveType**:

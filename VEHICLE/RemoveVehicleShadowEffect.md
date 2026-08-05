@@ -14,4 +14,4 @@ Remove the weird shadow applied by [_SET_VEHICLE_SHADOW_EFFECT](#_0x2A70BAE8883E
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

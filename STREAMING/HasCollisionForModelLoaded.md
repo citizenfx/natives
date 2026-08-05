@@ -11,6 +11,6 @@ BOOL HAS_COLLISION_FOR_MODEL_LOADED(Hash model);
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

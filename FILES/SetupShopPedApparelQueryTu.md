@@ -22,11 +22,11 @@ componentId is -1 when p3 is true in decompiled scripts.
 
 ## Parameters
 
-* **character**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **componentId**: 
+* **character**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **componentId**:
 
 ## Return value

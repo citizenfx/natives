@@ -15,5 +15,5 @@ First two parameters swapped. Scripts verify that towTruck is the first paramete
 
 ## Parameters
 
-* **towTruck**: 
-* **vehicle**: 
+* **towTruck**:
+* **vehicle**:

@@ -11,5 +11,5 @@ void SET_PED_GENERATES_DEAD_BODY_EVENTS(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

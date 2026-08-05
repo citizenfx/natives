@@ -14,7 +14,7 @@ Exactly the same as [`END_TEXT_COMMAND_THEFEED_POST_TICKER`](#_0x2ED7843F8F80102
 
 ## Parameters
 
-* **isImportant**: If true, the notification will flash. 
+* **isImportant**: If true, the notification will flash.
 * **showInBrief**: If true, the message will be shown in Pause Menu > Info > Notifications.
 
 ## Return value

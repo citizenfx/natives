@@ -16,7 +16,7 @@ So far, these are the equivalents found:
 ```c
 enum eCombatAttribute
 {
-  CA_INVALID = -1,	
+  CA_INVALID = -1,
   // AI will only use cover if this is set
   CA_USE_COVER = 0,
   // AI will only use vehicles if this is set
@@ -39,7 +39,7 @@ enum eCombatAttribute
   CA_WILL_SCAN_FOR_DEAD_PEDS = 9,
   // Deprecated
   CA_IS_A_GUARD = 10,
-  // The ped will seek cover only 
+  // The ped will seek cover only
   CA_JUST_SEEK_COVER = 11,
   // Ped will only blind fire when in cover
   CA_BLIND_FIRE_IN_COVER = 12,
@@ -75,7 +75,7 @@ enum eCombatAttribute
   CA_MOVE_TO_LOCATION_BEFORE_COVER_SEARCH = 29,
   // Allow shooting of our weapon even if we don't have LOS (this isn't X-ray vision as it only affects weapon firing)
   CA_CAN_SHOOT_WITHOUT_LOS = 30,
-  // Ped will try to maintain a min distance to the target, even if using defensive areas (currently only for cover finding + usage) 
+  // Ped will try to maintain a min distance to the target, even if using defensive areas (currently only for cover finding + usage)
   CA_MAINTAIN_MIN_DISTANCE_TO_TARGET = 31,
   // Allows ped to use steamed variations of peeking anims
   CA_CAN_USE_PEEKING_VARIATIONS	= 34,
@@ -180,7 +180,7 @@ enum eCombatAttribute
   // Only allow mounted weapons to fire if within the correct attack angle (default 25-degree cone). On a flag in order to keep exiting behaviour and only fix in specific cases.
   CA_FORCE_CHECK_ATTACK_ANGLE_FOR_MOUNTED_GUNS = 89,
   // Blocks the firing state for passenger-controlled mounted weapons. Existing flags CA_USE_VEHICLE_ATTACK and CA_USE_VEHICLE_ATTACK_IF_VEHICLE_HAS_MOUNTED_GUNS only work for drivers.
-  CA_BLOCK_FIRE_FOR_VEHICLE_PASSENGER_MOUNTED_GUNS = 90 
+  CA_BLOCK_FIRE_FOR_VEHICLE_PASSENGER_MOUNTED_GUNS = 90
 };
 ```
 

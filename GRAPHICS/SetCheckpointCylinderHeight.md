@@ -19,7 +19,7 @@ Parameters:
 
 ## Parameters
 
-* **checkpoint**: 
-* **nearHeight**: 
-* **farHeight**: 
-* **radius**: 
+* **checkpoint**:
+* **nearHeight**:
+* **farHeight**:
+* **radius**:

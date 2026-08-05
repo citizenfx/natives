@@ -11,4 +11,4 @@ void DISABLE_STUNT_JUMP_SET(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

@@ -15,9 +15,9 @@ HookOffset defines where the hook is attached. leave at 0 for default attachment
 
 ## Parameters
 
-* **towTruck**: 
-* **vehicle**: 
-* **rear**: 
-* **hookOffsetX**: 
-* **hookOffsetY**: 
-* **hookOffsetZ**: 
+* **towTruck**:
+* **vehicle**:
+* **rear**:
+* **hookOffsetX**:
+* **hookOffsetY**:
+* **hookOffsetZ**:

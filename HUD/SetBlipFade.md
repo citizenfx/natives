@@ -11,6 +11,6 @@ void SET_BLIP_FADE(Blip blip, int opacity, int duration);
 
 ## Parameters
 
-* **blip**: 
-* **opacity**: 
-* **duration**: 
+* **blip**:
+* **opacity**:
+* **duration**:

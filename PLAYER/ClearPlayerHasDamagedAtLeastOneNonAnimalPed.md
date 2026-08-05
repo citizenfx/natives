@@ -11,4 +11,4 @@ void CLEAR_PLAYER_HAS_DAMAGED_AT_LEAST_ONE_NON_ANIMAL_PED(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:

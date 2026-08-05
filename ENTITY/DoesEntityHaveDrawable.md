@@ -11,6 +11,6 @@ BOOL DOES_ENTITY_HAVE_DRAWABLE(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

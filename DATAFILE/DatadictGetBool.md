@@ -12,7 +12,7 @@ BOOL DATADICT_GET_BOOL(Any* objectData, char* key);
 
 ## Parameters
 
-* **objectData**: 
-* **key**: 
+* **objectData**:
+* **key**:
 
 ## Return value

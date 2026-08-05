@@ -16,8 +16,8 @@ NativeDB Added Parameter 4: Any p3
 
 ## Parameters
 
-* **contentId**: 
-* **rating**: 
-* **contentTypeName**: 
+* **contentId**:
+* **rating**:
+* **contentTypeName**:
 
 ## Return value

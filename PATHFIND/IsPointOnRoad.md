@@ -16,9 +16,9 @@ The vehicle parameter is not implemented (ignored).
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **vehicle**: 
+* **x**:
+* **y**:
+* **z**:
+* **vehicle**:
 
 ## Return value

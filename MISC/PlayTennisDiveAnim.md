@@ -12,9 +12,9 @@ void PLAY_TENNIS_DIVE_ANIM(Ped ped, int p1, float p2, float p3, float p4, BOOL p
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
+* **ped**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:

@@ -12,10 +12,10 @@ BOOL IS_PED_HEADING_TOWARDS_POSITION(Ped ped, float x, float y, float z, float p
 
 ## Parameters
 
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p4**: 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **p4**:
 
 ## Return value

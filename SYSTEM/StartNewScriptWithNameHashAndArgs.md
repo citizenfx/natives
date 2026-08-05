@@ -12,9 +12,9 @@ int START_NEW_SCRIPT_WITH_NAME_HASH_AND_ARGS(Hash scriptHash, Any* args, int arg
 
 ## Parameters
 
-* **scriptHash**: 
-* **args**: 
-* **argCount**: 
-* **stackSize**: 
+* **scriptHash**:
+* **args**:
+* **argCount**:
+* **stackSize**:
 
 ## Return value

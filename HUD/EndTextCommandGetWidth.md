@@ -19,6 +19,6 @@ param is not font from what i've tested
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

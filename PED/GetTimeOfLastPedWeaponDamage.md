@@ -16,7 +16,7 @@ GET_TIME_*
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
+* **ped**:
+* **weaponHash**:
 
 ## Return value

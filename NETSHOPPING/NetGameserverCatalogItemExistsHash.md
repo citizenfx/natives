@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_CATALOG_ITEM_EXISTS_HASH(Hash hash);
 
 ## Parameters
 
-* **hash**: 
+* **hash**:
 
 ## Return value

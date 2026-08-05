@@ -16,6 +16,6 @@ int createdObject = OBJ_TO_NET(CREATE_OBJECT_NO_OFFSET(oball, pCoords.x, pCoords
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

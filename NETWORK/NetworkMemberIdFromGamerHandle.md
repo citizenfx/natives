@@ -11,6 +11,6 @@ char* NETWORK_MEMBER_ID_FROM_GAMER_HANDLE(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

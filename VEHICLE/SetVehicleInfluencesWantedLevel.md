@@ -34,9 +34,9 @@ local playerCoords = GetEntityCoords(playerPed)
 local vehicle = GetClosestVehicle(playerCoords.x, playerCoords.y, playerCoords.z, 3, 0, 70)
 
 -- Check if the vehicle exists in the game world.
-if not DoesEntityExist(vehicle) then 
+if not DoesEntityExist(vehicle) then
     -- If the vehicle does not exist, end the execution of the code here.
-    return 
+    return
 end
 
 -- Set the vehicle to not influence the wanted level.

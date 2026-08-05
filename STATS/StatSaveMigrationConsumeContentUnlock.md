@@ -12,8 +12,8 @@ BOOL _STAT_SAVE_MIGRATION_CONSUME_CONTENT_UNLOCK(cs_type(Any) Hash contentId, ch
 
 ## Parameters
 
-* **contentId**: 
-* **srcPlatform**: 
-* **srcGamerHandle**: 
+* **contentId**:
+* **srcPlatform**:
+* **srcGamerHandle**:
 
 ## Return value

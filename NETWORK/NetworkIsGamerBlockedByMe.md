@@ -11,6 +11,6 @@ BOOL NETWORK_IS_GAMER_BLOCKED_BY_ME(Any* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

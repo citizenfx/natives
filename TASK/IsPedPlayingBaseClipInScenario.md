@@ -12,6 +12,6 @@ BOOL IS_PED_PLAYING_BASE_CLIP_IN_SCENARIO(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

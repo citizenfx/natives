@@ -14,4 +14,4 @@ This native sets a scuba mask for freemode models and an oxygen bottle for playe
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

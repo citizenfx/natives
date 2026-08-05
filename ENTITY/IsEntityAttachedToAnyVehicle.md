@@ -11,6 +11,6 @@ BOOL IS_ENTITY_ATTACHED_TO_ANY_VEHICLE(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

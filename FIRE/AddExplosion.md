@@ -112,11 +112,11 @@ enum eExplosionTag
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **explosionType**: 
-* **damageScale**: 
-* **isAudible**: 
-* **isInvisible**: 
-* **cameraShake**: 
+* **x**:
+* **y**:
+* **z**:
+* **explosionType**:
+* **damageScale**:
+* **isAudible**:
+* **isInvisible**:
+* **cameraShake**:

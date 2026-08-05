@@ -12,7 +12,7 @@ void ADD_PETROL_TRAIL_DECAL_INFO(float x, float y, float z, float p3);
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p3**: 
+* **x**:
+* **y**:
+* **z**:
+* **p3**:

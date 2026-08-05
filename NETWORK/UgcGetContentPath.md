@@ -12,7 +12,7 @@ char* UGC_GET_CONTENT_PATH(int p0, cs_type(AnyPtr) int p1);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
+* **p0**:
+* **p1**:
 
 ## Return value

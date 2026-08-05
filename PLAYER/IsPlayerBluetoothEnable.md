@@ -12,6 +12,6 @@ BOOL IS_PLAYER_BLUETOOTH_ENABLE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

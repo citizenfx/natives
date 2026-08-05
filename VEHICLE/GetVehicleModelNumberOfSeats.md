@@ -16,6 +16,6 @@ Returns max number of passengers (including the driver) for the specified vehicl
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

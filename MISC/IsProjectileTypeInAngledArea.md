@@ -24,8 +24,8 @@ NativeDB Removed Parameter 7: float p7
 * **y2**: Y dimension of the angled area 'extent'
 * **z2**: Z dimension of the angled area 'extent'
 * **width**: Width of the angled area
-* **p7**: 
+* **p7**:
 * **weaponHash**:
-* **ownedByPlayer**: 
+* **ownedByPlayer**:
 
 ## Return value

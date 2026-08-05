@@ -13,7 +13,7 @@ Used to delete mission trains created with [`CREATE_MISSION_TRAIN`](#_0x63C6CCA8
 
 ## Parameters
 
-* **train**: 
+* **train**:
 
 ## Examples
 

@@ -14,5 +14,5 @@ This native does absolutely nothing, just a nullsub
 
 ## Parameters
 
-* **p0**: 
-* **textLabel**: 
+* **p0**:
+* **textLabel**:

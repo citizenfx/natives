@@ -11,6 +11,6 @@ BOOL IS_ENTITY_ON_FIRE(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

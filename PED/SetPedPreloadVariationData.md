@@ -18,9 +18,9 @@ p1 is probably componentId
 
 ## Parameters
 
-* **ped**: 
-* **slot**: 
-* **drawableId**: 
-* **textureId**: 
+* **ped**:
+* **slot**:
+* **drawableId**:
+* **textureId**:
 
 ## Return value

@@ -15,8 +15,8 @@ i could be time. Only example in the decompiled scripts uses it as -1.
 
 ## Parameters
 
-* **ped**: 
-* **pinned**: 
-* **i**: 
+* **ped**:
+* **pinned**:
+* **i**:
 
 ## Return value

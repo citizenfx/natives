@@ -12,7 +12,7 @@ BOOL _IS_HANDLER_FRAME_ABOVE_CONTAINER(Vehicle handler, Entity container);
 
 ## Parameters
 
-* **handler**: 
-* **container**: 
+* **handler**:
+* **container**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL IS_BLIP_FLASHING(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

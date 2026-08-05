@@ -11,4 +11,4 @@ void SET_CG_AT_BOUNDCENTER(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:

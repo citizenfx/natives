@@ -12,10 +12,10 @@ BOOL _GET_POINT_ON_ROAD_SIDE(float x, float y, float z, int p3, Vector3* outPosi
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p3**: 
-* **outPosition**: 
+* **x**:
+* **y**:
+* **z**:
+* **p3**:
+* **outPosition**:
 
 ## Return value

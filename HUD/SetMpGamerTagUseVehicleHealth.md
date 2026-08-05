@@ -1,6 +1,6 @@
 ---
 ns: HUD
-aliases: ["0xA67F9C46D612B6F1", "_SET_MP_GAMER_TAG_ICONS"]
+aliases: ["0xA67F9C46D612B6F1","_SET_MP_GAMER_TAG_ICONS"]
 ---
 
 ## _SET_MP_GAMER_TAG_USE_VEHICLE_HEALTH
@@ -15,5 +15,5 @@ The vehicle health value is stored separate from the player health and using it 
 
 ## Parameters
 
-* **gamerTagId**: 
+* **gamerTagId**:
 * **toggle**: If vehicle health should be displayed instead of player health.

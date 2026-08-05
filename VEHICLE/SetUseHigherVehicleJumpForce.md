@@ -14,5 +14,5 @@ Allows vehicles with the FLAG_JUMPING_CAR flag to jump higher (i.e. Ruiner 2000)
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

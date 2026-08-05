@@ -11,6 +11,6 @@ BOOL HAS_VEHICLE_ASSET_LOADED(int vehicleAsset);
 
 ## Parameters
 
-* **vehicleAsset**: 
+* **vehicleAsset**:
 
 ## Return value

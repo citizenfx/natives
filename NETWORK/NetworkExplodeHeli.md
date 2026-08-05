@@ -12,7 +12,7 @@ void NETWORK_EXPLODE_HELI(Vehicle heli, BOOL isAudible, BOOL isInvisible, int ne
 
 ## Parameters
 
-* **heli**: Heli to explode 
-* **isAudible**: 
-* **isInvisible**: 
-* **netScriptEntityId**: 
+* **heli**: Heli to explode
+* **isAudible**:
+* **isInvisible**:
+* **netScriptEntityId**:

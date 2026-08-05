@@ -19,4 +19,4 @@ HUD::SET_SOCIAL_CLUB_TOUR("Playlists");
 
 ## Parameters
 
-* **name**: 
+* **name**:

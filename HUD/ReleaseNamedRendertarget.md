@@ -11,6 +11,6 @@ BOOL RELEASE_NAMED_RENDERTARGET(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:
 
 ## Return value

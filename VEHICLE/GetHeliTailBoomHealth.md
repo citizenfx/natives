@@ -17,6 +17,6 @@ At -100 both helicopter rotors will stall.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -15,7 +15,7 @@ Sets the position of the cam.
 
 ## Parameters
 
-* **cam**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
+* **cam**:
+* **posX**:
+* **posY**:
+* **posZ**:

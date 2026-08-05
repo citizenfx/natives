@@ -12,6 +12,6 @@ BOOL IS_PED_TAKING_OFF_HELMET(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

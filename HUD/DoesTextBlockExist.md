@@ -11,6 +11,6 @@ BOOL DOES_TEXT_BLOCK_EXIST(char* gxt);
 
 ## Parameters
 
-* **gxt**: 
+* **gxt**:
 
 ## Return value

@@ -19,8 +19,8 @@ p2 = 0
 
 ## Parameters
 
-* **scriptName**: 
-* **p1**: 
-* **p2**: 
+* **scriptName**:
+* **p1**:
+* **p2**:
 
 ## Return value

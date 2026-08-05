@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-aliases: ["0xF1211889DF15A763", "_SET_VEHICLE_HOVER_TRANSFORM_ENABLED"]
+aliases: ["0xF1211889DF15A763","_SET_VEHICLE_HOVER_TRANSFORM_ENABLED"]
 ---
 
 ## SET_SPECIAL_FLIGHT_MODE_ALLOWED
@@ -25,18 +25,18 @@ Allows locking the hover/non-hover mode of a vehicle, such as the flying mode of
 Citizen.CreateThread(function()
     local coords -- Variable to store the vehicle's coordinates.
     local vehicle -- Variable to store the vehicle entity.
-    
+
     repeat
         vehicle = GetVehiclePedIsIn(PlayerPedId(), false) -- Get the vehicle the player is currently in.
-        
+
         if (GetEntityModel(vehicle) == joaat("deluxo")) then -- Check if the vehicle is a Deluxo.
             coords = GetEntityCoords(vehicle) -- Get the current coordinates of the vehicle.
         end
-        
+
         Citizen.Wait(0) -- Wait for the next frame.
-        
+
     until coords.z >= 150.0 -- Keep looping until the Deluxo is above 150 meters.
-    
+
     SetSpecialFlightModeAllowed(vehicle, false) -- Lock the Deluxo's current mode (flying or driving).
 end)
 ```

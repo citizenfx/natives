@@ -12,4 +12,4 @@ void SET_PICKUP_AMMO_AMOUNT_SCALER(float p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

@@ -12,6 +12,6 @@ BOOL IS_PED_IN_HIGH_COVER(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

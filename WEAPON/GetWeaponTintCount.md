@@ -11,6 +11,6 @@ int GET_WEAPON_TINT_COUNT(Hash weaponHash);
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

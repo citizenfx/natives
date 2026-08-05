@@ -20,12 +20,12 @@ For more information, see [`START_EXPENSIVE_SYNCHRONOUS_SHAPE_TEST_LOS_PROBE`](#
 * **x1**: Ending X coordinate.
 * **y1**: Ending Y coordinate.
 * **z1**: Ending Z coordinate.
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
+* **rotX**:
+* **rotY**:
+* **rotZ**:
 * **p9**: Unknown, always 2 or 0
 * **flags**: See [`START_SHAPE_TEST_LOS_PROBE`](#_0x7EE9F5D83DD4F90E)
-* **entity**: 
+* **entity**:
 * **p12**: A bit mask with bits 1, 2, 4, or 7 relating to collider types. 4 and 7 are usually used.
 
 ## Return value

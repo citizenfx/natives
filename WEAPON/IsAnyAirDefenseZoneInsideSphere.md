@@ -12,10 +12,10 @@ BOOL _IS_ANY_AIR_DEFENSE_ZONE_INSIDE_SPHERE(float x, float y, float z, float rad
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **SphereIndex**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **SphereIndex**:
 
 ## Return value

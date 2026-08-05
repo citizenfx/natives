@@ -16,5 +16,5 @@ Requires a component_at_*_flsh to be attached to the weapon object
 
 ## Parameters
 
-* **object**: 
-* **toggle**: 
+* **object**:
+* **toggle**:

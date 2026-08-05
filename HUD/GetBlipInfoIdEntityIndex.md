@@ -11,6 +11,6 @@ Entity GET_BLIP_INFO_ID_ENTITY_INDEX(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

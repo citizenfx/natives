@@ -110,10 +110,10 @@ CreateThread(function()
         Wait(0)
         -- Display the warning message every tick.
         SetWarningMessage("warning_message_first_line", 82, "warning_message_second_line", 0, -1, true, 0, 0, 0)
-        
+
         -- Check for key presses or instructional button clicks.
         -- Input group of 2 is required for this to work while the warning is being displayed.
-        
+
         if (IsControlJustReleased(2, 201) or IsControlJustReleased(2, 217)) then -- any select/confirm key was pressed.
             TriggerEvent("optionSelected", "select")
             break

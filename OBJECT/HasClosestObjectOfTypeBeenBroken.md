@@ -11,11 +11,11 @@ BOOL HAS_CLOSEST_OBJECT_OF_TYPE_BEEN_BROKEN(float p0, float p1, float p2, float 
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **modelHash**: 
-* **p5**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **modelHash**:
+* **p5**:
 
 ## Return value

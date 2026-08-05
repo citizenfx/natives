@@ -11,6 +11,6 @@ BOOL HAS_PLAYER_BEEN_SPOTTED_IN_STOLEN_VEHICLE(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

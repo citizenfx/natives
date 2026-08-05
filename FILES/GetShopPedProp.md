@@ -12,5 +12,5 @@ void GET_SHOP_PED_PROP(cs_type(Any) Hash componentHash, Any* outProp);
 
 ## Parameters
 
-* **componentHash**: 
-* **outProp**: 
+* **componentHash**:
+* **outProp**:

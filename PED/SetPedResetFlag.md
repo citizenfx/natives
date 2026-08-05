@@ -16,6 +16,6 @@ Known values:
 
 ## Parameters
 
-* **ped**: 
-* **flagId**: 
-* **doReset**: 
+* **ped**:
+* **flagId**:
+* **doReset**:

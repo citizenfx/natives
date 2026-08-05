@@ -12,4 +12,4 @@ void DISABLE_PED_HEATSCALE_OVERRIDE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

@@ -12,8 +12,8 @@ BOOL NETWORK_ACCESS_TUNABLE_FLOAT(char* tunableContext, char* tunableName, float
 
 ## Parameters
 
-* **tunableContext**: 
-* **tunableName**: 
-* **value**: 
+* **tunableContext**:
+* **tunableName**:
+* **value**:
 
 ## Return value

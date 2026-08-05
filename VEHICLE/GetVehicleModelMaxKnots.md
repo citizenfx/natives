@@ -17,6 +17,6 @@ Function pertains only to aviation vehicles.
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

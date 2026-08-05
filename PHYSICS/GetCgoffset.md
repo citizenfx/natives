@@ -11,6 +11,6 @@ Vector3 GET_CGOFFSET(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

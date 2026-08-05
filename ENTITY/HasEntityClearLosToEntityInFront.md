@@ -16,7 +16,7 @@ This is one of the most CPU demanding BOOL natives in the game; avoid calling th
 
 ## Parameters
 
-* **entity1**: 
-* **entity2**: 
+* **entity1**:
+* **entity2**:
 
 ## Return value

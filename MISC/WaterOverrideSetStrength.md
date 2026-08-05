@@ -19,4 +19,4 @@ This seems to edit the water wave, intensity around your current location.
 
 ## Parameters
 
-* **strength**: 
+* **strength**:

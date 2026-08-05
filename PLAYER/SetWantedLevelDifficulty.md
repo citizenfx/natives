@@ -15,5 +15,5 @@ Max value is 1.0
 
 ## Parameters
 
-* **player**: 
-* **difficulty**: 
+* **player**:
+* **difficulty**:

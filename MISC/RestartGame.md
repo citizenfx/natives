@@ -1,6 +1,6 @@
 ---
 ns: MISC
-aliases: ["0xE574A662ACAEFBB1", "_RESTART_GAME"]
+aliases: ["0xE574A662ACAEFBB1","_RESTART_GAME"]
 ---
 
 ## RESTART_GAME

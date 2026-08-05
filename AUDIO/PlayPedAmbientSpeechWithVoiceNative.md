@@ -19,8 +19,8 @@ The first param is the ped you want to play it on, the second is the speech name
 
 ## Parameters
 
-* **ped**: 
-* **speechName**: 
-* **voiceName**: 
-* **speechParam**: 
-* **p4**: 
+* **ped**:
+* **speechName**:
+* **voiceName**:
+* **speechParam**:
+* **p4**:

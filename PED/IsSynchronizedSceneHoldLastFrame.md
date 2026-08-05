@@ -12,6 +12,6 @@ BOOL IS_SYNCHRONIZED_SCENE_HOLD_LAST_FRAME(int sceneID);
 
 ## Parameters
 
-* **sceneID**: 
+* **sceneID**:
 
 ## Return value

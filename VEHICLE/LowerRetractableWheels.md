@@ -12,4 +12,4 @@ void _LOWER_RETRACTABLE_WHEELS(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

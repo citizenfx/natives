@@ -16,6 +16,6 @@ platformName must be one of the following: ps3, xbox360, ps4, xboxone
 
 ## Parameters
 
-* **platformName**: 
+* **platformName**:
 
 ## Return value

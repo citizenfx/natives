@@ -11,5 +11,5 @@ void GET_SHOP_PED_QUERY_COMPONENT(int componentId, int* outComponent);
 
 ## Parameters
 
-* **componentId**: 
-* **outComponent**: 
+* **componentId**:
+* **outComponent**:

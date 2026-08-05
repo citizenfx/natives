@@ -11,6 +11,6 @@ int GET_CURRENT_PLAYBACK_FOR_VEHICLE(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

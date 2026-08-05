@@ -11,7 +11,7 @@ BOOL IS_PED_MODEL(Ped ped, Hash modelHash);
 
 ## Parameters
 
-* **ped**: 
-* **modelHash**: 
+* **ped**:
+* **modelHash**:
 
 ## Return value

@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_END_SERVICE(int transactionId);
 
 ## Parameters
 
-* **transactionId**: 
+* **transactionId**:
 
 ## Return value

@@ -11,12 +11,12 @@ void GET_HUD_COLOUR(int hudColorIndex, int* r, int* g, int* b, int* a);
 
 Gets hud color RGBA parameter values by passing a hud color index (hudColorIndex).
 
-HUD colors can be found [here](https://docs.fivem.net/docs/game-references/hud-colors/)  
+HUD colors can be found [here](https://docs.fivem.net/docs/game-references/hud-colors/)
 
 ## Parameters
 
-* **hudColorIndex**: 
-* **r**: 
-* **g**: 
-* **b**: 
-* **a**: 
+* **hudColorIndex**:
+* **r**:
+* **g**:
+* **b**:
+* **a**:

@@ -12,4 +12,4 @@ void GOLF_TRAIL_SET_FACING(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

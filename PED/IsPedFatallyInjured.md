@@ -16,6 +16,6 @@ If the handle is invalid, the function returns true.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

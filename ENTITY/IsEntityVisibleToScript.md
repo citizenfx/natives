@@ -11,6 +11,6 @@ BOOL IS_ENTITY_VISIBLE_TO_SCRIPT(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

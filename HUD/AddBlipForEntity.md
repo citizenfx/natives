@@ -9,7 +9,8 @@ ns: HUD
 Blip ADD_BLIP_FOR_ENTITY(Entity entity);
 ```
 
-Create a blip that by default is red (enemy), you can use [SET_BLIP_AS_FRIENDLY](#_0xC6F43D0E) to make it blue (friend).  
+Create a blip that by default is red (enemy), you can use [SET_BLIP_AS_FRIENDLY](#_0xC6F43D0E) to make it blue (friend).
+
 Can be used for objects, vehicles and peds.
 
 Example of enemy:
@@ -31,6 +32,6 @@ A blip handle.
 local blip = AddBlipForEntity(PlayerPedId()) -- This adds an enemy blip to yourself
 ```
 
-```js  
+```js
 const blip = AddBlipForEntity(PlayerPedId()); // This adds an enemy blip to yourself
 ```

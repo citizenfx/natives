@@ -16,6 +16,6 @@ Returns the Player associated to a given Ped when in an online session.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

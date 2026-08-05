@@ -11,6 +11,6 @@ Hash GET_VEHICLE_LAYOUT_HASH(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

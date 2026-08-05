@@ -12,8 +12,8 @@ BOOL BAD_SPORT_PLAYER_LEFT_DETECTED(int* networkHandle, int event, int amountRec
 
 ## Parameters
 
-* **networkHandle**: 
-* **event**: 
-* **amountReceived**: 
+* **networkHandle**:
+* **event**:
+* **amountReceived**:
 
 ## Return value

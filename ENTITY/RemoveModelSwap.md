@@ -11,10 +11,10 @@ void REMOVE_MODEL_SWAP(float x, float y, float z, float radius, Hash oldModelHas
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
 * **oldModelHash**:
 * **newModelHash**:
 * **bLazy**:

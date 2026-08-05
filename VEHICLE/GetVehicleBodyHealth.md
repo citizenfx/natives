@@ -17,6 +17,6 @@ Vehicle does not necessarily explode or become undrivable at 0.
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

@@ -15,6 +15,6 @@ Returns true if the ped passed through the parenthesis is wearing a helmet.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

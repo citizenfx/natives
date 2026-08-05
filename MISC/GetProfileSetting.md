@@ -11,6 +11,6 @@ int GET_PROFILE_SETTING(int profileSetting);
 
 ## Parameters
 
-* **profileSetting**: 
+* **profileSetting**:
 
 ## Return value

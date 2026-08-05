@@ -18,8 +18,8 @@ If you want to identify any weapon (firearms, melee, rockets, etc.), second para
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **weaponType**: 
+* **ped**:
+* **weaponHash**:
+* **weaponType**:
 
 ## Return value

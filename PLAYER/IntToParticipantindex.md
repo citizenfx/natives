@@ -17,6 +17,6 @@ if (NETWORK::NETWORK_IS_PARTICIPANT_ACTIVE(PLAYER::INT_TO_PARTICIPANTINDEX(i)))
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

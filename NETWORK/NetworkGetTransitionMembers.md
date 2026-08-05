@@ -15,7 +15,7 @@ Returns count.
 
 ## Parameters
 
-* **data**: 
-* **dataCount**: 
+* **data**:
+* **dataCount**:
 
 ## Return value

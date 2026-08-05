@@ -16,7 +16,7 @@ p1 = check if vehicle is on fire
 
 ## Parameters
 
-* **vehicle**: 
-* **isOnFireCheck**: 
+* **vehicle**:
+* **isOnFireCheck**:
 
 ## Return value

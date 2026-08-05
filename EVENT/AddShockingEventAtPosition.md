@@ -15,10 +15,10 @@ eventType: https://alloc8or.re/gta5/doc/enums/eEventType.txt
 
 ## Parameters
 
-* **eventType**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **duration**: 
+* **eventType**:
+* **x**:
+* **y**:
+* **z**:
+* **duration**:
 
 ## Return value

@@ -11,5 +11,5 @@ void _ATTACH_CONTAINER_TO_HANDLER_FRAME(Vehicle handler, Entity container);
 
 ## Parameters
 
-* **handler**: 
-* **container**: 
+* **handler**:
+* **container**:

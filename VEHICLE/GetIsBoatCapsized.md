@@ -10,7 +10,7 @@ aliases: ["0xBA91D045575699AD"]
 BOOL GET_IS_BOAT_CAPSIZED(Vehicle vehicle);
 ```
 
-Checks whether the specified boat vehicle is capsized, meaning it has overturned or is upside down in the water. 
+Checks whether the specified boat vehicle is capsized, meaning it has overturned or is upside down in the water.
 
 ## Parameters
 
@@ -35,9 +35,9 @@ local vehicle = GetVehiclePedIsIn(playerPed, false)
 local vehicleModel = GetEntityModel(vehicle)
 
 -- Check if the vehicle exists in the game world.
-if not DoesEntityExist(vehicle) then 
+if not DoesEntityExist(vehicle) then
     -- If the vehicle does not exist, end the execution of the code here.
-    return 
+    return
 end
 
 -- Check if the vehicle is a boat.

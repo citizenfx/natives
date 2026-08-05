@@ -15,7 +15,7 @@ teleports ped to coords along with the vehicle ped is in
 
 ## Parameters
 
-* **ped**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
+* **ped**:
+* **posX**:
+* **posY**:
+* **posZ**:

@@ -11,6 +11,6 @@ BOOL IS_PED_IN_ANY_TRAIN(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -12,6 +12,6 @@ int STAT_GET_NUMBER_OF_DAYS(Hash statName);
 
 ## Parameters
 
-* **statName**: 
+* **statName**:
 
 ## Return value

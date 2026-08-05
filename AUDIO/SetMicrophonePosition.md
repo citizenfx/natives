@@ -15,13 +15,13 @@ If this is the correct name, what microphone? I know your TV isn't going to reac
 
 ## Parameters
 
-* **p0**: 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **x3**: 
-* **y3**: 
-* **z3**: 
+* **p0**:
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **x3**:
+* **y3**:
+* **z3**:

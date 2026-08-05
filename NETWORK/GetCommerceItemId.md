@@ -12,6 +12,6 @@ char* GET_COMMERCE_ITEM_ID(int index);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

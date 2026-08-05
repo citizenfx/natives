@@ -12,4 +12,4 @@ void FORCE_RENDER_IN_GAME_UI(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

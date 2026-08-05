@@ -17,4 +17,4 @@ _LOG_DEBUG_INFO(const char* category, const char* debugText);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

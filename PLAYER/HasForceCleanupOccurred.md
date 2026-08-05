@@ -11,6 +11,6 @@ BOOL HAS_FORCE_CLEANUP_OCCURRED(int cleanupFlags);
 
 ## Parameters
 
-* **cleanupFlags**: 
+* **cleanupFlags**:
 
 ## Return value

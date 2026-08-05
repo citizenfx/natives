@@ -12,6 +12,6 @@ void NETWORK_GET_GLOBAL_MULTIPLAYER_CLOCK(int* hours, int* minutes, int* seconds
 
 ## Parameters
 
-* **hours**: 
-* **minutes**: 
-* **seconds**: 
+* **hours**:
+* **minutes**:
+* **seconds**:

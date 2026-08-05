@@ -12,4 +12,4 @@ void NETWORK_SET_ACTIVITY_PLAYER_MAX(int playerCount);
 
 ## Parameters
 
-* **playerCount**: 
+* **playerCount**:

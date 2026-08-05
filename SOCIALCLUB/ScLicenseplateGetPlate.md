@@ -13,7 +13,7 @@ Gets license plate text related to the get license plate info request
 
 ## Parameters
 
-* **token**: 
+* **token**:
 * **plateIndex**: The plate index from the list of result plates. Use SC_LICENSEPLATE_GET_COUNT for the number of plates.
 
 ## Return value

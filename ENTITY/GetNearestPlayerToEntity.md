@@ -11,6 +11,6 @@ Player GET_NEAREST_PLAYER_TO_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

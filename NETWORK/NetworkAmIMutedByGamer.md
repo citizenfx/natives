@@ -11,6 +11,6 @@ BOOL NETWORK_AM_I_MUTED_BY_GAMER(Any* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

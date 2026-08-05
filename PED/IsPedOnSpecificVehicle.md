@@ -11,7 +11,7 @@ BOOL IS_PED_ON_SPECIFIC_VEHICLE(Ped ped, Vehicle vehicle);
 
 ## Parameters
 
-* **ped**: 
-* **vehicle**: 
+* **ped**:
+* **vehicle**:
 
 ## Return value

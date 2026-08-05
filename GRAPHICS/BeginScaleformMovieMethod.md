@@ -16,7 +16,7 @@ Push a function from the Scaleform onto the stack
 
 ## Parameters
 
-* **scaleform**: 
-* **methodName**: 
+* **scaleform**:
+* **methodName**:
 
 ## Return value

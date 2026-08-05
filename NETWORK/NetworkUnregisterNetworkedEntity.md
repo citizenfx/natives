@@ -12,4 +12,4 @@ void NETWORK_UNREGISTER_NETWORKED_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:

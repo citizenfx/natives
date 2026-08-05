@@ -12,6 +12,6 @@ BOOL _UPDATE_PLAYER_TELEPORT(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

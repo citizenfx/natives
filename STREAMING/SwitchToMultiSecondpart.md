@@ -1,6 +1,6 @@
 ---
 ns: STREAMING
-aliases: ["0xD8295AF639FD9CB8", "_SWITCH_IN_PLAYER"]
+aliases: ["0xD8295AF639FD9CB8","_SWITCH_IN_PLAYER"]
 ---
 
 ## SWITCH_TO_MULTI_SECONDPART
@@ -14,7 +14,7 @@ After using [`SWITCH_TO_MULTI_FIRSTPART`](#_0xAAB3200ED59016BC) , use this nativ
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Examples
 

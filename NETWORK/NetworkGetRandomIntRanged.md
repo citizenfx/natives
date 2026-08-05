@@ -16,7 +16,7 @@ Same as GET_RANDOM_INT_IN_RANGE
 
 ## Parameters
 
-* **rangeStart**: 
-* **rangeEnd**: 
+* **rangeStart**:
+* **rangeEnd**:
 
 ## Return value

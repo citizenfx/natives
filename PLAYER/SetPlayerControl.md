@@ -28,6 +28,6 @@ See: https://alloc8or.re/gta5/doc/enums/eSetPlayerControlFlag.txt
 
 ## Parameters
 
-* **player**: 
-* **bHasControl**: 
-* **flags**: 
+* **player**:
+* **bHasControl**:
+* **flags**:

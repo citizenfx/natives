@@ -12,8 +12,8 @@ int _GET_PED_WEAPON_LIVERY_COLOR(Ped ped, cs_type(Any) Hash weaponHash, cs_type(
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **camoComponentHash**: 
+* **ped**:
+* **weaponHash**:
+* **camoComponentHash**:
 
 ## Return value

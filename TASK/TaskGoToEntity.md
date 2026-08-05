@@ -18,10 +18,10 @@ Ped will run towards the vehicle for 5 seconds and stop when time is over or whe
 
 ## Parameters
 
-* **entity**: 
-* **target**: 
-* **duration**: 
-* **distance**: 
-* **speed**: 
-* **p5**: 
-* **p6**: 
+* **entity**:
+* **target**:
+* **duration**:
+* **distance**:
+* **speed**:
+* **p5**:
+* **p6**:

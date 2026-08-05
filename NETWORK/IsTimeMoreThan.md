@@ -16,7 +16,7 @@ Subtracts the first argument from the second, then returns whether the result is
 
 ## Parameters
 
-* **timeA**: 
-* **timeB**: 
+* **timeA**:
+* **timeB**:
 
 ## Return value

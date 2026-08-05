@@ -11,6 +11,6 @@ BOOL _IS_MODEL_A_PED(Hash model);
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

@@ -11,4 +11,4 @@ void INIT_SHOP_PED_PROP(int* outProp);
 
 ## Parameters
 
-* **outProp**: 
+* **outProp**:

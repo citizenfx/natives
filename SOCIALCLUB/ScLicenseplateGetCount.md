@@ -15,6 +15,6 @@ Range: [0, count) can be used as second argument to _0x1D4446A62D35B0D0 and _0x2
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

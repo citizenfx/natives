@@ -11,6 +11,6 @@ BOOL NETWORK_IS_FRIEND_ONLINE(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:
 
 ## Return value

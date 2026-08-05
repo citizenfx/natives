@@ -12,4 +12,4 @@ void DROP_AMBIENT_PROP(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

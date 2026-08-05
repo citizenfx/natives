@@ -15,6 +15,6 @@ Returns the handle of the interior that the entity is in. Returns 0 if outside.
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

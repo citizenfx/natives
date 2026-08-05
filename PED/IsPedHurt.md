@@ -15,6 +15,6 @@ Returns whether the specified ped is hurt.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

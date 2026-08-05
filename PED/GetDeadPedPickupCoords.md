@@ -11,8 +11,8 @@ Vector3 GET_DEAD_PED_PICKUP_COORDS(Ped ped, float p1, float p2);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
+* **ped**:
+* **p1**:
+* **p2**:
 
 ## Return value

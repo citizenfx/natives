@@ -11,6 +11,6 @@ BOOL HAS_WEAPON_ASSET_LOADED(Hash weaponHash);
 
 ## Parameters
 
-* **weaponHash**: 
+* **weaponHash**:
 
 ## Return value

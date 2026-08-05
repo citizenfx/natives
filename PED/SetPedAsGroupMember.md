@@ -11,5 +11,5 @@ void SET_PED_AS_GROUP_MEMBER(Ped ped, int groupId);
 
 ## Parameters
 
-* **ped**: 
-* **groupId**: 
+* **ped**:
+* **groupId**:

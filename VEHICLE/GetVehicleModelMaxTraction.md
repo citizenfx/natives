@@ -15,6 +15,6 @@ Returns max traction of the specified vehicle model.
 
 ## Parameters
 
-* **modelHash**: 
+* **modelHash**:
 
 ## Return value

@@ -19,4 +19,4 @@ Slow Motion 3: 0.2
 
 ## Parameters
 
-* **timeScale**: 
+* **timeScale**:

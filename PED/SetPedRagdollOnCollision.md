@@ -14,5 +14,5 @@ Needs to be recalled after each ragdoll from a Collision.
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

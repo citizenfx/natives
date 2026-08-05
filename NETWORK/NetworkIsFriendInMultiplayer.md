@@ -11,6 +11,6 @@ BOOL NETWORK_IS_FRIEND_IN_MULTIPLAYER(char* friendName);
 
 ## Parameters
 
-* **friendName**: 
+* **friendName**:
 
 ## Return value

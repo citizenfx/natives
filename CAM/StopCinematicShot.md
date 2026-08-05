@@ -11,4 +11,4 @@ void STOP_CINEMATIC_SHOT(cs_type(Any) Hash p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

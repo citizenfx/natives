@@ -15,7 +15,7 @@ Message is limited to 64 characters.
 
 ## Parameters
 
-* **message**: 
-* **networkHandle**: 
+* **message**:
+* **networkHandle**:
 
 ## Return value

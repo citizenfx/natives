@@ -36,5 +36,5 @@ break;
 
 ## Parameters
 
-* **vehicle**: 
-* **nullAttributes**: 
+* **vehicle**:
+* **nullAttributes**:

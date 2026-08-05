@@ -11,5 +11,5 @@ void SET_DISPATCH_COPS_FOR_PLAYER(Player player, BOOL toggle);
 
 ## Parameters
 
-* **player**: 
-* **toggle**: 
+* **player**:
+* **toggle**:

@@ -15,6 +15,6 @@ Get how much of the entity is submerged.  1.0f is whole entity.
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

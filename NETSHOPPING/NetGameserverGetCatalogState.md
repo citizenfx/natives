@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_GET_CATALOG_STATE(cs_type(AnyPtr) int* state);
 
 ## Parameters
 
-* **state**: 
+* **state**:
 
 ## Return value

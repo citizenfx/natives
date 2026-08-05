@@ -12,6 +12,6 @@ int _GET_OBJECT_TEXTURE_VARIATION(Object object);
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

@@ -12,5 +12,5 @@ void SHOW_HEIGHT_ON_BLIP(Blip blip, BOOL toggle);
 
 ## Parameters
 
-* **blip**: 
-* **toggle**: 
+* **blip**:
+* **toggle**:

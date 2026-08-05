@@ -16,6 +16,6 @@ Used with freemode (online) characters.
 
 ## Parameters
 
-* **overlayID**: 
+* **overlayID**:
 
 ## Return value

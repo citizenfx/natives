@@ -11,6 +11,6 @@ BOOL IS_ENTITY_FOCUS(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

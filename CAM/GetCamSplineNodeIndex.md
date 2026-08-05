@@ -11,6 +11,6 @@ int GET_CAM_SPLINE_NODE_INDEX(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

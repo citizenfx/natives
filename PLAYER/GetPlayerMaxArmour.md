@@ -11,6 +11,6 @@ int GET_PLAYER_MAX_ARMOUR(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

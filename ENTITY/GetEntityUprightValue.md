@@ -11,6 +11,6 @@ float GET_ENTITY_UPRIGHT_VALUE(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

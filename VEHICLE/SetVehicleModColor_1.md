@@ -23,7 +23,7 @@ p3 seems to always be 0.
 
 ## Parameters
 
-* **vehicle**: 
-* **paintType**: 
-* **color**: 
-* **pearlescentColor**: 
+* **vehicle**:
+* **paintType**:
+* **color**:
+* **pearlescentColor**:

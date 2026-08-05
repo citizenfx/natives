@@ -12,4 +12,4 @@ void NETWORK_SET_INVITE_ON_CALL_FOR_INVITE_MENU(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:

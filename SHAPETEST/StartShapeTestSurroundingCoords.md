@@ -23,10 +23,10 @@ See [`START_SHAPE_TEST_LOS_PROBE`](#_0x7EE9F5D83DD4F90E) for flags.
 
 ## Parameters
 
-* **pVec1**: 
-* **pVec2**: 
-* **flag**: 
-* **entity**: 
-* **flag2**: 
+* **pVec1**:
+* **pVec2**:
+* **flag**:
+* **entity**:
+* **flag2**:
 
 ## Return value

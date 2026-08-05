@@ -12,4 +12,4 @@ void _PLAYSTATS_BUY_CONTRABAND(Any* data);
 
 ## Parameters
 
-* **data**: 
+* **data**:

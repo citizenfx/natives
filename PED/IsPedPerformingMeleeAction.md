@@ -12,6 +12,6 @@ BOOL IS_PED_PERFORMING_MELEE_ACTION(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

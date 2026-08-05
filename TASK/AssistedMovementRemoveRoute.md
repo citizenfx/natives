@@ -11,4 +11,4 @@ void ASSISTED_MOVEMENT_REMOVE_ROUTE(char* route);
 
 ## Parameters
 
-* **route**: 
+* **route**:

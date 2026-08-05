@@ -12,4 +12,4 @@ void SET_LIGHTS_CUTOFF_DISTANCE_TWEAK(float distance);
 
 ## Parameters
 
-* **distance**: 
+* **distance**:

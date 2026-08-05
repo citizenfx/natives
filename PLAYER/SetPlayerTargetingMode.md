@@ -19,4 +19,4 @@ Sets your targeting mode.
 
 ## Parameters
 
-* **targetMode**: 
+* **targetMode**:

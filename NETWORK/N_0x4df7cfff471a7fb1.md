@@ -11,6 +11,6 @@ BOOL _0x4DF7CFFF471A7FB1(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

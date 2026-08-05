@@ -15,6 +15,6 @@ What's strafing?
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

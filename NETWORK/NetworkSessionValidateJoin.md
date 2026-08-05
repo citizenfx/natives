@@ -12,4 +12,4 @@ void NETWORK_SESSION_VALIDATE_JOIN(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

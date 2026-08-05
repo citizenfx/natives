@@ -11,6 +11,6 @@ int GET_ZONE_POPSCHEDULE(int zoneId);
 
 ## Parameters
 
-* **zoneId**: 
+* **zoneId**:
 
 ## Return value

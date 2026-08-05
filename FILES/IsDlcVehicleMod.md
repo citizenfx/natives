@@ -12,6 +12,6 @@ BOOL IS_DLC_VEHICLE_MOD(cs_type(Any) Hash hash);
 
 ## Parameters
 
-* **hash**: 
+* **hash**:
 
 ## Return value

@@ -11,14 +11,14 @@ BOOL IS_PED_SHOOTING_IN_AREA(Ped ped, float x1, float y1, float z1, float x2, fl
 
 ## Parameters
 
-* **ped**: 
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **p7**: 
-* **p8**: 
+* **ped**:
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **p7**:
+* **p8**:
 
 ## Return value

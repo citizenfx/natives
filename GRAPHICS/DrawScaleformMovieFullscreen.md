@@ -15,9 +15,9 @@ unk is not used so no need
 
 ## Parameters
 
-* **scaleform**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
-* **unk**: 
+* **scaleform**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:
+* **unk**:

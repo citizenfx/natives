@@ -16,4 +16,4 @@ REQUEST_VEHICLE_*
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:

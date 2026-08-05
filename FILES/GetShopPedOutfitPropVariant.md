@@ -12,8 +12,8 @@ BOOL GET_SHOP_PED_OUTFIT_PROP_VARIANT(cs_type(Any) Hash outfitHash, int variantI
 
 ## Parameters
 
-* **outfitHash**: 
-* **variantIndex**: 
-* **outPropVariant**: 
+* **outfitHash**:
+* **variantIndex**:
+* **outPropVariant**:
 
 ## Return value

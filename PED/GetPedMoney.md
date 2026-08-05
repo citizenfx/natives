@@ -11,6 +11,6 @@ int GET_PED_MONEY(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

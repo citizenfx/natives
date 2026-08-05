@@ -50,7 +50,7 @@ int ped = PlayerPedId();
 int vehicle = GetVehiclePedIsIn(ped, false);
 uint weaponHash = (uint)GetHashKey("VEHICLE_WEAPON_TANK");
 
-if (vehicle != 0) 
+if (vehicle != 0)
 {
     DisableVehicleWeapon(true, weaponHash, vehicle, ped);
 }

@@ -12,11 +12,11 @@ BOOL _GET_PROJECTILE_NEAR_PED(Ped ped, Hash weaponHash, float distance, Vector3*
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **distance**: 
-* **outCoords**: 
-* **outProjectile**: 
-* **ownedByPlayer**: 
+* **ped**:
+* **weaponHash**:
+* **distance**:
+* **outCoords**:
+* **outProjectile**:
+* **ownedByPlayer**:
 
 ## Return value

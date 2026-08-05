@@ -11,6 +11,6 @@ BOOL GET_IS_WAYPOINT_RECORDING_LOADED(char* name);
 
 ## Parameters
 
-* **name**: 
+* **name**:
 
 ## Return value

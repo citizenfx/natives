@@ -11,9 +11,9 @@ Hash GET_HASH_NAME_FOR_PROP(Entity entity, int componentId, int propIndex, int p
 
 ## Parameters
 
-* **entity**: 
-* **componentId**: 
-* **propIndex**: 
-* **propTextureIndex**: 
+* **entity**:
+* **componentId**:
+* **propIndex**:
+* **propTextureIndex**:
 
 ## Return value

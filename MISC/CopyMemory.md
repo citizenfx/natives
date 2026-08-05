@@ -12,6 +12,6 @@ void _COPY_MEMORY(Any* dst, Any src, int size);
 
 ## Parameters
 
-* **dst**: 
-* **src**: 
-* **size**: 
+* **dst**:
+* **src**:
+* **size**:

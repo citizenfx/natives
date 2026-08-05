@@ -16,6 +16,6 @@ Possibly waypoint?
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
+* **p0**:
+* **p1**:
+* **p2**:

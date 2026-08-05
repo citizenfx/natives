@@ -11,6 +11,6 @@ BOOL CAN_PLAYER_START_MISSION(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

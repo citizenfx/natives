@@ -12,4 +12,4 @@ void WATER_OVERRIDE_SET_SHOREWAVEMAXAMPLITUDE(float maxAmplitude);
 
 ## Parameters
 
-* **maxAmplitude**: 
+* **maxAmplitude**:

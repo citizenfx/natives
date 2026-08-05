@@ -17,13 +17,13 @@ If false, peds will just walk till they reach the entity and will cease shooting
 
 ## Parameters
 
-* **ped**: 
-* **entityToWalkTo**: 
-* **entityToAimAt**: 
-* **speed**: 
-* **shootatEntity**: 
-* **p5**: 
-* **p6**: 
-* **p7**: 
-* **p8**: 
-* **firingPattern**: 
+* **ped**:
+* **entityToWalkTo**:
+* **entityToAimAt**:
+* **speed**:
+* **shootatEntity**:
+* **p5**:
+* **p6**:
+* **p7**:
+* **p8**:
+* **firingPattern**:

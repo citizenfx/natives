@@ -11,6 +11,6 @@ BOOL IS_STRING_NULL(char* string);
 
 ## Parameters
 
-* **string**: 
+* **string**:
 
 ## Return value

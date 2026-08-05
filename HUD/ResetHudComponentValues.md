@@ -11,4 +11,4 @@ void RESET_HUD_COMPONENT_VALUES(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:

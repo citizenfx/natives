@@ -12,5 +12,5 @@ void ENABLE_SAVING_IN_GARAGE(Hash garageHash, BOOL toggle);
 
 ## Parameters
 
-* **garageHash**: 
-* **toggle**: 
+* **garageHash**:
+* **toggle**:

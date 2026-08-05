@@ -15,6 +15,6 @@ Returns whether the entity is in stealth mode
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

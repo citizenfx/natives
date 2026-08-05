@@ -17,6 +17,6 @@ returned values:
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

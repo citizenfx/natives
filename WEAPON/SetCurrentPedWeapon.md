@@ -11,6 +11,6 @@ void SET_CURRENT_PED_WEAPON(Ped ped, Hash weaponHash, BOOL bForceInHand);
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **bForceInHand**: 
+* **ped**:
+* **weaponHash**:
+* **bForceInHand**:

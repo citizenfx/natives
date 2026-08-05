@@ -11,8 +11,8 @@ cs_type(int) Vector3 GET_ROTATION_OF_VEHICLE_RECORDING_AT_TIME(int recording, fl
 
 ## Parameters
 
-* **recording**: 
-* **time**: 
-* **script**: 
+* **recording**:
+* **time**:
+* **script**:
 
 ## Return value

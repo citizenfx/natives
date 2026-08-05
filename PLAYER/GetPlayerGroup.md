@@ -15,6 +15,6 @@ Returns the group ID the player is member of.
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL HAS_STEALTH_MODE_ASSET_LOADED(char* asset);
 
 ## Parameters
 
-* **asset**: 
+* **asset**:
 
 ## Return value

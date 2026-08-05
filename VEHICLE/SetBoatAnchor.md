@@ -32,10 +32,10 @@ if not boat or not IsThisModelABoat(GetEntityModel(boat)) then return end
 if CanAnchorBoatHere(boat) then
     -- Deploy the boat's anchor
     SetBoatAnchor(boat, true)
-    
+
     -- Wait for 10 seconds
     Wait(10000)
-    
+
     -- Raise the boat's anchor
     SetBoatAnchor(boat, false)
 else

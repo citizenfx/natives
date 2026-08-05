@@ -12,6 +12,6 @@ void NETWORK_ADD_SYNCHRONISED_SCENE_CAMERA(int netScene, char* animDict, char* a
 
 ## Parameters
 
-* **netScene**: 
-* **animDict**: 
-* **animName**: 
+* **netScene**:
+* **animDict**:
+* **animName**:

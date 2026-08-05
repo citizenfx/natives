@@ -11,6 +11,6 @@ BOOL STAT_SLOT_IS_LOADED(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

@@ -17,7 +17,7 @@ Use GET_PED_AMMO_TYPE_FROM_WEAPON if you want current ammo type (like AMMO_MG_IN
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
+* **ped**:
+* **weaponHash**:
 
 ## Return value

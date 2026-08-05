@@ -11,5 +11,5 @@ void SET_PED_ALLOW_VEHICLES_OVERRIDE(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

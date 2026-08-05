@@ -11,6 +11,6 @@ BOOL IS_PED_USING_ACTION_MODE(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

@@ -17,6 +17,6 @@ The model of the entity must be prop_contr_03b_ld or the function will return 0.
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

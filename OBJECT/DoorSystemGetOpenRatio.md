@@ -12,6 +12,6 @@ float DOOR_SYSTEM_GET_OPEN_RATIO(Hash doorHash);
 
 ## Parameters
 
-* **doorHash**: 
+* **doorHash**:
 
 ## Return value

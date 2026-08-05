@@ -16,10 +16,10 @@ p3 might be radius?
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **p3**: 
-* **p4**: 
+* **x**:
+* **y**:
+* **z**:
+* **p3**:
+* **p4**:
 
 ## Return value

@@ -11,6 +11,6 @@ Blip ADD_BLIP_FOR_PICKUP(Pickup pickup);
 
 ## Parameters
 
-* **pickup**: 
+* **pickup**:
 
 ## Return value

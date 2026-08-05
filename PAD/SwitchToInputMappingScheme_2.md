@@ -18,6 +18,6 @@ S*
 
 ## Parameters
 
-* **name**: 
+* **name**:
 
 ## Return value

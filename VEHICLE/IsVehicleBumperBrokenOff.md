@@ -11,7 +11,7 @@ BOOL IS_VEHICLE_BUMPER_BROKEN_OFF(Vehicle vehicle, BOOL front);
 
 ## Parameters
 
-* **vehicle**: 
-* **front**: 
+* **vehicle**:
+* **front**:
 
 ## Return value

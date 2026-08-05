@@ -11,18 +11,18 @@ int START_PARTICLE_FX_LOOPED_ON_PED_BONE(char* effectName, Ped ped, float xOffse
 
 ## Parameters
 
-* **effectName**: 
-* **ped**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **boneIndex**: 
-* **scale**: 
-* **xAxis**: 
-* **yAxis**: 
-* **zAxis**: 
+* **effectName**:
+* **ped**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **boneIndex**:
+* **scale**:
+* **xAxis**:
+* **yAxis**:
+* **zAxis**:
 
 ## Return value

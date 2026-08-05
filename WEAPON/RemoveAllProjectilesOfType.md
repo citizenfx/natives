@@ -13,5 +13,5 @@ If `explode` true, then removal is done through exploding the projectile. Basica
 
 ## Parameters
 
-* **weaponHash**: 
-* **explode**: 
+* **weaponHash**:
+* **explode**:

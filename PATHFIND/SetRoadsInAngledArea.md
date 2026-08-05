@@ -22,6 +22,6 @@ See [`IS_POINT_IN_ANGLED_AREA`](#_0x2A70BAE8883E4C81) for the definition of an a
 * **y2**: Y dimension of the angled area 'extent'
 * **z2**: Z dimension of the angled area 'extent'
 * **width**: Width of the angled area
-* **unknown1**: 
-* **unknown2**: 
-* **unknown3**: 
+* **unknown1**:
+* **unknown2**:
+* **unknown3**:

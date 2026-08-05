@@ -11,4 +11,4 @@ void SET_STREAMED_TEXTURE_DICT_AS_NO_LONGER_NEEDED(char* textureDict);
 
 ## Parameters
 
-* **textureDict**: 
+* **textureDict**:

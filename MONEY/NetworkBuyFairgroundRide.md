@@ -19,7 +19,7 @@ The last 3 parameters are,
 
 ## Parameters
 
-* **amountSpent**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
+* **amountSpent**:
+* **p1**:
+* **p2**:
+* **p3**:

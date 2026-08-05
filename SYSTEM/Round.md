@@ -11,6 +11,6 @@ int ROUND(float value);
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

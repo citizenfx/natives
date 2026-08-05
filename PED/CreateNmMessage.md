@@ -18,5 +18,5 @@ If a message already exists, this function does nothing. A message exists until 
 
 ## Parameters
 
-* **startImmediately**: 
-* **messageId**: 
+* **startImmediately**:
+* **messageId**:

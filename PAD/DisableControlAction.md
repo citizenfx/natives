@@ -16,6 +16,6 @@ Control group 1 and 0 gives the same results as 2. Same results for all players.
 
 ## Parameters
 
-* **padIndex**: 
-* **control**: 
-* **disable**: 
+* **padIndex**:
+* **control**:
+* **disable**:

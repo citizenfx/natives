@@ -12,7 +12,7 @@ BOOL _SC_PROFANITY_CHECK_UGC_STRING(char* string, int* token);
 
 ## Parameters
 
-* **string**: 
-* **token**: 
+* **string**:
+* **token**:
 
 ## Return value

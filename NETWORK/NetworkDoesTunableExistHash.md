@@ -12,7 +12,7 @@ BOOL NETWORK_DOES_TUNABLE_EXIST_HASH(Hash tunableContext, Hash tunableName);
 
 ## Parameters
 
-* **tunableContext**: 
-* **tunableName**: 
+* **tunableContext**:
+* **tunableName**:
 
 ## Return value

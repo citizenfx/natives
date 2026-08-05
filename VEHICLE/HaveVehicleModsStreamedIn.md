@@ -12,6 +12,6 @@ BOOL HAVE_VEHICLE_MODS_STREAMED_IN(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

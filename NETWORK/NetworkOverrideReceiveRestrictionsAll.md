@@ -16,4 +16,4 @@ p0 is always false in scripts.
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

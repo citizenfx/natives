@@ -11,6 +11,6 @@ BOOL IS_DECAL_ALIVE(int decal);
 
 ## Parameters
 
-* **decal**: 
+* **decal**:
 
 ## Return value

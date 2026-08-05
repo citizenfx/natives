@@ -16,5 +16,5 @@ Won't attract or magnetize to any helicopters or planes of course, but that's co
 
 ## Parameters
 
-* **cargobob**: 
-* **isActive**: 
+* **cargobob**:
+* **isActive**:

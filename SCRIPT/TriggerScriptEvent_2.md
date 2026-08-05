@@ -16,7 +16,7 @@ See TRIGGER_SCRIPT_EVENT
 
 ## Parameters
 
-* **eventGroup**: 
-* **eventData**: 
-* **eventDataSize**: 
-* **playerBits**: 
+* **eventGroup**:
+* **eventData**:
+* **eventDataSize**:
+* **playerBits**:

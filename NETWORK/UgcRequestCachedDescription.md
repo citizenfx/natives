@@ -12,6 +12,6 @@ int UGC_REQUEST_CACHED_DESCRIPTION(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

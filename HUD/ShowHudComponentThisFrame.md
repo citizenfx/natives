@@ -40,4 +40,4 @@ These integers also work for the [`HIDE_HUD_COMPONENT_THIS_FRAME`](#_0x6806C51AD
 
 ## Parameters
 
-* **id**: 
+* **id**:

@@ -11,13 +11,13 @@ void ADD_COVER_BLOCKING_AREA(float playerX, float playerY, float playerZ, float 
 
 ## Parameters
 
-* **playerX**: 
-* **playerY**: 
-* **playerZ**: 
-* **radiusX**: 
-* **radiusY**: 
-* **radiusZ**: 
-* **p6**: 
-* **p7**: 
-* **p8**: 
-* **p9**: 
+* **playerX**:
+* **playerY**:
+* **playerZ**:
+* **radiusX**:
+* **radiusY**:
+* **radiusZ**:
+* **p6**:
+* **p7**:
+* **p8**:
+* **p9**:

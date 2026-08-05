@@ -15,6 +15,6 @@ Same function call as PED::GET_MOUNT, aka just returns 0
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

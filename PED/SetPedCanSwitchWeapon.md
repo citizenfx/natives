@@ -11,5 +11,5 @@ void SET_PED_CAN_SWITCH_WEAPON(Ped ped, BOOL toggle);
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

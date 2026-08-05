@@ -1,6 +1,6 @@
 ---
 ns: HUD
-aliases: ["0xD29EC58C2F6B5014", "_SET_MP_GAMER_HEALTH_BAR_DISPLAY"]
+aliases: ["0xD29EC58C2F6B5014","_SET_MP_GAMER_HEALTH_BAR_DISPLAY"]
 ---
 
 ## _SET_MP_GAMER_TAG_DISABLE_PLAYER_HEALTH_SYNC
@@ -15,5 +15,5 @@ This native disables that behaviour, allowing [`_SET_MP_GAMER_TAG_OVERRIDE_PLAYE
 
 ## Parameters
 
-* **gamerTagId**: 
+* **gamerTagId**:
 * **toggle**: If player health synchronisation should be disabled.

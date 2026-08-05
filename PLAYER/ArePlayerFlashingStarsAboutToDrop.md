@@ -11,6 +11,6 @@ BOOL ARE_PLAYER_FLASHING_STARS_ABOUT_TO_DROP(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

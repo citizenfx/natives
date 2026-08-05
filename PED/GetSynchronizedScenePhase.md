@@ -11,6 +11,6 @@ float GET_SYNCHRONIZED_SCENE_PHASE(int sceneID);
 
 ## Parameters
 
-* **sceneID**: 
+* **sceneID**:
 
 ## Return value

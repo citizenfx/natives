@@ -12,8 +12,8 @@ BOOL NETWORK_ACCESS_TUNABLE_INT(char* tunableContext, char* tunableName, int* va
 
 ## Parameters
 
-* **tunableContext**: 
-* **tunableName**: 
-* **value**: 
+* **tunableContext**:
+* **tunableName**:
+* **value**:
 
 ## Return value

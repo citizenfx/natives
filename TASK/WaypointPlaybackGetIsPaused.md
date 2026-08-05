@@ -11,6 +11,6 @@ BOOL WAYPOINT_PLAYBACK_GET_IS_PAUSED(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

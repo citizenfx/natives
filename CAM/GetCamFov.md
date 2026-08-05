@@ -11,6 +11,6 @@ float GET_CAM_FOV(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

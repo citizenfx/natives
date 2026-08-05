@@ -17,7 +17,7 @@ This native is used in casinoroulette.c but I don't know yet what is the differe
 
 ## Parameters
 
-* **entity**: 
-* **boneIndex**: 
+* **entity**:
+* **boneIndex**:
 
 ## Return value

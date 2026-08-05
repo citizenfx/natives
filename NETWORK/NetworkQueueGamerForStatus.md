@@ -12,6 +12,6 @@ BOOL NETWORK_QUEUE_GAMER_FOR_STATUS(Any* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

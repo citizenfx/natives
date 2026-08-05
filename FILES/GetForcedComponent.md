@@ -11,8 +11,8 @@ void GET_FORCED_COMPONENT(Hash componentHash, int forcedComponentIndex, cs_type(
 
 ## Parameters
 
-* **componentHash**: 
-* **forcedComponentIndex**: 
-* **nameHash**: 
-* **enumValue**: 
-* **componentType**: 
+* **componentHash**:
+* **forcedComponentIndex**:
+* **nameHash**:
+* **enumValue**:
+* **componentType**:

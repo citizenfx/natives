@@ -15,6 +15,6 @@ Returns the group id of which the specified ped is a member of.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

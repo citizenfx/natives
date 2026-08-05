@@ -12,6 +12,6 @@ BOOL SC_PROFANITY_GET_STRING_PASSED(int token);
 
 ## Parameters
 
-* **token**: 
+* **token**:
 
 ## Return value

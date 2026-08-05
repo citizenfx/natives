@@ -12,7 +12,7 @@ cs_type(Any) Hash _GET_WEAPON_COMPONENT_VARIANT_EXTRA_COMPONENT_MODEL(cs_type(An
 
 ## Parameters
 
-* **componentHash**: 
-* **extraComponentIndex**: 
+* **componentHash**:
+* **extraComponentIndex**:
 
 ## Return value

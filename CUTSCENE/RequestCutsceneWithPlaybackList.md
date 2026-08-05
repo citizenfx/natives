@@ -17,6 +17,6 @@ Example: 0x105 (bit 0, 2 and 8 set) will enable scene 1, 3 and 9.
 
 ## Parameters
 
-* **cutsceneName**: 
-* **playbackFlags**: 
+* **cutsceneName**:
+* **playbackFlags**:
 * **flags**: Usually 8

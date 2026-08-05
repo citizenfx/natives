@@ -19,6 +19,6 @@ SET_PAD_SHAKE(0, 100, 200);
 
 ## Parameters
 
-* **padIndex**: 
-* **duration**: 
-* **frequency**: 
+* **padIndex**:
+* **duration**:
+* **frequency**:

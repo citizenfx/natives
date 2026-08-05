@@ -11,4 +11,4 @@ void _SET_EXTRA_TIMECYCLE_MODIFIER(char* modifierName);
 
 ## Parameters
 
-* **modifierName**: 
+* **modifierName**:

@@ -15,5 +15,5 @@ SET_VEHICLE_LI*
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:

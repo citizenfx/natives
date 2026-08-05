@@ -12,8 +12,8 @@ cs_type(BOOL) void NETWORK_APPLY_VOICE_PROXIMITY_OVERRIDE(float x, float y, floa
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

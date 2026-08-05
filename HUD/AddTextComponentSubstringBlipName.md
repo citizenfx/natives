@@ -12,4 +12,4 @@ void ADD_TEXT_COMPONENT_SUBSTRING_BLIP_NAME(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:

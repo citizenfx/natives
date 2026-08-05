@@ -15,6 +15,6 @@ I'm guessing this rounds a float value up to the next whole number, and FLOOR ro
 
 ## Parameters
 
-* **value**: 
+* **value**:
 
 ## Return value

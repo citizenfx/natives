@@ -12,6 +12,6 @@ BOOL NETWORK_CAN_BET(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:
 
 ## Return value

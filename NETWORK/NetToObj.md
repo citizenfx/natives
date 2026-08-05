@@ -15,6 +15,6 @@ gets the object id of a network id
 
 ## Parameters
 
-* **netHandle**: 
+* **netHandle**:
 
 ## Return value

@@ -11,7 +11,7 @@ BOOL DECOR_GET_BOOL(Entity entity, char* propertyName);
 
 ## Parameters
 
-* **entity**: 
-* **propertyName**: 
+* **entity**:
+* **propertyName**:
 
 ## Return value

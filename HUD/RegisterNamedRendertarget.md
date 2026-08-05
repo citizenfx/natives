@@ -11,7 +11,7 @@ BOOL REGISTER_NAMED_RENDERTARGET(char* name, BOOL p1);
 
 ## Parameters
 
-* **name**: 
-* **p1**: 
+* **name**:
+* **p1**:
 
 ## Return value

@@ -11,6 +11,6 @@ char* STAT_GET_LICENSE_PLATE(Hash statName);
 
 ## Parameters
 
-* **statName**: 
+* **statName**:
 
 ## Return value

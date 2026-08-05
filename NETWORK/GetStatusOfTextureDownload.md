@@ -18,6 +18,6 @@ int GET_STATUS_OF_TEXTURE_DOWNLOAD(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

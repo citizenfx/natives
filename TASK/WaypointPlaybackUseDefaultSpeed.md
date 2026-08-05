@@ -11,4 +11,4 @@ void WAYPOINT_PLAYBACK_USE_DEFAULT_SPEED(Any p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

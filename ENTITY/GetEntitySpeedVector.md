@@ -15,7 +15,7 @@ Relative can be used for getting speed relative to the frame of the vehicle, to 
 
 ## Parameters
 
-* **entity**: 
-* **relative**: 
+* **entity**:
+* **relative**:
 
 ## Return value

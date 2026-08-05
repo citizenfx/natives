@@ -12,8 +12,8 @@ BOOL NETWORK_IS_PLAYER_A_PARTICIPANT_ON_SCRIPT(Player player1, char* script, Pla
 
 ## Parameters
 
-* **player1**: 
-* **script**: 
-* **player2**: 
+* **player1**:
+* **script**:
+* **player2**:
 
 ## Return value

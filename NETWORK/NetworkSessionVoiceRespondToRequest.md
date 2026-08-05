@@ -12,5 +12,5 @@ void NETWORK_SESSION_VOICE_RESPOND_TO_REQUEST(BOOL p0, int p1);
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
+* **p0**:
+* **p1**:

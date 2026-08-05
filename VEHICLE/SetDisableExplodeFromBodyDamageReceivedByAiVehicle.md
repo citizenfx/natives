@@ -17,5 +17,5 @@ Prevents the plane from exploding when taking body damage if the inflictor is an
 
 ## Parameters
 
-* **plane**: 
-* **disable**: 
+* **plane**:
+* **disable**:

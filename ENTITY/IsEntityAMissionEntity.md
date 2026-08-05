@@ -11,6 +11,6 @@ BOOL IS_ENTITY_A_MISSION_ENTITY(Entity entity);
 
 ## Parameters
 
-* **entity**: 
+* **entity**:
 
 ## Return value

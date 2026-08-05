@@ -12,5 +12,5 @@ void DATAARRAY_ADD_BOOL(Any* arrayData, BOOL value);
 
 ## Parameters
 
-* **arrayData**: 
-* **value**: 
+* **arrayData**:
+* **value**:

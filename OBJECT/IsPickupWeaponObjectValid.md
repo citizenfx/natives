@@ -12,6 +12,6 @@ BOOL IS_PICKUP_WEAPON_OBJECT_VALID(Object object);
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

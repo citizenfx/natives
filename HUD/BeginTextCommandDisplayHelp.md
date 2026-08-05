@@ -16,4 +16,4 @@ Used to be known as _SET_TEXT_COMPONENT_FORMAT
 
 ## Parameters
 
-* **inputType**: 
+* **inputType**:

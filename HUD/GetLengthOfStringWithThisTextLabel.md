@@ -15,6 +15,6 @@ Returns the string length of the string from the gxt string .
 
 ## Parameters
 
-* **gxt**: 
+* **gxt**:
 
 ## Return value

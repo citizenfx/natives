@@ -18,4 +18,4 @@ NETWORK_SHOW_PROFILE_UI(&playerHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:

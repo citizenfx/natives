@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-aliases: ["0xCA4AC3EAAE46EC7B", "_GET_VEHICLE_DOOR_DESTROY_TYPE"]
+aliases: ["0xCA4AC3EAAE46EC7B","_GET_VEHICLE_DOOR_DESTROY_TYPE"]
 ---
 
 ## GET_VEHICLE_INDIVIDUAL_DOOR_LOCK_STATUS
@@ -14,8 +14,8 @@ See eDoorId declared in [`SET_VEHICLE_DOOR_SHUT`](#_0x93D9BD300D7789E5)
 
 ## Parameters
 
-* **vehicle**: 
-* **doorIndex**: 
+* **vehicle**:
+* **doorIndex**:
 
 ## Return value
 

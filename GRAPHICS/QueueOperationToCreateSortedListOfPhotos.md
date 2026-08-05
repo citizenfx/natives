@@ -15,7 +15,7 @@ Also see [`GET_STATUS_OF_SORTED_LIST_OPERATION`](#_0xF5BED327CEA362B1)
 
 ## Parameters
 
-* **scanForSaving**: 
+* **scanForSaving**:
 
 ## Return value
 

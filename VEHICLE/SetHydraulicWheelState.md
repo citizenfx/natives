@@ -12,5 +12,5 @@ void _SET_HYDRAULIC_WHEEL_STATE(Vehicle vehicle, int state);
 
 ## Parameters
 
-* **vehicle**: 
-* **state**: 
+* **vehicle**:
+* **state**:

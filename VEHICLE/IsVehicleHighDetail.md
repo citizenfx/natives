@@ -11,6 +11,6 @@ BOOL IS_VEHICLE_HIGH_DETAIL(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value

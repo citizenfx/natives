@@ -52,6 +52,6 @@ NativeDB Added Parameter 4: Any p3
 
 ## Parameters
 
-* **gamerTagId**: 
-* **component**: 
-* **toggle**: 
+* **gamerTagId**:
+* **component**:
+* **toggle**:

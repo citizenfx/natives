@@ -16,8 +16,8 @@ Only appeared in Golf & Golf_mp. Parameters were all ptrs
 
 ## Parameters
 
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:

@@ -12,5 +12,5 @@ void SET_VEHICLE_CAN_LEAK_OIL(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

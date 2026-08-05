@@ -16,7 +16,7 @@ Returns handle of the projectile.
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:
 
 ## Return value

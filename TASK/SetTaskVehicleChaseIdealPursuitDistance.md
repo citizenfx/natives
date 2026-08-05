@@ -11,5 +11,5 @@ void SET_TASK_VEHICLE_CHASE_IDEAL_PURSUIT_DISTANCE(Ped ped, float distance);
 
 ## Parameters
 
-* **ped**: 
-* **distance**: 
+* **ped**:
+* **distance**:

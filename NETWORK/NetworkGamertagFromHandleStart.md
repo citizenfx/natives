@@ -11,6 +11,6 @@ BOOL NETWORK_GAMERTAG_FROM_HANDLE_START(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

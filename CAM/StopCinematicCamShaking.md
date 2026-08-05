@@ -11,4 +11,4 @@ void STOP_CINEMATIC_CAM_SHAKING(BOOL p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:

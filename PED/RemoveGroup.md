@@ -11,4 +11,4 @@ void REMOVE_GROUP(int groupId);
 
 ## Parameters
 
-* **groupId**: 
+* **groupId**:

@@ -11,6 +11,6 @@ BOOL APP_HAS_SYNCED_DATA(char* appName);
 
 ## Parameters
 
-* **appName**: 
+* **appName**:
 
 ## Return value

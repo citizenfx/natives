@@ -11,6 +11,6 @@ BOOL HAS_PICKUP_BEEN_COLLECTED(Pickup pickup);
 
 ## Parameters
 
-* **pickup**: 
+* **pickup**:
 
 ## Return value

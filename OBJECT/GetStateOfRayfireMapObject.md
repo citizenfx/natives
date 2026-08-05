@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-aliases: ["0x899BA936634A322E", "_GET_DES_OBJECT_STATE"]
+aliases: ["0x899BA936634A322E","_GET_DES_OBJECT_STATE"]
 ---
 
 ## GET_STATE_OF_RAYFIRE_MAP_OBJECT
@@ -16,6 +16,6 @@ Get a destructible object's state. Substract 1 to get the real state. For exampl
 
 ## Parameters
 
-* **object**: 
+* **object**:
 
 ## Return value

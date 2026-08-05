@@ -11,4 +11,4 @@ void SET_AI_MELEE_WEAPON_DAMAGE_MODIFIER(float modifier);
 
 ## Parameters
 
-* **modifier**: 
+* **modifier**:

@@ -16,8 +16,8 @@ bool is always true in game scripts
 
 ## Parameters
 
-* **itemHash**: 
-* **categoryHash**: 
-* **p2**: 
+* **itemHash**:
+* **categoryHash**:
+* **p2**:
 
 ## Return value

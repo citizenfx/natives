@@ -15,7 +15,7 @@ Sets whether this player can take cover.
 
 ## Parameters
 
-* **player**: 
-* **toggle**: 
+* **player**:
+* **toggle**:
 
 ## Return value

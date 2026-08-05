@@ -25,5 +25,5 @@ enum eTrafficlightOverrideMode
 
 ## Parameters
 
-* **entity**: 
-* **state**: 
+* **entity**:
+* **state**:

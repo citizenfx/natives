@@ -16,9 +16,9 @@ PED::APPLY_PED_BLOOD(l_4B, 3, 0.0, 0.0, 0.0, "wound_sheet");
 
 ## Parameters
 
-* **ped**: 
-* **boneIndex**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **woundType**: 
+* **ped**:
+* **boneIndex**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **woundType**:

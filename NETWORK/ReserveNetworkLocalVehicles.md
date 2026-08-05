@@ -12,4 +12,4 @@ void _RESERVE_NETWORK_LOCAL_VEHICLES(int amount);
 
 ## Parameters
 
-* **amount**: 
+* **amount**:

@@ -11,5 +11,5 @@ void ADD_PICKUP_TO_INTERIOR_ROOM_BY_NAME(Pickup pickup, char* roomName);
 
 ## Parameters
 
-* **pickup**: 
-* **roomName**: 
+* **pickup**:
+* **roomName**:

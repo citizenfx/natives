@@ -12,7 +12,7 @@ Any* DATADICT_GET_DICT(Any* objectData, char* key);
 
 ## Parameters
 
-* **objectData**: 
-* **key**: 
+* **objectData**:
+* **key**:
 
 ## Return value

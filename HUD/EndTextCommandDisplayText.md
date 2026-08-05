@@ -20,5 +20,5 @@ NativeDB Added Parameter 3: int p2
 
 ## Parameters
 
-* **x**: 
-* **y**: 
+* **x**:
+* **y**:

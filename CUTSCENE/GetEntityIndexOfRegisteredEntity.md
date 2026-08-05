@@ -11,7 +11,7 @@ Entity GET_ENTITY_INDEX_OF_REGISTERED_ENTITY(char* cutsceneEntName, Hash modelHa
 
 ## Parameters
 
-* **cutsceneEntName**: 
-* **modelHash**: 
+* **cutsceneEntName**:
+* **modelHash**:
 
 ## Return value

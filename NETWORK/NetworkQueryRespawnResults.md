@@ -12,6 +12,6 @@ Any NETWORK_QUERY_RESPAWN_RESULTS(Any* p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

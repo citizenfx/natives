@@ -11,6 +11,6 @@ float GET_TOTAL_DURATION_OF_VEHICLE_RECORDING_ID(int id);
 
 ## Parameters
 
-* **id**: 
+* **id**:
 
 ## Return value

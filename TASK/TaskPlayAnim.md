@@ -9,7 +9,7 @@ ns: TASK
 void TASK_PLAY_ANIM(Ped ped, char* animDictionary, char* animationName, float blendInSpeed, float blendOutSpeed, int duration, int flag, float playbackRate, BOOL lockX, BOOL lockY, BOOL lockZ);
 ```
 
-[Animations list](https://alexguirre.github.io/animations-list/)  
+[Animations list](https://alexguirre.github.io/animations-list/)
 
 ```c
 enum eScriptedAnimFlags
@@ -58,6 +58,6 @@ enum eScriptedAnimFlags
 * **duration**: The duration of the animation in milliseconds. -1 will play the animation until canceled
 * **flag**: The animation flags (see enum)
 * **playbackRate**: The playback rate (between 0.0 and 1.0)
-* **lockX**: 
-* **lockY**: 
-* **lockZ**: 
+* **lockX**:
+* **lockY**:
+* **lockZ**:

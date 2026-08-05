@@ -31,5 +31,5 @@ Rockstar seem to only use 0, 2, 3, 4, 5 and 8 in the decompiled scripts.
 
 ## Parameters
 
-* **blip**: 
-* **displayId**: 
+* **blip**:
+* **displayId**:

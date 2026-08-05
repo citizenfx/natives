@@ -9,7 +9,7 @@ ns: PED
 BOOL IS_PED_COMPONENT_VARIATION_VALID(Ped ped, int componentId, int drawableId, int textureId);
 ```
 
-Checks if the component variation is valid, this works great for randomizing components using loops.  
+Checks if the component variation is valid, this works great for randomizing components using loops.
 
 ## Parameters
 

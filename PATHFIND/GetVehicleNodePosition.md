@@ -17,5 +17,5 @@ Eg. IS_VEHICLE_NODE_ID_VALID(1) will return true, but will crash when calling GE
 
 ## Parameters
 
-* **nodeId**: 
-* **outPosition**: 
+* **nodeId**:
+* **outPosition**:

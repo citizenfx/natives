@@ -19,5 +19,5 @@ playerTypes:
 
 ## Parameters
 
-* **playerType**: 
-* **playerCount**: 
+* **playerType**:
+* **playerCount**:

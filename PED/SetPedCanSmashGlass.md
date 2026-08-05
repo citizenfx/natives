@@ -11,6 +11,6 @@ void SET_PED_CAN_SMASH_GLASS(Ped ped, BOOL p1, BOOL p2);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
-* **p2**: 
+* **ped**:
+* **p1**:
+* **p2**:

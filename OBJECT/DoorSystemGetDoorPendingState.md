@@ -12,6 +12,6 @@ int DOOR_SYSTEM_GET_DOOR_PENDING_STATE(Hash doorHash);
 
 ## Parameters
 
-* **doorHash**: 
+* **doorHash**:
 
 ## Return value

@@ -11,4 +11,4 @@ void REQUEST_STEALTH_MODE_ASSET(char* asset);
 
 ## Parameters
 
-* **asset**: 
+* **asset**:

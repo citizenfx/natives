@@ -17,12 +17,12 @@ p8 always 1
 
 ## Parameters
 
-* **ped**: 
-* **entity**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
-* **movementSpeed**: 
-* **timeout**: 
-* **stoppingRange**: 
-* **persistFollowing**: 
+* **ped**:
+* **entity**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
+* **movementSpeed**:
+* **timeout**:
+* **stoppingRange**:
+* **persistFollowing**:

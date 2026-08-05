@@ -12,6 +12,6 @@ BOOL REQUEST_COMMERCE_ITEM_IMAGE(int index);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

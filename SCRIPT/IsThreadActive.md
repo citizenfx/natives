@@ -11,6 +11,6 @@ BOOL IS_THREAD_ACTIVE(int threadId);
 
 ## Parameters
 
-* **threadId**: 
+* **threadId**:
 
 ## Return value

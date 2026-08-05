@@ -12,6 +12,6 @@ BOOL HAVE_ALL_STREAMING_REQUESTS_COMPLETED(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

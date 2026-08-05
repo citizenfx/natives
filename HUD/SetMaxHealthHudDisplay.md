@@ -12,4 +12,4 @@ void SET_MAX_HEALTH_HUD_DISPLAY(int maximumValue);
 
 ## Parameters
 
-* **maximumValue**: 
+* **maximumValue**:

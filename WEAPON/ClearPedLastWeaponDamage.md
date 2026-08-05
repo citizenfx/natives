@@ -13,4 +13,4 @@ Does NOT seem to work with HAS_PED_BEEN_DAMAGED_BY_WEAPON. Use CLEAR_ENTITY_LAST
 
 ## Parameters
 
-* **ped**: 
+* **ped**:

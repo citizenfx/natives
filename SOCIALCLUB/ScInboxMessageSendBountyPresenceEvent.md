@@ -12,6 +12,6 @@ BOOL _SC_INBOX_MESSAGE_SEND_BOUNTY_PRESENCE_EVENT(char* data);
 
 ## Parameters
 
-* **data**: 
+* **data**:
 
 ## Return value

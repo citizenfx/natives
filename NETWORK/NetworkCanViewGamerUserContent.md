@@ -12,6 +12,6 @@ BOOL _NETWORK_CAN_VIEW_GAMER_USER_CONTENT(Any* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

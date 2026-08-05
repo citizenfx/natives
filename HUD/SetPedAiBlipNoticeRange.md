@@ -12,5 +12,5 @@ void SET_PED_AI_BLIP_NOTICE_RANGE(Ped ped, float range);
 
 ## Parameters
 
-* **ped**: 
-* **range**: 
+* **ped**:
+* **range**:

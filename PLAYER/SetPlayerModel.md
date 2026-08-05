@@ -15,7 +15,7 @@ As per usual, make sure to request the model first and wait until it has loaded.
 
 ## Parameters
 
-* **player**: The player to set the model for 
+* **player**: The player to set the model for
 * **model**: The model to use
 
 ## Examples

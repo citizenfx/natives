@@ -16,9 +16,9 @@ Returns CGameWorldHeightMap's minimum Z among all grid nodes that intersect with
 
 ## Parameters
 
-* **x1**: 
-* **y1**: 
-* **x2**: 
-* **y2**: 
+* **x1**:
+* **y1**:
+* **x2**:
+* **y2**:
 
 ## Return value

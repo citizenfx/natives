@@ -12,7 +12,7 @@ Vector3 GET_FINAL_RENDERED_IN_WHEN_FRIENDLY_ROT(Player player, int rotationOrder
 
 ## Parameters
 
-* **player**: 
-* **rotationOrder**: 
+* **player**:
+* **rotationOrder**:
 
 ## Return value

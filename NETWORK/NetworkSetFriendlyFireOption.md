@@ -11,4 +11,4 @@ void NETWORK_SET_FRIENDLY_FIRE_OPTION(BOOL toggle);
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

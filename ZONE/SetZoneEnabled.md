@@ -11,5 +11,5 @@ void SET_ZONE_ENABLED(int zoneId, BOOL toggle);
 
 ## Parameters
 
-* **zoneId**: 
-* **toggle**: 
+* **zoneId**:
+* **toggle**:

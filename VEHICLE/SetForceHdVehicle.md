@@ -12,5 +12,5 @@ void SET_FORCE_HD_VEHICLE(Vehicle vehicle, BOOL toggle);
 
 ## Parameters
 
-* **vehicle**: 
-* **toggle**: 
+* **vehicle**:
+* **toggle**:

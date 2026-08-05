@@ -12,6 +12,6 @@ BOOL NETWORK_ENTITY_AREA_IS_OCCUPIED(int areaHandle);
 
 ## Parameters
 
-* **areaHandle**: 
+* **areaHandle**:
 
 ## Return value

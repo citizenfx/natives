@@ -11,5 +11,5 @@ void TASK_CLIMB_LADDER(Ped ped, int p1);
 
 ## Parameters
 
-* **ped**: 
-* **p1**: 
+* **ped**:
+* **p1**:

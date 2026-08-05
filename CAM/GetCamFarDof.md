@@ -11,6 +11,6 @@ float GET_CAM_FAR_DOF(Cam cam);
 
 ## Parameters
 
-* **cam**: 
+* **cam**:
 
 ## Return value

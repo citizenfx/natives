@@ -11,7 +11,7 @@ int GET_VEHICLE_DOOR_LOCK_STATUS(Vehicle vehicle);
 
 ## Parameters
 
-* **vehicle**: 
+* **vehicle**:
 
 ## Return value
 

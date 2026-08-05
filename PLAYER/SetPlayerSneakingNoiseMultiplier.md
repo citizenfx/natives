@@ -15,5 +15,5 @@ Values around 1.0f to 2.0f used in game scripts.
 
 ## Parameters
 
-* **player**: 
-* **multiplier**: 
+* **player**:
+* **multiplier**:

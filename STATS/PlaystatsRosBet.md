@@ -12,7 +12,7 @@ void PLAYSTATS_ROS_BET(int amount, int act, Player player, float cm);
 
 ## Parameters
 
-* **amount**: 
-* **act**: 
-* **player**: 
-* **cm**: 
+* **amount**:
+* **act**:
+* **player**:
+* **cm**:

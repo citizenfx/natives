@@ -1,11 +1,11 @@
 ---
-ns: MONEY 
+ns: MONEY
 ---
 
 ## _NETWORK_SPENT_VEHICLE_REQUESTED
 
 ```c
-// 0x02D24A35A9CC3503 
+// 0x02D24A35A9CC3503
 void _NETWORK_SPENT_VEHICLE_REQUESTED(Any p0, Any p1, Any p2, Any p3, Any p4);
 ```
 

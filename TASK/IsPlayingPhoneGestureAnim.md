@@ -11,6 +11,6 @@ BOOL IS_PLAYING_PHONE_GESTURE_ANIM(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

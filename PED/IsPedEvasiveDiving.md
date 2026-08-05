@@ -18,7 +18,7 @@ var num3;
 
 ## Parameters
 
-* **ped**: 
-* **evadingEntity**: 
+* **ped**:
+* **evadingEntity**:
 
 ## Return value

@@ -17,6 +17,6 @@ This would be nice to see if someone is in party chat, but 2 sad notes.
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

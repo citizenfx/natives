@@ -17,5 +17,5 @@ Since it is a task, every time the native is called the ped will stop for a mome
 
 ## Parameters
 
-* **ped**: 
-* **toggle**: 
+* **ped**:
+* **toggle**:

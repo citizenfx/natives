@@ -11,8 +11,8 @@ BOOL STAT_SET_USER_ID(Hash statName, char* value, BOOL save);
 
 ## Parameters
 
-* **statName**: 
-* **value**: 
-* **save**: 
+* **statName**:
+* **value**:
+* **save**:
 
 ## Return value

@@ -11,6 +11,6 @@ BOOL IS_SPECIAL_ABILITY_UNLOCKED(Hash playerModel);
 
 ## Parameters
 
-* **playerModel**: 
+* **playerModel**:
 
 ## Return value

@@ -15,6 +15,6 @@ Returns whether the specified model represents a vehicle.
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

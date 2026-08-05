@@ -11,6 +11,6 @@ void REGISTER_WORLD_POINT_SCRIPT_BRAIN(cs_type(AnyPtr) char* scriptName, float a
 
 ## Parameters
 
-* **scriptName**: 
-* **activationRange**: 
-* **p2**: 
+* **scriptName**:
+* **activationRange**:
+* **p2**:

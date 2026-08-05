@@ -20,5 +20,5 @@ set_entity_invincible(uParam0, 1);
 
 ## Parameters
 
-* **entity**: 
-* **toggle**: 
+* **entity**:
+* **toggle**:

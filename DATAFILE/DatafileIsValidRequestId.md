@@ -12,6 +12,6 @@ BOOL DATAFILE_IS_VALID_REQUEST_ID(int index);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 
 ## Return value

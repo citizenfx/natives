@@ -15,7 +15,7 @@ Checks via CVehicleModelInfo
 
 ## Parameters
 
-* **vehicle**: 
-* **extraId**: 
+* **vehicle**:
+* **extraId**:
 
 ## Return value

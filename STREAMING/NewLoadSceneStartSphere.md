@@ -22,10 +22,10 @@ if (!sub_8f12("START LOAD SCENE SAFE")) {
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **p4**: 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **p4**:
 
 ## Return value

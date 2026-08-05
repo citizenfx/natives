@@ -16,4 +16,4 @@ If bool Toggle = false so the mobile is show to screen.
 
 ## Parameters
 
-* **toggle**: 
+* **toggle**:

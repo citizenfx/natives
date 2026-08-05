@@ -15,6 +15,6 @@ Returns whether the specified model exists in the game.
 
 ## Parameters
 
-* **model**: 
+* **model**:
 
 ## Return value

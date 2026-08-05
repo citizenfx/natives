@@ -12,6 +12,6 @@ BOOL _NET_GAMESERVER_CHECKOUT_START(int transactionId);
 
 ## Parameters
 
-* **transactionId**: 
+* **transactionId**:
 
 ## Return value

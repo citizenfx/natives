@@ -14,7 +14,7 @@ SC native to start a request for if license plate text is valid
 
 ## Parameters
 
-* **plateText**: 
-* **tokenOut**: 
+* **plateText**:
+* **tokenOut**:
 
 ## Return value

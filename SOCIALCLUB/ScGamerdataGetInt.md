@@ -16,7 +16,7 @@ NativeDB Introduced: v323
 
 ## Parameters
 
-* **name**: 
-* **outValue**: 
+* **name**:
+* **outValue**:
 
 ## Return value

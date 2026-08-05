@@ -16,7 +16,7 @@ dy = y1 - y2
 
 ## Parameters
 
-* **dx**: 
-* **dy**: 
+* **dx**:
+* **dy**:
 
 ## Return value

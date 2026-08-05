@@ -18,7 +18,7 @@ Must use 0x521FB041D93DD0E4 for setting up
 
 ## Parameters
 
-* **x**: 
-* **y**: 
+* **x**:
+* **y**:
 
 ## Return value

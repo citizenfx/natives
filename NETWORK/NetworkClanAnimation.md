@@ -16,7 +16,7 @@ Only documented...
 
 ## Parameters
 
-* **animDict**: 
-* **animName**: 
+* **animDict**:
+* **animName**:
 
 ## Return value

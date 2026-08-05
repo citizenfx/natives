@@ -19,5 +19,5 @@ AUDIO::SET_RADIO_STATION_MUSIC_ONLY(AUDIO::GET_RADIO_STATION_NAME(10), 1);
 
 ## Parameters
 
-* **radioStation**: 
-* **toggle**: 
+* **radioStation**:
+* **toggle**:

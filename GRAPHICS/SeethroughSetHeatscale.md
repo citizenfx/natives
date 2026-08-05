@@ -12,5 +12,5 @@ void SEETHROUGH_SET_HEATSCALE(int index, float heatScale);
 
 ## Parameters
 
-* **index**: 
+* **index**:
 * **heatScale**: min: 0.0 max: 0.75

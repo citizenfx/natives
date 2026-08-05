@@ -11,9 +11,9 @@ Vector3 GET_OFFSET_FROM_INTERIOR_IN_WORLD_COORDS(int interior, float x, float y,
 
 ## Parameters
 
-* **interior**: 
-* **x**: 
-* **y**: 
-* **z**: 
+* **interior**:
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

@@ -16,7 +16,7 @@ SET_VEHICLE_D*
 
 ## Parameters
 
-* **vehicle**: 
-* **p1**: 
+* **vehicle**:
+* **p1**:
 
 ## Return value

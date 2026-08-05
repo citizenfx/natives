@@ -17,7 +17,7 @@ If atArresting is set to 0, this function will return 1 only when the busted scr
 
 ## Parameters
 
-* **player**: 
-* **atArresting**: 
+* **player**:
+* **atArresting**:
 
 ## Return value

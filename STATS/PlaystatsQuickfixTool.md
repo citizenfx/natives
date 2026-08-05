@@ -12,5 +12,5 @@ void PLAYSTATS_QUICKFIX_TOOL(int element, char* item);
 
 ## Parameters
 
-* **element**: 
-* **item**: 
+* **element**:
+* **item**:

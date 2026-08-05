@@ -17,4 +17,4 @@ Values:
 
 ## Parameters
 
-* **value**: 
+* **value**:

@@ -12,6 +12,6 @@ Vector3 GOLF_TRAIL_GET_VISUAL_CONTROL_POINT(int p0);
 
 ## Parameters
 
-* **p0**: 
+* **p0**:
 
 ## Return value

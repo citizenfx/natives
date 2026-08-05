@@ -16,6 +16,6 @@ Returns number of possible values of the forcedPropIndex argument of GET_FORCED_
 
 ## Parameters
 
-* **componentHash**: 
+* **componentHash**:
 
 ## Return value

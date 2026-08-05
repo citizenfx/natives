@@ -11,6 +11,6 @@ BOOL IS_PED_TRACKED(Ped ped);
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

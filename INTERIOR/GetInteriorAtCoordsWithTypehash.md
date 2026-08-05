@@ -16,9 +16,9 @@ Hashed version of GET_INTERIOR_AT_COORDS_WITH_TYPE
 
 ## Parameters
 
-* **x**: 
-* **y**: 
-* **z**: 
-* **typeHash**: 
+* **x**:
+* **y**:
+* **z**:
+* **typeHash**:
 
 ## Return value

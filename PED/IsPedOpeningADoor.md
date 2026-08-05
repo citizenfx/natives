@@ -18,6 +18,6 @@ Returns true if the ped is currently opening a door (CTaskOpenDoor).
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

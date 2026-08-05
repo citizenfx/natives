@@ -11,6 +11,6 @@ void GIVE_WEAPON_COMPONENT_TO_PED(Ped ped, Hash weaponHash, Hash componentHash);
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **componentHash**: 
+* **ped**:
+* **weaponHash**:
+* **componentHash**:

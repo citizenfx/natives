@@ -36,7 +36,7 @@ char upperCaseNameLabel[64];
 
 ## Parameters
 
-* **dlcWeaponIndex**: 
-* **outData**: 
+* **dlcWeaponIndex**:
+* **outData**:
 
 ## Return value

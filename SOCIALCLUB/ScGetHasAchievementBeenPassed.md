@@ -16,6 +16,6 @@ Same as HAS_ACHIEVEMENT_BEEN_PASSED
 
 ## Parameters
 
-* **achievement**: 
+* **achievement**:
 
 ## Return value

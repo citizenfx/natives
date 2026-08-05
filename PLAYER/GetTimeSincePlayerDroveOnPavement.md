@@ -11,6 +11,6 @@ int GET_TIME_SINCE_PLAYER_DROVE_ON_PAVEMENT(Player player);
 
 ## Parameters
 
-* **player**: 
+* **player**:
 
 ## Return value

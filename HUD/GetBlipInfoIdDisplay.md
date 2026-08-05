@@ -11,6 +11,6 @@ int GET_BLIP_INFO_ID_DISPLAY(Blip blip);
 
 ## Parameters
 
-* **blip**: 
+* **blip**:
 
 ## Return value

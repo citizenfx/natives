@@ -11,6 +11,6 @@ BOOL NETWORK_IS_GAMER_MUTED_BY_ME(int* networkHandle);
 
 ## Parameters
 
-* **networkHandle**: 
+* **networkHandle**:
 
 ## Return value

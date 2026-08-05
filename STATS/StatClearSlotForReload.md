@@ -18,6 +18,6 @@ for (v_2 = 0; v_2 <= 4; v_2 += 1) {
 
 ## Parameters
 
-* **statSlot**: 
+* **statSlot**:
 
 ## Return value

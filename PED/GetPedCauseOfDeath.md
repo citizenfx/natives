@@ -15,6 +15,6 @@ Returns the hash of the weapon/model/object that killed the ped.
 
 ## Parameters
 
-* **ped**: 
+* **ped**:
 
 ## Return value

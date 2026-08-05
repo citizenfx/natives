@@ -15,11 +15,11 @@ Example: CLEAR_AREA(0, 0, 0, 30, true, false, false, false);
 
 ## Parameters
 
-* **X**: 
-* **Y**: 
-* **Z**: 
-* **radius**: 
-* **p4**: 
-* **ignoreCopCars**: 
-* **ignoreObjects**: 
-* **p7**: 
+* **X**:
+* **Y**:
+* **Z**:
+* **radius**:
+* **p4**:
+* **ignoreCopCars**:
+* **ignoreObjects**:
+* **p7**:

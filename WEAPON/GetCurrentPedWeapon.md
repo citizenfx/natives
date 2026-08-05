@@ -16,8 +16,8 @@ p2 seems to be 1 most of the time; and is not implemented.
 
 ## Parameters
 
-* **ped**: 
-* **weaponHash**: 
-* **p2**: 
+* **ped**:
+* **weaponHash**:
+* **p2**:
 
 ## Return value

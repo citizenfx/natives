@@ -12,5 +12,5 @@ void SET_VEHICLE_STEERING_BIAS_SCALAR(Vehicle vehicle, float scalar);
 
 ## Parameters
 
-* **vehicle**: 
-* **scalar**: 
+* **vehicle**:
+* **scalar**:

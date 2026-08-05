@@ -15,7 +15,7 @@ modelHash (p1) was always 0 in R* scripts
 
 ## Parameters
 
-* **cutsceneEntName**: 
-* **modelHash**: 
+* **cutsceneEntName**:
+* **modelHash**:
 
 ## Return value
