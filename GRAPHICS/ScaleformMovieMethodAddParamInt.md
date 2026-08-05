@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_PUSH_SCALEFORM_MOVIE_FUNCTION_PARAMETER_INT", "_PUSH_SCALEFORM_MOVIE_METHOD_PARAMETER_INT"]
 ---
+
 ## SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT
 
 ```c
@@ -14,4 +15,5 @@ Pushes an integer for the Scaleform function onto the stack.
 ```
 
 ## Parameters
+
 * **value**: 

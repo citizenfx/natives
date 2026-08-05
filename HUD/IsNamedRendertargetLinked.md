@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_NAMED_RENDERTARGET_LINKED
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL IS_NAMED_RENDERTARGET_LINKED(Hash modelHash);
 ```
 
-
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

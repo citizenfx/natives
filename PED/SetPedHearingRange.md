@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_HEARING_RANGE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_HEARING_RANGE(Ped ped, float value);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **value**: 

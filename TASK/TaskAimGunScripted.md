@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_AIM_GUN_SCRIPTED
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_AIM_GUN_SCRIPTED(Ped ped, Hash scriptTask, BOOL bDisableBlockingClip, BOOL bInstantBlendToAim);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **scriptTask**: 
 * **bDisableBlockingClip**:

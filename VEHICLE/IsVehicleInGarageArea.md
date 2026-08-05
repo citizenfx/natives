@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_IN_GARAGE_AREA
 
 ```c
@@ -13,6 +14,7 @@ garageName example "Michael - Beverly Hills"
 ```
 
 ## Parameters
+
 * **garageName**: 
 * **vehicle**: 
 

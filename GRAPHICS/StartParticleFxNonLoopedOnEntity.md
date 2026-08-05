@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## START_PARTICLE_FX_NON_LOOPED_ON_ENTITY
 
 ```c
@@ -19,6 +20,7 @@ however it uses -1 for the specified bone index, so it should be possible to sta
 ```
 
 ## Parameters
+
 * **effectName**: 
 * **entity**: 
 * **offsetX**: 

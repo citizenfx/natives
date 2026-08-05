@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE
 
 ```c
@@ -11,6 +12,7 @@ BOOL IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE(Ped ped);
 If the ped is attempting to enter a locked vehicle.
 
 ## Parameters
+
 * **ped**: Ped index.
 
 ## Return value

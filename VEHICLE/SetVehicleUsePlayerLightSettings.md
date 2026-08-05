@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xC45C27EF50F36ADC","_SET_VEHICLE_USE_PLAYER_LIGHT_SETTINGS"]
 ---
+
 ## SET_VEHICLE_USE_PLAYER_LIGHT_SETTINGS
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_USE_PLAYER_LIGHT_SETTINGS(Vehicle vehicle, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## REMOVE_WEAPON_FROM_PED
 
 ```c
@@ -20,5 +21,6 @@ The code above removes the knife from the player.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 

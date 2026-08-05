@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_DRIVE_TASK_CRUISE_SPEED
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void SET_DRIVE_TASK_CRUISE_SPEED(Ped driver, float cruiseSpeed);
 ```
 
-
 ## Parameters
+
 * **driver**: 
 * **cruiseSpeed**: 

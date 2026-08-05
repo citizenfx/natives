@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xB9854DFDE0D833D6"]
 ---
+
 ## WATER_OVERRIDE_SET_RIPPLEDISTURB
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xB9854DFDE0D833D6"]
 void WATER_OVERRIDE_SET_RIPPLEDISTURB(float disturb);
 ```
 
-
 ## Parameters
+
 * **disturb**: 

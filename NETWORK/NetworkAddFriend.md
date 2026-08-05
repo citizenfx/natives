@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_ADD_FRIEND
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_ADD_FRIEND(int* networkHandle, char* message);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 
 * **message**: 
 

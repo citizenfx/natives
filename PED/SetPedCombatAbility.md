@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_COMBAT_ABILITY
 
 ```c
@@ -19,5 +20,6 @@ Tested this and got the same results as the first explanation here. Could not fi
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 

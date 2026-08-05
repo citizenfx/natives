@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_NAME_DEBUG
 
 ```c
@@ -14,5 +15,6 @@ NOTE: Debugging functions are not present in the retail version of the game.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **name**: 

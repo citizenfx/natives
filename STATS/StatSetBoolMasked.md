@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_SET_BOOL_MASKED
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL STAT_SET_BOOL_MASKED(Hash statName, BOOL value, int mask, BOOL save);
 ```
 
-
 ## Parameters
+
 * **statName**: 
 * **value**: 
 * **mask**: 

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _SHOW_PURCHASE_INSTRUCTIONAL_BUTTON
 
 ```c
@@ -12,6 +13,6 @@ void _SHOW_PURCHASE_INSTRUCTIONAL_BUTTON(BOOL toggle);
 NativeDB Introduced: v3407
 ```
 
-
 ## Parameters
+
 * **toggle**: 

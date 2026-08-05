@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_PED_RAGDOLL_TIMER
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void RESET_PED_RAGDOLL_TIMER(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

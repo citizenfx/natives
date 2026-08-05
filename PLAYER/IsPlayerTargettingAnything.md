@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_TARGETTING_ANYTHING
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL IS_PLAYER_TARGETTING_ANYTHING(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

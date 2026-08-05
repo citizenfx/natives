@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xDD564BDD0472C936", "_ADD_FRONTEND_MENU_CONTEXT"]
 ---
+
 ## PAUSE_MENU_ACTIVATE_CONTEXT
 
 ```c
@@ -20,7 +21,6 @@ The `*NONE*` part of the context section means that whatever is being defined, w
 This basically allows you to hide certain menu sections, or things like instructional buttons.
 
 See the old description below for more info.
-
 
 ----------------------
 
@@ -44,4 +44,5 @@ Scripts do not make this native's purpose clear. However, this native most likel
 ```
 
 ## Parameters
+
 * **hash**: Context name hash.

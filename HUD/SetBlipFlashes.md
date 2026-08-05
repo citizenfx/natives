@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_FLASHES
 
 ```c
@@ -8,7 +9,7 @@ ns: HUD
 void SET_BLIP_FLASHES(Blip blip, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_TYRE_BURST
 
 ```c
@@ -24,9 +25,11 @@ enum eVehicleWheels
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to check the tire status of
 * **wheelID**: The wheel id to check, see `eVehicleWheels`
 * **isBurstToRim**: Whether it should only return `true` if the tire is bursted to its rims
 
 ## Return value
+
 Returns `true` if the vehicle tire is poped, `false` otherwise.

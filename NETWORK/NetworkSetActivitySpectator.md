@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_ACTIVITY_SPECTATOR
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_SET_ACTIVITY_SPECTATOR(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

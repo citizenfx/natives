@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x736D7AA1B750856B"]
 ---
+
 ## _DRAW_SPRITE_POLY_2
 
 ```c
@@ -16,6 +17,7 @@ Each vertex has its own colour that is blended/illuminated on the texture. Addit
 For UVW mapping (u,v,w parameters), reference your favourite internet resource for more details.
 
 ## Parameters
+
 * **x1**:
 * **y1**:
 * **z1**:

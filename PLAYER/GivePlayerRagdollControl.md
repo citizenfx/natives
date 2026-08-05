@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GIVE_PLAYER_RAGDOLL_CONTROL
 
 ```c
@@ -8,7 +9,7 @@ ns: PLAYER
 void GIVE_PLAYER_RAGDOLL_CONTROL(Player player, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **toggle**: 

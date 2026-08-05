@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## IS_INTERIOR_CAPPED
 
 ```c
@@ -8,8 +9,8 @@ ns: INTERIOR
 BOOL IS_INTERIOR_CAPPED(int interiorID);
 ```
 
-
 ## Parameters
+
 * **interiorID**: 
 
 ## Return value

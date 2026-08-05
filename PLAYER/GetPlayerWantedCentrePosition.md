@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_WANTED_CENTRE_POSITION
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 Vector3 GET_PLAYER_WANTED_CENTRE_POSITION(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## FIND_ANIM_EVENT_PHASE
 
 ```c
@@ -23,6 +24,7 @@ Both v_A and v_B are seemingly used to contain both Vector3's and floats, so I c
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **animDictionary**: 
 * **animName**: 
 * **p2**: 

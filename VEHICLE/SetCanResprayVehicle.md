@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_CAN_RESPRAY_VEHICLE
 
 ```c
@@ -13,5 +14,6 @@ Hardcoded to not work in multiplayer.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **state**: 

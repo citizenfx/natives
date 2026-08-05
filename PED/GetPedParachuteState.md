@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_PARACHUTE_STATE
 
 ```c
@@ -19,6 +20,7 @@ Normal means no parachute?
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

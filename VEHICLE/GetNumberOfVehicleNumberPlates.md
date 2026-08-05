@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_NUMBER_OF_VEHICLE_NUMBER_PLATES
 
 ```c

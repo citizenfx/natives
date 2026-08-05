@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x61326EE6DF15B0CA","NETWORK_EARN_FROM_MISSION_H"]
 ---
+
 ## NETWORK_EARN_FROM_BEND_JOB
 
 ```c
@@ -10,5 +11,6 @@ void NETWORK_EARN_FROM_BEND_JOB(int amount, char* heistHash);
 ```
 
 ## Parameters
+
 * **amount**: 
 * **heistHash**: 

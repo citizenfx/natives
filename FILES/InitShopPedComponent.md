@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## INIT_SHOP_PED_COMPONENT
 
 ```c
@@ -8,6 +9,6 @@ ns: FILES
 void INIT_SHOP_PED_COMPONENT(int* outComponent);
 ```
 
-
 ## Parameters
+
 * **outComponent**: 

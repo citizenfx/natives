@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x49EC8030F5015F8B","_NETWORK_SCTV_SLOTS"]
 ---
+
 ## NETWORK_SESSION_SET_MATCHMAKING_GROUP
 
 ```c
@@ -10,4 +11,5 @@ void NETWORK_SESSION_SET_MATCHMAKING_GROUP(int matchmakingGroup);
 ```
 
 ## Parameters
+
 * **matchmakingGroup**: 

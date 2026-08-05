@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_PED_NON_CREATION_AREA
 
 ```c

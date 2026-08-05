@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME
 
 ```c
@@ -18,4 +19,5 @@ void SET_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME(float multiplier);
 `1.0` Seems to be the maximum.
 
 ## Parameters
+
 * **multiplier**: 

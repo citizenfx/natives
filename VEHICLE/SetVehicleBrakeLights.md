@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_BRAKE_LIGHTS
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void SET_VEHICLE_BRAKE_LIGHTS(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_RIDING_TRAIN
 
 ```c
@@ -13,6 +14,7 @@ Returns true if the player is riding a train.
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

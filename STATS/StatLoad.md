@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_LOAD
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL STAT_LOAD(int p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_HEIGHT_ABOVE_GROUND
 
 ```c
@@ -16,6 +17,7 @@ Everything seems to be in meters, probably this too.
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

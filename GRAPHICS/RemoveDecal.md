@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## REMOVE_DECAL
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void REMOVE_DECAL(int decal);
 ```
 
-
 ## Parameters
+
 * **decal**: 

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_LOD_DIST
 
 ```c
@@ -13,6 +14,7 @@ Returns the LOD distance of an entity.
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

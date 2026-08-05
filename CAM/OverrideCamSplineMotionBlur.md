@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## OVERRIDE_CAM_SPLINE_MOTION_BLUR
 
 ```c
@@ -13,6 +14,7 @@ Max value for p1 is 15.
 ```
 
 ## Parameters
+
 * **cam**: 
 * **p1**: 
 * **p2**: 

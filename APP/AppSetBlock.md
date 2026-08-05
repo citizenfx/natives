@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_SET_BLOCK
 
 ```c
@@ -8,6 +9,6 @@ ns: APP
 void APP_SET_BLOCK(char* blockName);
 ```
 
-
 ## Parameters
+
 * **blockName**: 

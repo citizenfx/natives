@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xA6D3A8750DC73270"]
 ---
+
 ## _SET_VEHICLE_ROOF_LIVERY
 
 ```c
@@ -15,7 +16,7 @@ Livery value that works for tornado custom is between 0 and 9 from what i can te
 
 Might work on other custom vehicles but im not sure what those might be, only confirmed it working with the tornado custom.
 
-
 ## Parameters
+
 * **vehicle**: The vehicle handle.
 * **livery**: Livery index.

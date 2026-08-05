@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0x4F5070AA58F69279","_GET_IS_SLOW_ROAD_FLAG"]
 ---
+
 ## GET_VEHICLE_NODE_IS_SWITCHED_OFF
 
 ```c
@@ -15,6 +16,7 @@ Normal roads where plenty of Peds spawn will return false
 ```
 
 ## Parameters
+
 * **nodeID**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["0xFF300C7649724A0B"]
 ---
+
 ## SET_PLAYER_LEAVE_PED_BEHIND
 
 ```c
@@ -10,5 +11,6 @@ void SET_PLAYER_LEAVE_PED_BEHIND(Player player, BOOL toggle);
 ```
 
 ## Parameters
+
 * **player**: 
 * **toggle**: 

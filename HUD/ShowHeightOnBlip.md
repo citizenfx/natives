@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x75A16C3DA34F1245"]
 ---
+
 ## SHOW_HEIGHT_ON_BLIP
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x75A16C3DA34F1245"]
 void SHOW_HEIGHT_ON_BLIP(Blip blip, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

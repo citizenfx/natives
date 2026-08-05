@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x971DA0055324D033","_SET_OBJECT_TEXTURE_VARIANT"]
 ---
+
 ## _SET_OBJECT_TEXTURE_VARIATION
 
 ```c
@@ -32,5 +33,6 @@ enum eObjectPaintVariants
 ```
 
 ## Parameters
+
 * **object**: 
 * **textureVariation**: 

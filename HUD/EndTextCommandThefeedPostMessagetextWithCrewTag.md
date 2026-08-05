@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_NOTIFICATION_MESSAGE_CLAN_TAG"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT_WITH_CREW_TAG
 
 ```c
@@ -29,6 +30,7 @@ iconTypes:
 ```
 
 ## Parameters
+
 * **picTxd**: 
 * **picTxn**: 
 * **flash**: 

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## TOGGLE_STEALTH_RADAR
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void TOGGLE_STEALTH_RADAR(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

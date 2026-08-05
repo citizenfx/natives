@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_MELEE_COMBAT
 
 ```c
@@ -17,6 +18,7 @@ You don't have to be holding the melee-targetting button to be in this stance; y
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

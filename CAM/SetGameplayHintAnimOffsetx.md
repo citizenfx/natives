@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x5D7B620DAE436138"]
 ---
+
 ## _SET_GAMEPLAY_HINT_ANIM_OFFSETX
 
 ```c
@@ -10,4 +11,5 @@ void _SET_GAMEPLAY_HINT_ANIM_OFFSETX(float xOffset);
 ```
 
 ## Parameters
+
 * **xOffset**: 

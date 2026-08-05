@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x1DDA078D12879EEE"]
 ---
+
 ## _SET_VEHICLE_CAN_BE_LOCKED_ON
 
 ```c
@@ -14,6 +15,7 @@ SET_VEHICLE_AL*
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **canBeLockedOn**: 
 * **unk**: 

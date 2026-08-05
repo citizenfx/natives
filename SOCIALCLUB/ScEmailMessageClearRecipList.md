@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["0x55DF6DB45179236E"]
 ---
+
 ## SC_EMAIL_MESSAGE_CLEAR_RECIP_LIST
 
 ```c

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_HELI_MAIN_ROTOR_HEALTH"]
 ---
+
 ## GET_HELI_MAIN_ROTOR_HEALTH
 
 ```c
@@ -15,6 +16,7 @@ At 0 the main rotor will stall.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

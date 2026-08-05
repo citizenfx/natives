@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_PLAYER_INVISIBLE_LOCALLY
 
 ```c
@@ -8,7 +9,7 @@ ns: NETWORK
 void SET_PLAYER_INVISIBLE_LOCALLY(Player player, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **toggle**: 

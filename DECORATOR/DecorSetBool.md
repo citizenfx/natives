@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_SET_BOOL
 
 ```c
@@ -13,6 +14,7 @@ This function sets metadata of type bool to specified entity.
 ```
 
 ## Parameters
+
 * **entity**: 
 * **propertyName**: 
 * **value**: 

@@ -1,6 +1,7 @@
 ---
 ns: CLOCK
 ---
+
 ## ADD_TO_CLOCK_TIME
 
 ```c
@@ -8,8 +9,8 @@ ns: CLOCK
 void ADD_TO_CLOCK_TIME(int hours, int minutes, int seconds);
 ```
 
-
 ## Parameters
+
 * **hours**: 
 * **minutes**: 
 * **seconds**: 

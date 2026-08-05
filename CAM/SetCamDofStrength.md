@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_DOF_STRENGTH
 
 ```c
@@ -11,10 +12,12 @@ void SET_CAM_DOF_STRENGTH(Cam cam, float dofStrength);
 Specifies how much the DoF effect should be applied (Set using [`SET_CAM_NEAR_DOF`](#_0x3FA4BF0A7AB7DE2C), [`SET_CAM_FAR_DOF`](#_0xEDD91296CD01AEE0), etc.)
 
 ## Parameters
+
 * **cam**: The camera handle
 * **dofStrength**: Depth of Field strength (between 0.0 and 1.0)
 
 ## Examples
+
 ```lua
 CreateThread(function()
     local camera = CreateCam("DEFAULT_SCRIPTED_FLY_CAMERA", true)

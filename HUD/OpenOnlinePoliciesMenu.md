@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SHOW_SOCIAL_CLUB_LEGAL_SCREEN"]
 ---
+
 ## OPEN_ONLINE_POLICIES_MENU
 
 ```c

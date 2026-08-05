@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_UPRIGHT
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_ENTITY_UPRIGHT(Entity entity, float angle);
 ```
 
 ## Parameters
+
 * **entity**: 
 * **angle**: 
 

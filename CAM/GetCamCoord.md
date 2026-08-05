@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_CAM_COORD
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 Vector3 GET_CAM_COORD(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 
 ## Return value

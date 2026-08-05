@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_BIG_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL IS_BIG_VEHICLE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## CREATE_MISSION_TRAIN
 
 ```c
@@ -25,9 +26,11 @@ NativeDB Added Parameter 7: BOOL netMissionEntity
 * **netMissionEntity**: Whether to register the train as pinned to the script host in the R* network model.
 
 ### Train Models:
+
 * freight
 
 ### Carriage Models:
+
 * freightcar
 * freightcar2 (Added v2372)
 * freightcont1
@@ -37,11 +40,13 @@ NativeDB Added Parameter 7: BOOL netMissionEntity
 * tankercar
 
 ### Some train variations (default from trains.xml as of build 2372)
+
 * 17. Very long train and freight variation.
 * 18. Freight train only.
 * 26. Double metro train (with both models flipped opposite to each other). This used to be `25` before the 2802 build, it also used to be `24` before the 2372 build.
 
 ## Parameters
+
 * **variation**: The variation id, these can range from 0 to 26 as of build 2802 (previously `0-25` in build 2372 and `0-24` before that).
 * **x**: Spawn coordinate X component.
 * **y**: Spawn coordinate Y component.
@@ -49,9 +54,11 @@ NativeDB Added Parameter 7: BOOL netMissionEntity
 * **direction**: The direction in which the train will go (true or false)
 
 ## Return value
+
 A script handle (fwScriptGuid index) for the train, or 0 if the train failed to be created.
 
 ## Examples
+
 ```lua
 --[[ 
     This function needs to be invoked prior to calling CreateMissionTrain  or the trains (as well as its carriages) won't spawn.

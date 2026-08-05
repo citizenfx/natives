@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## HAS_ENTITY_BEEN_DAMAGED_BY_ANY_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL HAS_ENTITY_BEEN_DAMAGED_BY_ANY_VEHICLE(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

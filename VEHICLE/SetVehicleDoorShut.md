@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DOOR_SHUT
 
 ```c
@@ -24,11 +25,13 @@ enum eDoorId
 ```
 
 ## Parameters
+
 * **vehicle**: Vehicle.
 * **doorIndex**: Index of the door you want to close.
 * **closeInstantly**: Whether the doors close instantly.
 
 ## Examples
+
 ```lua
 local Vehicle = GetVehiclePedIsUsing(PlayerPedId())
 for i = 0, 5 do

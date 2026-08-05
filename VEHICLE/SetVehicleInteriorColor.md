@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_VEHICLE_INTERIOR_COLOUR"]
 ---
+
 ## _SET_VEHICLE_INTERIOR_COLOR
 
 ```c
@@ -10,5 +11,6 @@ void _SET_VEHICLE_INTERIOR_COLOR(Vehicle vehicle, int color);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **color**: 

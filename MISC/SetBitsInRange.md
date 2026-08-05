@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_BITS_IN_RANGE
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 void SET_BITS_IN_RANGE(int* var, int rangeStart, int rangeEnd, int p3);
 ```
 
-
 ## Parameters
+
 * **var**: 
 * **rangeStart**: 
 * **rangeEnd**: 

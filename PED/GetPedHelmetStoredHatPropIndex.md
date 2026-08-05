@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x451294E859ECC018"]
 ---
+
 ## GET_PED_HELMET_STORED_HAT_PROP_INDEX
 
 ```c
@@ -10,6 +11,7 @@ int GET_PED_HELMET_STORED_HAT_PROP_INDEX(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## UNREGISTER_SCRIPT_WITH_AUDIO
 
 ```c

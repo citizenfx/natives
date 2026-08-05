@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## REFRESH_INTERIOR
 
 ```c
@@ -8,6 +9,6 @@ ns: INTERIOR
 void REFRESH_INTERIOR(int interiorID);
 ```
 
-
 ## Parameters
+
 * **interiorID**: 

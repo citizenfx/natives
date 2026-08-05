@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAN_PLAY_AMBIENT_BASE_ANIMS
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_CAN_PLAY_AMBIENT_BASE_ANIMS(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

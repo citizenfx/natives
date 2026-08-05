@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_VEHICLE_MODEL_MAX_SPEED"]
 ---
+
 ## GET_VEHICLE_MODEL_ESTIMATED_MAX_SPEED
 
 ```c
@@ -14,6 +15,7 @@ Returns max speed (without mods) of the specified vehicle model in m/s.
 ```
 
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

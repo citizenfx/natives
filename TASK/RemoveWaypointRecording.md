@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## REMOVE_WAYPOINT_RECORDING
 
 ```c
@@ -8,6 +9,6 @@ ns: TASK
 void REMOVE_WAYPOINT_RECORDING(char* name);
 ```
 
-
 ## Parameters
+
 * **name**: 

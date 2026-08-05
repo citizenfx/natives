@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## EXPLODE_VEHICLE
 
 ```c
@@ -17,6 +18,7 @@ First BOOL does not give any visual explosion, the vehicle just falls apart comp
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **isAudible**: 
 * **isInvisible**: 

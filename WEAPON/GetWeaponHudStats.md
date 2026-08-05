@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPON_HUD_STATS
 
 ```c
@@ -27,6 +28,7 @@ if (GET_WEAPON_HUD_STATS(weaponHash, (Any*)&data))
 ```
 
 ## Parameters
+
 * **weaponHash**: 
 * **outData**: 
 

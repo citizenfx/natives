@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_MODEL
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL IS_VEHICLE_MODEL(Vehicle vehicle, Hash model);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **model**: 
 

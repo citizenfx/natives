@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_MAX_FRIENDS
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_AS_NO_LONGER_NEEDED
 
 ```c
@@ -14,4 +15,5 @@ Entities marked as no longer needed, will be deleted as the engine sees fit.
 ```
 
 ## Parameters
+
 * **entity**: 

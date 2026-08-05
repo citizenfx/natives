@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_BLOCKING_OF_NON_TEMPORARY_EVENTS
 
 ```c
@@ -13,5 +14,6 @@ works with TASK::TASK_SET_BLOCKING_OF_NON_TEMPORARY_EVENTS to make a ped complet
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

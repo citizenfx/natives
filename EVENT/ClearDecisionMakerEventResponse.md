@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## CLEAR_DECISION_MAKER_EVENT_RESPONSE
 
 ```c
@@ -13,5 +14,6 @@ eventType: https://alloc8or.re/gta5/doc/enums/eEventType.txt
 ```
 
 ## Parameters
+
 * **name**: 
 * **eventType**: 

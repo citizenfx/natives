@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_ADD_TEXT_COMPONENT_ITEM_STRING"]
 ---
+
 ## ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["_ADD_TEXT_COMPONENT_ITEM_STRING"]
 void ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL(char* labelName);
 ```
 
-
 ## Parameters
+
 * **labelName**: 

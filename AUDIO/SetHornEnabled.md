@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_HORN_ENABLED
 
 ```c
@@ -8,7 +9,7 @@ ns: AUDIO
 void SET_HORN_ENABLED(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

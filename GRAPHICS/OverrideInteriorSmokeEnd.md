@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xEFB55E7C25D3B3BE"]
 ---
+
 ## OVERRIDE_INTERIOR_SMOKE_END
 
 ```c

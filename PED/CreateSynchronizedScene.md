@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CREATE_SYNCHRONIZED_SCENE
 
 ```c
@@ -15,6 +16,7 @@ yaw to Ped.rotation
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

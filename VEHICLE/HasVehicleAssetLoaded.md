@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## HAS_VEHICLE_ASSET_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL HAS_VEHICLE_ASSET_LOADED(int vehicleAsset);
 ```
 
-
 ## Parameters
+
 * **vehicleAsset**: 
 
 ## Return value

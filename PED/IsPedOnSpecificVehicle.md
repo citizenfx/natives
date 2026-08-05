@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_ON_SPECIFIC_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_ON_SPECIFIC_VEHICLE(Ped ped, Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **vehicle**: 
 

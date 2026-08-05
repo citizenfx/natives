@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xD20D79671A598594"]
 ---
+
 ## _NETWORK_EARN_FROM_CRIMINAL_MASTERMIND_BONUS
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x5EAAD83F8CFB4575"]
 ---
+
 ## _GET_PICKUP_HASH
 
 ```c
@@ -14,6 +15,7 @@ returns pickup hash.
 ```
 
 ## Parameters
+
 * **pickupHash**: 
 
 ## Return value

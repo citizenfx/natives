@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xD12882D3FF82BF11"]
 ---
+
 ## _CLEAR_ALL_BLIP_ROUTES
 
 ```c

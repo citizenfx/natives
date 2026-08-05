@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_REQUEST_ADDITIONAL_TEXT_2"]
 ---
+
 ## REQUEST_ADDITIONAL_TEXT_FOR_DLC
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["_REQUEST_ADDITIONAL_TEXT_2"]
 void REQUEST_ADDITIONAL_TEXT_FOR_DLC(char* gxt, int slot);
 ```
 
-
 ## Parameters
+
 * **gxt**: 
 * **slot**: 

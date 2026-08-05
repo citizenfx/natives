@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_AS_MISSION_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ Assigns an existing entity to be owned by the current script. If the entity was 
 Note that this is not needed right after creating an entity as a script-created entity will automatically be assigned.
 
 ## Parameters
+
 * **entity**: An entity handle.
 * **scriptHostObject**: Whether or not to assign script info to this entity, if set to false the entity will only be protected from despawning locally.
 * **bGrabFromOtherScript**: Changes the entity so it's owned by the current script if the entity is already a mission entity. This will only work on entities the machine has control of (non-remote entities).

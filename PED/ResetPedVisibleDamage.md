@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_PED_VISIBLE_DAMAGE
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void RESET_PED_VISIBLE_DAMAGE(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

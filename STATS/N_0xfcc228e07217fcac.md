@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0xFCC228E07217FCAC
 
 ```c
@@ -8,6 +9,6 @@ ns: STATS
 void _0xFCC228E07217FCAC(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

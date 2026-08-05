@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REMOVE_PTFX_ASSET
 
 ```c

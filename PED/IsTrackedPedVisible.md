@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_TRACKED_PED_VISIBLE
 
 ```c
@@ -14,6 +15,7 @@ Target needs to be tracked.. won't work otherwise.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

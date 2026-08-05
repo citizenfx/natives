@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_GET_OBJECT"]
 ---
+
 ## DATAARRAY_GET_DICT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_ARRAY_VALUE_GET_OBJECT"]
 Any* DATAARRAY_GET_DICT(Any* arrayData, int arrayIndex);
 ```
 
-
 ## Parameters
+
 * **arrayData**: 
 * **arrayIndex**: 
 

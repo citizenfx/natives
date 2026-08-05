@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x29280002282F1928", "_DRAW_SPRITE_POLY"]
 ---
+
 ## DRAW_TEXTURED_POLY
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v877
 ```
 
 ## Parameters
+
 * **x1**: The x-coordinate of the first vector.
 * **y1**: The y-coordinate of the first vector.
 * **z1**: The z-coordinate of the first vector.

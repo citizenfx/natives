@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## DISABLE_INTERIOR
 
 ```c
@@ -15,5 +16,6 @@ INTERIOR::DISABLE_INTERIOR(118018, true);
 ```
 
 ## Parameters
+
 * **interiorID**: 
 * **toggle**: 

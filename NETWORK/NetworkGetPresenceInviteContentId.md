@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x24409FC4C55CB22D"]
 ---
+
 ## NETWORK_GET_PRESENCE_INVITE_CONTENT_ID
 
 ```c
@@ -10,6 +11,7 @@ char* NETWORK_GET_PRESENCE_INVITE_CONTENT_ID(Any p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

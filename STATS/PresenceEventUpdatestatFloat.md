@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x30A6614C1F7799B8", "_UPDATE_STAT_FLOAT"]
 ---
+
 ## PRESENCE_EVENT_UPDATESTAT_FLOAT
 
 ```c
@@ -10,6 +11,7 @@ void PRESENCE_EVENT_UPDATESTAT_FLOAT(cs_type(Any) Hash statHash, float value, in
 ```
 
 ## Parameters
+
 * **statHash**: 
 * **value**: 
 * **p2**: 

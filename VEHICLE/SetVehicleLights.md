@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_LIGHTS
 
 ```c
@@ -32,13 +33,13 @@ enum eVehicleLightSetting {
 };
 ```
 
-
 ## Parameters
+
 * **vehicle**: The target vehicle.
 * **state**: A value from `eVehicleLightSetting` representing the desired light setting.
 
-
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 if not vehicle then return end

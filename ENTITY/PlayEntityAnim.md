@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## PLAY_ENTITY_ANIM
 
 ```c
@@ -11,6 +12,7 @@ BOOL PLAY_ENTITY_ANIM(Entity entity, char* animName, char* animDict, float fBlen
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **entity**: The entity handle to play the animation on.
 * **animName**: The name of the animation to play.
 * **animDict**: The name of the animation dictionary to use.

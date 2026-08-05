@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x1121BFA1A1A522A8"]
 ---
+
 ## FORCE_SONAR_BLIPS_THIS_FRAME
 
 ```c

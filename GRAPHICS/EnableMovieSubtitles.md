@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## ENABLE_MOVIE_SUBTITLES
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void ENABLE_MOVIE_SUBTITLES(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

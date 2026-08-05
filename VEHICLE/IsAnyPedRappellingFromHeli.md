@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x291E373D483E7EE7","_ANY_PASSENGERS_RAPPELING","_IS_ANY_PASSENGER_RAPPELING_FROM_VEHICLE"]
 ---
+
 ## IS_ANY_PED_RAPPELLING_FROM_HELI
 
 ```c
@@ -10,6 +11,7 @@ BOOL IS_ANY_PED_RAPPELLING_FROM_HELI(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

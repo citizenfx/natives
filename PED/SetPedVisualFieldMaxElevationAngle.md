@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_VISUAL_FIELD_MAX_ELEVATION_ANGLE
 
 ```c
@@ -13,5 +14,6 @@ This native refers to the field of vision the ped has above them, starting at 0 
 ```
 
 ## Parameters
+
 * **ped**: 
 * **angle**: 

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_PLAYER_GET_NAME
 
 ```c
@@ -13,6 +14,7 @@ Returns the name of a given player. Returns "**Invalid**" if CPlayerInfo of the 
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

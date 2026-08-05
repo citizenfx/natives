@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_IS_VEHICLE_ENGINE_ON"]
 ---
+
 ## GET_IS_VEHICLE_ENGINE_RUNNING
 
 ```c
@@ -14,6 +15,7 @@ Returns true when in a vehicle, false whilst entering/exiting.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

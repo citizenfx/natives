@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_PLAYING
 
 ```c
@@ -13,6 +14,7 @@ Checks whether the specified player has a Ped, the Ped is not dead, is not injur
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0xA736CF7FB7C5BFF4
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 void _0xA736CF7FB7C5BFF4(Any* p0, Any* p1, Any* p2, Any* p3);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

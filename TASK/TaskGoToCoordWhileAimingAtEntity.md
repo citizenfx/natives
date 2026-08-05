@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GO_TO_COORD_WHILE_AIMING_AT_ENTITY
 
 ```c
@@ -27,6 +28,7 @@ enum eFiringPatternHashes {
 ```
 
 ## Parameters
+
 * **ped**: Ped to task 
 * **x**: Destination X position
 * **y**: Destination Y position

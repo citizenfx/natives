@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_BALANCE_ADD_MACHINES
 
 ```c
@@ -9,6 +10,7 @@ BOOL SET_BALANCE_ADD_MACHINES(Any* data, int dataCount, cs_type(AnyPtr) char* co
 ```
 
 ## Parameters
+
 * **data**: 
 * **dataCount**: 
 * **contentTypeName**: 

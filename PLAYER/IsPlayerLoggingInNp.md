@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_LOGGING_IN_NP
 
 ```c

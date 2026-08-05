@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0xBFAFDB5FAAA5C5AB
 
 ```c
@@ -8,6 +9,6 @@ ns: STATS
 void _0xBFAFDB5FAAA5C5AB(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

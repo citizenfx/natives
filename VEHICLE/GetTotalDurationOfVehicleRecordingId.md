@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_TOTAL_DURATION_OF_VEHICLE_RECORDING_ID
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 float GET_TOTAL_DURATION_OF_VEHICLE_RECORDING_ID(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 
 
 ## Return value

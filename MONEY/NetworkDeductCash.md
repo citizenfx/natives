@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_DEDUCT_CASH
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:
 * **p2**:

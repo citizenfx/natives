@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x2CE056FF3723F00B"]
 ---
+
 ## STAT_GET_NUMBER_OF_SECONDS
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x2CE056FF3723F00B"]
 int STAT_GET_NUMBER_OF_SECONDS(Hash statName);
 ```
 
-
 ## Parameters
+
 * **statName**: 
 
 ## Return value

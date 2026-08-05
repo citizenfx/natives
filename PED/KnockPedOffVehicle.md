@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## KNOCK_PED_OFF_VEHICLE
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void KNOCK_PED_OFF_VEHICLE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

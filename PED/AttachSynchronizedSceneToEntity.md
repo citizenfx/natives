@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## ATTACH_SYNCHRONIZED_SCENE_TO_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void ATTACH_SYNCHRONIZED_SCENE_TO_ENTITY(int sceneID, Entity entity, int boneIndex);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 
 * **entity**: 
 * **boneIndex**: 

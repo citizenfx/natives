@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_DIES_INSTANTLY_IN_WATER
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_DIES_INSTANTLY_IN_WATER(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

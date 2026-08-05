@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_CLOSEST_ROAD
 
 ```c
@@ -11,6 +12,7 @@ cs_type(Any) bool GET_CLOSEST_ROAD(float x, float y, float z, float minimumEdgeL
 Finds an edge (node connection to another node) that satisfies the specified criteria.
 
 ## Parameters
+
 * **x**: x position
 * **y**: y position
 * **z**: z position
@@ -24,4 +26,5 @@ Finds an edge (node connection to another node) that satisfies the specified cri
 * **onlyMajorRoads**: Return major roads only.
 
 ## Return value
+
 Returns `true` if a road was found, `false` otherwise.

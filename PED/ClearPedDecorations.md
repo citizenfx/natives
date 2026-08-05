@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_PED_DECORATIONS
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void CLEAR_PED_DECORATIONS(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_RAGDOLL_BONE_INDEX
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 int GET_PED_RAGDOLL_BONE_INDEX(Ped ped, int bone);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **bone**: 
 

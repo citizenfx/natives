@@ -2,6 +2,7 @@
 ns: CUTSCENE
 aliases: ["0x708BDD8CD795B043"]
 ---
+
 ## HAS_CUTSCENE_CUT_THIS_FRAME
 
 ```c

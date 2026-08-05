@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## IS_GAMEPLAY_CAM_RENDERING
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_POSITION_OF_VEHICLE_RECORDING_AT_TIME
 
 ```c
@@ -13,6 +14,7 @@ This native does no interpolation between pathpoints. The same position will be 
 See [`REQUEST_VEHICLE_RECORDING`](#_0xAF514CABE74CBF15).
 
 ## Parameters
+
 * **recording**: 
 * **time**: 
 * **script**: 

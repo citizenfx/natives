@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_EARN_FROM_ROCKSTAR
 
 ```c
@@ -9,4 +10,5 @@ void NETWORK_EARN_FROM_ROCKSTAR(int amount);
 ```
 
 ## Parameters
+
 * **amount**: 

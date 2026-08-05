@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_PED_IS_DRUNK
 
 ```c
@@ -11,5 +12,6 @@ void SET_PED_IS_DRUNK(Ped ped, BOOL toggle);
 Sets the ped so they sound drunk
 
 ## Parameters
+
 * **ped**:
 * **toggle**:

@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["0x68F8BE6AF5CDF8A6"]
 ---
+
 ## _GIVE_LOADOUT_TO_PED
 
 ```c
@@ -10,6 +11,7 @@ void _GIVE_LOADOUT_TO_PED(Ped ped, cs_type(Any) Hash loadoutHash);
 ```
 
 List of all available loadouts:
+
 ```
 LOADOUT_DEFAULT
 LOADOUT_ANIMAL
@@ -59,10 +61,12 @@ LOADOUT_COW
 ```
 
 ## Parameters
+
 * **ped**: The ped handle to apply this to.
 * **loadoutHash**: The loadout to use (needs to be a hash).
 
 ## Examples
+
 ```lua
 GiveLoadoutToPed(PlayerPedId(), `LOADOUT_FIREMAN`)
 ```

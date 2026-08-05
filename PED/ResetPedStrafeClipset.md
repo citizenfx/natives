@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_PED_STRAFE_CLIPSET
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void RESET_PED_STRAFE_CLIPSET(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

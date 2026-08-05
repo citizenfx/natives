@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_VOICE_ACTIVE
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_SET_VOICE_ACTIVE(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["_REMOVE_NAMED_PTFX_ASSET"]
 ---
+
 ## REMOVE_NAMED_PTFX_ASSET
 
 ```c
@@ -10,4 +11,5 @@ void REMOVE_NAMED_PTFX_ASSET(char* fxName);
 ```
 
 ## Parameters
+
 * **fxName**: 

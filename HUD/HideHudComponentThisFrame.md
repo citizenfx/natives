@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HIDE_HUD_COMPONENT_THIS_FRAME
 
 ```c
@@ -11,6 +12,7 @@ void HIDE_HUD_COMPONENT_THIS_FRAME(int id);
 This function hides various HUD (Heads-up Display) components.
 
 Listed below are the integers and the corresponding HUD component.
+
 - 1 : WANTED_STARS
 - 2 : WEAPON_ICON
 - 3 : CASH
@@ -36,6 +38,6 @@ Listed below are the integers and the corresponding HUD component.
 
 These integers also work for the [`SHOW_HUD_COMPONENT_THIS_FRAME`](#_0x0B4DF1FA60C0E664) native, but instead shows the HUD Component.
 
-
 ## Parameters
+
 * **id**: 

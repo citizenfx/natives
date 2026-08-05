@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_WEARING_HELMET
 
 ```c
@@ -13,6 +14,7 @@ Returns true if the ped passed through the parenthesis is wearing a helmet.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PLAY_STREAM_FROM_OBJECT
 
 ```c
@@ -11,4 +12,5 @@ void PLAY_STREAM_FROM_OBJECT(Object object);
 Plays a preloaded stream back from the specified object.
 
 ## Parameters
+
 * **object**:

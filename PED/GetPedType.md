@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_TYPE
 
 ```c
@@ -47,6 +48,7 @@ enum ePedType
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

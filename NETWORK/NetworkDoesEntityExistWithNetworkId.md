@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_DOES_ENTITY_EXIST_WITH_NETWORK_ID
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_DOES_ENTITY_EXIST_WITH_NETWORK_ID(int netId);
 ```
 
-
 ## Parameters
+
 * **netId**:
 
 ## Return value

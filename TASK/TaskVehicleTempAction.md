@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_TEMP_ACTION
 
 ```c
@@ -52,6 +53,7 @@ enum eTempAction {
 ```
 
 ## Parameters
+
 * **driver**: The vehicle driver (`Ped`).
 * **vehicle**: The vehicle handle.
 * **action**: The temporary action, see `eTempAction`.

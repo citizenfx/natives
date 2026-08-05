@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## IS_DECAL_ALIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 BOOL IS_DECAL_ALIVE(int decal);
 ```
 
-
 ## Parameters
+
 * **decal**: 
 
 ## Return value

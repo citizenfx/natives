@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE16142B94664DEFD"]
 ---
+
 ## SET_PLANE_RESIST_TO_EXPLOSION
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0xE16142B94664DEFD"]
 void SET_PLANE_RESIST_TO_EXPLOSION(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

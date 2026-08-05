@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x6F7794F28C6B2535"]
 ---
+
 ## _REGISTER_TEXT_LABEL_TO_SAVE_2
 
 ```c
@@ -18,5 +19,6 @@ MISC::_6F7794F28C6B2535(&a_0._f10B, "tlCarAppPlateText");
 ```
 
 ## Parameters
+
 * **p0**: 
 * **name**: 

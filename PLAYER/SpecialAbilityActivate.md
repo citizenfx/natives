@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["0x821FDC827D6F4090"]
 ---
+
 ## _SPECIAL_ABILITY_ACTIVATE
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **player**: 

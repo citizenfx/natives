@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_GROUP_MEMBER
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_GROUP_MEMBER(Ped ped, int groupId);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **groupId**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## SET_CGOFFSET
 
 ```c
@@ -8,8 +9,8 @@ ns: PHYSICS
 void SET_CGOFFSET(Entity entity, float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **x**: 
 * **y**: 

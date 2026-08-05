@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_RESET_FLAG
 
 ```c
@@ -14,6 +15,7 @@ Known values:
 ```
 
 ## Parameters
+
 * **ped**: 
 * **flagId**: 
 * **doReset**: 

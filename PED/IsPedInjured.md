@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_INJURED
 
 ```c
@@ -19,9 +20,10 @@ The default threshold is 100, these are stored in the `pedhealth.meta` file loca
 | 100.000000             | Average   |
 | 100.000000             | Weak      |
 
-
 ## Parameters
+
 * **ped**: The ped to check for injuries.
 
 ## Return value
+
 Returns `true` if the ped is injured, `false` otherwise.

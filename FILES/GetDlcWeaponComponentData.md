@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_DLC_WEAPON_COMPONENT_DATA
 
 ```c
@@ -30,6 +31,7 @@ char descLabel[64];
 ```
 
 ## Parameters
+
 * **dlcWeaponIndex**: 
 * **dlcWeapCompIndex**: 
 * **ComponentDataPtr**: 

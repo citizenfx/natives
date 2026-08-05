@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## REMOVE_PICKUP
 
 ```c
@@ -8,6 +9,6 @@ ns: OBJECT
 void REMOVE_PICKUP(Pickup pickup);
 ```
 
-
 ## Parameters
+
 * **pickup**: 

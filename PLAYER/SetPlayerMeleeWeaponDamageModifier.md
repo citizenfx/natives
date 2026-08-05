@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_MELEE_WEAPON_DAMAGE_MODIFIER
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Added Parameter 3: BOOL p2
 ```
 
 ## Parameters
+
 * **player**: 
 * **modifier**: 

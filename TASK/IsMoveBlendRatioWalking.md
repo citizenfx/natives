@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_MOVE_BLEND_RATIO_WALKING
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL IS_MOVE_BLEND_RATIO_WALKING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## CLEAR_DRAW_ORIGIN
 
 ```c

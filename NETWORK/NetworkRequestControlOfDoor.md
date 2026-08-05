@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_REQUEST_CONTROL_OF_DOOR
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_REQUEST_CONTROL_OF_DOOR(int doorID);
 ```
 
-
 ## Parameters
+
 * **doorID**: 
 
 ## Return value

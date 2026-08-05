@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_TRANSITION_HOST
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_GET_TRANSITION_HOST(int* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

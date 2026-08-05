@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## CLEAR_TIMECYCLE_MODIFIER
 
 ```c

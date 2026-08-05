@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## DO_SCREEN_FADE_IN
 
 ```c
@@ -14,4 +15,5 @@ duration: The time the fade should take, in milliseconds.
 ```
 
 ## Parameters
+
 * **duration**: 

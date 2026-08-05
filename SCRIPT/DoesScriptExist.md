@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## DOES_SCRIPT_EXIST
 
 ```c
@@ -9,6 +10,7 @@ BOOL DOES_SCRIPT_EXIST(char* scriptName);
 ```
 
 ## Parameters
+
 * **scriptName**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_WINDOW_INTACT
 
 ```c
@@ -22,6 +23,7 @@ enum eWindowId {
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle handle
 * **windowIndex**: The index of the window
 

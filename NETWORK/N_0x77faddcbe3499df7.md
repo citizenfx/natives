@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0x77FADDCBE3499DF7
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void _0x77FADDCBE3499DF7(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

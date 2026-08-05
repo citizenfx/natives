@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_NITROUS_ACTIVE
 
 ```c
@@ -15,9 +16,11 @@ NativeDB Introduced: 3095
 Determines if the nitrous is currently activated in the specified vehicle.
 
 ## Parameters
+
 * **vehicle**: The vehicle to check.
 
 ## Return value
+
 Returns `true` if nitrous is active, otherwise `false`.
 
 ## Examples

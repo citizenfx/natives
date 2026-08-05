@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_EXCLUSIVE_SCENARIO_GROUP
 
 ```c
@@ -18,4 +19,5 @@ Groups found in the scripts used with this native:
 ```
 
 ## Parameters
+
 * **scenarioGroup**: 

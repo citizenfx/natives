@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PREPARE_ALARM
 
 ```c
@@ -11,7 +12,9 @@ BOOL PREPARE_ALARM(char* alarmName);
 Prepares any banks required to play the given alarm
 
 ## Parameters
+
 * **alarmName**:
 
 ## Return value
+
 Returns true if the alarm was successfully prepared

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_MISSION_CREATOR_BLIP
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL IS_MISSION_CREATOR_BLIP(Blip blip);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 
 ## Return value

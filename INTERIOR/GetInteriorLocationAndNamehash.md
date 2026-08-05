@@ -2,6 +2,7 @@
 ns: INTERIOR
 aliases: ["0x252BDC06B73FA6EA", "_GET_INTERIOR_INFO"]
 ---
+
 ## GET_INTERIOR_LOCATION_AND_NAMEHASH
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **interior**:
 * **position**:
 * **nameHash**:

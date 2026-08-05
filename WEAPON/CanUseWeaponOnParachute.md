@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## CAN_USE_WEAPON_ON_PARACHUTE
 
 ```c
@@ -13,6 +14,7 @@ this returns if you can use the weapon while using a parachute
 ```
 
 ## Parameters
+
 * **weaponHash**: 
 
 ## Return value

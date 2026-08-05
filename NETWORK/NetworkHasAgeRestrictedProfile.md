@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x1353F87E89946207"]
 ---
+
 ## _NETWORK_HAS_AGE_RESTRICTED_PROFILE
 
 ```c

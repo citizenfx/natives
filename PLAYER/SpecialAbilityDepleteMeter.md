@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SPECIAL_ABILITY_DEPLETE_METER
 
 ```c
@@ -17,5 +18,6 @@ NativeDB Added Parameter 3: Any p2
 ```
 
 ## Parameters
+
 * **player**: 
 * **p1**: 

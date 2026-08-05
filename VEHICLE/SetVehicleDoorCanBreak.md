@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_VEHICLE_DOOR_BREAKABLE"]
 ---
+
 ## _SET_VEHICLE_DOOR_CAN_BREAK
 
 ```c
@@ -12,6 +13,7 @@ void _SET_VEHICLE_DOOR_CAN_BREAK(Vehicle vehicle, int doorIndex, BOOL isBreakabl
 See eDoorId declared in [`SET_VEHICLE_DOOR_SHUT`](#_0x93D9BD300D7789E5)
 
 ## Parameters
+
 * **vehicle**: 
 * **doorIndex**: 
 * **isBreakable**: 

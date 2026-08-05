@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xD8C3BE3EE94CAF2D"]
 ---
+
 ## SET_POP_CONTROL_SPHERE_THIS_FRAME
 
 ```c
@@ -14,6 +15,7 @@ Min and max are usually 100.0 and 200.0
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

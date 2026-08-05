@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## ARE_PLAYER_STARS_GREYED_OUT
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL ARE_PLAYER_STARS_GREYED_OUT(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

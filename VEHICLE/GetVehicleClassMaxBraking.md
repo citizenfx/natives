@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_CLASS_MAX_BRAKING
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 float GET_VEHICLE_CLASS_MAX_BRAKING(int vehicleClass);
 ```
 
-
 ## Parameters
+
 * **vehicleClass**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x22A249A53034450A"]
 ---
+
 ## DONT_RENDER_IN_GAME_UI
 
 ```c
@@ -10,4 +11,5 @@ void DONT_RENDER_IN_GAME_UI(BOOL p0);
 ```
 
 ## Parameters
+
 * **p0**: 

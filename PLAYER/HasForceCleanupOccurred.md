@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## HAS_FORCE_CLEANUP_OCCURRED
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL HAS_FORCE_CLEANUP_OCCURRED(int cleanupFlags);
 ```
 
-
 ## Parameters
+
 * **cleanupFlags**: 
 
 ## Return value

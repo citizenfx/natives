@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DOES_SCRIPT_VEHICLE_GENERATOR_EXIST
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL DOES_SCRIPT_VEHICLE_GENERATOR_EXIST(int vehicleGenerator);
 ```
 
-
 ## Parameters
+
 * **vehicleGenerator**: 
 
 ## Return value

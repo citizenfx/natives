@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["0x93028F1DB42BFD08","_IS_SC_INBOX_VALID"]
 ---
+
 ## SC_INBOX_GET_MESSAGE_IS_READ_AT_INDEX
 
 ```c
@@ -10,6 +11,7 @@ BOOL SC_INBOX_GET_MESSAGE_IS_READ_AT_INDEX(int msgIndex);
 ```
 
 ## Parameters
+
 * **msgIndex**: 
 
 ## Return value

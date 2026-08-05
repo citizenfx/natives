@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## CLEAR_PLAYER_HAS_DAMAGED_AT_LEAST_ONE_NON_ANIMAL_PED
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void CLEAR_PLAYER_HAS_DAMAGED_AT_LEAST_ONE_NON_ANIMAL_PED(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 

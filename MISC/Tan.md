@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## TAN
 
 ```c
@@ -9,6 +10,7 @@ float TAN(float p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

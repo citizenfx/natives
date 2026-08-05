@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0xF12E33034D887F66"]
 ---
+
 ## _SET_TEXTURE_VARIATION_OF_CLOSEST_OBJECT_OF_TYPE
 
 ```c
@@ -10,6 +11,7 @@ BOOL _SET_TEXTURE_VARIATION_OF_CLOSEST_OBJECT_OF_TYPE(float x, float y, float z,
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## CREATE_PORTABLE_PICKUP
 
 ```c
@@ -11,6 +12,7 @@ Object CREATE_PORTABLE_PICKUP(Hash pickupHash, float x, float y, float z, BOOL p
 Pickup hashes can be found [here](https://gist.github.com/4mmonium/1eabfb6b3996e3aa6b9525a3eccf8a0b). 
 
 ## Parameters
+
 * **pickupHash**: 
 * **x**: 
 * **y**: 

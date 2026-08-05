@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_BODY_HEALTH
 
 ```c
@@ -15,6 +16,7 @@ Vehicle does not necessarily explode or become undrivable at 0.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

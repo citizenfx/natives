@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x31727907B2C43C55"]
 ---
+
 ## WATER_OVERRIDE_SET_OCEANNOISEMINAMPLITUDE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x31727907B2C43C55"]
 void WATER_OVERRIDE_SET_OCEANNOISEMINAMPLITUDE(float minAmplitude);
 ```
 
-
 ## Parameters
+
 * **minAmplitude**: 

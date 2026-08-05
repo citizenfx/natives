@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["0x6AFD2CD753FEEF83"]
 ---
+
 ## _SC_INBOX_MESSAGE_SEND_BOUNTY_PRESENCE_EVENT
 
 ```c
@@ -10,6 +11,7 @@ BOOL _SC_INBOX_MESSAGE_SEND_BOUNTY_PRESENCE_EVENT(char* data);
 ```
 
 ## Parameters
+
 * **data**: 
 
 ## Return value

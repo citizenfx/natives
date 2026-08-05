@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xA921DED15FDF28F5"]
 ---
+
 ## NETWORK_CLEAR_CHARACTER_WALLET
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xA921DED15FDF28F5"]
 void NETWORK_CLEAR_CHARACTER_WALLET(int characterSlot);
 ```
 
-
 ## Parameters
+
 * **characterSlot**: 

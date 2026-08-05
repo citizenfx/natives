@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_TEXT_ENTRY_FOR_WIDTH","_BEGIN_TEXT_COMMAND_WIDTH"]
 ---
+
 ## _BEGIN_TEXT_COMMAND_GET_WIDTH
 
 ```c
@@ -18,4 +19,5 @@ float width = _END_TEXT_COMMAND_GET_WIDTH(1);
 ```
 
 ## Parameters
+
 * **text**: 

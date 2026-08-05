@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_BLACKOUT"]
 ---
+
 ## SET_ARTIFICIAL_LIGHTS_STATE
 
 ```c
@@ -16,9 +17,11 @@ When set to true, all emissive textures (including ped components that have ligh
 Used in Humane Labs Heist for EMP.
 
 ## Parameters
+
 * **state**: True turns off all artificial light sources in the map: buildings, street lights, car lights, etc. False turns them back on.
 
 ## Examples
+
 ```lua
 -- Disable all lights in the map.
 SetArtificialLightsState(true)

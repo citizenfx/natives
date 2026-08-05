@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP(Ped ped, float x, float y, float z, float radius, Any p5);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **x**: 
 * **y**: 

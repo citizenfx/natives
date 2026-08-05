@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_DESTROYER_OF_NETWORK_ID
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 int NETWORK_GET_DESTROYER_OF_NETWORK_ID(int netId, Hash* weaponHash);
 ```
 
-
 ## Parameters
+
 * **netId**: 
 * **weaponHash**: 
 

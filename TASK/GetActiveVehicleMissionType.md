@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_ACTIVE_VEHICLE_MISSION_TYPE
 
 ```c
@@ -13,6 +14,7 @@ https://alloc8or.re/gta5/doc/enums/eVehicleMissionType.txt
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

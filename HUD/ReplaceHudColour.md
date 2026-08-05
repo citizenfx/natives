@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x1CCC708F0F850613","_SET_HUD_COLOURS_SWITCH"]
 ---
+
 ## REPLACE_HUD_COLOUR
 
 ```c
@@ -14,5 +15,6 @@ Changes the hud color at a given index (hudColorIndex) by another one (hudColorI
 HUD colors can be found [here](https://docs.fivem.net/docs/game-references/hud-colors/)
 
 ## Parameters
+
 * **hudColorIndex**: 
 * **hudColorIndex2**: 

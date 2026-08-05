@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## REMOVE_WEAPON_COMPONENT_FROM_PED
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 void REMOVE_WEAPON_COMPONENT_FROM_PED(Ped ped, Hash weaponHash, Hash componentHash);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 * **componentHash**: 

@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_START_SAVE_STRUCT"]
 ---
+
 ## START_SAVE_STRUCT_WITH_SIZE
 
 ```c
@@ -10,6 +11,7 @@ void START_SAVE_STRUCT_WITH_SIZE(Any* p0, int size, char* structName);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **size**: 
 * **structName**: 

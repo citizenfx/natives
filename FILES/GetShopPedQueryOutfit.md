@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_SHOP_PED_QUERY_OUTFIT
 
 ```c
@@ -18,5 +19,6 @@ struct Outfit_s
 ```
 
 ## Parameters
+
 * **outfitIndex**: 
 * **outfit**: 

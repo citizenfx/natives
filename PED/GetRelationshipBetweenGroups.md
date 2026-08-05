@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_RELATIONSHIP_BETWEEN_GROUPS
 
 ```c
@@ -24,6 +25,7 @@ PED::GET_RELATIONSHIP_BETWEEN_GROUPS(0xA49E591C, l_1017);
 ```
 
 ## Parameters
+
 * **group1**: 
 * **group2**: 
 

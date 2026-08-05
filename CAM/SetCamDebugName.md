@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_DEBUG_NAME
 
 ```c
@@ -13,5 +14,6 @@ NOTE: Debugging functions are not present in the retail version of the game.
 ```
 
 ## Parameters
+
 * **camera**: 
 * **name**: 

@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x957838AAF91BD12D","_CLEAR_AREA_OF_EVERYTHING"]
 ---
+
 ## CLEAR_AREA_LEAVE_VEHICLE_HEALTH
 
 ```c
@@ -14,6 +15,7 @@ MISC::_0x957838AAF91BD12D(x, y, z, radius, false, false, false, false); seem to 
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

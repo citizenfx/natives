@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["0xB4C8D77C80C0421E"]
 ---
+
 ## SET_PED_SHOOT_ORDNANCE_WEAPON
 
 ```c
@@ -14,6 +15,7 @@ Returns handle of the projectile.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 

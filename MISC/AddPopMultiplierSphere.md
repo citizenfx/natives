@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x32C7A7E8C43A1F80"]
 ---
+
 ## ADD_POP_MULTIPLIER_SPHERE
 
 ```c
@@ -14,6 +15,7 @@ This native is adding a zone, where you can change density settings. For example
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x5009DFD741329729"]
 ---
+
 ## PLAYSTATS_BACKGROUND_SCRIPT_ACTION
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x5009DFD741329729"]
 void PLAYSTATS_BACKGROUND_SCRIPT_ACTION(char* action, int value);
 ```
 
-
 ## Parameters
+
 * **action**: 
 * **value**: 

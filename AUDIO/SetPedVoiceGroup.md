@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x7CDC8C3B89F661B3"]
 ---
+
 ## _SET_PED_VOICE_GROUP
 
 ```c
@@ -18,5 +19,6 @@ AUDIO::_SET_PED_VOICE_GROUP(PLAYER::PLAYER_PED_ID(), MISC::GET_HASH_KEY("FEMALE_
 ```
 
 ## Parameters
+
 * **ped**: 
 * **voiceGroupHash**: 

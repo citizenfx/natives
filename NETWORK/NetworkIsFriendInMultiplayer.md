@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_FRIEND_IN_MULTIPLAYER
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_IS_FRIEND_IN_MULTIPLAYER(char* friendName);
 ```
 
-
 ## Parameters
+
 * **friendName**: 
 
 ## Return value

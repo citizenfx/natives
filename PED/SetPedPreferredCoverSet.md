@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x8421EB4DA7E391B9"]
 ---
+
 ## SET_PED_PREFERRED_COVER_SET
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x8421EB4DA7E391B9"]
 void SET_PED_PREFERRED_COVER_SET(Ped ped, Any itemSet);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **itemSet**: 

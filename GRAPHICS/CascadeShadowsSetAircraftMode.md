@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x6DDBF9DFFC4AC080"]
 ---
+
 ## CASCADE_SHADOWS_SET_AIRCRAFT_MODE
 
 ```c
@@ -10,4 +11,5 @@ void CASCADE_SHADOWS_SET_AIRCRAFT_MODE(BOOL p0);
 ```
 
 ## Parameters
+
 * **p0**: 

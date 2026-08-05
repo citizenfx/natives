@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## WAS_PED_KILLED_BY_STEALTH
 
 ```c
@@ -11,4 +12,5 @@ BOOL WAS_PED_KILLED_BY_STEALTH(Ped ped);
 Verifies whether ped was eliminated through stealth.
 
 ## Parameters
+
 * **ped**: Ped index

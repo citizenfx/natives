@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## IS_POINT_IN_ANGLED_AREA
 
 ```c
@@ -9,15 +10,18 @@ BOOL IS_POINT_IN_ANGLED_AREA(float xPos, float yPos, float zPos, float x1, float
 ```
 
 An **angled area** is an X-Z oriented rectangle with three parameters: 
+
 1. **origin**: the mid-point along a base edge of the rectangle; 
 2. **extent**: the mid-point of opposite base edge on the other Z;
 3. **width**: the length of the base edge; (named derived from logging strings ``CNetworkRoadNodeWorldStateData``).
 
 The oriented rectangle can then be derived from the direction of the two points (``norm(origin - extent)``), its orthonormal, and the width, e.g:
+
 1. ![golf_mp](https://i.imgur.com/WoIozPt.png)
 2. ![am_taxi](https://i.imgur.com/lipbffH.png)
 
 ## Parameters
+
 * **xPos**: The x coordinate.
 * **yPos**: The y coordinate.
 * **zPos**: The z coordinate.

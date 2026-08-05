@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["_PED_SKIP_NEXT_RELOADING"]
 ---
+
 ## REFILL_AMMO_INSTANTLY
 
 ```c
@@ -10,6 +11,7 @@ BOOL REFILL_AMMO_INSTANTLY(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

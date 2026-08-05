@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## RESET_WANTED_LEVEL_DIFFICULTY
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void RESET_WANTED_LEVEL_DIFFICULTY(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 

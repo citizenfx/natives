@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x170F541E1CADD1DE"]
 ---
+
 ## USE_FAKE_MP_CASH
 
 ```c
@@ -15,4 +16,5 @@ Always called before HUD::CHANGE_FAKE_MP_CASH in decompiled scripts
 ```
 
 ## Parameters
+
 * **p0**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CAN_PED_RAGDOLL
 
 ```c
@@ -14,6 +15,7 @@ Prevents the ped from going limp.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

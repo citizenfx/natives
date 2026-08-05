@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## HAS_PLAYER_LEFT_THE_WORLD
 
 ```c
@@ -9,6 +10,7 @@ BOOL HAS_PLAYER_LEFT_THE_WORLD(Player player);
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

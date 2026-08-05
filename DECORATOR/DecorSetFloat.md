@@ -2,6 +2,7 @@
 ns: DECORATOR
 aliases: ["_DECOR_SET_FLOAT"]
 ---
+
 ## DECOR_SET_FLOAT
 
 ```c
@@ -10,6 +11,7 @@ BOOL DECOR_SET_FLOAT(Entity entity, char* propertyName, float value);
 ```
 
 ## Parameters
+
 * **entity**: 
 * **propertyName**: 
 * **value**: 

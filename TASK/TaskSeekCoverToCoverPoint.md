@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SEEK_COVER_TO_COVER_POINT
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_SEEK_COVER_TO_COVER_POINT(Any p0, Any p1, float p2, float p3, float p4, Any p5, BOOL p6);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

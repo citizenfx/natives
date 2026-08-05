@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ADD_HOSPITAL_RESTART
 
 ```c
@@ -14,6 +15,7 @@ p3 might be radius?
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

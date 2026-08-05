@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## _GET_DLC_WEAPON_DATA_SP
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **dlcWeaponIndex**:
 * **outData**:

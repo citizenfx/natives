@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE842A9398079BD82","_SET_BOAT_ANCHOR_BUOYANCY_COEFFICIENT", "_SET_BOAT_MOVEMENT_RESISTANCE"]
 ---
+
 ## SET_BOAT_LOW_LOD_ANCHOR_DISTANCE
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **boat**: The target boat.
 * **value**: The distance at which the LOD switch occurs. Set to `-1.0` to reset the LOD distance to the default value.
 

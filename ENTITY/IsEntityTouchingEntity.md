@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_TOUCHING_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL IS_ENTITY_TOUCHING_ENTITY(Entity entity, Entity targetEntity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **targetEntity**: 
 

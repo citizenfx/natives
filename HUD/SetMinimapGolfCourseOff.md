@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x35EDD5B2E3FF01C0"]
 ---
+
 ## SET_MINIMAP_GOLF_COURSE_OFF
 
 ```c

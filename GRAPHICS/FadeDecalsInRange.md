@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## FADE_DECALS_IN_RANGE
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 void FADE_DECALS_IN_RANGE(cs_type(Any) float x, cs_type(Any) float y, cs_type(Any) float z, cs_type(Any) float radius, cs_type(Any) float duration);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

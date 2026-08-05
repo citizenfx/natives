@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## STOP_CURRENT_PLAYING_AMBIENT_SPEECH
 
 ```c
@@ -11,4 +12,5 @@ void STOP_CURRENT_PLAYING_AMBIENT_SPEECH(Ped ped);
 Stops currently playing ambient speech.
 
 ## Parameters
+
 * **ped**:

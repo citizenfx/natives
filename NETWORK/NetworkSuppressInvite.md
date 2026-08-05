@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SUPPRESS_INVITE
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_SUPPRESS_INVITE(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

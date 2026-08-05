@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## SETTIMERA
 
 ```c
@@ -11,4 +12,5 @@ void SETTIMERA(int value);
 Sets the value for the timer A in milliseconds
 
 ## Parameters
+
 * **value**: In milliseconds.

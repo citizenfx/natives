@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS_GET_CACHE_EXISTS
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL LEADERBOARDS_GET_CACHE_EXISTS(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x0B203B4AFDE53A4F"]
 ---
+
 ## TITLE_TEXTURE_DOWNLOAD_REQUEST
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x0B203B4AFDE53A4F"]
 int TITLE_TEXTURE_DOWNLOAD_REQUEST(char* FilePath, char* Name, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **FilePath**: 
 * **Name**: 
 * **p2**: 

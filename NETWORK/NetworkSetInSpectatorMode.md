@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_IN_SPECTATOR_MODE
 
 ```c
@@ -8,7 +9,7 @@ ns: NETWORK
 void NETWORK_SET_IN_SPECTATOR_MODE(BOOL toggle, Ped playerPed);
 ```
 
-
 ## Parameters
+
 * **toggle**: 
 * **playerPed**: 

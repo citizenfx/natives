@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## FIND_SPAWN_POINT_IN_DIRECTION
 
 ```c
@@ -15,6 +16,7 @@ When roads diverge, the position may rapidly change between two or more position
 ```
 
 ## Parameters
+
 * **posX**: 
 * **posY**: 
 * **posZ**: 

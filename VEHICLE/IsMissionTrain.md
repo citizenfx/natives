@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _IS_MISSION_TRAIN
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **vehicle**:

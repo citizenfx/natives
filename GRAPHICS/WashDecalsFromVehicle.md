@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## WASH_DECALS_FROM_VEHICLE
 
 ```c
@@ -8,7 +9,7 @@ ns: GRAPHICS
 void WASH_DECALS_FROM_VEHICLE(Vehicle vehicle, float p1);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 

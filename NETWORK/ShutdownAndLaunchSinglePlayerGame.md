@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SHUTDOWN_AND_LAUNCH_SINGLE_PLAYER_GAME
 
 ```c

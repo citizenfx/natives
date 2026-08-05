@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xD9454B5752C857DC"]
 ---
+
 ## SET_DISABLE_PETROL_DECALS_IGNITING_THIS_FRAME
 
 ```c
@@ -14,6 +15,7 @@ Prevents gas / petrol decals (aka gas / petrol trails and puddles) to be ignited
 **Note**: This native needs to be called every frame to prevent ignition.
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     while true do

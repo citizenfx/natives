@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["_GET_ANIM_DURATION"]
 ---
+
 ## GET_ANIM_DURATION
 
 ```c
@@ -12,6 +13,7 @@ float GET_ANIM_DURATION(char* animDict, char* animName);
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **animDict**: 
 * **animName**: 
 

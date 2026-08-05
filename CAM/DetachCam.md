@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## DETACH_CAM
 
 ```c
@@ -8,6 +9,6 @@ ns: CAM
 void DETACH_CAM(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 

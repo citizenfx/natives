@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_DIES_WHEN_INJURED
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_PED_DIES_WHEN_INJURED(Ped ped, BOOL toggle);
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 
 

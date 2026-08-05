@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xDF7E3EEB29642C38"]
 ---
+
 ## _GET_VEHICLE_SUSPENSION_BOUNDS
 
 ```c
@@ -16,6 +17,7 @@ Could be suspension related, as in max suspension height and min suspension heig
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **out1**: 
 * **out2**: 

@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["_GET_PED_AMMO_TYPE"]
 ---
+
 ## GET_PED_AMMO_TYPE_FROM_WEAPON
 
 ```c
@@ -18,6 +19,7 @@ Use 0xF489B44DD5AF4BD9 if you always want AMMO_PISTOL.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 

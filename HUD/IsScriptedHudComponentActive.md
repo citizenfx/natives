@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_SCRIPTED_HUD_COMPONENT_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL IS_SCRIPTED_HUD_COMPONENT_ACTIVE(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 
 
 ## Return value

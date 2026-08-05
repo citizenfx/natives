@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_TIMECYCLE_MODIFIER_STRENGTH
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void SET_TIMECYCLE_MODIFIER_STRENGTH(float strength);
 ```
 
-
 ## Parameters
+
 * **strength**: 

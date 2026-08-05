@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x728C4CC7920CD102"]
 ---
+
 ## NETWORK_GET_PRESENCE_INVITE_PLAYLIST_CURRENT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x728C4CC7920CD102"]
 Any NETWORK_GET_PRESENCE_INVITE_PLAYLIST_CURRENT(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

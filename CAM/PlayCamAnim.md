@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## PLAY_CAM_ANIM
 
 ```c
@@ -17,6 +18,7 @@ p10 throughout all the X360 Scripts is always 2.
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **cam**: 
 * **animName**: 
 * **animDictionary**: 

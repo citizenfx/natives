@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPONTYPE_GROUP
 
 ```c
@@ -12,6 +13,7 @@ Gets and returns the hash of the group of the specified weapon (group names can 
 Note that the group is **not** the same as the location on the weapon wheel.
 
 ## Parameters
+
 * **weaponHash**: The hash of the weapon.
 
 ## Return value
@@ -41,6 +43,7 @@ Returns the hash of the group of the weapon. Hashes:
 | GROUP_UNARMED          | 2685387236 | -1609580060 | WEAPON_UNARMED          |
 
 ## Examples
+
 ```lua
 print(GetWeapontypeGroup(`WEAPON_PISTOL`)) -- Outputs the hash of GROUP_PISTOL
 print(GetWeapontypeGroup(`WEAPON_RPG`)) -- Outputs the hash of GROUP_HEAVY

@@ -2,6 +2,7 @@
 ns: SYSTEM
 aliases: ["_START_NEW_STREAMED_SCRIPT_WITH_ARGS"]
 ---
+
 ## START_NEW_SCRIPT_WITH_NAME_HASH_AND_ARGS
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_START_NEW_STREAMED_SCRIPT_WITH_ARGS"]
 int START_NEW_SCRIPT_WITH_NAME_HASH_AND_ARGS(Hash scriptHash, Any* args, int argCount, int stackSize);
 ```
 
-
 ## Parameters
+
 * **scriptHash**: 
 * **args**: 
 * **argCount**: 

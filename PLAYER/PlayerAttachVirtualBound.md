@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## PLAYER_ATTACH_VIRTUAL_BOUND
 
 ```c
@@ -14,6 +15,7 @@ PLAYER::PLAYER_ATTACH_VIRTUAL_BOUND(-804.5928f, 173.1801f, 71.68436f, 0f, 0f, 0.
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## CREATE_FORCED_OBJECT
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 void CREATE_FORCED_OBJECT(float x, float y, float z, Any p3, Hash modelHash, BOOL p5);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

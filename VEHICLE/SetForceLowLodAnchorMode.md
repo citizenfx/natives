@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xB28B1FE5BFADD7F5", "_SET_FORCED_BOAT_LOCATION_WHEN_ANCHORED"]
 ---
+
 ## SET_FORCE_LOW_LOD_ANCHOR_MODE
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **boat**: The target boat.
 * **toggle**: Set the forced low LOD anchor mode. If `true`, the boat will remain in low LOD anchor mode even when a player is driving.

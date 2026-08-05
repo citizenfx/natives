@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xA51C4B86B71652AE"]
 ---
+
 ## GOLF_TRAIL_SET_ENABLED
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xA51C4B86B71652AE"]
 void GOLF_TRAIL_SET_ENABLED(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

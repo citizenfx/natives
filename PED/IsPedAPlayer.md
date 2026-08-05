@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_A_PLAYER
 
 ```c
@@ -13,6 +14,7 @@ Returns true if the given ped has a valid pointer to CPlayerInfo in its CPed cla
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

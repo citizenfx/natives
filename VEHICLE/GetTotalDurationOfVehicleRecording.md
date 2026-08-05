@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_TOTAL_DURATION_OF_VEHICLE_RECORDING
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 cs_type(Any) float GET_TOTAL_DURATION_OF_VEHICLE_RECORDING(int recording, cs_type(Any) char* script);
 ```
 
-
 ## Parameters
+
 * **recording**: 
 * **script**: 
 

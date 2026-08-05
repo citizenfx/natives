@@ -1,6 +1,7 @@
 ---
 ns: SOCIALCLUB
 ---
+
 ## _0xF6BAAAF762E1BF40
 
 ```c
@@ -8,8 +9,8 @@ ns: SOCIALCLUB
 BOOL _0xF6BAAAF762E1BF40(char* p0, int* p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

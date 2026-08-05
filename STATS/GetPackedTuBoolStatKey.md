@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0xC4BB08EE7907471E","_GET_TUPSTAT_BOOL_HASH","_GET_PACKED_TITLE_UPDATE_BOOL_STAT_KEY"]
 ---
+
 ## GET_PACKED_TU_BOOL_STAT_KEY
 
 ```c
@@ -10,6 +11,7 @@ Hash GET_PACKED_TU_BOOL_STAT_KEY(int index, BOOL spStat, BOOL charStat, int char
 ```
 
 ## Parameters
+
 * **index**: 
 * **spStat**: 
 * **charStat**: 

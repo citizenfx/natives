@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xF70EFA14FE091429"]
 ---
+
 ## WITHDRAW_VC
 
 ```c
@@ -14,6 +15,7 @@ Does nothing and always returns 0.
 ```
 
 ## Parameters
+
 * **amount**: 
 
 ## Return value

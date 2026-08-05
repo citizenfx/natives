@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x925227803A0EAA1B"]
 ---
+
 ## _NETWORK_SPENT_CARCLUB
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

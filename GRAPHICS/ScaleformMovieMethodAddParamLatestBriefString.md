@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xEC52C631A1831C03","_SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT_STRING"]
 ---
+
 ## SCALEFORM_MOVIE_METHOD_ADD_PARAM_LATEST_BRIEF_STRING
 
 ```c
@@ -15,4 +16,5 @@ Values:
 2 - Mission Objective Brief
 
 ## Parameters
+
 * **value**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_SYNCHRONIZED_SCENE_LOOPED
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_SYNCHRONIZED_SCENE_LOOPED(int sceneID);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 
 
 ## Return value

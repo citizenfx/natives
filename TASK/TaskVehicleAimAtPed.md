@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_AIM_AT_PED
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void TASK_VEHICLE_AIM_AT_PED(Ped ped, Ped target);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **target**: 

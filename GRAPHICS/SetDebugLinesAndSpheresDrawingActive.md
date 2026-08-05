@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_DEBUG_LINES_AND_SPHERES_DRAWING_ACTIVE
 
 ```c
@@ -13,4 +14,5 @@ NOTE: Debugging functions are not present in the retail version of the game.
 ```
 
 ## Parameters
+
 * **enabled**: 

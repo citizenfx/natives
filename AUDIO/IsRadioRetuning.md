@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_RADIO_RETUNING
 
 ```c
@@ -8,6 +9,6 @@ ns: AUDIO
 BOOL IS_RADIO_RETUNING();
 ```
 
-
 ## Return value
+
 Returns true if the radio is tuning to a station

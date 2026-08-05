@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_WANTED_CENTRE_POSITION
 
 ```c
@@ -18,6 +19,7 @@ P2: Not set by any call
 ```
 
 ## Parameters
+
 * **player**: 
 * **position**: 
 * **p2**: 

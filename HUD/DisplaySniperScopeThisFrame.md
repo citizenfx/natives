@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DISPLAY_SNIPER_SCOPE_THIS_FRAME
 
 ```c

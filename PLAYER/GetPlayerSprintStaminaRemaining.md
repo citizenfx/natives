@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_SPRINT_STAMINA_REMAINING
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 float GET_PLAYER_SPRINT_STAMINA_REMAINING(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

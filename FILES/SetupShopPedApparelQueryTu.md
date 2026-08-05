@@ -2,6 +2,7 @@
 ns: FILES
 aliases: ["_GET_NUM_PROPS_FROM_OUTFIT"]
 ---
+
 ## SETUP_SHOP_PED_APPAREL_QUERY_TU
 
 ```c
@@ -20,6 +21,7 @@ componentId is -1 when p3 is true in decompiled scripts.
 ```
 
 ## Parameters
+
 * **character**: 
 * **p1**: 
 * **p2**: 

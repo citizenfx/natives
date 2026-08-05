@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_PLAYER_A_PARTICIPANT
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_IS_PLAYER_A_PARTICIPANT(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

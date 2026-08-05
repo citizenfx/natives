@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x7EC3C679D0E7E46B"]
 ---
+
 ## UPDATE_SOUND_COORD
 
 ```c
@@ -12,6 +13,7 @@ void UPDATE_SOUND_COORD(int soundId, cs_type(Any) float x, cs_type(Any) float y,
 Updates a playing sounds absolute position.
 
 ## Parameters
+
 * **soundId**:
 * **x**:
 * **y**:

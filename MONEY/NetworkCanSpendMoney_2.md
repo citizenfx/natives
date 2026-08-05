@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x7303E27CC6532080"]
 ---
+
 ## _NETWORK_CAN_SPEND_MONEY_2
 
 ```c
@@ -18,6 +19,7 @@ NativeDB Added Parameter 7: Any p6
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

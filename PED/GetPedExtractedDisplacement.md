@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_EXTRACTED_DISPLACEMENT
 
 ```c
@@ -15,6 +16,7 @@ If worldSpace is true, the returned offset is relative to the world. That is, if
 ```
 
 ## Parameters
+
 * **ped**: 
 * **worldSpace**: 
 

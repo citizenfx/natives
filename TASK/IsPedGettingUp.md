@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_PED_GETTING_UP
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL IS_PED_GETTING_UP(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

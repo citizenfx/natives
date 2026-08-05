@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xD57AAAE0E2214D11"]
 ---
+
 ## FREEZE_MICROPHONE
 
 ```c

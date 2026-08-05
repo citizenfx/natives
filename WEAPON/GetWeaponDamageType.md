@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPON_DAMAGE_TYPE
 
 ```c
@@ -25,6 +26,7 @@ int GET_WEAPON_DAMAGE_TYPE(Hash weaponHash);
 ```
 
 ## Parameters
+
 * **weaponHash**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _SET_EXTRA_TIMECYCLE_MODIFIER
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void _SET_EXTRA_TIMECYCLE_MODIFIER(char* modifierName);
 ```
 
-
 ## Parameters
+
 * **modifierName**: 

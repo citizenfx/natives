@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## RESET_PED_AUDIO_FLAGS
 
 ```c
@@ -8,6 +9,6 @@ ns: AUDIO
 void RESET_PED_AUDIO_FLAGS(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

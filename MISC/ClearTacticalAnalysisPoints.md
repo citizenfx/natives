@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xB3CD58CCA6CDA852"]
 ---
+
 ## _CLEAR_TACTICAL_ANALYSIS_POINTS
 
 ```c

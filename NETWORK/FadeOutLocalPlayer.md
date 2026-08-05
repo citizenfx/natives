@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## FADE_OUT_LOCAL_PLAYER
 
 ```c
@@ -13,4 +14,5 @@ Hardcoded to not work in SP.
 ```
 
 ## Parameters
+
 * **p0**: 

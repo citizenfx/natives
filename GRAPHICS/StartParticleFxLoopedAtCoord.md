@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## START_PARTICLE_FX_LOOPED_AT_COORD
 
 ```c
@@ -14,6 +15,7 @@ p11 seems to be always 0
 ```
 
 ## Parameters
+
 * **effectName**: 
 * **x**: 
 * **y**: 

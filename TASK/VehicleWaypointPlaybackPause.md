@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## VEHICLE_WAYPOINT_PLAYBACK_PAUSE
 
 ```c
@@ -8,6 +9,6 @@ ns: TASK
 void VEHICLE_WAYPOINT_PLAYBACK_PAUSE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

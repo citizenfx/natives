@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_SCENARIO_TYPE_ENABLED
 
 ```c
@@ -21,6 +22,7 @@ scenarioType could be the same as scenarioName, used in for example TASK::TASK_S
 ```
 
 ## Parameters
+
 * **scenarioType**: 
 
 ## Return value

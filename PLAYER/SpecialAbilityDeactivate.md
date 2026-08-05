@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SPECIAL_ABILITY_DEACTIVATE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **player**: 

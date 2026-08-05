@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xFF287323B0E2C69A"]
 ---
+
 ## _FREEZE_PED_CAMERA_ROTATION
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xFF287323B0E2C69A"]
 void _FREEZE_PED_CAMERA_ROTATION(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

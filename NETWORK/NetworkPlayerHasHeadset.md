@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_PLAYER_HAS_HEADSET
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_PLAYER_HAS_HEADSET(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

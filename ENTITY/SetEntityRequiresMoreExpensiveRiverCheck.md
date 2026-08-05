@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0x694E00132F2823ED"]
 ---
+
 ## SET_ENTITY_REQUIRES_MORE_EXPENSIVE_RIVER_CHECK
 
 ```c
@@ -10,5 +11,6 @@ void SET_ENTITY_REQUIRES_MORE_EXPENSIVE_RIVER_CHECK(Entity entity, BOOL toggle);
 ```
 
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

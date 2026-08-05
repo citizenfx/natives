@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REMOVE_SCENARIO_BLOCKING_AREAS
 
 ```c

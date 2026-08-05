@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_NEVER_LEAVES_GROUP
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_NEVER_LEAVES_GROUP(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

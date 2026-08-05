@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_WAITING_FOR_WORLD_COLLISION
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL IS_ENTITY_WAITING_FOR_WORLD_COLLISION(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

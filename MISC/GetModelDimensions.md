@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_MODEL_DIMENSIONS
 
 ```c
@@ -15,6 +16,7 @@ Example from the scripts: MISC::GET_MODEL_DIMENSIONS(ENTITY::GET_ENTITY_MODEL(PL
 ```
 
 ## Parameters
+
 * **modelHash**: 
 * **minimum**: 
 * **maximum**: 

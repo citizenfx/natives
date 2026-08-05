@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DETACH_VEHICLE_FROM_TRAILER
 
 ```c
@@ -9,4 +10,5 @@ void DETACH_VEHICLE_FROM_TRAILER(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**: 

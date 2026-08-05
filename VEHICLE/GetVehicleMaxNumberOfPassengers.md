@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 int GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

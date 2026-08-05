@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_DEBUG_TEXT_2D
 
 ```c
@@ -13,6 +14,7 @@ NOTE: Debugging functions are not present in the retail version of the game.
 ```
 
 ## Parameters
+
 * **text**: 
 * **x**: 
 * **y**: 

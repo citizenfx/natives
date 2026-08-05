@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_PROPORTIONAL
 
 ```c
@@ -11,4 +12,5 @@ void SET_TEXT_PROPORTIONAL(BOOL p0);
 **This native does absolutely nothing, just a nullsub**
 
 ## Parameters
+
 * **p0**: 

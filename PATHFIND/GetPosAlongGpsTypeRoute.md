@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0xF3162836C28F9DA5", "GET_GPS_WAYPOINT_ROUTE_END"]
 ---
+
 ## GET_POS_ALONG_GPS_TYPE_ROUTE
 
 ```c
@@ -21,10 +22,12 @@ enum eGpsSlotType {
 ```
 
 ## Parameters
+
 * **result**: Coordinates of waypoint marker
 * **bStartAtPlayerPos**: Should we project distance from the player position or from next node.
 * **fDistanceAlongRoute**: Distance we want to get the position along the route.
 * **slotType**: Type of gps route to check against. See `eGpsSlotType`.
 
 ## Return value
+
 will return `true` if a position is returned, `false` if not.

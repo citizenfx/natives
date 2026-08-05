@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_GET_FLOAT
 
 ```c
@@ -8,8 +9,8 @@ ns: APP
 float APP_GET_FLOAT(char* property);
 ```
 
-
 ## Parameters
+
 * **property**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x3039AE5AD2C9C0C4"]
 ---
+
 ## NETWORK_OVERRIDE_CHAT_RESTRICTIONS
 
 ```c
@@ -14,5 +15,6 @@ Could possibly bypass being muted or automatically muted
 ```
 
 ## Parameters
+
 * **player**: 
 * **toggle**: 

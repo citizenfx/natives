@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_BUY_PROPERTY
 
 ```c
@@ -9,6 +10,7 @@ void NETWORK_BUY_PROPERTY(cs_type(float) int propertyCost, Hash propertyName, BO
 ```
 
 ## Parameters
+
 * **propertyCost**: 
 * **propertyName**: 
 * **p2**: 

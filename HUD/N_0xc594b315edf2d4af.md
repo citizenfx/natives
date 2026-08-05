@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _0xC594B315EDF2D4AF
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void _0xC594B315EDF2D4AF(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_RUNNING_MOBILE_PHONE_TASK
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_RUNNING_MOBILE_PHONE_TASK(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

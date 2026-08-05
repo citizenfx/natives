@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## START_PLAYBACK_RECORDED_VEHICLE
 
 ```c
@@ -13,6 +14,7 @@ p3 is some flag related to 'trailers' (invokes CVehicle::GetTrailer).
 See [`REQUEST_VEHICLE_RECORDING`](#_0xAF514CABE74CBF15).
 
 ## Parameters
+
 * **vehicle**: 
 * **recording**: 
 * **script**: 

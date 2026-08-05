@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0x219C7B8D53E429FD","FORMAT_FOCUS_HEADING"]
 ---
+
 ## STREAMVOL_CREATE_SPHERE
 
 ```c
@@ -14,6 +15,7 @@ Always returns zero.
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

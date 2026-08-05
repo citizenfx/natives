@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## HAS_PED_HEAD_BLEND_FINISHED
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL HAS_PED_HEAD_BLEND_FINISHED(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

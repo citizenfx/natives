@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_FORCED_AIM
 
 ```c
@@ -8,7 +9,7 @@ ns: PLAYER
 void SET_PLAYER_FORCED_AIM(Player player, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **toggle**: 

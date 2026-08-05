@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_TRANSITION_TO_GAME
 
 ```c

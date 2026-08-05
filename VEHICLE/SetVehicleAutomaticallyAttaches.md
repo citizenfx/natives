@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_AUTOMATICALLY_ATTACHES
 
 ```c
@@ -9,6 +10,7 @@ Any SET_VEHICLE_AUTOMATICALLY_ATTACHES(Vehicle vehicle, BOOL p1, Any p2);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 
 * **p2**: 

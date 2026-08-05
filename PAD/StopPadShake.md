@@ -1,6 +1,7 @@
 ---
 ns: PAD
 ---
+
 ## STOP_PAD_SHAKE
 
 ```c
@@ -8,6 +9,6 @@ ns: PAD
 void STOP_PAD_SHAKE(int padIndex);
 ```
 
-
 ## Parameters
+
 * **padIndex**: 

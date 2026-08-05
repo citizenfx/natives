@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0xE791DF1F73ED2C8B
 
 ```c
@@ -13,6 +14,7 @@ This function is hard-coded to always return 0.
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

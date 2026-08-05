@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_SNIPER_BULLET_IN_AREA
 
 ```c
@@ -13,6 +14,7 @@ Determines whether there is a sniper bullet within the specified coordinates. Th
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x0C978FDA19692C2C"]
 ---
+
 ## NETWORK_SET_TRANSITION_VISIBILITY_LOCK
 
 ```c
@@ -10,5 +11,6 @@ void NETWORK_SET_TRANSITION_VISIBILITY_LOCK(BOOL p0, BOOL p1);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 

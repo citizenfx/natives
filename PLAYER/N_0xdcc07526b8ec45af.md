@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## _0xDCC07526B8EC45AF
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **player**:

@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_DROPS_WEAPON
 
 ```c
@@ -8,6 +9,6 @@ ns: WEAPON
 void SET_PED_DROPS_WEAPON(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

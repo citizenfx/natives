@@ -1,6 +1,7 @@
 ---
 ns: DLC
 ---
+
 ## IS_DLC_PRESENT
 
 ```c
@@ -18,6 +19,7 @@ bruteforce these:
 ```
 
 ## Parameters
+
 * **dlcHash**: 
 
 ## Return value

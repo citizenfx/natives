@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## ARE_PLAYER_FLASHING_STARS_ABOUT_TO_DROP
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL ARE_PLAYER_FLASHING_STARS_ABOUT_TO_DROP(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SESSION_CANCEL_INVITE
 
 ```c

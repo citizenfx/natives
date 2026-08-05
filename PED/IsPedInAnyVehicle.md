@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_ANY_VEHICLE
 
 ```c
@@ -12,13 +13,16 @@ Returns whether the specified ped is in any vehicle. If `atGetIn` is set to true
 currently in the process of entering a vehicle (a specific stage check for `CTaskEnterVehicle`).
 
 ## Parameters
+
 * **ped**: The ped to check.
 * **atGetIn**: `true` to also consider attempting to enter a vehicle. 
 
 ## Return value
+
 Whether or not the ped is currently involved in any vehicle.
 
 ## Examples
+
 ```lua
 if IsPedInAnyVehicle(PlayerPedId(), false) then
     print('Local player is in a vehicle!')

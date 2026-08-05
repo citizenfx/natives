@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## HAS_PLAYER_DAMAGED_AT_LEAST_ONE_NON_ANIMAL_PED
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL HAS_PLAYER_DAMAGED_AT_LEAST_ONE_NON_ANIMAL_PED(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

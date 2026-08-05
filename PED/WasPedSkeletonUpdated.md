@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## WAS_PED_SKELETON_UPDATED
 
 ```c
@@ -13,6 +14,7 @@ Despite this function's name, it simply returns whether the specified handle is 
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

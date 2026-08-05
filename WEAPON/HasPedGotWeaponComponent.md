@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## HAS_PED_GOT_WEAPON_COMPONENT
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 BOOL HAS_PED_GOT_WEAPON_COMPONENT(Ped ped, Hash weaponHash, Hash componentHash);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 * **componentHash**: 

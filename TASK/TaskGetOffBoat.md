@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["_TASK_GET_OFF_BOAT"]
 ---
+
 ## TASK_GET_OFF_BOAT
 
 ```c
@@ -10,5 +11,6 @@ void TASK_GET_OFF_BOAT(Ped ped, Vehicle boat);
 ```
 
 ## Parameters
+
 * **ped**: 
 * **boat**: 

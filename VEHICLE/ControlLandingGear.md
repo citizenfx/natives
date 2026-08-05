@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_VEHICLE_LANDING_GEAR"]
 ---
+
 ## CONTROL_LANDING_GEAR
 
 ```c
@@ -19,5 +20,6 @@ landing gear states:
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **state**: 

@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_CLOSE_BLOCK
 
 ```c

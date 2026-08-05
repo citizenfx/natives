@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_ENTITY_CAN_BLEND
 
 ```c
@@ -8,7 +9,7 @@ ns: NETWORK
 void NETWORK_SET_ENTITY_CAN_BLEND(Entity entity, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_COMBAT_HATED_TARGETS_IN_AREA
 
 ```c
@@ -13,6 +14,7 @@ Despite its name, it only attacks ONE hated target. The one closest to the speci
 ```
 
 ## Parameters
+
 * **ped**: 
 * **x**: 
 * **y**: 

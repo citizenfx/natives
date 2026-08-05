@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_WORLD3D_TO_SCREEN2D"]
 ---
+
 ## GET_SCREEN_COORD_FROM_WORLD_COORD
 
 ```c
@@ -34,6 +35,7 @@ I thought we lost you from the scene forever. It does seem however that calling 
 ```
 
 ## Parameters
+
 * **worldX**: 
 * **worldY**: 
 * **worldZ**: 

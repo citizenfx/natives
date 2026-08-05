@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DOES_TEXT_BLOCK_EXIST
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL DOES_TEXT_BLOCK_EXIST(char* gxt);
 ```
 
-
 ## Parameters
+
 * **gxt**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_TIME_SINCE_PLAYER_DROVE_AGAINST_TRAFFIC
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 int GET_TIME_SINCE_PLAYER_DROVE_AGAINST_TRAFFIC(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

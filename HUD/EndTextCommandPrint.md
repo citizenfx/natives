@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_DRAW_SUBTITLE_TIMED"]
 ---
+
 ## END_TEXT_COMMAND_PRINT
 
 ```c
@@ -17,5 +18,6 @@ Used to be known as _DRAW_SUBTITLE_TIMED
 ```
 
 ## Parameters
+
 * **duration**: 
 * **drawImmediately**: 

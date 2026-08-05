@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## _0xBC9490CA15AEA8FB
 
 ```c
@@ -15,4 +16,5 @@ PLAYER::_BC9490CA15AEA8FB(PLAYER::PLAYER_ID());
 ```
 
 ## Parameters
+
 * **player**: 

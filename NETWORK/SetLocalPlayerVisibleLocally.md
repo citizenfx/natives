@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_LOCAL_PLAYER_VISIBLE_LOCALLY
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void SET_LOCAL_PLAYER_VISIBLE_LOCALLY(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _0xA01BC64DD4BFBBAC
 
 ```c
@@ -12,6 +13,7 @@ Gets hash related to task happening with seat index
 Native name: GET_I*
 
 ## Parameters
+
 * **vehicle**: 
 * **seatIndex**: 
 

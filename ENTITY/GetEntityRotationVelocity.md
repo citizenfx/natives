@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_ROTATION_VELOCITY
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 Vector3 GET_ENTITY_ROTATION_VELOCITY(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

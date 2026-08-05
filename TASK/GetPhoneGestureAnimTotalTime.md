@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_PHONE_GESTURE_ANIM_TOTAL_TIME
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 float GET_PHONE_GESTURE_ANIM_TOTAL_TIME(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

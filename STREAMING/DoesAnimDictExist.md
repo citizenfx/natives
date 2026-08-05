@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## DOES_ANIM_DICT_EXIST
 
 ```c
@@ -8,8 +9,8 @@ ns: STREAMING
 BOOL DOES_ANIM_DICT_EXIST(char* animDict);
 ```
 
-
 ## Parameters
+
 * **animDict**: 
 
 ## Return value

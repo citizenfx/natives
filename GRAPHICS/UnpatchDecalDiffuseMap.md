@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xB7ED70C49521A61D","_UNDO_DECAL_TEXTURE_OVERRIDE"]
 ---
+
 ## UNPATCH_DECAL_DIFFUSE_MAP
 
 ```c
@@ -15,4 +16,5 @@ GRAPHICS::SET_STREAMED_TEXTURE_DICT_AS_NO_LONGER_NEEDED("MPMissMarkers256");
 ```
 
 ## Parameters
+
 * **decalType**: 

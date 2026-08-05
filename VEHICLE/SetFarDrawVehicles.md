@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_FAR_DRAW_VEHICLES
 
 ```c
@@ -8,6 +9,6 @@ ns: VEHICLE
 void SET_FAR_DRAW_VEHICLES(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xE66C690248F11150"]
 ---
+
 ## NETWORK_APPLY_PED_SCAR_DATA
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0xE66C690248F11150"]
 void NETWORK_APPLY_PED_SCAR_DATA(Ped ped, int p1);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 

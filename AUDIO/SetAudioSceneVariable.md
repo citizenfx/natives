@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_AUDIO_SCENE_VARIABLE
 
 ```c
@@ -8,8 +9,8 @@ ns: AUDIO
 void SET_AUDIO_SCENE_VARIABLE(char* scene, char* variableName, float value);
 ```
 
-
 ## Parameters
+
 * **scene**: name of the scene
 * **variableName**: name of the variable to add/change
 * **value**: value to set the variable to

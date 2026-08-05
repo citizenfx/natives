@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ADD_POLICE_RESTART
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 Any ADD_POLICE_RESTART(float p0, float p1, float p2, float p3, Any p4);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

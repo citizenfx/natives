@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_PARTICLE_FX_CAM_INSIDE_NONPLAYER_VEHICLE
 
 ```c
@@ -8,7 +9,7 @@ ns: GRAPHICS
 void SET_PARTICLE_FX_CAM_INSIDE_NONPLAYER_VEHICLE(Vehicle vehicle, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 

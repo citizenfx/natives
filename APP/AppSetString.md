@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_SET_STRING
 
 ```c
@@ -8,7 +9,7 @@ ns: APP
 void APP_SET_STRING(char* property, char* value);
 ```
 
-
 ## Parameters
+
 * **property**: 
 * **value**: 

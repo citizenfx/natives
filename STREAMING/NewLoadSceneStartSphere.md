@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xACCFB4ACF53551B0"]
 ---
+
 ## NEW_LOAD_SCENE_START_SPHERE
 
 ```c
@@ -20,6 +21,7 @@ if (!sub_8f12("START LOAD SCENE SAFE")) {
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

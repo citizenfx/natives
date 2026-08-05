@@ -1,6 +1,7 @@
 ---
 ns: MOBILE
 ---
+
 ## DESTROY_MOBILE_PHONE
 
 ```c

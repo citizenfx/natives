@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_HAS_CONTROL_OF_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_HAS_CONTROL_OF_ENTITY(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

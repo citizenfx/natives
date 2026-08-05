@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_VEHICLE_NODE_PROPERTIES
 
 ```c
@@ -28,12 +29,13 @@ enum eVehicleNodeProperties {
 ```
 
 ## Parameters
+
 * **x**: x position of search
 * **y**: y position of search
 * **z**: z position of search
 * **density**: The traffic density the current node will spawn in a range of 0-15.
 * **flags**: The vehicle node flags, see `eVehicleNodeProperties`.
 
-
 ## Return value
+
 Returns `true` if the node was found, or `false` if the node was not found, or was not streamed in.

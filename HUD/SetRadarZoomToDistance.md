@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_RADAR_ZOOM_LEVEL_THIS_FRAME"]
 ---
+
 ## SET_RADAR_ZOOM_TO_DISTANCE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["_SET_RADAR_ZOOM_LEVEL_THIS_FRAME"]
 void SET_RADAR_ZOOM_TO_DISTANCE(float zoom);
 ```
 
-
 ## Parameters
+
 * **zoom**: 

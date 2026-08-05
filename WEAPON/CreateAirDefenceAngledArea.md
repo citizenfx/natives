@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["0x9DA58CDBF6BDBC08", "_CREATE_AIR_DEFENSE_AREA"]
 ---
+
 ## CREATE_AIR_DEFENCE_ANGLED_AREA
 
 ```c
@@ -10,6 +11,7 @@ int CREATE_AIR_DEFENCE_ANGLED_AREA(float srcCoord1X, float srcCoord1Y, float src
 ```
 
 ## Parameters
+
 * **srcCoord1X**:
 * **srcCoord1Y**:
 * **srcCoord1Z**:

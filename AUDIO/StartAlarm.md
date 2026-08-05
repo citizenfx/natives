@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## START_ALARM
 
 ```c
@@ -11,5 +12,6 @@ void START_ALARM(char* alarmName, BOOL skipStartup);
 You should call [PREPARE_ALARM](#_0x9D74AE343DB65533) and wait for its value to be true before using this
 
 ## Parameters
+
 * **alarmName**:
 * **skipStartup**:

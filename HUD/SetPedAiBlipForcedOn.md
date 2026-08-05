@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x0C4BBF625CA98C4E","_IS_AI_BLIP_ALWAYS_SHOWN"]
 ---
+
 ## SET_PED_AI_BLIP_FORCED_ON
 
 ```c
@@ -15,5 +16,6 @@ If "flag" is false, the AI blip will only be displayed when the player is in com
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

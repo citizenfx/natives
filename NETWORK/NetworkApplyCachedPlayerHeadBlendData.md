@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x99B72C7ABDE5C910","_NETWORK_COPY_PED_BLEND_DATA"]
 ---
+
 ## NETWORK_APPLY_CACHED_PLAYER_HEAD_BLEND_DATA
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_APPLY_CACHED_PLAYER_HEAD_BLEND_DATA(Ped ped, Player player);
 ```
 
 ## Parameters
+
 * **ped**: 
 * **player**: 
 

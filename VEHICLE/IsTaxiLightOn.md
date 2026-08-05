@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_TAXI_LIGHT_ON
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL IS_TAXI_LIGHT_ON(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

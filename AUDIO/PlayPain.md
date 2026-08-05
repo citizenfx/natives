@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PLAY_PAIN
 
 ```c
@@ -56,11 +57,13 @@ enum eAudDamageReason {
 ```
 
 ## Parameters
+
 * **ped**: The ped entity.
 * **damageReason**: The damage reason/type, refer to eAudDamageReason
 * **rawDamage**: Damage value, defaults to 0.0
 
 ## Examples
+
 ```lua
 -- Play ON_FIRE (8) for all nearby peds, don't create an event (last parameter set to false)
 for _, ped in ipairs(GetGamePool('CPed')) do

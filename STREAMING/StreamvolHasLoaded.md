@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0x7D41E9D2D17C5B2D"]
 ---
+
 ## STREAMVOL_HAS_LOADED
 
 ```c
@@ -10,6 +11,7 @@ BOOL STREAMVOL_HAS_LOADED(Any unused);
 ```
 
 ## Parameters
+
 * **unused**: 
 
 ## Return value

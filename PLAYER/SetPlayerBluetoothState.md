@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["0x5DC40A8869C22141"]
 ---
+
 ## SET_PLAYER_BLUETOOTH_STATE
 
 ```c
@@ -10,5 +11,6 @@ void SET_PLAYER_BLUETOOTH_STATE(cs_type(BOOL) Player player, cs_type(ScrHandle) 
 ```
 
 ## Parameters
+
 * **player**: 
 * **state**: 

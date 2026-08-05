@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xAF03011701811146", "_DETACH_ENTITY_FROM_CARGOBOB"]
 ---
+
 ## DETACH_ENTITY_FROM_CARGOBOB
 
 ```c
@@ -12,10 +13,12 @@ Any DETACH_ENTITY_FROM_CARGOBOB(Vehicle vehicle, Entity entity);
 Detaches the specified entity currently being carried by a Cargobob.
 
 ## Parameters
+
 * **vehicle**: The Cargobob helicopter.
 * **entity**: The entity to be detached.
 
 ## Examples
+
 ```lua
 -- This example detaches a specific entity from a Cargobob.
 

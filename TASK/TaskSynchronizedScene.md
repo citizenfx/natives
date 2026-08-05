@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SYNCHRONIZED_SCENE
 
 ```c
@@ -13,6 +14,7 @@ void TASK_SYNCHRONIZED_SCENE(Ped ped, int scene, char* animDictionary, char* ani
 ```
 
 ## Parameters
+
 * **ped**: 
 * **scene**: 
 * **animDictionary**: 

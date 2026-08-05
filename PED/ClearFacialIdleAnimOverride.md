@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_FACIAL_IDLE_ANIM_OVERRIDE
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void CLEAR_FACIAL_IDLE_ANIM_OVERRIDE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_FRONTEND_ACTIVE
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void SET_FRONTEND_ACTIVE(BOOL active);
 ```
 
-
 ## Parameters
+
 * **active**: 

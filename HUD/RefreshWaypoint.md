@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## REFRESH_WAYPOINT
 
 ```c

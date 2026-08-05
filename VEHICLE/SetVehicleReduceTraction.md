@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x6DEE944E1EE90CFB"]
 ---
+
 ## _SET_VEHICLE_REDUCE_TRACTION
 
 ```c
@@ -16,5 +17,6 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **val**: 

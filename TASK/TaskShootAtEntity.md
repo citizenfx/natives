@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SHOOT_AT_ENTITY
 
 ```c
@@ -20,6 +21,7 @@ Firing Pattern Hash Information: https://pastebin.com/Px036isB
 ```
 
 ## Parameters
+
 * **entity**: 
 * **target**: 
 * **duration**: 

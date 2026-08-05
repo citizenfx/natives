@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_CAM_NEAR_CLIP
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 float GET_CAM_NEAR_CLIP(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 
 ## Return value

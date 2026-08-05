@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_HUD_COMPONENT_POSITION
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 Vector3 GET_HUD_COMPONENT_POSITION(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 
 
 ## Return value

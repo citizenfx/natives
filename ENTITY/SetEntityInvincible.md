@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_INVINCIBLE
 
 ```c
@@ -26,5 +27,6 @@ return false;
 ```
 
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

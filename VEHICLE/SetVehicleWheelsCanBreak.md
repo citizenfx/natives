@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_WHEELS_CAN_BREAK
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_VEHICLE_WHEELS_CAN_BREAK(Vehicle vehicle, BOOL enabled);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **enabled**: 
 

@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xC2EAE3FB8CDBED31"]
 ---
+
 ## ANIMATED_SHAKE_SCRIPT_GLOBAL
 
 ```c
@@ -14,6 +15,7 @@ CAM::ANIMATED_SHAKE_SCRIPT_GLOBAL("SHAKE_CAM_medium", "medium", "", 0.5f);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

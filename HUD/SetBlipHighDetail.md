@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_HIGH_DETAIL
 
 ```c
@@ -8,7 +9,7 @@ ns: HUD
 void SET_BLIP_HIGH_DETAIL(Blip blip, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

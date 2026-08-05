@@ -1,6 +1,7 @@
 ---
 ns: CLOCK
 ---
+
 ## SET_CLOCK_DATE
 
 ```c
@@ -8,8 +9,8 @@ ns: CLOCK
 void SET_CLOCK_DATE(int day, int month, int year);
 ```
 
-
 ## Parameters
+
 * **day**: 
 * **month**: 
 * **year**: 

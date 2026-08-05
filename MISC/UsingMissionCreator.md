@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## USING_MISSION_CREATOR
 
 ```c
@@ -8,6 +9,6 @@ ns: MISC
 void USING_MISSION_CREATOR(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

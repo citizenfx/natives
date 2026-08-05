@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x3CA6050692BC61B0"]
 ---
+
 ## SET_PAUSE_MENU_PED_LIGHTING
 
 ```c
@@ -18,4 +19,5 @@ On: ![lights on](https://vespura.com/hi/i/2019-04-01_16-09_540ee_1015.png)
 Off: ![lights off](https://vespura.com/hi/i/2019-04-01_16-10_8b5e7_1016.png)
 
 ## Parameters
+
 * **state**: True enables the light, false disables the light.

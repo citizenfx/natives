@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xB1CC1B9EC3007A2A"]
 ---
+
 ## NETWORK_EARN_FROM_CRATE_DROP
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xB1CC1B9EC3007A2A"]
 void NETWORK_EARN_FROM_CRATE_DROP(int amount);
 ```
 
-
 ## Parameters
+
 * **amount**: 

@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## TRIGGER_SCRIPT_EVENT
 
 ```c
@@ -15,6 +16,7 @@ playerBits (also known as playersToBroadcastTo) is a bitset that indicates which
 ```
 
 ## Parameters
+
 * **eventGroup**: 
 * **eventData**: 
 * **eventDataSize**: 

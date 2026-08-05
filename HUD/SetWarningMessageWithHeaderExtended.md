@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x38B55259C2E078ED", "_SET_WARNING_MESSAGE_WITH_HEADER_UNK"]
 ---
+
 ## SET_WARNING_MESSAGE_WITH_HEADER_EXTENDED
 
 ```c
@@ -12,6 +13,7 @@ void SET_WARNING_MESSAGE_WITH_HEADER_EXTENDED(char* headerTextLabel, char* line1
 Sets a warning message for one frame with header and upper buttons bit field that don't fit the standard 32 bit set.
 
 ## Parameters
+
 * **headerTextLabel**: Text label to set on the header/title.
 * **line1TextLabel**: Text label to set on the first line of the body..
 * **buttonsBitField**: Bit field of the button flags. See [`SET_WARNING_MESSAGE`](#_0x7B1776B3B53F8D74).

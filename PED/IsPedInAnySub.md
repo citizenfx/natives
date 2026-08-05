@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_ANY_SUB
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_IN_ANY_SUB(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

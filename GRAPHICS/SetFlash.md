@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_FLASH
 
 ```c
@@ -13,6 +14,7 @@ Purpose of p0 and p1 unknown.
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **fadeIn**: 

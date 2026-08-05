@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_ADD_STRING"]
 ---
+
 ## DATAARRAY_ADD_STRING
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["_ARRAY_VALUE_ADD_STRING"]
 void DATAARRAY_ADD_STRING(Any* arrayData, char* value);
 ```
 
-
 ## Parameters
+
 * **arrayData**: 
 * **value**: 

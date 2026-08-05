@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_MINIMAP_ATTITUDE_INDICATOR_LEVEL"]
 ---
+
 ## _SET_MINIMAP_ALTITUDE_INDICATOR_LEVEL
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Added Parameter 3: Any p2
 ```
 
 ## Parameters
+
 * **altitude**: 
 * **p1**: 

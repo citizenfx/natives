@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0xD0BC1C6FB18EE154"]
 ---
+
 ## SET_GPS_DISABLED_ZONE_AT_INDEX
 
 ```c
@@ -23,8 +24,8 @@ Enabled Zone (normal):
 
 ![](https://i.imgur.com/OUZYLWL.png)
 
-
 ## Parameters
+
 * **x1**: X coordinate of first vector.
 * **y1**: Y coordinate of first vector.
 * **z1**: Z coordinate of first vector.

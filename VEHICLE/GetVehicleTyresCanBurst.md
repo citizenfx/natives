@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_TYRES_CAN_BURST
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL GET_VEHICLE_TYRES_CAN_BURST(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

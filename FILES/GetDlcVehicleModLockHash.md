@@ -2,6 +2,7 @@
 ns: FILES
 aliases: ["0xC098810437312FFF"]
 ---
+
 ## GET_DLC_VEHICLE_MOD_LOCK_HASH
 
 ```c
@@ -10,6 +11,7 @@ cs_type(int) Hash GET_DLC_VEHICLE_MOD_LOCK_HASH(cs_type(int) Hash hash);
 ```
 
 ## Parameters
+
 * **hash**: 
 
 ## Return value

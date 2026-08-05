@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _GET_WARNING_MESSAGE_TITLE_HASH
 
 ```c

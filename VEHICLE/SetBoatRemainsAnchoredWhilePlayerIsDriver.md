@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE3EBAAE484798530", "_SET_BOAT_FROZEN_WHEN_ANCHORED"]
 ---
+
 ## SET_BOAT_REMAINS_ANCHORED_WHILE_PLAYER_IS_DRIVER
 
 ```c
@@ -17,12 +18,13 @@ Sets whether a boat should remain anchored even when a player is driving it.
 NativeDB Introduced: v323
 ```
 
-
 ## Parameters
+
 * **boat**: The target boat.
 * **toggle**: Set the anchoring behavior. If `true`, the boat will remain anchored even when a player is driving. If `false`, normal anchoring behavior applies (anchor is raised when a player drives).
 
 ## Examples
+
 ```lua
 local boat = GetVehiclePedIsIn(PlayerPedId(), false)
 if not boat or not IsThisModelABoat(GetEntityModel(boat)) then return end

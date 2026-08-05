@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x2FA2494B47FDD009"]
 ---
+
 ## SET_TRAILER_ATTACHMENT_ENABLED
 
 ```c
@@ -12,6 +13,7 @@ void SET_TRAILER_ATTACHMENT_ENABLED(Vehicle vehicle, cs_type(Any) BOOL enabled);
 Sets whether the trailer can attach to vehicles
 
 ## Parameters
+
 * **vehicle**: The trailer to set attachment state for
 * **enabled**: Enable or disable attachment
 

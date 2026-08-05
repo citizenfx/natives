@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x1AD5B71586B94820"]
 ---
+
 ## NETWORK_IS_PLAYER_A_PARTICIPANT_ON_SCRIPT
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_IS_PLAYER_A_PARTICIPANT_ON_SCRIPT(Player player1, char* script, Pla
 ```
 
 ## Parameters
+
 * **player1**: 
 * **script**: 
 * **player2**: 

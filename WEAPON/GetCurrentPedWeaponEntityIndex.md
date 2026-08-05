@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_CURRENT_PED_WEAPON_ENTITY_INDEX
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

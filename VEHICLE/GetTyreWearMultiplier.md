@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_TYRE_WEAR_MULTIPLIER
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **wheelIndex**:

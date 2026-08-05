@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_SPENT_CASH_DROP
 
 ```c
@@ -8,8 +9,8 @@ ns: MONEY
 void NETWORK_SPENT_CASH_DROP(int amount, BOOL p1, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 * **p1**: 
 * **p2**: 

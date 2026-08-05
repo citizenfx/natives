@@ -1,6 +1,7 @@
 ---
 ns: BRAIN
 ---
+
 ## ENABLE_SCRIPT_BRAIN_SET
 
 ```c
@@ -9,4 +10,5 @@ void ENABLE_SCRIPT_BRAIN_SET(int brainSet);
 ```
 
 ## Parameters
+
 * **brainSet**: 

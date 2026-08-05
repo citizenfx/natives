@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## IS_CAM_ACTIVE
 
 ```c
@@ -13,6 +14,7 @@ Returns whether or not the passed camera handle is active.
 ```
 
 ## Parameters
+
 * **cam**: 
 
 ## Return value

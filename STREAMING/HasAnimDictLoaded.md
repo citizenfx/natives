@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## HAS_ANIM_DICT_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: STREAMING
 BOOL HAS_ANIM_DICT_LOADED(char* animDict);
 ```
 
-
 ## Parameters
+
 * **animDict**: 
 
 ## Return value

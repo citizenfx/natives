@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x58A651CD201D89AD"]
 ---
+
 ## LEADERBOARDS_GET_CACHE_NUMBER_OF_ROWS
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x58A651CD201D89AD"]
 int LEADERBOARDS_GET_CACHE_NUMBER_OF_ROWS(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ALLOW_VEHICLES_OVERRIDE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_ALLOW_VEHICLES_OVERRIDE(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

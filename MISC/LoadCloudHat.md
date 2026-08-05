@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_SET_CLOUD_HAT_TRANSITION"]
 ---
+
 ## LOAD_CLOUD_HAT
 
 ```c
@@ -34,5 +35,6 @@ Wispy
 ```
 
 ## Parameters
+
 * **name**: 
 * **transitionTime**: 

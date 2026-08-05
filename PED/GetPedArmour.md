@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_ARMOUR
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 int GET_PED_ARMOUR(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

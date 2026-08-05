@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## WAS_PED_KILLED_BY_TAKEDOWN
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL WAS_PED_KILLED_BY_TAKEDOWN(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

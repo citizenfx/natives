@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x94A68DA412C4007D"]
 ---
+
 ## _SET_CARGOBOB_HOOK_CAN_ATTACH
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **toggle**:

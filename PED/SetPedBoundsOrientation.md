@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_BOUNDS_ORIENTATION
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_PED_BOUNDS_ORIENTATION(Ped ped, float p1, float p2, float p3, float p4, float p5);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 * **p2**: 

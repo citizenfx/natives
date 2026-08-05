@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_CONTROL_ON
 
 ```c
@@ -15,6 +16,7 @@ You can't disable controls with this, use SET_PLAYER_CONTROL(...) for this.
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

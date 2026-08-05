@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_CURRENT_WEAPON_VISIBLE
 
 ```c
@@ -13,6 +14,7 @@ Has 5 parameters since latest patches.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **visible**: 
 * **deselectWeapon**: 

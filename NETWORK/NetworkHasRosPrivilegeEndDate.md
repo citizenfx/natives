@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC22912B1D85F26B1","_NETWORK_GET_BAN_DATA"]
 ---
+
 ## NETWORK_HAS_ROS_PRIVILEGE_END_DATE
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_HAS_ROS_PRIVILEGE_END_DATE(int privilege, int* banType, Vector3* ti
 ```
 
 ## Parameters
+
 * **privilege**: 
 * **banType**: 
 * **timeData**: 

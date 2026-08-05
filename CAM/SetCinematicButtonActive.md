@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CINEMATIC_BUTTON_ACTIVE
 
 ```c
@@ -8,6 +9,6 @@ ns: CAM
 void SET_CINEMATIC_BUTTON_ACTIVE(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

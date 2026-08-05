@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x19CAFA3C87F7C2FF"]
 ---
+
 ## _GET_CAM_ACTIVE_VIEW_MODE_CONTEXT
 
 ```c
@@ -25,4 +26,5 @@ enum eContext {
 ```
 
 ## Return value
+
 The active view mode context.

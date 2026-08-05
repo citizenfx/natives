@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x63BB75ABEDC1F6A0"]
 ---
+
 ## SET_MP_GAMER_TAG_VISIBILITY
 
 ```c
@@ -50,6 +51,7 @@ NativeDB Added Parameter 4: Any p3
 ```
 
 ## Parameters
+
 * **gamerTagId**: 
 * **component**: 
 * **toggle**: 

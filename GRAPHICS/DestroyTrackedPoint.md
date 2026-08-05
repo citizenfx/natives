@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DESTROY_TRACKED_POINT
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void DESTROY_TRACKED_POINT(int point);
 ```
 
-
 ## Parameters
+
 * **point**: 

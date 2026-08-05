@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_PUSH_SCALEFORM_MOVIE_FUNCTION"]
 ---
+
 ## BEGIN_SCALEFORM_MOVIE_METHOD
 
 ```c
@@ -14,6 +15,7 @@ Push a function from the Scaleform onto the stack
 ```
 
 ## Parameters
+
 * **scaleform**: 
 * **methodName**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_CLOTH_PACKAGE_INDEX
 
 ```c
@@ -13,4 +14,5 @@ Every occurrence was either 0 or 2.
 ```
 
 ## Parameters
+
 * **index**: 

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_UPSIDEDOWN
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL IS_ENTITY_UPSIDEDOWN(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

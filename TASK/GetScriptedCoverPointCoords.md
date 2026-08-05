@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_SCRIPTED_COVER_POINT_COORDS
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 Vector3 GET_SCRIPTED_COVER_POINT_COORDS(ScrHandle coverpoint);
 ```
 
-
 ## Parameters
+
 * **coverpoint**: 
 
 ## Return value

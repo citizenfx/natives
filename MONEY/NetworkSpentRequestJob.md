@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x8204DA7934DF3155"]
 ---
+
 ## NETWORK_SPENT_REQUEST_JOB
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x8204DA7934DF3155"]
 void NETWORK_SPENT_REQUEST_JOB(Any p0, BOOL p1, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

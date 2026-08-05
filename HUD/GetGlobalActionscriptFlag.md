@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xE3B05614DCE1D014"]
 ---
+
 ## GET_GLOBAL_ACTIONSCRIPT_FLAG
 
 ```c
@@ -21,6 +22,7 @@ There are 20 flags in total.
 ```
 
 ## Parameters
+
 * **flagIndex**: 
 
 ## Return value

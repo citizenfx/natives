@@ -2,6 +2,7 @@
 ns: SHAPETEST
 aliases: ["0xE6AC6C45FBE83004","_START_SHAPE_TEST_CAPSULE_2"]
 ---
+
 ## START_SHAPE_TEST_SWEPT_SPHERE
 
 ```c
@@ -12,6 +13,7 @@ int START_SHAPE_TEST_SWEPT_SPHERE(float x1, float y1, float z1, float x2, float 
 Performs the same type of trace as START_SHAPE_TEST_CAPSULE, but with some different hardcoded parameters.  
 
 ## Parameters
+
 * **x1**: Starting X coordinate.
 * **y1**: Starting Y coordinate.
 * **z1**: Starting Z coordinate.

@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_SET_TIME
 
 ```c
@@ -8,8 +9,8 @@ ns: DECORATOR
 BOOL DECOR_SET_TIME(Entity entity, char* propertyName, int timestamp);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **propertyName**: 
 * **timestamp**: 

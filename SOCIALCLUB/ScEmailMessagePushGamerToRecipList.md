@@ -1,6 +1,7 @@
 ---
 ns: SOCIALCLUB
 ---
+
 ## SC_EMAIL_MESSAGE_PUSH_GAMER_TO_RECIP_LIST
 
 ```c
@@ -8,6 +9,6 @@ ns: SOCIALCLUB
 void SC_EMAIL_MESSAGE_PUSH_GAMER_TO_RECIP_LIST(int* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_NON_CREATION_AREA
 
 ```c
@@ -13,6 +14,7 @@ The distance between these points, is the diagonal of a box (remember it's 3D).
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

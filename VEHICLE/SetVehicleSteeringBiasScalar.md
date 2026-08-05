@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x9007A2F21DC108D4"]
 ---
+
 ## SET_VEHICLE_STEERING_BIAS_SCALAR
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_STEERING_BIAS_SCALAR(Vehicle vehicle, float scalar);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **scalar**: 

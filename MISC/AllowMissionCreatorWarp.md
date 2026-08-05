@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xDEA36202FC3382DF"]
 ---
+
 ## ALLOW_MISSION_CREATOR_WARP
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xDEA36202FC3382DF"]
 void ALLOW_MISSION_CREATOR_WARP(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

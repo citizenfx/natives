@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_GET_LICENSE_PLATE
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 char* STAT_GET_LICENSE_PLATE(Hash statName);
 ```
 
-
 ## Parameters
+
 * **statName**: 
 
 ## Return value

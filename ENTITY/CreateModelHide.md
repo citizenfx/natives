@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## CREATE_MODEL_HIDE
 
 ```c
@@ -14,6 +15,7 @@ Use [`CREATE_MODEL_HIDE_EXCLUDING_SCRIPT_OBJECTS`](#_0x3A52AE588830BF7F) if you 
 Use [`REMOVE_MODEL_HIDE`](#_0xD9E3006FB3CBD765) to make hidden objects visible again.
 
 ## Parameters
+
 * **x**: X Coordinate of the hiding sphere center.
 * **y**: Y Coordinate of the hiding sphere center.
 * **z**: Z Coordinate of the hiding sphere center.

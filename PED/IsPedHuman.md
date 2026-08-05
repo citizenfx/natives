@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_HUMAN
 
 ```c
@@ -13,6 +14,7 @@ Returns true/false if the ped is/isn't humanoid.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

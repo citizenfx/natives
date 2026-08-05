@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## _GET_NUM_DLC_WEAPONS_SP
 
 ```c

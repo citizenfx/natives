@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE301BD63E9E13CF0"]
 ---
+
 ## SET_CARGOBOB_PICKUP_MAGNET_REDUCED_STRENGTH
 
 ```c
@@ -10,5 +11,6 @@ void SET_CARGOBOB_PICKUP_MAGNET_REDUCED_STRENGTH(Vehicle cargobob, Vehicle vehic
 ```
 
 ## Parameters
+
 * **cargobob**: 
 * **vehicle**: 

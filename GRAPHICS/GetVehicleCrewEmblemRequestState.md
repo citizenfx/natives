@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xFE26117A5841B2FF"]
 ---
+
 ## GET_VEHICLE_CREW_EMBLEM_REQUEST_STATE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xFE26117A5841B2FF"]
 int GET_VEHICLE_CREW_EMBLEM_REQUEST_STATE(Vehicle vehicle, int p1);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 
 

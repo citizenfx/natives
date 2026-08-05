@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_SPRINT
 
 ```c
@@ -9,5 +10,6 @@ void SET_PLAYER_SPRINT(Player player, BOOL toggle);
 ```
 
 ## Parameters
+
 * **player**: 
 * **toggle**: 

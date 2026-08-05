@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## ATTACH_ENTITY_TO_ENTITY_PHYSICALLY
 
 ```c
@@ -18,6 +19,7 @@ p18 - is always 2 in scripts.
 ```
 
 ## Parameters
+
 * **entity1**: 
 * **entity2**: 
 * **boneIndex1**: 

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x36492C2F0D134C56"]
 ---
+
 ## _GET_VEHICLE_CURRENT_SLIPSTREAM_DRAFT
 
 ```c
@@ -15,6 +16,7 @@ GET_VEHICLE_*
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

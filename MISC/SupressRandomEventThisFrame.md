@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x1EAE0A6E978894A2"]
 ---
+
 ## SUPRESS_RANDOM_EVENT_THIS_FRAME
 
 ```c
@@ -26,11 +27,12 @@ enum eEventType {
 ```
 
 ## Parameters
+
 * **eventType**: The type of the event to be suppressed or enabled. Use the `eEventType` enum for specific event types.
 * **enable**: Set to `false` to suppress the event for this frame; set to `true` to enable it.
 
-
 ## Examples
+
 ```lua
 local eventToDisable = 0 -- RC_PED_STEAL_VEHICLE
 

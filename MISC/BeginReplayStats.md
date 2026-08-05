@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## BEGIN_REPLAY_STATS
 
 ```c
@@ -8,7 +9,7 @@ ns: MISC
 void BEGIN_REPLAY_STATS(Any p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

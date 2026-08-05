@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xF2F6A2FA49278625"]
 ---
+
 ## SLERP_NEAR_QUATERNION
 
 ```c
@@ -12,6 +13,7 @@ void SLERP_NEAR_QUATERNION(float t, float x, float y, float z, float w, float x1
 This native always come right before SET_ENTITY_QUATERNION where its final 4 parameters are SLERP_NEAR_QUATERNION p9 to p12
 
 ## Parameters
+
 * **t**: acceleration differenzial (am_rollercoaster.c func_134)
 * **x**: rotation parameter (maybe X axys)
 * **y**: rotation parameter (maybe X axys)
@@ -27,6 +29,7 @@ This native always come right before SET_ENTITY_QUATERNION where its final 4 par
 * **outW**: output value calculated (W)
 
 ## Examples
+
 ```cs
 // Example from am_rollercoaster.c
 // where func_136 calculates arctan of given values and func_135 calculates both sin and cos
@@ -67,5 +70,4 @@ void func_134(int iParam0, int iParam1, float fParam2) cippalippo
 	MISC::_0xF2F6A2FA49278625(fVar4, uVar5[0], uVar5[1], uVar5[2], uVar5[3], uVar6[0], uVar6[1], uVar6[2], uVar6[3], &(uVar7[0]), &(uVar7[1]), &(uVar7[2]), &(uVar7[3]));
 	ENTITY::SET_ENTITY_QUATERNION(iLocal_719[iParam0], uVar7[0], uVar7[1], uVar7[2], uVar7[3]);
 }
-
 ```

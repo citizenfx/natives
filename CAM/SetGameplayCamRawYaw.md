@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## _SET_GAMEPLAY_CAM_RAW_YAW
 
 ```c
@@ -17,4 +18,5 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **yaw**: 

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## GET_CLOSEST_OBJECT_OF_TYPE
 
 ```c
@@ -14,6 +15,7 @@ isMission - if true doesn't return mission objects
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

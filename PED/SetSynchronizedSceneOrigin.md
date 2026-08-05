@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SYNCHRONIZED_SCENE_ORIGIN
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_SYNCHRONIZED_SCENE_ORIGIN(int sceneID, float x, float y, float z, float roll, float pitch, float yaw, BOOL p7);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 
 * **x**: 
 * **y**: 

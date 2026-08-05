@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_SYNCHRONIZED_SCENE_RUNNING
 
 ```c
@@ -13,6 +14,7 @@ Returns true if a synchronized scene is running
 ```
 
 ## Parameters
+
 * **sceneId**: 
 
 ## Return value

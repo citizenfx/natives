@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x75627043C6AA90AD"]
 ---
+
 ## _DISABLE_VEHICLE_WORLD_COLLISION
 
 ```c
@@ -17,4 +18,5 @@ Only world/building/fixed world objects will have their collisions disabled, pro
 Not sure if there is a native (and if so, which one) that resets the collisions.
 
 ## Parameters
+
 * **vehicle**: the vehicle to disable world collisions for

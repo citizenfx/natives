@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_FORWARD_Y
 
 ```c
@@ -13,6 +14,7 @@ Gets the Y-component of the entity's forward vector.
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

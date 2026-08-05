@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x8098C8D6597AAE18"]
 ---
+
 ## GET_REPLAY_STAT_AT_INDEX
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x8098C8D6597AAE18"]
 int GET_REPLAY_STAT_AT_INDEX(int index);
 ```
 
-
 ## Parameters
+
 * **index**: 
 
 ## Return value

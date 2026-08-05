@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_GET_PED_AS_GROUP_LEADER"]
 ---
+
 ## GET_PED_AS_GROUP_LEADER
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_GET_PED_AS_GROUP_LEADER"]
 Ped GET_PED_AS_GROUP_LEADER(int groupID);
 ```
 
-
 ## Parameters
+
 * **groupID**: 
 
 ## Return value

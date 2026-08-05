@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## HAS_VEHICLE_GOT_PROJECTILE_ATTACHED
 
 ```c
@@ -15,6 +16,7 @@ Fourth Parameter = unsure, almost always -1
 ```
 
 ## Parameters
+
 * **driver**: 
 * **vehicle**: 
 * **weaponHash**: 

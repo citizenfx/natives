@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_HANDLE_FROM_USER_ID
 
 ```c
@@ -14,6 +15,7 @@ Returns a NetworkHandle* from the specified user ID and stores it in a given buf
 ```
 
 ## Parameters
+
 * **userId**: 
 * **networkHandle**: 
 * **bufferSize**: 

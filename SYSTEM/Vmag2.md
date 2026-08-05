@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## VMAG2
 
 ```c
@@ -13,6 +14,7 @@ Calculates the magnitude of a vector but does not perform Sqrt operations. (Its 
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

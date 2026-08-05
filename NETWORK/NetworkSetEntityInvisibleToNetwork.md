@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xF1CA12B18AEF5298","_NETWORK_SET_ENTITY_VISIBLE_TO_NETWORK"]
 ---
+
 ## _NETWORK_SET_ENTITY_INVISIBLE_TO_NETWORK
 
 ```c
@@ -19,5 +20,6 @@ pc or last gen?
 ```
 
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

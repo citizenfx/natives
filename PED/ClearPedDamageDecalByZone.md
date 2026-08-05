@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x523C79AEEFCC4A2A"]
 ---
+
 ## CLEAR_PED_DAMAGE_DECAL_BY_ZONE
 
 ```c
@@ -15,6 +16,7 @@ p2: "blushing" and "ALL" found in the b617d scripts.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["OBJECT_DECAL_TOGGLE"]
 ---
+
 ## PAUSE_MENU_DEACTIVATE_CONTEXT
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["OBJECT_DECAL_TOGGLE"]
 void PAUSE_MENU_DEACTIVATE_CONTEXT(Hash contextHash);
 ```
 
-
 ## Parameters
+
 * **contextHash**: 

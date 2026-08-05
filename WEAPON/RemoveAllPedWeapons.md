@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## REMOVE_ALL_PED_WEAPONS
 
 ```c
@@ -12,5 +13,6 @@ Parameter `p1` does not seem to be used or referenced in game binaries.
 **Note:** When called for networked entities, a `CRemoveAllWeaponsEvent` will be created per request.
 
 ## Parameters
+
 * **ped**: The ped entity
 * **p1**: 

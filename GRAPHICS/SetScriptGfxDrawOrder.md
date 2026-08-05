@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x61BB1D9B3A95D802","_SET_2D_LAYER","_SET_UI_LAYER"]
 ---
+
 ## SET_SCRIPT_GFX_DRAW_ORDER
 
 ```c
@@ -32,4 +33,5 @@ enum eGfxDrawOrder
 ```
 
 ## Parameters
+
 * **order**: The intended draw order/layer.

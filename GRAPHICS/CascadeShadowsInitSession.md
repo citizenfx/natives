@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x03FC694AE06C5A20"]
 ---
+
 ## CASCADE_SHADOWS_INIT_SESSION
 
 ```c

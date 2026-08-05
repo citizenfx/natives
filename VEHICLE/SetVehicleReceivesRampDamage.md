@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_RAMP_VEHICLE_RECEIVES_RAMP_DAMAGE"]
 ---
+
 ## _SET_VEHICLE_RECEIVES_RAMP_DAMAGE
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["_SET_RAMP_VEHICLE_RECEIVES_RAMP_DAMAGE"]
 void _SET_VEHICLE_RECEIVES_RAMP_DAMAGE(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

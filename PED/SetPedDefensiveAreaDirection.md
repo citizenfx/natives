@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_DEFENSIVE_AREA_DIRECTION
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_PED_DEFENSIVE_AREA_DIRECTION(Ped ped, float p1, float p2, float p3, BOOL p4);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["_GET_GAMEPLAY_CAM_ZOOM"]
 ---
+
 ## GET_FIRST_PERSON_AIM_CAM_ZOOM_FACTOR
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_SWIM_MULTIPLIER_FOR_PLAYER
 
 ```c
@@ -16,5 +17,6 @@ Note: At least the IDA method if you change the max float multiplier from 1.5 it
 ```
 
 ## Parameters
+
 * **player**: 
 * **multiplier**: 

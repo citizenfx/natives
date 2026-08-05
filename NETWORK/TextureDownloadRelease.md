@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## TEXTURE_DOWNLOAD_RELEASE
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void TEXTURE_DOWNLOAD_RELEASE(int p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

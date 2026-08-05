@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xAAB3200ED59016BC", "_SWITCH_OUT_PLAYER"]
 ---
+
 ## SWITCH_TO_MULTI_FIRSTPART
 
 ```c
@@ -14,6 +15,7 @@ You can check if the player is in a Switch state with [`IS_PLAYER_SWITCH_IN_PROG
 _**Note:** Doesn't act normally when used on Mount Chiliad._
 
 ## Parameters
+
 * **ped**: The Ped (player character) for which the switch is initiated.
 * **flags**: Flags control various functionalities: 0 for normal behavior, 1 for no transition, and 255 for Switch IN.
 * **switchType**: Specifies the type of switch (0 - 3): 0 for 1 step towards ped, 1 for 3 steps out from ped, 2 for 1 step out from ped, and 3 for 1 step towards ped.

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DISPLAY_HUD
 
 ```c
@@ -13,4 +14,5 @@ If Hud should be displayed
 ```
 
 ## Parameters
+
 * **toggle**: 

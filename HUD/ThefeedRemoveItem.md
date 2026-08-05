@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_REMOVE_NOTIFICATION"]
 ---
+
 ## THEFEED_REMOVE_ITEM
 
 ```c
@@ -14,4 +15,5 @@ Removes a notification instantly instead of waiting for it to disappear
 ```
 
 ## Parameters
+
 * **notificationId**: 

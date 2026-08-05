@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CREATE_RANDOM_PED_AS_DRIVER
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 Ped CREATE_RANDOM_PED_AS_DRIVER(Vehicle vehicle, BOOL returnHandle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **returnHandle**: 
 

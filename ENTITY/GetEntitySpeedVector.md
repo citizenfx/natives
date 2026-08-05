@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_SPEED_VECTOR
 
 ```c
@@ -13,6 +14,7 @@ Relative can be used for getting speed relative to the frame of the vehicle, to 
 ```
 
 ## Parameters
+
 * **entity**: 
 * **relative**: 
 

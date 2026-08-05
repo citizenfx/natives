@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## REQUEST_STREAMED_TEXTURE_DICT
 
 ```c
@@ -18,5 +19,6 @@ last param isnt a toggle
 ```
 
 ## Parameters
+
 * **textureDict**: 
 * **p1**: 

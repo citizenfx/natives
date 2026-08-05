@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## RELEASE_NAMED_RENDERTARGET
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL RELEASE_NAMED_RENDERTARGET(char* name);
 ```
 
-
 ## Parameters
+
 * **name**: 
 
 ## Return value

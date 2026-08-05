@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## SQRT
 
 ```c
@@ -8,8 +9,8 @@ ns: SYSTEM
 float SQRT(float value);
 ```
 
-
 ## Parameters
+
 * **value**: 
 
 ## Return value

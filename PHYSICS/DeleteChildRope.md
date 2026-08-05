@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## DELETE_CHILD_ROPE
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void DELETE_CHILD_ROPE(int ropeId);
 ```
 
 ## Parameters
+
 * **ropeId**: 
 
 ## Return value

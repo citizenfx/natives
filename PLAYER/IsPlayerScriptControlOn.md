@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_SCRIPT_CONTROL_ON
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL IS_PLAYER_SCRIPT_CONTROL_ON(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _0x6FCF8DDEA146C45B
 
 ```c
@@ -13,4 +14,5 @@ This function is hard-coded to always return 1.
 ```
 
 ## Parameters
+
 * **p0**: 

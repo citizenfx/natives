@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_MOUNTED_WEAPON_TASK_UNDERNEATH_DRIVING_TASK
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL IS_MOUNTED_WEAPON_TASK_UNDERNEATH_DRIVING_TASK(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

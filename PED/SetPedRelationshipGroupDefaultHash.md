@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_RELATIONSHIP_GROUP_DEFAULT_HASH
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_RELATIONSHIP_GROUP_DEFAULT_HASH(Ped ped, Hash hash);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **hash**: 

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_PLAYER_FROM_GAMER_HANDLE
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 Player NETWORK_GET_PLAYER_FROM_GAMER_HANDLE(int* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

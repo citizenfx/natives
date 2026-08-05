@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_RC_TIME_TRIAL
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **amount**:

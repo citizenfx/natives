@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xC669EEA5D031B7DE"]
 ---
+
 ## _SET_CAM_DOF_FOCUS_DISTANCE_BIAS
 
 ```c
@@ -14,5 +15,6 @@ This native has a name defined inside its code
 ```
 
 ## Parameters
+
 * **camera**: 
 * **p1**: 

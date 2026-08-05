@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0x38BAAA5DD4C9D19F
 
 ```c
@@ -13,4 +14,5 @@ Sets profile setting 934
 ```
 
 ## Parameters
+
 * **value**: 

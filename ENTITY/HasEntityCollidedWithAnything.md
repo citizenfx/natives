@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## HAS_ENTITY_COLLIDED_WITH_ANYTHING
 
 ```c
@@ -15,6 +16,7 @@ Note: for vehicles, the wheels can touch the ground and it will still return fal
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

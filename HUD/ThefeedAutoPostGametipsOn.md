@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x56C8B608CFD49854", "_THEFEED_COMMENT_TELEPORT_POOL_ON"]
 ---
+
 ## THEFEED_AUTO_POST_GAMETIPS_ON
 
 ```c
@@ -16,6 +17,7 @@ Example result:
 ![](https://i.imgur.com/GdRa0kw.png)
 
 ## Examples
+
 ```lua
 ThefeedAutoPostGametipsOn()
 ```

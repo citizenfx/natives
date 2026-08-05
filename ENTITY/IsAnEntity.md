@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_AN_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL IS_AN_ENTITY(int handle);
 ```
 
-
 ## Parameters
+
 * **handle**: 
 
 ## Return value

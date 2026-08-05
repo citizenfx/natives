@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_BEING_STUNNED
 
 ```c
@@ -13,6 +14,7 @@ p1 is always 0
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 

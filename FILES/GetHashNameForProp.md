@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_HASH_NAME_FOR_PROP
 
 ```c
@@ -8,8 +9,8 @@ ns: FILES
 Hash GET_HASH_NAME_FOR_PROP(Entity entity, int componentId, int propIndex, int propTextureIndex);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **componentId**: 
 * **propIndex**: 

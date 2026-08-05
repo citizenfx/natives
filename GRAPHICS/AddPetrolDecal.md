@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## ADD_PETROL_DECAL
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 int ADD_PETROL_DECAL(float x, float y, float z, float groundLvl, float width, float transparency);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

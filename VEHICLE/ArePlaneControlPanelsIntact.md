@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xF78F94D60248C737"]
 ---
+
 ## ARE_PLANE_CONTROL_PANELS_INTACT
 
 ```c
@@ -12,13 +13,16 @@ BOOL ARE_PLANE_CONTROL_PANELS_INTACT(Vehicle vehicle, BOOL checkForZeroHealth);
 Queries whether the control panels of a plane are intact. This native is used to determine the operational status of a plane's cockpit controls, which can affect the plane's flyability.
 
 ## Parameters
+
 * **vehicle**: The vehicle to check. This should be a plane.
 * **checkForZeroHealth**: If set to `true`, the native also checks if the plane's health is zero, indicating it is completely destroyed. If `false`, only the state of the control panels is considered.
 
 ## Return value
+
 Returns `true` if the plane's control panels are intact, and, depending on the `checkForZeroHealth` parameter, the plane is not completely destroyed. Returns `false` if the control panels are damaged or the plane is destroyed (when `checkForZeroHealth` is `true`).
 
 ## Examples
+
 ```lua
 -- Retrieve the player ped
 local playerPed = PlayerPedId()

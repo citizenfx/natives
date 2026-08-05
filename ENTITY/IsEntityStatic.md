@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_STATIC
 
 ```c
@@ -14,6 +15,7 @@ A static ped will not react to natives like "APPLY_FORCE_TO_ENTITY" or "SET_ENTI
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

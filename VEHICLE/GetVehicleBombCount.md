@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xEA12BD130D7569A1","_GET_AIRCRAFT_BOMB_COUNT"]
 ---
+
 ## _GET_VEHICLE_BOMB_COUNT
 
 ```c
@@ -16,12 +17,15 @@ In decompiled scripts this is used to check if the vehicle has enough bombs befo
 Use [`_SET_AIRCRAFT_BOMB_COUNT`](#_0xF4B2ED59DEB5D774) to set the amount of bombs on that vehicle.
 
 ## Parameters
+
 * **aircraft**: The vehicle to get the amount of bombs from.
 
 ## Return value
+
 An int indicating the amount of bombs remaining on that plane.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 print("This plane has " .. GetAircraftBombCount(vehicle) .. " bombs left.")

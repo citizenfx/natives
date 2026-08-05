@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x2A2A52824DB96700"]
 ---
+
 ## OVERRIDE_INTERIOR_SMOKE_NAME
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x2A2A52824DB96700"]
 void OVERRIDE_INTERIOR_SMOKE_NAME(char* name);
 ```
 
-
 ## Parameters
+
 * **name**: 

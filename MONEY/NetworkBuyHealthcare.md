@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_BUY_HEALTHCARE
 
 ```c
@@ -8,8 +9,8 @@ ns: MONEY
 void NETWORK_BUY_HEALTHCARE(int cost, BOOL p1, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **cost**: 
 * **p1**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x6CD5A433374D4CFB","_CAN_PED_SEE_PED"]
 ---
+
 ## CAN_PED_SEE_HATED_PED
 
 ```c
@@ -10,6 +11,7 @@ BOOL CAN_PED_SEE_HATED_PED(Ped ped1, Ped ped2);
 ```
 
 ## Parameters
+
 * **ped1**: 
 * **ped2**: 
 

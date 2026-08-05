@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## REGISTER_ENUM_TO_SAVE
 
 ```c
@@ -8,7 +9,7 @@ ns: MISC
 void REGISTER_ENUM_TO_SAVE(Any* p0, char* name);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **name**: 

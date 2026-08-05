@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_IS_VEHICLE_PRIMARY_COLOUR_CUSTOM
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL GET_IS_VEHICLE_PRIMARY_COLOUR_CUSTOM(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

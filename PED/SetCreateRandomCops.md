@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_CREATE_RANDOM_COPS
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void SET_CREATE_RANDOM_COPS(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

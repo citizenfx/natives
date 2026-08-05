@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## ADD_ENTITY_ICON
 
 ```c
@@ -15,6 +16,7 @@ I tried this and nothing happened...
 ```
 
 ## Parameters
+
 * **entity**: 
 * **icon**: 
 

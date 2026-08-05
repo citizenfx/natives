@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x4D89D607CB3DD1D2","_SET_OBJECT_CAN_CLIMB_ON"]
 ---
+
 ## SET_OBJECT_ALLOW_LOW_LOD_BUOYANCY
 
 ```c
@@ -14,5 +15,6 @@ Overrides the climbing/blocking flags of the object, used in the native scripts 
 ```
 
 ## Parameters
+
 * **object**: 
 * **toggle**: 

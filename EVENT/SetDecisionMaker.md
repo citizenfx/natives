@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## SET_DECISION_MAKER
 
 ```c
@@ -8,7 +9,7 @@ ns: EVENT
 void SET_DECISION_MAKER(Ped ped, Hash name);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **name**: 

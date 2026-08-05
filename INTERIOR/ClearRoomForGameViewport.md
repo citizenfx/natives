@@ -2,6 +2,7 @@
 ns: INTERIOR
 aliases: ["0x23B59D8912F94246"]
 ---
+
 ## CLEAR_ROOM_FOR_GAME_VIEWPORT
 
 ```c

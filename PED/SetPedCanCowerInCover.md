@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAN_COWER_IN_COVER
 
 ```c
@@ -14,5 +15,6 @@ Peds flee attributes must be set to not to flee, first. Else, most of the peds, 
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

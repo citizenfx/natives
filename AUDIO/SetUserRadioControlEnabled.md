@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_USER_RADIO_CONTROL_ENABLED
 
 ```c
@@ -8,6 +9,6 @@ ns: AUDIO
 void SET_USER_RADIO_CONTROL_ENABLED(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

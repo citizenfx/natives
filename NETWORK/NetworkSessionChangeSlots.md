@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xB4AB419E0D86ACAE"]
 ---
+
 ## NETWORK_SESSION_CHANGE_SLOTS
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0xB4AB419E0D86ACAE"]
 void NETWORK_SESSION_CHANGE_SLOTS(int p0, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

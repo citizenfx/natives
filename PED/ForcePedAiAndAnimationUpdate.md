@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x2208438012482A1A"]
 ---
+
 ## FORCE_PED_AI_AND_ANIMATION_UPDATE
 
 ```c
@@ -13,6 +14,7 @@ Forces an instant ped AI and Animation update. Use this if your transitions betw
 Do note this is an expensive function.
 
 ## Parameters
+
 * **ped**: 
 * **forceAiPreCameraUpdate**: 
 * **forceZeroTimestep**: 

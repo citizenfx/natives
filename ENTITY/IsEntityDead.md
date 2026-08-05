@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_DEAD
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Added Parameter 2: BOOL p1
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

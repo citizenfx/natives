@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xF9C812CD7C46E817"]
 ---
+
 ## NETWORK_REFUND_CASH
 
 ```c
@@ -45,6 +46,7 @@ Unknown bool value
 ```
 
 ## Parameters
+
 * **index**: 
 * **context**: 
 * **reason**: 

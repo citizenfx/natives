@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_DOORS_LOCKED_FOR_PLAYER
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL GET_VEHICLE_DOORS_LOCKED_FOR_PLAYER(Vehicle vehicle, Player player);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **player**: 
 

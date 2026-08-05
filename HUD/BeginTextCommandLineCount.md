@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_TEXT_GXT_ENTRY"]
 ---
+
 ## _BEGIN_TEXT_COMMAND_LINE_COUNT
 
 ```c
@@ -20,4 +21,5 @@ return _END_TEXT_COMMAND_GET_LINE_COUNT(x, y);
 ```
 
 ## Parameters
+
 * **entry**: 

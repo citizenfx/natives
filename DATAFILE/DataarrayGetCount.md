@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_GET_SIZE"]
 ---
+
 ## DATAARRAY_GET_COUNT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_ARRAY_VALUE_GET_SIZE"]
 int DATAARRAY_GET_COUNT(Any* arrayData);
 ```
 
-
 ## Parameters
+
 * **arrayData**: 
 
 ## Return value

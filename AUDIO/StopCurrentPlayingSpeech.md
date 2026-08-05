@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x7A73D05A607734C7","_SET_PED_MUTE"]
 ---
+
 ## STOP_CURRENT_PLAYING_SPEECH
 
 ```c
@@ -12,4 +13,5 @@ void STOP_CURRENT_PLAYING_SPEECH(Ped ped);
 Stops currently playing speech (Pain, ambient, scripted, breathing).
 
 ## Parameters
+
 * **ped**:

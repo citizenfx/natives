@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["0xDC64D2C53493ED12"]
 ---
+
 ## REPORT_POLICE_SPOTTED_PLAYER
 
 ```c
@@ -10,4 +11,5 @@ void REPORT_POLICE_SPOTTED_PLAYER(Player player);
 ```
 
 ## Parameters
+
 * **player**: 

@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## STOP_ENTITY_FIRE
 
 ```c
@@ -8,6 +9,6 @@ ns: FIRE
 void STOP_ENTITY_FIRE(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 

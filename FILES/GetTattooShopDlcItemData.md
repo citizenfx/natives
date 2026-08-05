@@ -2,6 +2,7 @@
 ns: FILES
 aliases: ["0xFF56381874F82086","_GET_TATTOO_COLLECTION_DATA"]
 ---
+
 ## GET_TATTOO_SHOP_DLC_ITEM_DATA
 
 ```c
@@ -12,6 +13,7 @@ BOOL GET_TATTOO_SHOP_DLC_ITEM_DATA(int characterType, int decorationIndex, Any* 
 Returns data that adheres to the tattoo shop item data that is used in shop_tattoo.meta
 
 Character types:
+
 ```c
 enum eTattooFaction
 {
@@ -24,6 +26,7 @@ enum eTattooFaction
 ```
 
 Returned struct properties:
+
 ```c
 struct sTattooShopItemValues
 {
@@ -46,16 +49,18 @@ struct sTattooShopItemValues
 };
 ```
 
-
 ## Parameters
+
 * **characterType**: Which character to get the tattoo data for (Refer to `eTattooFaction` above).
 * **decorationIndex**: Tattoo index, value between 0 and [GET_NUM_TATTOO_SHOP_DLC_ITEMS](#_0x278F76C3B0A8F109).
 * **outComponent**: The referenced struct.
 
 ## Return value
+
 A bool indicating that the tattoo data exists in the files.
 
 ## Examples
+
 ```lua
 local function TattooBlobToTable(blob)
     local LockHash = string.unpack('<i4', blob, 1) & 0xFFFFFFFF -- uint (hash)
@@ -92,6 +97,7 @@ for i = 0, numberOfTattoos - 1 do
 	-- Do stuff with your tattoo data
 end
 ```
+
 ```js
 const characterType = 4; // MPFemale.
 const tattooIndex = 0; // Value between 0 and GetNumDecorations(characterType).

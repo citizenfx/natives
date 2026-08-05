@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_TEAM
 
 ```c
@@ -11,5 +12,6 @@ void SET_PLAYER_TEAM(Player player, int team);
 Set the player's current team.
 
 ## Parameters
+
 * **player**: The player index.
 * **team**: 

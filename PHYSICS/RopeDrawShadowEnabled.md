@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## ROPE_DRAW_SHADOW_ENABLED
 
 ```c
@@ -8,7 +9,7 @@ ns: PHYSICS
 void ROPE_DRAW_SHADOW_ENABLED(int* ropeId, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ropeId**: 
 * **toggle**: 

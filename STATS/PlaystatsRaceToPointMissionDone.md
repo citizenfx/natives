@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0xADDD1C754E2E2914","_PLAYSTATS_RACE_TO_POINT"]
 ---
+
 ## PLAYSTATS_RACE_TO_POINT_MISSION_DONE
 
 ```c
@@ -19,6 +20,7 @@ NativeDB Removed Parameter 10: Any p9
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

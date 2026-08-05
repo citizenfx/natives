@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## ASSISTED_MOVEMENT_REMOVE_ROUTE
 
 ```c
@@ -8,6 +9,6 @@ ns: TASK
 void ASSISTED_MOVEMENT_REMOVE_ROUTE(char* route);
 ```
 
-
 ## Parameters
+
 * **route**: 

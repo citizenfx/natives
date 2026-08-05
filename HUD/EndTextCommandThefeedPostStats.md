@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x2B7E9A4EAAA93C89", "_SET_NOTIFICATION_MESSAGE_2"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_STATS
 
 ```c
@@ -11,14 +12,12 @@ int END_TEXT_COMMAND_THEFEED_POST_STATS(char* statTitle, int iconEnum, BOOL step
 
 [List of picture names](https://pastebin.com/XdpJVbHz)
 
-
 Example result:
-
 
 ![](https://i.imgur.com/eyXFAyN.png)
 
-
 ## Parameters
+
 * **statTitle**: 
 * **iconEnum**: 
 * **stepVal**: 
@@ -32,6 +31,7 @@ Example result:
 The notification handle.
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     -- Get the ped headshot image.

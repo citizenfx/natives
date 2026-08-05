@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_AIM_GUN_SCRIPTED_WITH_TARGET
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_AIM_GUN_SCRIPTED_WITH_TARGET(Ped ped, Ped targetPed, float x, float y, float z, cs_type(Any) Hash iGunTaskType, BOOL bDisableBlockingClip, BOOL bForceAim);
 ```
 
-
 ## Parameters
+
 * **ped**:
 * **targetPed**:
 * **x**:

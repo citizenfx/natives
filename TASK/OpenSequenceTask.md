@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## OPEN_SEQUENCE_TASK
 
 ```c
@@ -9,15 +10,17 @@ cs_type(Any) void OPEN_SEQUENCE_TASK(int* taskSequenceId);
 ```
 
 ### NOTE
+
 If this returns 0 that means it failed to get a sequence id.
 
 If you fail to call [`CLOSE_SEQUENCE_TASK`](#_0x39E72BC99E6360CB) and [`CLEAR_SEQUENCE_TASK`](#_0x3841422E9C488D8C) the sequence system can get stuck in a broken state until you restart your client.
 
-
 ## Parameters
+
 * **taskSequenceId**: The reference to bind to, in Lua/JS this will be returned as a value
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     local animDict = 'timetable@ron@ig_5_p3'

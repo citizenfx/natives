@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## IS_MODEL_A_VEHICLE
 
 ```c
@@ -13,6 +14,7 @@ Returns whether the specified model represents a vehicle.
 ```
 
 ## Parameters
+
 * **model**: 
 
 ## Return value

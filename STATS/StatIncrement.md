@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_INCREMENT
 
 ```c
@@ -8,7 +9,7 @@ ns: STATS
 void STAT_INCREMENT(Hash statName, float value);
 ```
 
-
 ## Parameters
+
 * **statName**: 
 * **value**: 

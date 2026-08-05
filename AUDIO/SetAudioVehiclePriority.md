@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_AUDIO_VEHICLE_PRIORITY
 
 ```c
@@ -19,7 +20,6 @@ from dropping when the vehicle is not within the view frustrum.
 There is a hard limit of 5 simulataneous granular cars (including the player) so we are quite limited on the number
 we can play at once, so setting vehicles to max priority will reduce the number of engines availble for regular NPC vehicles
 
-
 ```c
 enum eAudVehiclePriority {
 	AUDIO_VEHICLE_PRIORITY_NORMAL = 0,
@@ -29,7 +29,7 @@ enum eAudVehiclePriority {
 }
 ```
 
-
 ## Parameters
+
 * **vehicle**:
 * **priority**:

@@ -2,6 +2,7 @@
 ns: SCRIPT
 aliases: ["_GET_NUMBER_OF_INSTANCES_OF_STREAMED_SCRIPT","_GET_NUMBER_OF_INSTANCES_OF_SCRIPT_WITH_NAME_HASH"]
 ---
+
 ## _GET_NUMBER_OF_REFERENCES_OF_SCRIPT_WITH_NAME_HASH
 
 ```c
@@ -18,6 +19,7 @@ return v3;
 ```
 
 ## Parameters
+
 * **scriptHash**: 
 
 ## Return value

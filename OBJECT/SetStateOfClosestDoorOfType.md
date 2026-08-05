@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## SET_STATE_OF_CLOSEST_DOOR_OF_TYPE
 
 ```c
@@ -22,6 +23,7 @@ get door info: pastebin.com/i14rbekD
 ```
 
 ## Parameters
+
 * **type**: 
 * **x**: 
 * **y**: 

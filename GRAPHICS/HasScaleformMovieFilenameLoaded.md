@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x0C1C5D756FB5F337","_HAS_NAMED_SCALEFORM_MOVIE_LOADED"]
 ---
+
 ## HAS_SCALEFORM_MOVIE_FILENAME_LOADED
 
 ```c
@@ -18,6 +19,7 @@ Only values used in the scripts are:
 ```
 
 ## Parameters
+
 * **scaleformName**: 
 
 ## Return value

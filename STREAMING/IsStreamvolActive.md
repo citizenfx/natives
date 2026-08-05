@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xBC9823AB80A3DCAC"]
 ---
+
 ## IS_STREAMVOL_ACTIVE
 
 ```c

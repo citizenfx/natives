@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_WIDESCREEN_FORMAT
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void SET_WIDESCREEN_FORMAT(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

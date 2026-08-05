@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## HAS_PED_GOT_WEAPON
 
 ```c
@@ -14,6 +15,7 @@ Bool does not check if the weapon is current equipped, unfortunately.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 * **p2**: 

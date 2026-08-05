@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## _0xAABD62873FFB1A33
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

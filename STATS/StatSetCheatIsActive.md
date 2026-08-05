@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x047CBED6F6F8B63C"]
 ---
+
 ## STAT_SET_CHEAT_IS_ACTIVE
 
 ```c

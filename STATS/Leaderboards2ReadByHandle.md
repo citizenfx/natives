@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS2_READ_BY_HANDLE
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL LEADERBOARDS2_READ_BY_HANDLE(Any* p0, Any* p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_SEETHROUGH
 
 ```c
@@ -13,4 +14,5 @@ Toggles Heatvision on/off.
 ```
 
 ## Parameters
+
 * **toggle**: 

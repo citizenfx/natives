@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_ACTIVE
 
 ```c
@@ -13,5 +14,6 @@ Set camera as active/inactive.
 ```
 
 ## Parameters
+
 * **cam**: 
 * **active**: 

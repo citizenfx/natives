@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_DO_TRANSITION_QUICKMATCH_WITH_GROUP
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Added Parameter 8: Any p7
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

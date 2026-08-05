@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xCA78CFA0366592FE","_DISPLAY_ONSCREEN_KEYBOARD_2"]
 ---
+
 ## DISPLAY_ONSCREEN_KEYBOARD_WITH_LONGER_INITIAL_STRING
 
 ```c
@@ -12,6 +13,7 @@ void DISPLAY_ONSCREEN_KEYBOARD_WITH_LONGER_INITIAL_STRING(int keyboardType, char
 Displays the text input box with support for input with 500 characters.
 
 ## Parameters
+
 * **keyboardType**: See [`DISPLAY_ONSCREEN_KEYBOARD`](#_0x00DC833F2568DBF6)
 * **windowTitle**: Text label of the window title.
 * **description**: Unused on PC.

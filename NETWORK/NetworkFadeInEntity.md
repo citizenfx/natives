@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_FADE_IN_ENTITY
 
 ```c
@@ -13,10 +14,11 @@ Fade the given entity back in, usually used after the entity has been faded out 
 When used on a entity which isn't invisible or faded out then the native will still work, it will just instanly make the ped invisible before fading in.
 
 **Additional Parameters**:
+
 * **flash**: If set to true the entity will flash while fading in.
 
-
 ## Parameters
+
 * **entity**: The entity to fade in
 * **bNetwork**: When set to true the fade in will be networked.
 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_LIVERY
 
 ```c
@@ -9,5 +10,6 @@ void SET_VEHICLE_LIVERY(Vehicle vehicle, int livery);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **livery**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_IS_VEHICLE_SHUNT_BOOST_ACTIVE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **vehicle**:

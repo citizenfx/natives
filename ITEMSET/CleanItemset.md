@@ -1,6 +1,7 @@
 ---
 ns: ITEMSET
 ---
+
 ## CLEAN_ITEMSET
 
 ```c
@@ -8,6 +9,6 @@ ns: ITEMSET
 void CLEAN_ITEMSET(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

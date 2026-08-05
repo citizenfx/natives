@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## IS_INTERIOR_DISABLED
 
 ```c
@@ -8,8 +9,8 @@ ns: INTERIOR
 BOOL IS_INTERIOR_DISABLED(int interior);
 ```
 
-
 ## Parameters
+
 * **interior**: 
 
 ## Return value

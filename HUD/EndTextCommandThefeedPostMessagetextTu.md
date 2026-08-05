@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x1E6611149DB3DB6B","_SET_NOTIFICATION_MESSAGE_4"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT_TU
 
 ```c
@@ -19,8 +20,8 @@ Example result:
 
 ![](https://i.imgur.com/Qrf486G.png)
 
-
 ## Parameters
+
 * **picTxd**: 
 * **picTxn**: 
 * **flash**: 

@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## GET_CGOFFSET
 
 ```c
@@ -8,8 +9,8 @@ ns: PHYSICS
 Vector3 GET_CGOFFSET(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

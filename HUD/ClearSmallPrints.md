@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## CLEAR_SMALL_PRINTS
 
 ```c

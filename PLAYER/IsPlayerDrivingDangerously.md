@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["0xF10B44FD479D69F3"]
 ---
+
 ## _IS_PLAYER_DRIVING_DANGEROUSLY
 
 ```c
@@ -24,8 +25,10 @@ enum eViolationType {
 Used solely in "Al Di Napoli" with type 2 for a voiceline.
 
 ## Parameters
+
 * **player**: Player ID
 * **type**: Refer to `eViolationType`.
 
 ## Return value
+
 Returns true if the player is performing the `type` traffic violation.

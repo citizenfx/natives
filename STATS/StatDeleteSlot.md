@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_DELETE_SLOT
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 Any STAT_DELETE_SLOT(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_NAME_TO_PLAYER_NAME
 
 ```c
@@ -8,7 +9,7 @@ ns: HUD
 void SET_BLIP_NAME_TO_PLAYER_NAME(Blip blip, Player player);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 * **player**: 

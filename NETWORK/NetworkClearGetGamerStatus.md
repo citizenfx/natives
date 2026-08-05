@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x86E0660E4F5C956D"]
 ---
+
 ## NETWORK_CLEAR_GET_GAMER_STATUS
 
 ```c

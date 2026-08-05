@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["_GET_GAMEPLAY_CAM_ROT_2"]
 ---
+
 ## GET_FINAL_RENDERED_CAM_ROT
 
 ```c
@@ -10,6 +11,7 @@ Vector3 GET_FINAL_RENDERED_CAM_ROT(int rotationOrder);
 ```
 
 ## Parameters
+
 * **rotationOrder**: 
 
 ## Return value

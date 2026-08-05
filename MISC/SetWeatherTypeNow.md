@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_WEATHER_TYPE_NOW
 
 ```c
@@ -17,6 +18,7 @@ NativeDB Introduced: v323
 ```
 
 **Weather Types:**
+
 - CLEAR
 - EXTRASUNNY
 - CLOUDS
@@ -36,4 +38,5 @@ NativeDB Introduced: v323
 - SNOW_HALLOWEEN
 
 ## Parameters
+
 * **weatherType**: The weather type to set. This should be one of the predefined weather type strings.

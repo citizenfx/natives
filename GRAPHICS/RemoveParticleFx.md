@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## REMOVE_PARTICLE_FX
 
 ```c
@@ -8,7 +9,7 @@ ns: GRAPHICS
 void REMOVE_PARTICLE_FX(int ptfxHandle, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **ptfxHandle**: 
 * **p1**: 

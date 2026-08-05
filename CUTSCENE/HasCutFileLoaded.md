@@ -2,6 +2,7 @@
 ns: CUTSCENE
 aliases: ["0xA1C996C2A744262E"]
 ---
+
 ## HAS_CUT_FILE_LOADED
 
 ```c
@@ -14,6 +15,7 @@ Simply checks if the cutscene has loaded and doesn't check via CutSceneManager a
 ```
 
 ## Parameters
+
 * **cutsceneName**: 
 
 ## Return value

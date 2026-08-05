@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_PC_VERSION
 
 ```c
@@ -9,4 +10,5 @@ BOOL IS_PC_VERSION();
 ```
 
 ## Return value
+
 Hard-coded to always return 1.

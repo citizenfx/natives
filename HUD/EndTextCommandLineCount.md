@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x9040DFB09BE75706","_GET_TEXT_SCREEN_LINE_COUNT","_END_TEXT_COMMAND_GET_LINE_COUNT"]
 ---
+
 ## _END_TEXT_COMMAND_LINE_COUNT
 
 ```c
@@ -16,6 +17,7 @@ Must use 0x521FB041D93DD0E4 for setting up
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 

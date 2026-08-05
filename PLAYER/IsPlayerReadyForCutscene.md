@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_READY_FOR_CUTSCENE
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL IS_PLAYER_READY_FOR_CUTSCENE(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

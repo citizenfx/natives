@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0xDC6F8601FAF2E893"]
 ---
+
 ## SET_WAIT_FOR_COLLISIONS_BEFORE_PROBE
 
 ```c
@@ -18,5 +19,6 @@ set_entity_invincible(uParam0, 1);
 ```
 
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

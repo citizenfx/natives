@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## ADD_NAVMESH_BLOCKING_OBJECT
 
 ```c
@@ -28,6 +29,7 @@ enum eBlockingObjectFlags {
 ```
 
 ## Parameters
+
 * **x**: The x coordinate to create the block on.
 * **y**: The y coordinate.
 * **z**: The z coordinate. 

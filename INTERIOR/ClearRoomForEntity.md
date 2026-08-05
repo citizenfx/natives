@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## CLEAR_ROOM_FOR_ENTITY
 
 ```c
@@ -8,6 +9,6 @@ ns: INTERIOR
 void CLEAR_ROOM_FOR_ENTITY(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 

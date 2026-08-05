@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x597F8DBA9B206FC7"]
 ---
+
 ## UGC_GET_CREATOR_NUM
 
 ```c

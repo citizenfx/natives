@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_IN_ANGLED_AREA
 
 ```c
@@ -13,6 +14,7 @@ p10 is some entity flag check, also used in [`IS_ENTITY_AT_ENTITY`](#_0x751B70C3
 See [`IS_POINT_IN_ANGLED_AREA`](#_0x2A70BAE8883E4C81) for the definition of an angled area.
 
 ## Parameters
+
 * **entity**: 
 * **x1**: X dimension of the angled area 'origin'
 * **y1**: Y dimension of the angled area 'origin'

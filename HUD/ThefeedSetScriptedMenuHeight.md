@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x55598D21339CB998","_CLEAR_NOTIFICATIONS_POS"]
 ---
+
 ## THEFEED_SET_SCRIPTED_MENU_HEIGHT
 
 ```c
@@ -10,4 +11,5 @@ void THEFEED_SET_SCRIPTED_MENU_HEIGHT(float pos);
 ```
 
 ## Parameters
+
 * **pos**: 

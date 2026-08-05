@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## IS_ENTITY_FOCUS
 
 ```c
@@ -8,8 +9,8 @@ ns: STREAMING
 BOOL IS_ENTITY_FOCUS(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

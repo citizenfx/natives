@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x97DD4C5944CC2E6A","_NETWORK_OVERRIDE_SEND_RESTRICTIONS"]
 ---
+
 ## NETWORK_OVERRIDE_SEND_RESTRICTIONS
 
 ```c
@@ -15,5 +16,6 @@ This is used alongside the native,
 ```
 
 ## Parameters
+
 * **player**: 
 * **toggle**: 

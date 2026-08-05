@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_HAS_SYNCED_DATA
 
 ```c
@@ -8,8 +9,8 @@ ns: APP
 BOOL APP_HAS_SYNCED_DATA(char* appName);
 ```
 
-
 ## Parameters
+
 * **appName**: 
 
 ## Return value

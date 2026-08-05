@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0xF9C1681347C8BD15"]
 ---
+
 ## FIX_OBJECT_FRAGMENT
 
 ```c
@@ -18,11 +19,12 @@ The native should be executed after detaching the object from its parent entity 
 
 Example given down below.
 
-
 ## Parameters
+
 * **object**: The object to fix fragments for (a handle should be passed).
 
 ## Examples
+
 ```lua
 RegisterCommand("fixobject", function(source, args, rawCommand)
     -- prop_flag_ls does not get teleported after being attached to the player

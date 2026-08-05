@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_HUD_COMPONENT_POSITION
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 void SET_HUD_COMPONENT_POSITION(int id, float x, float y);
 ```
 
-
 ## Parameters
+
 * **id**: 
 * **x**: 
 * **y**: 

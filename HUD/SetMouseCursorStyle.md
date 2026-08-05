@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x8DB8CFFD58B62552","_SET_CURSOR_SPRITE", "_SET_MOUSE_CURSOR_SPRITE"]
 ---
+
 ## SET_MOUSE_CURSOR_STYLE
 
 ```c
@@ -29,4 +30,5 @@ enum eMousePointerStyle {
 ```
 
 ## Parameters
+
 * **style**: Which sprite to change to, see declared enum `eMousePointerStyle`.

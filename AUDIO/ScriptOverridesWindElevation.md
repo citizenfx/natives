@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x70B8EC8FC108A634"]
 ---
+
 ## SCRIPT_OVERRIDES_WIND_ELEVATION
 
 ```c
@@ -12,5 +13,6 @@ void SCRIPT_OVERRIDES_WIND_ELEVATION(BOOL override, cs_type(Any) Hash windElevat
 Overrides wind elevation sounds
 
 ## Parameters
+
 * **override**:
 * **windElevationHashName**:

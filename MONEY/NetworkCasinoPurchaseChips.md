@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_CASINO_PURCHASE_CHIPS
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

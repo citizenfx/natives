@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xCEF214315D276FD1","_SET_IS_IN_TOURNAMENT"]
 ---
+
 ## FLAG_PLAYER_CONTEXT_IN_TOURNAMENT
 
 ```c
@@ -10,4 +11,5 @@ void FLAG_PLAYER_CONTEXT_IN_TOURNAMENT(BOOL toggle);
 ```
 
 ## Parameters
+
 * **toggle**: 

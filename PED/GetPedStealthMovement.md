@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_STEALTH_MOVEMENT
 
 ```c
@@ -13,6 +14,7 @@ Returns whether the entity is in stealth mode
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

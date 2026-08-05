@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_CLEAR_SLOT_FOR_RELOAD
 
 ```c
@@ -16,6 +17,7 @@ for (v_2 = 0; v_2 <= 4; v_2 += 1) {
 ```
 
 ## Parameters
+
 * **statSlot**: 
 
 ## Return value

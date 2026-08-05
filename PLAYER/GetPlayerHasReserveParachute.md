@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_HAS_RESERVE_PARACHUTE
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL GET_PLAYER_HAS_RESERVE_PARACHUTE(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

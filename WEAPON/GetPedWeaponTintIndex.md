@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_PED_WEAPON_TINT_INDEX
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 int GET_PED_WEAPON_TINT_INDEX(Ped ped, Hash weaponHash);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 

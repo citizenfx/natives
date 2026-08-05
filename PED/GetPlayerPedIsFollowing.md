@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PLAYER_PED_IS_FOLLOWING
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 Player GET_PLAYER_PED_IS_FOLLOWING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

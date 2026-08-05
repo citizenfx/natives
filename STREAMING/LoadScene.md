@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## LOAD_SCENE
 
 ```c
@@ -8,8 +9,8 @@ ns: STREAMING
 void LOAD_SCENE(float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

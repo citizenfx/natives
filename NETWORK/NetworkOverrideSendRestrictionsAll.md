@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x57B192B4D4AD23D5","_NETWORK_CHAT_MUTE"]
 ---
+
 ## NETWORK_OVERRIDE_SEND_RESTRICTIONS_ALL
 
 ```c
@@ -10,4 +11,5 @@ void NETWORK_OVERRIDE_SEND_RESTRICTIONS_ALL(BOOL toggle);
 ```
 
 ## Parameters
+
 * **toggle**: 

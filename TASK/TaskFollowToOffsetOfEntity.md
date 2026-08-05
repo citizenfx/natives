@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_FOLLOW_TO_OFFSET_OF_ENTITY
 
 ```c
@@ -15,6 +16,7 @@ p8 always 1
 ```
 
 ## Parameters
+
 * **ped**: 
 * **entity**: 
 * **offsetX**: 

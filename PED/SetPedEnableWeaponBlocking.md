@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ENABLE_WEAPON_BLOCKING
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_PED_ENABLE_WEAPON_BLOCKING(Ped ped, BOOL toggle);
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 
 

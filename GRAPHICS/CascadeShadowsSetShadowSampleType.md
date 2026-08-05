@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xB11D94BC55F41932","_CASCADESHADOWS_SET_TYPE"]
 ---
+
 ## CASCADE_SHADOWS_SET_SHADOW_SAMPLE_TYPE
 
 ```c
@@ -36,4 +37,5 @@ Possible values:
 ```
 
 ## Parameters
+
 * **type**: 

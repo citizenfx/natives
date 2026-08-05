@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## CLEAR_AREA_OF_PEDS
 
 ```c
@@ -11,12 +12,14 @@ void CLEAR_AREA_OF_PEDS(float x, float y, float z, float radius, cs_type(int) BO
 Clears an area of peds at the given coordinates and radius.
 
 ## Examples
+
 ```lua
 -- Clear the area, do also create an event
 ClearAreaOfPeds(0.0, 0.0, 0.0, 10000.0, true)
 ```
 
 ## Parameters
+
 * **x**: The x coordinate of where to clear peds.
 * **y**: The y coordinate of where to clear peds.
 * **z**: The z coordinate of where to clear peds.

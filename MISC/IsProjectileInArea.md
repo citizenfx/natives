@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_PROJECTILE_IN_AREA
 
 ```c
@@ -14,6 +15,7 @@ ownedByPlayer = only projectiles fired by the player will be detected.
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_DISPATCH_TIME_BETWEEN_SPAWN_ATTEMPTS
 
 ```c
@@ -8,7 +9,7 @@ ns: MISC
 void SET_DISPATCH_TIME_BETWEEN_SPAWN_ATTEMPTS(Any p0, float p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

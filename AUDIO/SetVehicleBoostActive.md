@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_VEHICLE_BOOST_ACTIVE
 
 ```c
@@ -15,5 +16,6 @@ Will give a boost-soundeffect.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

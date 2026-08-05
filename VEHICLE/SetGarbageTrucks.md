@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_GARBAGE_TRUCKS
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_GARBAGE_TRUCKS(BOOL toggle);
 ```
 
 ## Parameters
+
 * **toggle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## PED_HAS_USE_SCENARIO_TASK
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL PED_HAS_USE_SCENARIO_TASK(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

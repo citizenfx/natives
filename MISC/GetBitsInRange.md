@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_BITS_IN_RANGE
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 int GET_BITS_IN_RANGE(int var, int rangeStart, int rangeEnd);
 ```
 
-
 ## Parameters
+
 * **var**: 
 * **rangeStart**: 
 * **rangeEnd**: 

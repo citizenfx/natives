@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_HORN_ACTIVE
 
 ```c
@@ -9,7 +10,9 @@ BOOL IS_HORN_ACTIVE(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**:
 
 ## Return value
+
 Returns true if the vehicle is currently playing a horn sound

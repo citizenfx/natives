@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAN_EVASIVE_DIVE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_CAN_EVASIVE_DIVE(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

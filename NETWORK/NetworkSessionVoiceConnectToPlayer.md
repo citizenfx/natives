@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xABD5E88B8A2D3DB2","_NETWORK_VOICE_CONNECT_TO_PLAYER"]
 ---
+
 ## NETWORK_SESSION_VOICE_CONNECT_TO_PLAYER
 
 ```c
@@ -28,4 +29,5 @@ Contains string "NETWORK_VOICE_CONNECT_TO_PLAYER" in ida
 ```
 
 ## Parameters
+
 * **globalPtr**: 

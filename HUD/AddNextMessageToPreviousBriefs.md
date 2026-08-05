@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## ADD_NEXT_MESSAGE_TO_PREVIOUS_BRIEFS
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void ADD_NEXT_MESSAGE_TO_PREVIOUS_BRIEFS(BOOL addToBrief);
 ```
 
-
 ## Parameters
+
 * **addToBrief**: Toggles if the next help message will be shown in Pause Menu > Info > Help.

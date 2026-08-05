@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_STAY_IN_VEHICLE_WHEN_JACKED
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_STAY_IN_VEHICLE_WHEN_JACKED(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

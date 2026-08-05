@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## GET_TEXTURE_RESOLUTION
 
 ```c
@@ -14,6 +15,7 @@ Note: Most texture resolutions are doubled compared to the console version of th
 ```
 
 ## Parameters
+
 * **textureDict**: 
 * **textureName**: 
 

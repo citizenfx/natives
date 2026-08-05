@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REMOVE_PED_HELMET
 
 ```c
@@ -11,5 +12,6 @@ void REMOVE_PED_HELMET(Ped ped, BOOL instantly);
 Remove a helmet from a ped
 
 ## Parameters
+
 * **ped**: Ped index.
 * **instantly**: Force to remove.

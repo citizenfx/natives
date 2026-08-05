@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_FAKE_WANTED_LEVEL
 
 ```c
@@ -14,4 +15,5 @@ Max is 6, anything above this makes it just 6. Also the mini-map gets the red & 
 ```
 
 ## Parameters
+
 * **fakeWantedLevel**: 

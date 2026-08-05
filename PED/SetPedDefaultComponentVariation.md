@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_DEFAULT_COMPONENT_VARIATION
 
 ```c
@@ -13,4 +14,5 @@ Sets Ped Default Clothes
 ```
 
 ## Parameters
+
 * **ped**: 

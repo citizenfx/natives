@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_PLAYER_LOUDNESS
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 float NETWORK_GET_PLAYER_LOUDNESS(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

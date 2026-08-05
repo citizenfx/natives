@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_RENDER_ID
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void SET_TEXT_RENDER_ID(int renderId);
 ```
 
-
 ## Parameters
+
 * **renderId**: 

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_BLIP_INFO_ID_COORD
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 Vector3 GET_BLIP_INFO_ID_COORD(Blip blip);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 
 ## Return value

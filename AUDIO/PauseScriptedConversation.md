@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PAUSE_SCRIPTED_CONVERSATION
 
 ```c
@@ -11,4 +12,5 @@ void PAUSE_SCRIPTED_CONVERSATION(BOOL finishCurrentLine);
 To resume the conversation use [RESTART_SCRIPTED_CONVERSATION](#_0x9AEB285D1818C9AC)
 
 ## Parameters
+
 * **finishCurrentLine**:

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xA67C35C56EB1BD9D"]
 ---
+
 ## BEGIN_TAKE_HIGH_QUALITY_PHOTO
 
 ```c

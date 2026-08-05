@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## PLAYER_DETACH_VIRTUAL_BOUND
 
 ```c

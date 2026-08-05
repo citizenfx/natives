@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## REMOVE_WEAPON_COMPONENT_FROM_WEAPON_OBJECT
 
 ```c
@@ -8,7 +9,7 @@ ns: WEAPON
 void REMOVE_WEAPON_COMPONENT_FROM_WEAPON_OBJECT(Object weaponObject, cs_type(Any) Hash addonHash);
 ```
 
-
 ## Parameters
+
 * **weaponObject**: 
 * **addonHash**: 

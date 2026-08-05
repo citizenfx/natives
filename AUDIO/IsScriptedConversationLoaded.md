@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_SCRIPTED_CONVERSATION_LOADED
 
 ```c
@@ -9,4 +10,5 @@ BOOL IS_SCRIPTED_CONVERSATION_LOADED();
 ```
 
 ## Return value
+
 Returns true if the first batch of lines for the currently requested conversation have loaded successfully.

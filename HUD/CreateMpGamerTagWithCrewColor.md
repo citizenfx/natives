@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x6DD05E9D83EFA4C9","_CREATE_MP_GAMER_TAG_COLOR","_SET_MP_GAMER_TAG_COLOR","_CREATE_MP_GAMER_TAG_FOR_NET_PLAYER"]
 ---
+
 ## CREATE_MP_GAMER_TAG_WITH_CREW_COLOR
 
 ```c
@@ -15,8 +16,8 @@ After the gamer tag is created, all components will be set as invisible. Use [SE
 
 To create a gamer tag for a ped that is not a player, see [CREATE_FAKE_MP_GAMER_TAG](#_0xBFEFE3321A3F5015).
 
-
 ## Parameters
+
 * **player**: The local player ID to assign the gamer tag to.
 * **username**: The name displayed on the gamer tag.
 * **crewIsPrivate**: If the crew is private. Public crews have a pointed end cap, private crews do not.
@@ -27,8 +28,8 @@ To create a gamer tag for a ped that is not a player, see [CREATE_FAKE_MP_GAMER_
 * **crewG**: Green component of the crew colour.
 * **crewB**: Blue component of the crew colour.
 
-
 ## Examples
+
 ```lua
 local playerId = PlayerId() -- you can use any local player ID here
 

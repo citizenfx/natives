@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DAMAGE
 
 ```c
@@ -13,6 +14,7 @@ Radius of effect damage applied in a sphere at impact location
 When `focusOnModel` set to `true`, the damage sphere will travel towards the vehicle from the given point, thus guaranteeing an impact
 
 ## Parameters
+
 * **vehicle**: 
 * **xOffset**: 
 * **yOffset**: 

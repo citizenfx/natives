@@ -1,6 +1,7 @@
 ---
 ns: CLOCK
 ---
+
 ## GET_LOCAL_TIME
 
 ```c
@@ -22,6 +23,7 @@ TIME::GET_LOCAL_TIME(&year, &month, &day, &hour, &minute, &second);
 ```
 
 ## Parameters
+
 * **year**: 
 * **month**: 
 * **day**: 

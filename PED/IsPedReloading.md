@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_RELOADING
 
 ```c
@@ -13,6 +14,7 @@ Returns whether the specified ped is reloading.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

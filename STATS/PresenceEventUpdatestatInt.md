@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x11FF1C80276097ED", "_UPDATE_STAT_INT"]
 ---
+
 ## PRESENCE_EVENT_UPDATESTAT_INT
 
 ```c
@@ -10,6 +11,7 @@ void PRESENCE_EVENT_UPDATESTAT_INT(cs_type(charPtr) Hash statHash, int value, in
 ```
 
 ## Parameters
+
 * **statHash**: 
 * **value**: 
 * **p2**: 

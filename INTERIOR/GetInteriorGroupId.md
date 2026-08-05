@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## GET_INTERIOR_GROUP_ID
 
 ```c
@@ -13,6 +14,7 @@ Returns the group ID of the specified interior. For example, regular interiors h
 ```
 
 ## Parameters
+
 * **interior**: 
 
 ## Return value

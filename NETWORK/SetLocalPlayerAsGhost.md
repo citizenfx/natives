@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _SET_LOCAL_PLAYER_AS_GHOST
 
 ```c
@@ -17,4 +18,5 @@ NativeDB Added Parameter 2: BOOL p1
 ```
 
 ## Parameters
+
 * **toggle**: 

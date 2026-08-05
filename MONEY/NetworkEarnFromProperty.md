@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_EARN_FROM_PROPERTY
 
 ```c
@@ -8,7 +9,7 @@ ns: MONEY
 void NETWORK_EARN_FROM_PROPERTY(int amount, Hash propertyName);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 * **propertyName**: 

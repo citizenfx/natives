@@ -1,6 +1,7 @@
 ---
 ns: ITEMSET
 ---
+
 ## GET_INDEXED_ITEM_IN_ITEMSET
 
 ```c
@@ -8,8 +9,8 @@ ns: ITEMSET
 Any GET_INDEXED_ITEM_IN_ITEMSET(Any p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

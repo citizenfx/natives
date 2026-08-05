@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xE1C8709406F2C41C"]
 ---
+
 ## RESET_PAUSED_RENDERPHASES
 
 ```c

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x3158C77A7E888AB4","_SET_MP_GAMER_TAG_HEALTH_BAR_COLOR"]
 ---
+
 ## SET_MP_GAMER_TAG_HEALTH_BAR_COLOUR
 
 ```c
@@ -12,10 +13,12 @@ void SET_MP_GAMER_TAG_HEALTH_BAR_COLOUR(int gamerTagId, int hudColorIndex);
 Should be enabled as component (2). Has 0 alpha by default.  
 
 ## Parameters
+
 * **gamerTagId**: a gamerTagId obtained using  for example: [CREATE_FAKE_MP_GAMER_TAG](#_0xBFEFE3321A3F5015)
 * **hudColorIndex**: a hud color index, see the full list here: [link](https://docs.fivem.net/docs/game-references/hud-colors/)
 
 ## Examples
+
 ```lua
 local playerPed = PlayerPedId() --get our players ped
 local playerName = GetPlayerName(PlayerId()) --get our players name

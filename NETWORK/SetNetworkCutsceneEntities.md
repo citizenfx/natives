@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xAAA553E7DD28A457"]
 ---
+
 ## SET_NETWORK_CUTSCENE_ENTITIES
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xAAA553E7DD28A457"]
 void SET_NETWORK_CUTSCENE_ENTITIES(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

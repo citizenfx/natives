@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_PARACHUTE_SMOKE_TRAIL_COLOR
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 void GET_PLAYER_PARACHUTE_SMOKE_TRAIL_COLOR(Player player, int* r, int* g, int* b);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **r**: 
 * **g**: 

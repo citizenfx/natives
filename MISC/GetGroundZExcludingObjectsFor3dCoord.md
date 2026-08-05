@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x9E82F0F362881B29", "_GET_GROUND_Z_FOR_3D_COORD_2"]
 ---
+
 ## GET_GROUND_Z_EXCLUDING_OBJECTS_FOR_3D_COORD
 
 ```c
@@ -20,6 +21,7 @@ NativeDB Introduced: v505
 ```
 
 ## Parameters
+
 * **x**: X-coordinate of the point to check.
 * **y**: Y-coordinate of the point to check.
 * **z**: Z-coordinate of the point to check.
@@ -27,4 +29,5 @@ NativeDB Introduced: v505
 * **waterAsGround**: If set to `true`, water will be included in the check, and its height will be returned if it is higher than the ground level.
 
 ## Return value
+
 Returns `true` if ground (or water, if specified) is found below the given coordinates, otherwise `false`.

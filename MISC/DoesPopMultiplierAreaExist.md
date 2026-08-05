@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x1327E2FE9746BAEE"]
 ---
+
 ## DOES_POP_MULTIPLIER_AREA_EXIST
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x1327E2FE9746BAEE"]
 BOOL DOES_POP_MULTIPLIER_AREA_EXIST(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 
 
 ## Return value

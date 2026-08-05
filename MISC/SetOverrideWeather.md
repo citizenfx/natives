@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_OVERRIDE_WEATHER
 
 ```c
@@ -11,4 +12,5 @@ void SET_OVERRIDE_WEATHER(char* weatherType);
 Refer to [`SET_WEATHER_TYPE_NOW`](#_0x29B487C359E19889) for weather types.
 
 ## Parameters
+
 * **weatherType**: 

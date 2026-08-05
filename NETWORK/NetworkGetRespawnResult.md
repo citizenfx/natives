@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_RESPAWN_RESULT
 
 ```c
@@ -13,6 +14,7 @@ Based on scripts such as in freemode.c how they call their vars vVar and fVar th
 ```
 
 ## Parameters
+
 * **randomInt**: 
 * **coordinates**: 
 * **heading**: 

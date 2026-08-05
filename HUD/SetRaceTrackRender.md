@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x1EAC5F91BCBC5073"]
 ---
+
 ## SET_RACE_TRACK_RENDER
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x1EAC5F91BCBC5073"]
 void SET_RACE_TRACK_RENDER(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

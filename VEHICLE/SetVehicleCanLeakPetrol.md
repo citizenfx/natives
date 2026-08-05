@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x192547247864DFDD"]
 ---
+
 ## SET_VEHICLE_CAN_LEAK_PETROL
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_CAN_LEAK_PETROL(Vehicle vehicle, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

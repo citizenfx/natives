@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_OUTLINE
 
 ```c

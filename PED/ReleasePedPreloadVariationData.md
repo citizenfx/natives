@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x5AAB586FFEC0FD96"]
 ---
+
 ## RELEASE_PED_PRELOAD_VARIATION_DATA
 
 ```c
@@ -10,4 +11,5 @@ void RELEASE_PED_PRELOAD_VARIATION_DATA(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 

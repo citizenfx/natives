@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_DIES_IN_SINKING_VEHICLE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_DIES_IN_SINKING_VEHICLE(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x3DDA37128DD1ACA8"]
 ---
+
 ## SET_GPS_MULTI_ROUTE_RENDER
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x3DDA37128DD1ACA8"]
 void SET_GPS_MULTI_ROUTE_RENDER(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

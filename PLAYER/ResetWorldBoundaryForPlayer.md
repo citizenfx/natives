@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## RESET_WORLD_BOUNDARY_FOR_PLAYER
 
 ```c

@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0xBA52FF538ED2BC71"]
 ---
+
 ## _GET_NGSTAT_BOOL_HASH
 
 ```c
@@ -28,6 +29,7 @@ section - values used in the decompiled scripts:
 ```
 
 ## Parameters
+
 * **index**: 
 * **spStat**: 
 * **charStat**: 

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CLAN_PLAYER_IS_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_CLAN_PLAYER_IS_ACTIVE(int* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x3DBF2DF0AEB7D289"]
 ---
+
 ## NETWORK_GET_PRESENCE_INVITE_FROM_ADMIN
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x3DBF2DF0AEB7D289"]
 BOOL NETWORK_GET_PRESENCE_INVITE_FROM_ADMIN(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

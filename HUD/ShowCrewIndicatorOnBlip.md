@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xDCFB5D4DB8BF367E", "SET_BLIP_CREW"]
 ---
+
 ## SHOW_CREW_INDICATOR_ON_BLIP
 
 ```c
@@ -18,10 +19,12 @@ Preview:
 To toggle the right side of the circle use: [`SHOW_FRIEND_INDICATOR_ON_BLIP`](#_0x23C3EB807312F01A).
 
 ## Parameters
+
 * **blip**: The blip to toggle the half blue circle around the blip on.
 * **toggle**: Enables or disables the half blue circle around the blip (on the left side).
 
 ## Examples
+
 ```lua
 local player = 1 -- make sure this is an actual player, dont just use this example code!
 local blip = GetBlipFromEntity(GetPlayerPed(player))
@@ -32,7 +35,6 @@ ShowCrewIndicatorOnBlip(blip, true)
 -- Set the crew circle color.
 -- hud color 18 seems to be the closest color to the green crew color from GTA:O.
 SetBlipSecondaryColour(blip, GetHudColour(18))
-
 
 -- result: https://i.imgur.com/iZ9tNWl.png
 ```

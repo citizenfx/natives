@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_STREAMED_TEXTURE_DICT_AS_NO_LONGER_NEEDED
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void SET_STREAMED_TEXTURE_DICT_AS_NO_LONGER_NEEDED(char* textureDict);
 ```
 
-
 ## Parameters
+
 * **textureDict**: 

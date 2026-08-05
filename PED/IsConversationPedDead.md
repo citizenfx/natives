@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_CONVERSATION_PED_DEAD
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_CONVERSATION_PED_DEAD(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

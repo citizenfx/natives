@@ -1,6 +1,7 @@
 ---
 ns: MOBILE
 ---
+
 ## GET_MOBILE_PHONE_RENDER_ID
 
 ```c
@@ -8,6 +9,6 @@ ns: MOBILE
 void GET_MOBILE_PHONE_RENDER_ID(int* renderId);
 ```
 
-
 ## Parameters
+
 * **renderId**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_MELEE_TARGET_FOR_PED
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 Ped GET_MELEE_TARGET_FOR_PED(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

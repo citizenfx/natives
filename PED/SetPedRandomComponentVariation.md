@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_RANDOM_COMPONENT_VARIATION
 
 ```c
@@ -13,5 +14,6 @@ p1 is always 0 in R* scripts; and a quick disassembly seems to indicate that p1 
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 

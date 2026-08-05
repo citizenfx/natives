@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## FIX_VEHICLE_WINDOW
 
 ```c
@@ -13,6 +14,7 @@ See eWindowId declared in [`IS_VEHICLE_WINDOW_INTACT`](#_0x46E571A0E20D01F1).
 This function is coded to not work on vehicles of type: `CBike`, `Bmx`, `CBoat`, `CTrain`, and `CSubmarine`.
 
 ## Parameters
+
 * **vehicle**: 
 * **windowIndex**: 
 

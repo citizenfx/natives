@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## WAYPOINT_PLAYBACK_RESUME
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void WAYPOINT_PLAYBACK_RESUME(Any p0, BOOL p1, Any p2, Any p3);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

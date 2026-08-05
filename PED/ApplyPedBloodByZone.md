@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x3311E47B91EDCBBC"]
 ---
+
 ## APPLY_PED_BLOOD_BY_ZONE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x3311E47B91EDCBBC"]
 void APPLY_PED_BLOOD_BY_ZONE(Ped ped, Any p1, float p2, float p3, Any* p4);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 * **p2**: 

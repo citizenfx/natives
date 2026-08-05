@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_GPS_FLASHES
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void SET_GPS_FLASHES(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_BOAT_ANCHOR
 
 ```c
@@ -17,10 +18,12 @@ NativeDB Introduced: v323
 **Note**: You might want to check if you can use your anchor before with [CAN_ANCHOR_BOAT_HERE](#_0x26C10ECBDA5D043B).
 
 ## Parameters
+
 * **boat**: The target boat.
 * **toggle**: Set the anchor state `true` deploys the anchor, false `raises` it.
 
 ## Examples
+
 ```lua
 local boat = GetVehiclePedIsIn(PlayerPedId(), false)
 if not boat or not IsThisModelABoat(GetEntityModel(boat)) then return end

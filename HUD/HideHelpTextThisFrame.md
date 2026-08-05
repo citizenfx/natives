@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HIDE_HELP_TEXT_THIS_FRAME
 
 ```c

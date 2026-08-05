@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_CLIMBING
 
 ```c
@@ -13,6 +14,7 @@ Returns TRUE if the player ('s ped) is climbing at the moment.
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

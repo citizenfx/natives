@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_USING_ACTION_MODE
 
 ```c
@@ -13,6 +14,7 @@ p2 is usually -1 in the scripts. action is either 0 or "DEFAULT_ACTION".
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 * **p2**: 

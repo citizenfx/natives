@@ -14,12 +14,15 @@ gtaforums.com/topic/885580-ped-headshotmugshot-txd/
 ```
 
 ## Parameters
+
 * **ped**: The ped you want to take the "headshot" of.
 
 ## Return value
+
 It returns a Pedheadshot handle, which can be used by natives such as [`GET_PEDHEADSHOT_TXD_STRING`](#_0xDB4EACD4AD0A5D6B)
 
 ## Examples
+
 ```lua
 CreateThread(function()
     -- Get the ped headshot image.

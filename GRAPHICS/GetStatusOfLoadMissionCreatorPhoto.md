@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x1670F8D05056F257"]
 ---
+
 ## GET_STATUS_OF_LOAD_MISSION_CREATOR_PHOTO
 
 ```c
@@ -10,6 +11,7 @@ int GET_STATUS_OF_LOAD_MISSION_CREATOR_PHOTO(char* p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

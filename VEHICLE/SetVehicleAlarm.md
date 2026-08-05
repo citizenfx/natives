@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_ALARM
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void SET_VEHICLE_ALARM(Vehicle vehicle, BOOL state);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **state**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_CLOSEST_PED
 
 ```c
@@ -40,6 +41,7 @@ Note: PED::GET_PED_NEARBY_PEDS works for more peds.
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x1280804F7CFD2D6C"]
 ---
+
 ## CLEAR_PED_PARACHUTE_PACK_VARIATION
 
 ```c
@@ -10,4 +11,5 @@ void CLEAR_PED_PARACHUTE_PACK_VARIATION(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 

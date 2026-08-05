@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_COP_PED_IN_AREA_3D
 
 ```c
@@ -13,6 +14,7 @@ xyz - relative to the world origin.
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xF56DFB7B61BE7276"]
 ---
+
 ## GET_LINE_PLANE_INTERSECTION
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **x1**: The X-coordinate of the first point of the line segment.
 * **y1**: The Y-coordinate of the first point of the line segment.
 * **z1**: The Z-coordinate of the first point of the line segment. Together, `x1`, `y1`, and `z1` define the starting point of the line segment.
@@ -31,9 +33,11 @@ NativeDB Introduced: v323
 * **intersectionParameter**: A pointer to a float. This parameter is used to return the value of `t` at which the line segment intersects the plane. The value of `t` is a scalar multiplier that can be used to calculate the exact intersection point on the line segment. If the line does not intersect the plane, the value of `t` is not meaningful.
 
 ## Return value
+
 Returns `true` if the line segment intersects the plane, in which case the `intersectionParameter` will contain the intersection point's parameter value. Returns `false` if there is no intersection, making the `intersectionParameter` value irrelevant.
 
 ## Examples
+
 ```lua
 -- Define the line segment with start and end points
 local startX, startY, startZ = 100.0, -200.0, 50.0

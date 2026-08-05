@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_IS_ANY_VEHICLE_SEAT_EMPTY"]
 ---
+
 ## ARE_ANY_VEHICLE_SEATS_FREE
 
 ```c
@@ -14,9 +15,11 @@ Dead peds still count as occupying a seat until the body is removed, so a vehicl
 For per-seat queries use [IS_VEHICLE_SEAT_FREE](#_0x22AC59A870E6A669), to find which ped is in a specific seat use [GET_PED_IN_VEHICLE_SEAT](#_0xBB40BBB9B9A067B).
 
 ## Parameters
+
 * **vehicle**: The vehicle handle to check.
 
 ## Return value
+
 Returns `true` when the vehicle has at least one seat with no ped assigned to it. Vehicles with no seats in their model (trailers, prop carriages) or an invalid entity will return `false`.
 
 ## Examples

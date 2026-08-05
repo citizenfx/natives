@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_ON_VEHICLE
 
 ```c
@@ -15,6 +16,7 @@ Return 0 when ped is not on a vehicle.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

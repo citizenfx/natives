@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xF4C8CF9E353AFECA"]
 ---
+
 ## SHAKE_SCRIPT_GLOBAL
 
 ```c
@@ -14,5 +15,6 @@ CAM::SHAKE_SCRIPT_GLOBAL("HAND_SHAKE", 0.2);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 

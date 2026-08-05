@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_EARN_FROM_JOB
 
 ```c
@@ -8,7 +9,7 @@ ns: MONEY
 void NETWORK_EARN_FROM_JOB(int amount, char* p1);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 * **p1**: 

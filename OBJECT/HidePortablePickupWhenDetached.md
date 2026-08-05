@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x867458251D47CCB2", "_HIDE_PICKUP"]
 ---
+
 ## HIDE_PORTABLE_PICKUP_WHEN_DETACHED
 
 ```c
@@ -10,5 +11,6 @@ void HIDE_PORTABLE_PICKUP_WHEN_DETACHED(Pickup pickup, BOOL toggle);
 ```
 
 ## Parameters
+
 * **pickup**: 
 * **toggle**: 

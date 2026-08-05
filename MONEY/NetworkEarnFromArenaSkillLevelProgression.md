@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_ARENA_SKILL_LEVEL_PROGRESSION
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:

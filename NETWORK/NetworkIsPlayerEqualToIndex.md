@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x9DE986FC9A87C474"]
 ---
+
 ## _NETWORK_IS_PLAYER_EQUAL_TO_INDEX
 
 ```c
@@ -14,6 +15,7 @@ NETWORK_ARE_*
 ```
 
 ## Parameters
+
 * **player**: 
 * **index**: 
 

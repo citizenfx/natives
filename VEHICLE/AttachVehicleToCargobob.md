@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## ATTACH_VEHICLE_TO_CARGOBOB
 
 ```c
@@ -9,6 +10,7 @@ void ATTACH_VEHICLE_TO_CARGOBOB(Vehicle cargobob, Vehicle vehicle, int vehicleBo
 ```
 
 ## Parameters
+
 * **cargobob**: The cargobob
 * **vehicle**: The vehicle that will be attached
 * **vehicleBoneIndex**: A Vehicle bone the hook/magnet should attach to or -1 for none/default [GET_ENTITY_BONE_INDEX_BY_NAME](#_0xFB71170B7E76ACBA)
@@ -16,8 +18,8 @@ void ATTACH_VEHICLE_TO_CARGOBOB(Vehicle cargobob, Vehicle vehicle, int vehicleBo
 * **y**: y hook/magnet Offset
 * **z**: z hook/magnet Offset
 
-
 ## Examples
+
 ```lua
 function RequestVehicleModel(modelHash)
     if not IsModelInCdimage(modelHash) then return end

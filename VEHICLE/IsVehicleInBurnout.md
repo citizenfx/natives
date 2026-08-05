@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_IN_BURNOUT
 
 ```c
@@ -17,6 +18,7 @@ Public Function isVehicleInBurnout(vh As Vehicle) As Boolean
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

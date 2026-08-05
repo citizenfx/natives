@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_HURT
 
 ```c
@@ -13,6 +14,7 @@ Returns whether the specified ped is hurt.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_PITCH
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 float GET_ENTITY_PITCH(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

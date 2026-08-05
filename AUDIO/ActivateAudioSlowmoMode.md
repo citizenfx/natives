@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xD01005D2BA2EB778"]
 ---
+
 ## ACTIVATE_AUDIO_SLOWMO_MODE
 
 ```c
@@ -26,4 +27,5 @@ Below is a list of modes and their respective hashes.
 | NIGEL_02_SLOWMO_SETTING     | 0x384689B0         |
 
 ## Parameters
+
 * **mode**: A string indicating the audio slow motion mode to use, *see the table*.

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xBA91D045575699AD"]
 ---
+
 ## GET_IS_BOAT_CAPSIZED
 
 ```c
@@ -12,12 +13,15 @@ BOOL GET_IS_BOAT_CAPSIZED(Vehicle vehicle);
 Checks whether the specified boat vehicle is capsized, meaning it has overturned or is upside down in the water. 
 
 ## Parameters
+
 * **vehicle**: The vehicle to check. This should be a boat-type vehicle.
 
 ## Return value
+
 Returns `true` if the specified boat is capsized, `false` otherwise.
 
 ## Examples
+
 ```lua
 -- This example checks if the player is in a boat and if the boat is capsized.
 

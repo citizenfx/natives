@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xC54A08C85AE4D410"]
 ---
+
 ## WATER_OVERRIDE_SET_STRENGTH
 
 ```c
@@ -17,4 +18,5 @@ This seems to edit the water wave, intensity around your current location.
 ```
 
 ## Parameters
+
 * **strength**: 

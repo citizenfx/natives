@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_SPECIAL_ABILITY_UNLOCKED
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL IS_SPECIAL_ABILITY_UNLOCKED(Hash playerModel);
 ```
 
-
 ## Parameters
+
 * **playerModel**: 
 
 ## Return value

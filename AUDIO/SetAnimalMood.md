@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_ANIMAL_MOOD
 
 ```c
@@ -17,7 +18,7 @@ enum eAudAnimalMood {
 }
 ```
 
-
 ## Parameters
+
 * **animal**:
 * **mood**: Refer to `eAudAnimalMood`

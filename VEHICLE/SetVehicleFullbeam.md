@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_FULLBEAM
 
 ```c
@@ -13,5 +14,6 @@ It switch to highbeam when p1 is set to true.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

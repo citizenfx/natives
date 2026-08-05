@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x03C27E13B42A0E82"]
 ---
+
 ## DOOR_SYSTEM_SET_AUTOMATIC_RATE
 
 ```c
@@ -12,6 +13,7 @@ void DOOR_SYSTEM_SET_AUTOMATIC_RATE(Hash doorHash, float rate, BOOL requestDoor,
 Includes networking check: ownership vs. or the door itself **isn't** networked.
 
 ## Parameters
+
 * **doorHash**: Door system identifier
 * **rate**: 
 * **requestDoor**:  

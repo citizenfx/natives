@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_VEHICLE_PED_IS_IN
 
 ```c
@@ -11,13 +12,16 @@ Vehicle GET_VEHICLE_PED_IS_IN(Ped ped, BOOL lastVehicle);
 Retrieves the vehicle the specified ped is currently in, or the last vehicle they were in.
 
 ## Parameters
+
 * **ped**: The target ped
 * **lastVehicle**: A boolean value where `false` represents the current vehicle the Ped is in, and `true` represents the last vehicle the Ped was in.
 
 ## Return value
+
 The vehicle id. Returns 0 if the ped is/was not in a vehicle.
 
 ## Examples
+
 ```lua
 -- This example gets the vehicle the player is currently in and print the vehicle id.
 

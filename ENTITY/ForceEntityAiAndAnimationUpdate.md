@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## FORCE_ENTITY_AI_AND_ANIMATION_UPDATE
 
 ```c
@@ -13,4 +14,5 @@ Based on carmod_shop script decompile this takes a vehicle parameter. It is call
 ```
 
 ## Parameters
+
 * **entity**: 

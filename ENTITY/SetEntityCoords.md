@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_COORDS
 
 ```c
@@ -11,6 +12,7 @@ void SET_ENTITY_COORDS(Entity entity, float xPos, float yPos, float zPos, BOOL a
 Sets the coordinates (world position) for a specified entity, offset by the radius of the entity on the Z axis.
 
 ## Parameters
+
 * **entity**: The entity to change coordinates for.
 * **xPos**: The X coordinate.
 * **yPos**: The Y coordinate.

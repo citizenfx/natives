@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_GET_TEXT_SCREEN_WIDTH"]
 ---
+
 ## _END_TEXT_COMMAND_GET_WIDTH
 
 ```c
@@ -17,6 +18,7 @@ param is not font from what i've tested
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

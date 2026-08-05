@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_HANDLE_FROM_FRIEND
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 void NETWORK_HANDLE_FROM_FRIEND(int friendIndex, int* networkHandle, int bufferSize);
 ```
 
-
 ## Parameters
+
 * **friendIndex**: 
 * **networkHandle**: 
 * **bufferSize**: 

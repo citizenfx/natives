@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## IS_CAM_INTERPOLATING
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 BOOL IS_CAM_INTERPOLATING(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 
 ## Return value

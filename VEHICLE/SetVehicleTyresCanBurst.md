@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_TYRES_CAN_BURST
 
 ```c
@@ -13,5 +14,6 @@ Allows you to toggle bulletproof tires.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

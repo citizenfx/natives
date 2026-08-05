@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0xC5C8F970D4EDFF71
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void _0xC5C8F970D4EDFF71(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

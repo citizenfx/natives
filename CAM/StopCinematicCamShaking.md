@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## STOP_CINEMATIC_CAM_SHAKING
 
 ```c
@@ -8,6 +9,6 @@ ns: CAM
 void STOP_CINEMATIC_CAM_SHAKING(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

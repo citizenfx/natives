@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_AI_WEAPON_DAMAGE_MODIFIER
 
 ```c

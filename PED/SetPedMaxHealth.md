@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_MAX_HEALTH
 
 ```c
@@ -9,5 +10,6 @@ void SET_PED_MAX_HEALTH(Ped ped, int value);
 ```
 
 ## Parameters
+
 * **ped**: The ped handle we're setting this for.
 * **value**: The new max health.

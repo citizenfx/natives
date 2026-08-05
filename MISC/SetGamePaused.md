@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_GAME_PAUSED
 
 ```c
@@ -13,4 +14,5 @@ Make sure to call this from the correct thread if you're using multiple threads 
 ```
 
 ## Parameters
+
 * **toggle**: 

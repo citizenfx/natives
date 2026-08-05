@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_PED_IN_VEHICLE_SEAT
 
 ```c
@@ -15,13 +16,16 @@ If there is no ped in the seat, and the game considers the vehicle as ambient po
 **NativeDB Added Parameter 3**: BOOL p2 (uses a different GetOccupant function)
 
 ## Parameters
+
 * **vehicle**: The vehicle to get the ped for.
 * **seatIndex**: See eSeatPosition declared in [`IS_VEHICLE_SEAT_FREE`](#_0x22AC59A870E6A669).
 
 ## Return value
+
 A handle to a ped in the specified vehicle seat, or 0 if no such ped existed.
 
 ## Examples
+
 ```lua
 -- Checks if the player ped is in the drivers seat of the vehicle they are in.
 if GetPedInVehicleSeat(GetVehiclePedIsIn(PlayerPedId()), -1) == PlayerPedId() then 

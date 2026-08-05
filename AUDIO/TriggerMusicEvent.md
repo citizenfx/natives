@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## TRIGGER_MUSIC_EVENT
 
 ```c
@@ -14,6 +15,7 @@ All music event names found in the b617d scripts: pastebin.com/GnYt0R3P
 ```
 
 ## Parameters
+
 * **eventName**: 
 
 ## Return value

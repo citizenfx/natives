@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## STOP_CAM_POINTING
 
 ```c
@@ -8,6 +9,6 @@ ns: CAM
 void STOP_CAM_POINTING(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 

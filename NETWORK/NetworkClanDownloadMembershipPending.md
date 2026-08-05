@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CLAN_DOWNLOAD_MEMBERSHIP_PENDING
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_CLAN_DOWNLOAD_MEMBERSHIP_PENDING(Any* p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

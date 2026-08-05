@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_LINE
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **x1**: The x-coordinate of the starting point of the line.
 * **y1**: The y-coordinate of the starting point of the line.
 * **z1**: The z-coordinate of the starting point of the line.

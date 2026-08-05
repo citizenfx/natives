@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_NUMBER_OF_PARKED_VEHICLES
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_NUMBER_OF_PARKED_VEHICLES(int value);
 ```
 
 ## Parameters
+
 * **value**: 
 
 ## Return value

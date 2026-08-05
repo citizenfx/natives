@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## OVERRIDE_TREVOR_RAGE
 
 ```c
@@ -13,4 +14,5 @@ This native enables the audio flag "TrevorRageIsOverridden" and sets the voice e
 To clear the override use [RESET_TREVOR_RAGE](#_0xE78503B10C4314E0)
 
 ## Parameters
+
 * **voiceEffect**:

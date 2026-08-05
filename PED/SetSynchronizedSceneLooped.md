@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SYNCHRONIZED_SCENE_LOOPED
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_SYNCHRONIZED_SCENE_LOOPED(int sceneID, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 
 * **toggle**: 

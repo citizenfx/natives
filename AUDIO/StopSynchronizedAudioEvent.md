@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## STOP_SYNCHRONIZED_AUDIO_EVENT
 
 ```c
@@ -8,8 +9,8 @@ ns: AUDIO
 BOOL STOP_SYNCHRONIZED_AUDIO_EVENT(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

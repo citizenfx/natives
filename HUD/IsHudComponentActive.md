@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_HUD_COMPONENT_ACTIVE
 
 ```c
@@ -37,6 +38,7 @@ MAX_SCRIPTED_HUD_COMPONENTS = 141;
 ```
 
 ## Parameters
+
 * **id**: 
 
 ## Return value

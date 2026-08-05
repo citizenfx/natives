@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["_TASK_STOP_PHONE_GESTURE_ANIMATION"]
 ---
+
 ## TASK_STOP_PHONE_GESTURE_ANIMATION
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **ped**: 

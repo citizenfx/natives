@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_RANDOM_VEHICLE_NODE
 
 ```c
@@ -8,8 +9,8 @@ ns: PATHFIND
 BOOL GET_RANDOM_VEHICLE_NODE(float x, float y, float z, float radius, BOOL p4, BOOL p5, BOOL p6, Vector3* outPosition, int* nodeId);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

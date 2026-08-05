@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xF488C566413B4232"]
 ---
+
 ## _SET_BOAT_BOOM_POSITION_RATIO
 
 ```c
@@ -16,5 +17,6 @@ Ratio value is between `0.0` and `1.0`, where `0.0` is 90 degrees to the left of
 To get the current boom position ratio, use [GET_BOAT_BOOM_POSITION_RATIO](#_0x6636C535F6CC2725).
 
 ## Parameters
+
 * **vehicle**: The TR3 vehicle.
 * **ratio**: A value between 0.0 (left) and 1.0 (back)

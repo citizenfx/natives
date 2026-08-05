@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_SET_POS
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL STAT_SET_POS(Hash statName, float x, float y, float z, BOOL save);
 ```
 
-
 ## Parameters
+
 * **statName**: 
 * **x**: 
 * **y**: 

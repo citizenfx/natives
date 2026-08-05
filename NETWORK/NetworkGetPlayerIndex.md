@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_PLAYER_INDEX
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 int NETWORK_GET_PLAYER_INDEX(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

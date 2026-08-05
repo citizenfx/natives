@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x5619BFA07CFD7833","_SET_PED_FACIAL_DECORATION"]
 ---
+
 ## ADD_PED_DECORATION_FROM_HASHES_IN_CORONA
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x5619BFA07CFD7833","_SET_PED_FACIAL_DECORATION"]
 void ADD_PED_DECORATION_FROM_HASHES_IN_CORONA(Ped ped, Hash collection, Hash overlay);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **collection**: 
 * **overlay**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _ENABLE_INDIVIDUAL_PLANE_PROPELLER
 
 ```c
@@ -15,10 +16,12 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
+
 * **plane**: The propeller plane.
 * **propeller**: The propeller index to enable (starts at 0).
 
 ## Examples
+
 ```lua
 CreateThread(function()
     local vehicle = GetVehiclePedIsIn(PlayerPedId(), false) -- The plane used in this example is the cuban800

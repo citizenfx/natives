@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_VARIABLE_ON_SOUND
 
 ```c
@@ -8,8 +9,8 @@ ns: AUDIO
 void SET_VARIABLE_ON_SOUND(int soundId, char* variableName, float value);
 ```
 
-
 ## Parameters
+
 * **soundId**: 
 * **variableName**: 
 * **value**: 

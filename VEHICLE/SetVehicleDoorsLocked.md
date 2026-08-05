@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DOORS_LOCKED
 
 ```c
@@ -39,14 +40,15 @@ enum eVehicleLockState {
     // Vehicle is completely locked, preventing entry entirely, even if previously inside.
     VEHICLELOCK_CANNOT_ENTER = 10 
 };
-
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle whose doors are to be locked.
 * **doorLockStatus**: The lock state to apply to the vehicle's doors, see `eVehicleLockState`.
 
 ## Examples
+
 ```lua
 -- Command to lock the car of the player for everyone.
 RegisterCommand("lockcar", function()

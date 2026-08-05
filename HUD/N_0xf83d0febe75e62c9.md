@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _0xF83D0FEBE75E62C9
 
 ```c
@@ -27,6 +28,7 @@ radians = degrees * pi / 180
 ```
 
 ## Parameters
+
 * **blip**: A blip from an entity. The entity can not be a ped. The width and length will not change if it is a ped.
 * **p1**: -1.0 in decompiled scripts (unk)
 * **p2**: 1.0 in decompiled scripts (unk)

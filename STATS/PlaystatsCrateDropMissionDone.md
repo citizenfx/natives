@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x1CAE5D2E3F9A07F0","_PLAYSTATS_CRATE_DROP"]
 ---
+
 ## PLAYSTATS_CRATE_DROP_MISSION_DONE
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Added Parameter 8: Any p7
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

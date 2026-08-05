@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SCENARIO_PEDS_TO_BE_RETURNED_BY_NEXT_COMMAND
 
 ```c
@@ -13,4 +14,5 @@ Sets a value indicating whether scenario peds should be returned by the next cal
 ```
 
 ## Parameters
+
 * **value**: 

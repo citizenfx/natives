@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## GET_KEY_FOR_ENTITY_IN_ROOM
 
 ```c
@@ -13,6 +14,7 @@ Seems to do the exact same as INTERIOR::GET_ROOM_KEY_FROM_ENTITY
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

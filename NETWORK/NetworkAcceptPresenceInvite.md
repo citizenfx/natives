@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_ACCEPT_PRESENCE_INVITE
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_ACCEPT_PRESENCE_INVITE(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## _IS_MODEL_A_PED
 
 ```c
@@ -8,8 +9,8 @@ ns: STREAMING
 BOOL _IS_MODEL_A_PED(Hash model);
 ```
 
-
 ## Parameters
+
 * **model**: 
 
 ## Return value

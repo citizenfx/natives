@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xD39B3FFF8FFDD5BF"]
 ---
+
 ## NETWORK_GET_PRESENCE_INVITE_PLAYLIST_LENGTH
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xD39B3FFF8FFDD5BF"]
 Any NETWORK_GET_PRESENCE_INVITE_PLAYLIST_LENGTH(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x058F43EC59A8631A"]
 ---
+
 ## NETWORK_CLEAR_FOLLOWERS
 
 ```c

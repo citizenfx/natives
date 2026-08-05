@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xB8721407EE9C3FF6"]
 ---
+
 ## _ADD_TACTICAL_ANALYSIS_POINT
 
 ```c
@@ -14,6 +15,7 @@ Adds a point related to CTacticalAnalysis
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

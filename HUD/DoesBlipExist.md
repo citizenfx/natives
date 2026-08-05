@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DOES_BLIP_EXIST
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL DOES_BLIP_EXIST(Blip blip);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 
 ## Return value

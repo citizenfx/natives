@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REMOVE_ANIM_DICT
 
 ```c
@@ -8,6 +9,6 @@ ns: STREAMING
 void REMOVE_ANIM_DICT(char* animDict);
 ```
 
-
 ## Parameters
+
 * **animDict**: 

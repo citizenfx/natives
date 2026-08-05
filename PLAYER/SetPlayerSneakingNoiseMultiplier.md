@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_SNEAKING_NOISE_MULTIPLIER
 
 ```c
@@ -13,5 +14,6 @@ Values around 1.0f to 2.0f used in game scripts.
 ```
 
 ## Parameters
+
 * **player**: 
 * **multiplier**: 

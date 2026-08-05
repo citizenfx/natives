@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xAF66059A131AA269"]
 ---
+
 ## NETWORK_OVERRIDE_TRANSITION_CHAT
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xAF66059A131AA269"]
 void NETWORK_OVERRIDE_TRANSITION_CHAT(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

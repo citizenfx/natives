@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_TYPE
 
 ```c
@@ -17,6 +18,7 @@ Returns:
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

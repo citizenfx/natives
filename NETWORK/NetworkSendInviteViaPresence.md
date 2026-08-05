@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC3C7A6AFDB244624","_NETWORK_SEND_PRESENCE_INVITE"]
 ---
+
 ## NETWORK_SEND_INVITE_VIA_PRESENCE
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_SEND_INVITE_VIA_PRESENCE(int* networkHandle, Any* p1, Any p2, Any p
 ```
 
 ## Parameters
+
 * **networkHandle**: 
 * **p1**: 
 * **p2**: 

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_RANDOM_INT_IN_RANGE
 
 ```c
@@ -9,6 +10,7 @@ int GET_RANDOM_INT_IN_RANGE(int startRange, int endRange);
 ```
 
 ## Parameters
+
 * **startRange**: 
 * **endRange**: 
 

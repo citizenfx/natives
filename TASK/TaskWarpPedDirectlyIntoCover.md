@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_WARP_PED_DIRECTLY_INTO_COVER
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: 2545
 ```
 
 ## Parameters
+
 * **ped**: The ped to warp into cover.
 * **time**: Duration in milliseconds the ped should take to enter the cover.
 * **canPeekAndAim**: If `true`, allows the ped to peek and aim while in cover.

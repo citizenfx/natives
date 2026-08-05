@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## _CLAMP_GAMEPLAY_CAM_PITCH
 
 ```c
@@ -16,6 +17,7 @@ Eg. _CLAMP_GAMEPLAY_CAM_PITCH(0.0f, 0.0f) will set the vertical angle directly b
 ```
 
 ## Parameters
+
 * **minimum**: 
 * **maximum**: 
 

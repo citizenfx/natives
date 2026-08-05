@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## STOP_ALL_GARAGE_ACTIVITY
 
 ```c

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xE82728F0DE75D13A"]
 ---
+
 ## _DRAW_MARKER_2
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Added Parameter 26: BOOL p25
 ```
 
 ## Parameters
+
 * **type**: 
 * **posX**: 
 * **posY**: 

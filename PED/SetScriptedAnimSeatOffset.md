@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SCRIPTED_ANIM_SEAT_OFFSET
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_SCRIPTED_ANIM_SEAT_OFFSET(Ped ped, float p1);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 

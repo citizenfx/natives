@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_PARTICIPANT_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_IS_PARTICIPANT_ACTIVE(int p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_CLIMB
 
 ```c
@@ -13,5 +14,6 @@ Climbs or vaults the nearest thing.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **unused**: 

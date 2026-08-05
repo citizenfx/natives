@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x6216B116083A7CB4"]
 ---
+
 ## WATER_OVERRIDE_SET_RIPPLEMINBUMPINESS
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x6216B116083A7CB4"]
 void WATER_OVERRIDE_SET_RIPPLEMINBUMPINESS(float minBumpiness);
 ```
 
-
 ## Parameters
+
 * **minBumpiness**: 

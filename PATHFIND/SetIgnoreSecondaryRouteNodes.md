@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0x1FC289A0C3FF470F"]
 ---
+
 ## _SET_IGNORE_SECONDARY_ROUTE_NODES
 
 ```c
@@ -14,4 +15,5 @@ See: SET_BLIP_ROUTE
 ```
 
 ## Parameters
+
 * **toggle**: 

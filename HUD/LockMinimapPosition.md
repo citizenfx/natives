@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## LOCK_MINIMAP_POSITION
 
 ```c
@@ -13,5 +14,6 @@ Locks the minimap to the specified world position.
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 

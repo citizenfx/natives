@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x91A0BD635321F145"]
 ---
+
 ## SET_DISABLE_VEHICLE_ENGINE_FIRES
 
 ```c
@@ -10,5 +11,6 @@ void SET_DISABLE_VEHICLE_ENGINE_FIRES(Vehicle vehicle, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

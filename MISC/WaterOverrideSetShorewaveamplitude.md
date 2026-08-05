@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xB8F87EAD7533B176"]
 ---
+
 ## WATER_OVERRIDE_SET_SHOREWAVEAMPLITUDE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xB8F87EAD7533B176"]
 void WATER_OVERRIDE_SET_SHOREWAVEAMPLITUDE(float amplitude);
 ```
 
-
 ## Parameters
+
 * **amplitude**: 

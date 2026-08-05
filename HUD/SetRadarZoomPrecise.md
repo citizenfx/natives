@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["RESPONDING_AS_TEMP"]
 ---
+
 ## SET_RADAR_ZOOM_PRECISE
 
 ```c
@@ -10,4 +11,5 @@ void SET_RADAR_ZOOM_PRECISE(float zoom);
 ```
 
 ## Parameters
+
 * **zoom**: 

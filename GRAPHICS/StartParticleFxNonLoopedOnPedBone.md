@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## START_PARTICLE_FX_NON_LOOPED_ON_PED_BONE
 
 ```c
@@ -15,6 +16,7 @@ list: pastebin.com/N9unUFWY
 ```
 
 ## Parameters
+
 * **effectName**: 
 * **ped**: 
 * **offsetX**: 

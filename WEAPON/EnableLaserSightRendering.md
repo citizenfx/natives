@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## ENABLE_LASER_SIGHT_RENDERING
 
 ```c
@@ -14,4 +15,5 @@ It doesn't work. Neither on tick nor OnKeyDown
 ```
 
 ## Parameters
+
 * **toggle**: 

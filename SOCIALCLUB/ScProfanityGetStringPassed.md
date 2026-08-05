@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["0x85535ACF97FC0969"]
 ---
+
 ## SC_PROFANITY_GET_STRING_PASSED
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x85535ACF97FC0969"]
 BOOL SC_PROFANITY_GET_STRING_PASSED(int token);
 ```
 
-
 ## Parameters
+
 * **token**: 
 
 ## Return value

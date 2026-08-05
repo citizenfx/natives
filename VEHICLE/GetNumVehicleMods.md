@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_NUM_VEHICLE_MODS
 
 ```c
@@ -13,6 +14,7 @@ Returns how many possible mods a vehicle has for a given mod type
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **modType**: Refer to eVehicleModType in [`SET_VEHICLE_MOD`](#_0x6AF0636DDEDCB6DD).
 

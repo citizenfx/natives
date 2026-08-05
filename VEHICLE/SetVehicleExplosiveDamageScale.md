@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_VEHICLE_EXPLOSIVE_DAMAGE_SCALE
 
 ```c
@@ -13,8 +14,10 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **scale**: 
 
 ## Return value
+
 Does not actually return anything.

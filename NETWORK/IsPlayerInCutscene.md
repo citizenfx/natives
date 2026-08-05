@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## IS_PLAYER_IN_CUTSCENE
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL IS_PLAYER_IN_CUTSCENE(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

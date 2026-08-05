@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CREATE_GROUP
 
 ```c
@@ -16,6 +17,7 @@ Returns a handle to the created group, or 0 if a group couldn't be created.
 ```
 
 ## Parameters
+
 * **unused**: 
 
 ## Return value

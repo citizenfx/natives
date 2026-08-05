@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## WAYPOINT_RECORDING_GET_CLOSEST_WAYPOINT
 
 ```c
@@ -13,6 +14,7 @@ For a full list of the points, see here: goo.gl/wIH0vn
 ```
 
 ## Parameters
+
 * **name**: 
 * **x**: 
 * **y**: 

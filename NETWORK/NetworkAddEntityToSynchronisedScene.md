@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_ADD_ENTITY_TO_SYNCHRONISED_SCENE
 
 ```c
@@ -11,6 +12,7 @@ void NETWORK_ADD_ENTITY_TO_SYNCHRONISED_SCENE(Entity entity, int netScene, char*
 Adds an entity to a network synchronised scene.
 
 ## Parameters
+
 * **entity**: Entity handle to add to the scene. 
 * **netScene**: Which network scene to add this entity to (Returned by [`NETWORK_CREATE_SYNCHRONISED_SCENE`](#_0x7CD6BC4C2BBDD526))
 * **animDict**: Animation dictionary to play on this entity.

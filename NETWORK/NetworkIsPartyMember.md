@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_PARTY_MEMBER
 
 ```c
@@ -18,6 +19,7 @@ https://i.imgur.com/6QTCRj2.png
 ```
 
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _0x2A93C46AAB1EACC9
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

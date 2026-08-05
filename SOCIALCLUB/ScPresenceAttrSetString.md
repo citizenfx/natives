@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["0x287F1F75D2803595"]
 ---
+
 ## SC_PRESENCE_ATTR_SET_STRING
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x287F1F75D2803595"]
 BOOL SC_PRESENCE_ATTR_SET_STRING(Hash attrHash, char* value);
 ```
 
-
 ## Parameters
+
 * **attrHash**: 
 * **value**: 
 

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x271CC6AB59EBF9A5"]
 ---
+
 ## NETWORK_SESSION_MARK_VISIBLE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x271CC6AB59EBF9A5"]
 void NETWORK_SESSION_MARK_VISIBLE(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

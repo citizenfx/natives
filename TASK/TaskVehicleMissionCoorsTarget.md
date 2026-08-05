@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_MISSION_COORS_TARGET
 
 ```c
@@ -13,6 +14,7 @@ All parameters except ped, vehicle, x, y, z and speed are optional; with `missio
 If you don't want to use a parameter; pass `0` for int parameters, and `-1.0f` for the remaining float parameters.
 
 ## Parameters
+
 * **ped**: The ped to be tasked.
 * **vehicle**: The vehicles' entity handle.
 * **x**: The x coordinate.

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## UNCUFF_PED
 
 ```c
@@ -8,6 +9,6 @@ ns: TASK
 void UNCUFF_PED(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0xCA575C391FEA25CC
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void _0xCA575C391FEA25CC(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

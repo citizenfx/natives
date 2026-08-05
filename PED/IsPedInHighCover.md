@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x6A03BF943D767C93","_IS_PED_STANDING_IN_COVER"]
 ---
+
 ## IS_PED_IN_HIGH_COVER
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x6A03BF943D767C93","_IS_PED_STANDING_IN_COVER"]
 BOOL IS_PED_IN_HIGH_COVER(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

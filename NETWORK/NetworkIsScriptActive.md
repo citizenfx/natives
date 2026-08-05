@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_SCRIPT_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_IS_SCRIPT_ACTIVE(char* scriptName, Player player, BOOL p2, Any p3);
 ```
 
-
 ## Parameters
+
 * **scriptName**: 
 * **player**: 
 * **p2**: 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_MAX_ARMOUR
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 int GET_PLAYER_MAX_ARMOUR(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

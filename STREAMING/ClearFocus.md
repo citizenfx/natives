@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## CLEAR_FOCUS
 
 ```c

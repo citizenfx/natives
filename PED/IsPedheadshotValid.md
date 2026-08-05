@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PEDHEADSHOT_VALID
 
 ```c
@@ -13,6 +14,7 @@ gtaforums.com/topic/885580-ped-headshotmugshot-txd/
 ```
 
 ## Parameters
+
 * **id**: 
 
 ## Return value

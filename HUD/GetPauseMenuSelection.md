@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x36C1451A88A09630"]
 ---
+
 ## _GET_PAUSE_MENU_SELECTION
 
 ```c
@@ -10,5 +11,6 @@ void _GET_PAUSE_MENU_SELECTION(cs_type(AnyPtr) int* lastItemMenuId, cs_type(AnyP
 ```
 
 ## Parameters
+
 * **lastItemMenuId**: 
 * **selectedItemUniqueId**: 

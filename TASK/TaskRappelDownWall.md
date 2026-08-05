@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["0xEAF66ACDDC794793"]
 ---
+
 ## _TASK_RAPPEL_DOWN_WALL
 
 ```c
@@ -15,6 +16,7 @@ Disables all collisions while on the rope.
 NativeDB Introduced: v1868
 
 ## Parameters
+
 * **ped**: Ped to perform the task
 * **x1**: X coord to start the task
 * **y1**: Y coord to start the task

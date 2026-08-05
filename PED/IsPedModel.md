@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_MODEL
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_MODEL(Ped ped, Hash modelHash);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **modelHash**: 
 

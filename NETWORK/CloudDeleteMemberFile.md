@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC64DED7EF0D2FE37"]
 ---
+
 ## CLOUD_DELETE_MEMBER_FILE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xC64DED7EF0D2FE37"]
 int CLOUD_DELETE_MEMBER_FILE(char* p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

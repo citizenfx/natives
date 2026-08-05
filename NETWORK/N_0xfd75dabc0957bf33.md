@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0xFD75DABC0957BF33
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void _0xFD75DABC0957BF33(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

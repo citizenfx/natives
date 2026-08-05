@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CAN_CREATE_RANDOM_PED
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL CAN_CREATE_RANDOM_PED(BOOL unk);
 ```
 
-
 ## Parameters
+
 * **unk**: 
 
 ## Return value

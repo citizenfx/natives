@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_REGISTER_PLAYER_BROADCAST_VARIABLES
 
 ```c
@@ -8,7 +9,7 @@ ns: NETWORK
 void NETWORK_REGISTER_PLAYER_BROADCAST_VARIABLES(int* vars, int numVars);
 ```
 
-
 ## Parameters
+
 * **vars**: 
 * **numVars**: 

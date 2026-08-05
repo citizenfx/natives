@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## VDIST
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **x1**: X coordinate of the first point.
 * **y1**: Y coordinate of the first point.
 * **z1**: Z coordinate of the first point. Represents the height or elevation at the first point.
@@ -22,8 +24,8 @@ NativeDB Introduced: v323
 * **y2**: Y coordinate of the second point.
 * **z2**: Z coordinate of the second point. Represents the height or elevation at the second point.
 
-
 ## Examples
+
 ```lua
 -- Define a set of coordinates
 local coords = vector3(145.0, 200.0, 1000.0)
@@ -90,4 +92,5 @@ else
 ```
 
 ## Return value
+
 Returns the distance as a float between the two points (`x1`, `y1`, `z1`) and (`x2`, `y2`, `z2`) in the game world.

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## OVERRIDE_CAM_SPLINE_VELOCITY
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 void OVERRIDE_CAM_SPLINE_VELOCITY(Cam cam, int p1, float p2, float p3);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 * **p1**: 
 * **p2**: 

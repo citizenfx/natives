@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_ON_ANY_BIKE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_ON_ANY_BIKE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

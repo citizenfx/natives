@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## STOP_FIRE_IN_RANGE
 
 ```c
@@ -9,6 +10,7 @@ void STOP_FIRE_IN_RANGE(float x, float y, float z, float radius);
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

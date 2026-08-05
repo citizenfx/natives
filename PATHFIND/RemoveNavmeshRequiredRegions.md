@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## REMOVE_NAVMESH_REQUIRED_REGIONS
 
 ```c

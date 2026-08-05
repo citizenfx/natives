@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_TOW_TRUCK_CRANE_RAISED","_SET_TOW_TRUCK_CRANE_HEIGHT"]
 ---
+
 ## SET_VEHICLE_TOW_TRUCK_ARM_POSITION
 
 ```c
@@ -14,5 +15,6 @@ Sets how much the crane on the tow truck is raised, where 0.0 is fully lowered a
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **position**: 

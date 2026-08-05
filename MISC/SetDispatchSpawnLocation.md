@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xD10F442036302D50"]
 ---
+
 ## SET_DISPATCH_SPAWN_LOCATION
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xD10F442036302D50"]
 void SET_DISPATCH_SPAWN_LOCATION(float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

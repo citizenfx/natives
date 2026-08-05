@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## GET_TIME_DIFFERENCE
 
 ```c
@@ -13,6 +14,7 @@ Subtracts the second argument from the first.
 ```
 
 ## Parameters
+
 * **timeA**: 
 * **timeB**: 
 

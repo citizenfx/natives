@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_MAX_HEALTH
 
 ```c
@@ -15,6 +16,7 @@ Example:
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

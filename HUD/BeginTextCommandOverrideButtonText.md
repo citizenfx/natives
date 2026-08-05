@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x8F9EE5687F8EECCD","_BEGIN_TEXT_COMMAND_TIMER"]
 ---
+
 ## BEGIN_TEXT_COMMAND_OVERRIDE_BUTTON_TEXT
 
 ```c
@@ -10,4 +11,5 @@ void BEGIN_TEXT_COMMAND_OVERRIDE_BUTTON_TEXT(char* gxtEntry);
 ```
 
 ## Parameters
+
 * **gxtEntry**: 

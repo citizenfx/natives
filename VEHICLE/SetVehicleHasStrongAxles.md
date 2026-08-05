@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_HAS_STRONG_AXLES
 
 ```c
@@ -13,5 +14,6 @@ if true, axles won't bend.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

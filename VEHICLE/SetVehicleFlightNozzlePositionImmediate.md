@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x9AA47FFF660CB932","_SET_VERTICAL_FLIGHT_PHASE","_SET_PLANE_VTOL_DIRECTION"]
 ---
+
 ## SET_VEHICLE_FLIGHT_NOZZLE_POSITION_IMMEDIATE
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_FLIGHT_NOZZLE_POSITION_IMMEDIATE(Vehicle vehicle, float angle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **angle**: 

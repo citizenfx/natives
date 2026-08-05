@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0xDAC073C7901F9E15"]
 ---
+
 ## _SET_HAS_CONTENT_UNLOCKS_FLAGS
 
 ```c
@@ -15,4 +16,5 @@ SET_*
 ```
 
 ## Parameters
+
 * **value**: 

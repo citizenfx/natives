@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## HAS_WEAPON_ASSET_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 BOOL HAS_WEAPON_ASSET_LOADED(Hash weaponHash);
 ```
 
-
 ## Parameters
+
 * **weaponHash**: 
 
 ## Return value

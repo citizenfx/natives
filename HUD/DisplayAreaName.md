@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DISPLAY_AREA_NAME
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void DISPLAY_AREA_NAME(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

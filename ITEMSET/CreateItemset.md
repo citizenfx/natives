@@ -1,6 +1,7 @@
 ---
 ns: ITEMSET
 ---
+
 ## CREATE_ITEMSET
 
 ```c
@@ -9,6 +10,7 @@ Vehicle CREATE_ITEMSET(cs_type(Vehicle) BOOL distri);
 ```
 
 ## Parameters
+
 * **distri**: 
 
 ## Return value

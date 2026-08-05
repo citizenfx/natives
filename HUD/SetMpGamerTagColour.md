@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x613ED644950626AE"]
 ---
+
 ## SET_MP_GAMER_TAG_COLOUR
 
 ```c
@@ -12,11 +13,13 @@ void SET_MP_GAMER_TAG_COLOUR(int gamerTagId, int component, int hudColorIndex);
 Sets a gamer tag's component colour
 
 ## Parameters
+
 * **gamerTagId**: a gamerTagId obtained using  for example: [`CREATE_FAKE_MP_GAMER_TAG`](#_0xBFEFE3321A3F5015).
 * **component**: a component id, see the full list here: [link](https://docs.fivem.net/docs/game-references/gamer-tags/#components-list)
 * **hudColorIndex**: a hud color index, see the full list here: [link](https://docs.fivem.net/docs/game-references/hud-colors/)  
 
 ## Examples
+
 ```lua
 local playerPed = PlayerPedId() --get our players ped
 local playerName = GetPlayerName(PlayerId()) --get our players name

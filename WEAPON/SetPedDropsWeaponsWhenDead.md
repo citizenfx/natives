@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_DROPS_WEAPONS_WHEN_DEAD
 
 ```c
@@ -8,7 +9,7 @@ ns: WEAPON
 void SET_PED_DROPS_WEAPONS_WHEN_DEAD(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

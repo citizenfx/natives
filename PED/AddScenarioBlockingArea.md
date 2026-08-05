@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## ADD_SCENARIO_BLOCKING_AREA
 
 ```c
@@ -10,8 +11,8 @@ int ADD_SCENARIO_BLOCKING_AREA(float posMinX, float posMinY, float posMinZ, floa
 
 Sets an area where scenarios are blocked
 
-
 ## Parameters
+
 * **posMinX**: Min X Coordinate.
 * **posMinY**: Min Y Coordinate.
 * **posMinZ**: Min Z Coordinate.

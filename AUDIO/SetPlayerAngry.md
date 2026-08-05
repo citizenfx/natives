@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_PLAYER_ANGRY
 
 ```c
@@ -11,5 +12,6 @@ void SET_PLAYER_ANGRY(Ped ped, BOOL isAngry);
 Sets a player ped to use his ANGRY speech contexts
 
 ## Parameters
+
 * **ped**:
 * **isAngry**:

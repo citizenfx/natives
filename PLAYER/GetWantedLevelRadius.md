@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_WANTED_LEVEL_RADIUS
 
 ```c
@@ -13,6 +14,7 @@ Remnant from GTA IV. Does nothing in GTA V.
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

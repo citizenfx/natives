@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xC970D0E0FC31D768"]
 ---
+
 ## _SET_TYRE_TRACTION_LOSS_MULTIPLIER
 
 ```c
@@ -29,6 +30,7 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **wheelIndex**:
 * **multiplier**:

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_REMOVE_ENTITY_AREA
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_REMOVE_ENTITY_AREA(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

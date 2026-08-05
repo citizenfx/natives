@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x30D779DE7C4F6DD3","_SET_DESIRED_VERTICAL_FLIGHT_PHASE","_SET_PLANE_VTOL_DESIRED_DIRECTION"]
 ---
+
 ## SET_VEHICLE_FLIGHT_NOZZLE_POSITION
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_FLIGHT_NOZZLE_POSITION(Vehicle vehicle, float angleRatio);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **angleRatio**: 

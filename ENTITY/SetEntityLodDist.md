@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_LOD_DIST
 
 ```c
@@ -13,5 +14,6 @@ LOD distance can be 0 to 0xFFFF (higher values will result in 0xFFFF) as it is a
 ```
 
 ## Parameters
+
 * **entity**: 
 * **value**: 

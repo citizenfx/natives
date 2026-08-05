@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_WARNING_MESSAGE_3"]
 ---
+
 ## SET_WARNING_MESSAGE_WITH_HEADER_AND_SUBSTRING_FLAGS
 
 ```c
@@ -18,6 +19,7 @@ NativeDB Added Parameter 11: Any p10
 ```
 
 ## Parameters
+
 * **entryHeader**: 
 * **entryLine1**: 
 * **instructionalKey**: 

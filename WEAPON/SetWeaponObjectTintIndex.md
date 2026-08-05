@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_WEAPON_OBJECT_TINT_INDEX
 
 ```c
@@ -8,7 +9,7 @@ ns: WEAPON
 void SET_WEAPON_OBJECT_TINT_INDEX(Object weapon, int tintIndex);
 ```
 
-
 ## Parameters
+
 * **weapon**: 
 * **tintIndex**: 

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_HANDLE_FROM_PLAYER
 
 ```c
@@ -25,6 +26,7 @@ std::vector<UINT64> GetPlayerNetworkHandle(Player player) {
 ```
 
 ## Parameters
+
 * **player**: 
 * **networkHandle**: 
 * **bufferSize**: 

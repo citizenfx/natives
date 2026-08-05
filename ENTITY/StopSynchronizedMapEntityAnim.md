@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## STOP_SYNCHRONIZED_MAP_ENTITY_ANIM
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL STOP_SYNCHRONIZED_MAP_ENTITY_ANIM(float p0, float p1, float p2, float p3, Any p4, float p5);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

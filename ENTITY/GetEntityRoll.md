@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_ROLL
 
 ```c
@@ -14,6 +15,7 @@ Displays the current ROLL axis of the entity [-180.0000/180.0000+]
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

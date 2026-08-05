@@ -1,6 +1,7 @@
 ---
 ns: CLOCK
 ---
+
 ## ADVANCE_CLOCK_TIME_TO
 
 ```c
@@ -8,8 +9,8 @@ ns: CLOCK
 void ADVANCE_CLOCK_TIME_TO(int hour, int minute, int second);
 ```
 
-
 ## Parameters
+
 * **hour**: 
 * **minute**: 
 * **second**: 

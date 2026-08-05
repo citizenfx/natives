@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## APPLY_IMPULSE_TO_CLOTH
 
 ```c
@@ -8,8 +9,8 @@ ns: PHYSICS
 void APPLY_IMPULSE_TO_CLOTH(float posX, float posY, float posZ, float vecX, float vecY, float vecZ, float impulse);
 ```
 
-
 ## Parameters
+
 * **posX**: 
 * **posY**: 
 * **posZ**: 

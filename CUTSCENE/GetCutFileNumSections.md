@@ -2,6 +2,7 @@
 ns: CUTSCENE
 aliases: ["0x0ABC54DE641DC0FC"]
 ---
+
 ## _GET_CUT_FILE_NUM_SECTIONS
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x0ABC54DE641DC0FC"]
 int _GET_CUT_FILE_NUM_SECTIONS(char* cutsceneName);
 ```
 
-
 ## Parameters
+
 * **cutsceneName**: 
 
 ## Return value

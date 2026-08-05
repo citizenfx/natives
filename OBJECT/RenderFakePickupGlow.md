@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x3430676B11CDF21D","_HIGHLIGHT_PLACEMENT_COORDS"]
 ---
+
 ## RENDER_FAKE_PICKUP_GLOW
 
 ```c
@@ -21,6 +22,7 @@ draws circular marker at pos
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

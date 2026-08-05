@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x56CE820830EF040B","_NETWORK_SESSION_GET_UNK"]
 ---
+
 ## NETWORK_SESSION_GET_MATCHMAKING_GROUP_FREE
 
 ```c
@@ -10,6 +11,7 @@ int NETWORK_SESSION_GET_MATCHMAKING_GROUP_FREE(int p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

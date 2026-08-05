@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## GET_OBJECT_FRAGMENT_DAMAGE_HEALTH
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 float GET_OBJECT_FRAGMENT_DAMAGE_HEALTH(Any p0, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

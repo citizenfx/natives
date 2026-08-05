@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xC65AB383CD91DF98"]
 ---
+
 ## PRELOAD_BUSYSPINNER
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REQUEST_COLLISION_FOR_MODEL
 
 ```c
@@ -8,6 +9,6 @@ ns: STREAMING
 void REQUEST_COLLISION_FOR_MODEL(Hash model);
 ```
 
-
 ## Parameters
+
 * **model**: 

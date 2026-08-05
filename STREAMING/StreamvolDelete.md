@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0x1EE7D8DF4425F053"]
 ---
+
 ## STREAMVOL_DELETE
 
 ```c
@@ -10,4 +11,5 @@ void STREAMVOL_DELETE(Any unused);
 ```
 
 ## Parameters
+
 * **unused**: 

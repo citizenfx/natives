@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0x3910051CCECDB00C","_SET_ENTITY_REGISTER","_SET_ENTITY_SOMETHING"]
 ---
+
 ## _SET_ENTITY_CLEANUP_BY_ENGINE
 
 ```c
@@ -14,5 +15,6 @@ True means it can be deleted by the engine when switching lobbies/missions/etc, 
 ```
 
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

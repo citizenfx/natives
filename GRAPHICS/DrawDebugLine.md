@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_DEBUG_LINE
 
 ```c
@@ -13,6 +14,7 @@ NOTE: Debugging functions are not present in the retail version of the game.
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xDC459CFA0CCE245B"]
 ---
+
 ## FORCE_RENDER_IN_GAME_UI
 
 ```c
@@ -10,4 +11,5 @@ void FORCE_RENDER_IN_GAME_UI(BOOL toggle);
 ```
 
 ## Parameters
+
 * **toggle**: 

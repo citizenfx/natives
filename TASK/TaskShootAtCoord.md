@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SHOOT_AT_COORD
 
 ```c
@@ -13,6 +14,7 @@ Firing Pattern Hash Information: https://pastebin.com/Px036isB
 ```
 
 ## Parameters
+
 * **ped**: 
 * **x**: 
 * **y**: 

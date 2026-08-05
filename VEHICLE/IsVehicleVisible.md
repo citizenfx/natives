@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_VISIBLE
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL IS_VEHICLE_VISIBLE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

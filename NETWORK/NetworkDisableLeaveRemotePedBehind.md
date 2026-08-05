@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC505036A35AFD01B"]
 ---
+
 ## NETWORK_DISABLE_LEAVE_REMOTE_PED_BEHIND
 
 ```c
@@ -10,4 +11,5 @@ void NETWORK_DISABLE_LEAVE_REMOTE_PED_BEHIND(BOOL toggle);
 ```
 
 ## Parameters
+
 * **toggle**: 

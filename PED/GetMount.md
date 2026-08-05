@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_MOUNT
 
 ```c
@@ -20,6 +21,7 @@ void __fastcall ped__get_mount(NativeContext *a1)
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

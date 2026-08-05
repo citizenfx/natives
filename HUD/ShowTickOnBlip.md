@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x74513EA3E505181E","_SET_BLIP_CHECKED"]
 ---
+
 ## SHOW_TICK_ON_BLIP
 
 ```c
@@ -14,5 +15,6 @@ Adds a green checkmark on top of a blip.
 ```
 
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

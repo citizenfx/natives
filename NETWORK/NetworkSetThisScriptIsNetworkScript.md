@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_THIS_SCRIPT_IS_NETWORK_SCRIPT
 
 ```c
@@ -9,6 +10,7 @@ void NETWORK_SET_THIS_SCRIPT_IS_NETWORK_SCRIPT(int maxNumMissionParticipants, BO
 ```
 
 ## Parameters
+
 * **maxNumMissionParticipants**: 
 * **p1**: 
 * **instanceId**: 

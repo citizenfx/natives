@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_LIVERY_NAME
 
 ```c
@@ -29,6 +30,7 @@ Use _GET_LABEL_TEXT, to get the localized livery name.
 NOTE: You may need to set the vehicle's modKit to 0 by using this function [SET_VEHICLE_MOD_KIT](#_0x1F2AA07F00B3217A) before getting the name, otherwise this native may return NULL.
 
 ## Parameters
+
 * **vehicle**: 
 * **liveryIndex**: 
 

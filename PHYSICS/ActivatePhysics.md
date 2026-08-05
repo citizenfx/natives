@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## ACTIVATE_PHYSICS
 
 ```c
@@ -9,4 +10,5 @@ void ACTIVATE_PHYSICS(Entity entity);
 ```
 
 ## Parameters
+
 * **entity**: 

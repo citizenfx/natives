@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x3C891A251567DFCE"]
 ---
+
 ## NETWORK_QUERY_RESPAWN_RESULTS
 
 ```c
@@ -10,6 +11,7 @@ Any NETWORK_QUERY_RESPAWN_RESULTS(Any* p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

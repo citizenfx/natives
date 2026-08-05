@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_DOOR_LOCK_STATUS
 
 ```c
@@ -9,7 +10,9 @@ int GET_VEHICLE_DOOR_LOCK_STATUS(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value
+
 Returns the current lock status, refer to [SET_VEHICLE_DOORS_LOCKED](#_0xB664292EAECF7FA6)

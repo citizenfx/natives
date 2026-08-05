@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## GET_ENTITY_INDEX_OF_REGISTERED_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: CUTSCENE
 Entity GET_ENTITY_INDEX_OF_REGISTERED_ENTITY(char* cutsceneEntName, Hash modelHash);
 ```
 
-
 ## Parameters
+
 * **cutsceneEntName**: 
 * **modelHash**: 
 

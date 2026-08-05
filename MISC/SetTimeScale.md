@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_TIME_SCALE
 
 ```c
@@ -17,4 +18,5 @@ Slow Motion 3: 0.2
 ```
 
 ## Parameters
+
 * **timeScale**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAPSULE
 
 ```c
@@ -15,5 +16,6 @@ Setting this to 0.001 will allow warping through some objects.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **value**: 

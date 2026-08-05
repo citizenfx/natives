@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _GET_PED_VISUAL_FIELD_CENTER_ANGLE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **ped**:

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_PROJECTILE_TYPE_IN_AREA
 
 ```c
@@ -13,6 +14,7 @@ Determines whether there is a projectile of a specific type within the specified
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

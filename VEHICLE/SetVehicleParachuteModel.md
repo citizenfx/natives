@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_VEHICLE_SET_CUSTOM_PARACHUTE_MODEL"]
 ---
+
 ## _SET_VEHICLE_PARACHUTE_MODEL
 
 ```c
@@ -14,5 +15,6 @@ parachuteModel = 230075693
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **modelHash**: 

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## DISABLE_STUNT_JUMP_SET
 
 ```c
@@ -8,6 +9,6 @@ ns: MISC
 void DISABLE_STUNT_JUMP_SET(int p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

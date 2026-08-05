@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## GET_INTERIOR_FROM_COLLISION
 
 ```c
@@ -8,8 +9,8 @@ ns: INTERIOR
 int GET_INTERIOR_FROM_COLLISION(float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

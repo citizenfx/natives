@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_REMOVE_TRANSITION_INVITE
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_REMOVE_TRANSITION_INVITE(Any* p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

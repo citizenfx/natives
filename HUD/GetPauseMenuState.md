@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_PAUSE_MENU_STATE
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_DLC_VEHICLE_FLAGS
 
 ```c
@@ -8,8 +9,8 @@ ns: FILES
 int GET_DLC_VEHICLE_FLAGS(int dlcVehicleIndex);
 ```
 
-
 ## Parameters
+
 * **dlcVehicleIndex**: 
 
 ## Return value

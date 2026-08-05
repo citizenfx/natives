@@ -19,10 +19,12 @@ Some topics to contribute on:
 - Reviewing existing pull requests
 
 ### Where are the CFX natives?
+
 This repository only contains original GTA V natives.
 Natives from the CFX namespace can be found in the [FiveM source][cfx-natives].
 
 ### FiveM documentation
+
 Documentation for FiveM can be found [here][fivem-docs].
 
 [contributing]: ./.github/CONTRIBUTING.md

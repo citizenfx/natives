@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_INACTIVE_PROFILE
 
 ```c
@@ -12,7 +13,9 @@ Checks if the networkHandle is the same as any other user that is signed in on t
 For example, if your console has two or more users signed in (on different controllers), the profile that is not controlling the game would be "inactive".
 
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value
+
 Returns true if the networkHandle is signed in on the same machine, but is not the main player.

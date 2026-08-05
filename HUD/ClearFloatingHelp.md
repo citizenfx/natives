@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## CLEAR_FLOATING_HELP
 
 ```c
@@ -9,5 +10,6 @@ void CLEAR_FLOATING_HELP(int hudIndex, BOOL p1);
 ```
 
 ## Parameters
+
 * **hudIndex**: 
 * **p1**: 

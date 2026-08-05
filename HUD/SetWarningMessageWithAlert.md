@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x15803FEC3B9A872B","_DRAW_FRONTEND_ALERT"]
 ---
+
 ## _SET_WARNING_MESSAGE_WITH_ALERT
 
 ```c
@@ -10,6 +11,7 @@ cs_type(Any) void _SET_WARNING_MESSAGE_WITH_ALERT(char* labelTitle, char* labelM
 ```
 
 instructionalKey enum list:
+
 ```
 Buttons = {
       Empty = 0,
@@ -59,6 +61,7 @@ Alt = {
 ![](https://i.imgur.com/Cw5GoGs.png)
 
 ## Parameters
+
 * **labelTitle**: Label of the alert's title. 
 * **labelMsg**: Label of the alert's message.
 * **p2**: This is an enum, check the description for a list.
@@ -73,6 +76,7 @@ Alt = {
 * **errorCode**: Error code, shown at the bottom left if set to value other than 0.
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
 	AddTextEntry("FACES_WARNH2", "Nice title")

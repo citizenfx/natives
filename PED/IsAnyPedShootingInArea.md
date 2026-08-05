@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_ANY_PED_SHOOTING_IN_AREA
 
 ```c
@@ -11,6 +12,7 @@ BOOL IS_ANY_PED_SHOOTING_IN_AREA(float minX, float minY, float minZ, float maxX,
 Verifies whether a ped is firing within a specific area.
 
 ## Parameters
+
 * **minX**: Minimum X vector
 * **minY**: Minimum Y vector
 * **minZ**: Minimum Z vector
@@ -21,4 +23,5 @@ Verifies whether a ped is firing within a specific area.
 * **bDo3DCheck**: Conducts a 3D height check when set to `true`.
 
 ## Return value
+
 `true` if a ped is within the defined area, `false` otherwise.

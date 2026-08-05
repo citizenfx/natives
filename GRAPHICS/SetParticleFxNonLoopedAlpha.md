@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_PARTICLE_FX_NON_LOOPED_ALPHA
 
 ```c
@@ -15,4 +16,5 @@ Function.Call(Hash.SET_PARTICLE_FX_NON_LOOPED_ALPHA, new InputArgument[] { 0.1f 
 ```
 
 ## Parameters
+
 * **alpha**: 

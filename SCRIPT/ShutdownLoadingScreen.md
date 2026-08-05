@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## SHUTDOWN_LOADING_SCREEN
 
 ```c

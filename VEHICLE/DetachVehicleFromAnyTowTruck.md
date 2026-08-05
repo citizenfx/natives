@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DETACH_VEHICLE_FROM_ANY_TOW_TRUCK
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL DETACH_VEHICLE_FROM_ANY_TOW_TRUCK(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: [ "0x9D3AF56E94C9AE98" ]
 ---
+
 ## SET_HORN_PERMANENTLY_ON_TIME
 
 ```c
@@ -16,5 +17,6 @@ Sounds the vehicle's horn for a specified duration. The behavior of this native 
 * **Interruption:** If a ped enters the driver seat while the horn is actively sounding (triggered by this native), the horn will stop immediately.
 
 ## Parameters
+
 * **vehicle**: The target vehicle.
 * **time**: The duration for the horn to sound, in milliseconds.

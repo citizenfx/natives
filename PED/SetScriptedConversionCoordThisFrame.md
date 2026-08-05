@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SCRIPTED_CONVERSION_COORD_THIS_FRAME
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_SCRIPTED_CONVERSION_COORD_THIS_FRAME(float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

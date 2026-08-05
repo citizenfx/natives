@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_AS_MISSION_CREATOR_BLIP
 
 ```c
@@ -8,7 +9,7 @@ ns: HUD
 void SET_BLIP_AS_MISSION_CREATOR_BLIP(Blip blip, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

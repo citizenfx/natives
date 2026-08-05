@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xA09F896CE912481F"]
 ---
+
 ## GET_SIZE_OF_SAVE_DATA
 
 ```c
@@ -10,6 +11,7 @@ int GET_SIZE_OF_SAVE_DATA(BOOL p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

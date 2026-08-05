@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xC4278F70131BAA6D"]
 ---
+
 ## _SET_BLIP_DISPLAY_INDICATOR_ON_BLIP
 
 ```c
@@ -14,5 +15,6 @@ Must be toggled before being queued for animation
 ```
 
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

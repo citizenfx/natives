@@ -1,6 +1,7 @@
 ---
 ns: ZONE
 ---
+
 ## CLEAR_POPSCHEDULE_OVERRIDE_VEHICLE_MODEL
 
 ```c
@@ -19,4 +20,5 @@ ZONE::CLEAR_POPSCHEDULE_OVERRIDE_VEHICLE_MODEL(popSchedules[index]);
 ```
 
 ## Parameters
+
 * **scheduleId**: 

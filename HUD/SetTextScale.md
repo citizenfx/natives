@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_SCALE
 
 ```c
@@ -14,5 +15,6 @@ p0 is unknown and doesn't seem to have an effect, yet in the game scripts it cha
 ```
 
 ## Parameters
+
 * **scale**: 
 * **size**: 

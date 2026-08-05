@@ -1,6 +1,7 @@
 ---
 ns: WATER
 ---
+
 ## GET_WATER_HEIGHT
 
 ```c
@@ -13,10 +14,12 @@ Retrieves the depth of the water beneath the specified position, accounting for 
 **Note:** The result might vary depending on the specific frame when this command is executed due to wave fluctuations.
 
 ## Parameters
+
 * **x**: The coordinate at which to test at for water.
 * **y**: The coordinate at which to test at for water.
 * **z**: The coordinate at which to test at for water.
 * **height**: The height at which to test at for water.
 
 ## Return value
+
 Returns `false` when land at the tested coordinates is higher than water, `true` otherwise.

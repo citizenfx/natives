@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## EXPLODE_PROJECTILES
 
 ```c
@@ -13,6 +14,7 @@ WEAPON::EXPLODE_PROJECTILES(PLAYER::PLAYER_PED_ID(), func_221(0x00000003), 0x000
 ```
 
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 * **p2**: 

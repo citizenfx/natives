@@ -1,6 +1,7 @@
 ---
 ns: SOCIALCLUB
 ---
+
 ## _SC_GET_NICKNAME
 
 ```c

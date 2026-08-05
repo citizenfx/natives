@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_STOP_SYNCHRONISED_SCENE
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_STOP_SYNCHRONISED_SCENE(int netScene);
 ```
 
-
 ## Parameters
+
 * **netScene**: 

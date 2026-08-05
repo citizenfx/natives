@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## UNPAUSE_PLAYBACK_RECORDED_VEHICLE
 
 ```c
@@ -8,6 +9,6 @@ ns: VEHICLE
 void UNPAUSE_PLAYBACK_RECORDED_VEHICLE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

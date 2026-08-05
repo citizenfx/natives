@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ABSF
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 float ABSF(float value);
 ```
 
-
 ## Parameters
+
 * **value**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_PED_WEAPON_MOVEMENT_CLIPSET
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void RESET_PED_WEAPON_MOVEMENT_CLIPSET(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

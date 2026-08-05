@@ -2,6 +2,7 @@
 ns: FILES
 aliases: ["0xF3FBE2D50A6A8C28"]
 ---
+
 ## SETUP_SHOP_PED_OUTFIT_QUERY
 
 ```c
@@ -19,6 +20,7 @@ characters
 ```
 
 ## Parameters
+
 * **character**: 
 * **p1**: 
 

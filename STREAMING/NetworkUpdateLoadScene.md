@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## NETWORK_UPDATE_LOAD_SCENE
 
 ```c

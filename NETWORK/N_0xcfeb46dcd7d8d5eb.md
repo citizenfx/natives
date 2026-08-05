@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0xCFEB46DCD7D8D5EB
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void _0xCFEB46DCD7D8D5EB(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

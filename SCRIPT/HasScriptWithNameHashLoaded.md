@@ -2,6 +2,7 @@
 ns: SCRIPT
 aliases: ["_HAS_STREAMED_SCRIPT_LOADED"]
 ---
+
 ## HAS_SCRIPT_WITH_NAME_HASH_LOADED
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_HAS_STREAMED_SCRIPT_LOADED"]
 BOOL HAS_SCRIPT_WITH_NAME_HASH_LOADED(Hash scriptHash);
 ```
 
-
 ## Parameters
+
 * **scriptHash**: 
 
 ## Return value

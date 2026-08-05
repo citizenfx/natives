@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## _LOG10
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **value**:

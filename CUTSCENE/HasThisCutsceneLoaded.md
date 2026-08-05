@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## HAS_THIS_CUTSCENE_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: CUTSCENE
 BOOL HAS_THIS_CUTSCENE_LOADED(char* cutsceneName);
 ```
 
-
 ## Parameters
+
 * **cutsceneName**: 
 
 ## Return value

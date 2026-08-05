@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## HAS_STREAMED_TEXTURE_DICT_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 BOOL HAS_STREAMED_TEXTURE_DICT_LOADED(char* textureDict);
 ```
 
-
 ## Parameters
+
 * **textureDict**: 
 
 ## Return value

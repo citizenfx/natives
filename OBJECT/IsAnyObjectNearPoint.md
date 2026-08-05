@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## IS_ANY_OBJECT_NEAR_POINT
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 BOOL IS_ANY_OBJECT_NEAR_POINT(float x, float y, float z, float range, BOOL p4);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

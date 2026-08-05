@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_MINIGAME_IN_PROGRESS
 
 ```c
@@ -8,6 +9,6 @@ ns: MISC
 void SET_MINIGAME_IN_PROGRESS(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

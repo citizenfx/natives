@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## CLEAR_NITROUS
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: 3095
 Resets or clears the nitrous system for a specified vehicle. You can check if a vehicle has nitrous with [`IS_NITROUS_ACTIVE`](#_0x491E822B2C464FE4)
 
 ## Parameters
+
 * **vehicle**: The vehicle whose nitrous system needs to be cleared.
 
 ## Examples

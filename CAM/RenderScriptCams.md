@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## RENDER_SCRIPT_CAMS
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Added Parameter 6: Any p5
 ```
 
 ## Parameters
+
 * **render**: Whether to render the cams or not.
 * **ease**: If true it will make a smooth transition between the current camera and the new rendered camera.
 * **easeTime**: The in milliseconds for the transition to happen.
@@ -22,6 +24,7 @@ NativeDB Added Parameter 6: Any p5
 * **p4**: Doesn't seem to change anything.
 
 ## Examples
+
 ```lua
 local casino = vector3(881.31, 74.71, 94.43)
 

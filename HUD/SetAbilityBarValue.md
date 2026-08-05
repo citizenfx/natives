@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_ABILITY_BAR_VALUE
 
 ```c
@@ -9,5 +10,6 @@ void SET_ABILITY_BAR_VALUE(float value, float maxValue);
 ```
 
 ## Parameters
+
 * **value**: 
 * **maxValue**: 

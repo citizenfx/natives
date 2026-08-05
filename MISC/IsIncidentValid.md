@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_INCIDENT_VALID
 
 ```c
@@ -17,6 +18,7 @@ If you try it you will crash (or) freeze.
 ```
 
 ## Parameters
+
 * **incidentId**: 
 
 ## Return value

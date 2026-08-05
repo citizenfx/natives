@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x9ECA15ADFE141431"]
 ---
+
 ## _SHUTDOWN_AND_LOAD_MOST_RECENT_SAVE
 
 ```c
@@ -17,6 +18,6 @@ You might need to DoScreenFadeIn and ShutdownLoadingScreen otherwise you probabl
 
 Somewhat related note: opening the pause menu after loading into this 'singleplayer' mode crashes the game.
 
-
 ## Return value
+
 always seems to be 1

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## RESET_PLAYER_ARREST_STATE
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void RESET_PLAYER_ARREST_STATE(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 

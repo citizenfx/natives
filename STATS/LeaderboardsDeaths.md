@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x428EAF89E24F6C36"]
 ---
+
 ## _LEADERBOARDS_DEATHS
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x428EAF89E24F6C36"]
 void _LEADERBOARDS_DEATHS(Hash statName, float value);
 ```
 
-
 ## Parameters
+
 * **statName**: 
 * **value**: 

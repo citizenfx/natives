@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## OVERRIDE_VEH_HORN
 
 ```c
@@ -9,7 +10,6 @@ void OVERRIDE_VEH_HORN(Vehicle vehicle, BOOL override, int hornHash);
 ```
 
 Overrides the vehicle's horn hash.
-
 
 When changing this hash on a vehicle, [`_GET_VEHICLE_HORN_HASH`](#_0xACB5DCCA1EC76840) will **not** return the 'overwritten' hash. It will still always return the default horn hash (same as [`GET_VEHICLE_DEFAULT_HORN`](#_0x02165D55000219AC)).
 
@@ -27,11 +27,13 @@ List of possible hashes (found in decompiled scripts):
 |  `-339919356` | `3955047940` | `0xEBBD3E04` |
 
 ## Parameters
+
 * **vehicle**: The vehicle you want to change the horn on.
 * **override**: Must be set to true. If set to false, the default horn hash will be restored.
 * **hornHash**: A horn hash.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 

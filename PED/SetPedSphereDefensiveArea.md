@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_SPHERE_DEFENSIVE_AREA
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_PED_SPHERE_DEFENSIVE_AREA(Ped ped, float x, float y, float z, float radius, BOOL p5, BOOL p6);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **x**: 
 * **y**: 

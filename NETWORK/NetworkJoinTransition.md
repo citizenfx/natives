@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_JOIN_TRANSITION
 
 ```c
@@ -17,6 +18,7 @@ NETWORK_JOIN_TRANSITION(uVar2);
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

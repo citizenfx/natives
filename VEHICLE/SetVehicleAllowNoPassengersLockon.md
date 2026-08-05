@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_ALLOW_NO_PASSENGERS_LOCKON
 
 ```c
@@ -13,5 +14,6 @@ Makes the vehicle accept no passengers.
 ```
 
 ## Parameters
+
 * **veh**: 
 * **toggle**: 

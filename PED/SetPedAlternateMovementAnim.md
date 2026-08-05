@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ALTERNATE_MOVEMENT_ANIM
 
 ```c
@@ -19,6 +20,7 @@ p5 = usually set to true
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **ped**: 
 * **stance**: 
 * **animDictionary**: 

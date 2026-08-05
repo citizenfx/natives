@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## CAN_REGISTER_MISSION_VEHICLES
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL CAN_REGISTER_MISSION_VEHICLES(int amount);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 
 ## Return value

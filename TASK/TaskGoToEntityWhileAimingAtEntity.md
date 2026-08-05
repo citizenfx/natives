@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GO_TO_ENTITY_WHILE_AIMING_AT_ENTITY
 
 ```c
@@ -15,6 +16,7 @@ If false, peds will just walk till they reach the entity and will cease shooting
 ```
 
 ## Parameters
+
 * **ped**: 
 * **entityToWalkTo**: 
 * **entityToAimAt**: 

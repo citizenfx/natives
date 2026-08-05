@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_SCALEFORM_MOVIE_FULLSCREEN_MASKED
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 void DRAW_SCALEFORM_MOVIE_FULLSCREEN_MASKED(int scaleform1, int scaleform2, int red, int green, int blue, int alpha);
 ```
 
-
 ## Parameters
+
 * **scaleform1**: 
 * **scaleform2**: 
 * **red**: 

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## HAS_PICKUP_BEEN_COLLECTED
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 BOOL HAS_PICKUP_BEEN_COLLECTED(Pickup pickup);
 ```
 
-
 ## Parameters
+
 * **pickup**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## DELETE_STUNT_JUMP
 
 ```c
@@ -8,6 +9,6 @@ ns: MISC
 void DELETE_STUNT_JUMP(int p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x9346E14F2AF74D46"]
 ---
+
 ## NETWORK_PAY_MATCH_ENTRY_FEE
 
 ```c
@@ -10,6 +11,7 @@ void NETWORK_PAY_MATCH_ENTRY_FEE(int amount, cs_type(intPtr) char* matchId, BOOL
 ```
 
 ## Parameters
+
 * **amount**: 
 * **matchId**: 
 * **p2**: 

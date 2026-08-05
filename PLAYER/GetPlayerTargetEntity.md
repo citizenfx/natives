@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_TARGET_ENTITY
 
 ```c
@@ -14,6 +15,7 @@ Returns false if no entity found.
 ```
 
 ## Parameters
+
 * **player**: 
 * **entity**: 
 

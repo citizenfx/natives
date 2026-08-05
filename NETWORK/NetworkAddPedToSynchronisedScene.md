@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_ADD_PED_TO_SYNCHRONISED_SCENE
 
 ```c
@@ -37,6 +38,7 @@ Synchronized scene playback flags (Also works in other `NETWORK_ADD_*_TO_SYNCHRO
 These flags can be combined with the `|` operator.
 
 ## Parameters
+
 * **ped**: Ped handle to add.
 * **netScene**: Network scene handle (Returned by [`NETWORK_CREATE_SYNCHRONISED_SCENE`](#_0x7CD6BC4C2BBDD526))
 * **animDict**: Dictionary of the animation that the ped will play. Network synchronised scenes don't require the animation dictionary to be loaded, unlike [`TASK_SYNCHRONIZED_SCENE`](#_0xEEA929141F699854).

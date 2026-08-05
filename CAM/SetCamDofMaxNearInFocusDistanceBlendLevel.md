@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x2C654B4943BDDF7C"]
 ---
+
 ## _SET_CAM_DOF_MAX_NEAR_IN_FOCUS_DISTANCE_BLEND_LEVEL
 
 ```c
@@ -14,5 +15,6 @@ This native has a name defined inside its code
 ```
 
 ## Parameters
+
 * **camera**: 
 * **p1**: 

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_IS_WAYPOINT_RECORDING_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL GET_IS_WAYPOINT_RECORDING_LOADED(char* name);
 ```
 
-
 ## Parameters
+
 * **name**: 
 
 ## Return value

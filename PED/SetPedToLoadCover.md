@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_TO_LOAD_COVER
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_TO_LOAD_COVER(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

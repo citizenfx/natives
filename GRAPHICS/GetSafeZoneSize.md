@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## GET_SAFE_ZONE_SIZE
 
 ```c

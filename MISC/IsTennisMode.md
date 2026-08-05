@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_TENNIS_MODE
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_TENNIS_MODE(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

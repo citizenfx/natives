@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x99AD4CCCB128CBC9"]
 ---
+
 ## ADD_VEHICLE_PHONE_EXPLOSIVE_DEVICE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x99AD4CCCB128CBC9"]
 void ADD_VEHICLE_PHONE_EXPLOSIVE_DEVICE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

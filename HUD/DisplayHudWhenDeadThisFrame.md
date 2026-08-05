@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x7669F9E39DC17063"]
 ---
+
 ## _DISPLAY_HUD_WHEN_DEAD_THIS_FRAME
 
 ```c
@@ -12,6 +13,7 @@ void _DISPLAY_HUD_WHEN_DEAD_THIS_FRAME();
 Enables drawing some hud components, such as help labels, this frame, when the player is dead.
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
 	while true do

@@ -1,6 +1,7 @@
 ---
 ns: NETSHOPPING
 ---
+
 ## _NET_GAMESERVER_BASKET_DELETE
 
 ```c

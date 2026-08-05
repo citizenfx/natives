@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x521638ADA1BA0D18"]
 ---
+
 ## NETWORK_APPLY_TRANSITION_PARAMETER
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x521638ADA1BA0D18"]
 void NETWORK_APPLY_TRANSITION_PARAMETER(int p0, int p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

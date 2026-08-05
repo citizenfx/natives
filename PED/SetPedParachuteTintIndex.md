@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_PARACHUTE_TINT_INDEX
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_PARACHUTE_TINT_INDEX(Ped ped, int tintIndex);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **tintIndex**: 

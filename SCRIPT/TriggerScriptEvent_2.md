@@ -2,6 +2,7 @@
 ns: SCRIPT
 aliases: ["0xA40CC53DF8E50837"]
 ---
+
 ## _TRIGGER_SCRIPT_EVENT_2
 
 ```c
@@ -14,6 +15,7 @@ See TRIGGER_SCRIPT_EVENT
 ```
 
 ## Parameters
+
 * **eventGroup**: 
 * **eventData**: 
 * **eventDataSize**: 

@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xD1F8363DFAD03848","_SET_GAMEPLAY_HINT_ANGLE"]
 ---
+
 ## SET_GAMEPLAY_HINT_BASE_ORBIT_PITCH_OFFSET
 
 ```c
@@ -10,4 +11,5 @@ void SET_GAMEPLAY_HINT_BASE_ORBIT_PITCH_OFFSET(float value);
 ```
 
 ## Parameters
+
 * **value**: 

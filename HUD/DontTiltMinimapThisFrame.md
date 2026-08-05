@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_CENTER_PLAYER_ON_RADAR_THIS_FRAME"]
 ---
+
 ## DONT_TILT_MINIMAP_THIS_FRAME
 
 ```c

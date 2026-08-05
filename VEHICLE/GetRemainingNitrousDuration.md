@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_REMAINING_NITROUS_DURATION
 
 ```c
@@ -15,9 +16,11 @@ NativeDB Introduced: 3095
 Retrieves the remaining duration of nitrous boost available for the specified vehicle.
 
 ## Parameters
+
 * **vehicle**: The vehicle for which to retrieve the remaining nitrous duration.
 
 ## Return value
+
 The amount of time that the nitrous boost can still be active for the given vehicle. If there is no nitrous system active or available, this may return `0`.
 
 ```lua

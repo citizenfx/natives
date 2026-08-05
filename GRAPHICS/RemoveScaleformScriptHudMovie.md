@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xF44A5456AC3F4F97"]
 ---
+
 ## REMOVE_SCALEFORM_SCRIPT_HUD_MOVIE
 
 ```c
@@ -10,4 +11,5 @@ void REMOVE_SCALEFORM_SCRIPT_HUD_MOVIE(int hudComponent);
 ```
 
 ## Parameters
+
 * **hudComponent**: 

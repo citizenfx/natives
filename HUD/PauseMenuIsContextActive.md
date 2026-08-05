@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x84698AB38D0C6636"]
 ---
+
 ## PAUSE_MENU_IS_CONTEXT_ACTIVE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x84698AB38D0C6636"]
 BOOL PAUSE_MENU_IS_CONTEXT_ACTIVE(Hash contextHash);
 ```
 
-
 ## Parameters
+
 * **contextHash**: 
 
 ## Return value

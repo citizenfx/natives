@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_ROUTE
 
 ```c
@@ -13,5 +14,6 @@ Enable / disable showing route for the Blip-object.
 ```
 
 ## Parameters
+
 * **blip**: 
 * **enabled**: 

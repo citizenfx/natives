@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_WEAPON_ANIMATION_OVERRIDE
 
 ```c
@@ -52,10 +53,12 @@ enum eWeaponAnimationOverrides {
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **animStyle**: The animation style to apply, passed as a hash.
 
 ## Examples
+
 ```lua
 -- Works when holding a pistol.
 -- 'Hillbilly' also works for most peds.

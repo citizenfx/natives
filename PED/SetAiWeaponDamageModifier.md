@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_AI_WEAPON_DAMAGE_MODIFIER
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void SET_AI_WEAPON_DAMAGE_MODIFIER(float value);
 ```
 
-
 ## Parameters
+
 * **value**: 

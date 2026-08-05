@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_ATTACHED_TO_TRAILER
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_VEHICLE_ATTACHED_TO_TRAILER(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

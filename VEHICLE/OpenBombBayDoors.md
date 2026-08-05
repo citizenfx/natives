@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_OPEN_VEHICLE_BOMB_BAY"]
 ---
+
 ## OPEN_BOMB_BAY_DOORS
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["_OPEN_VEHICLE_BOMB_BAY"]
 void OPEN_BOMB_BAY_DOORS(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

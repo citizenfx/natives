@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_VISUAL_FIELD_CENTER_ANGLE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_VISUAL_FIELD_CENTER_ANGLE(Ped ped, float angle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **angle**: 

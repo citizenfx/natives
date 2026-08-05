@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_STEERS_AROUND_PEDS
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_STEERS_AROUND_PEDS(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0xBB90E12CAC1DAB25
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void _0xBB90E12CAC1DAB25(float p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

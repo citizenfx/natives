@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["_0xC85A7127E7AD02AA"]
 ---
+
 ## SC_GAMERDATA_GET_INT
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **name**: 
 * **outValue**: 
 

@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x570389D1C3DE3C6B"]
 ---
+
 ## SET_PED_INCREASED_AVOIDANCE_RADIUS
 
 ```c
@@ -10,4 +11,5 @@ void SET_PED_INCREASED_AVOIDANCE_RADIUS(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 

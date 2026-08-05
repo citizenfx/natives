@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xEB354E5376BC81A7","_SHOW_WEAPON_WHEEL"]
 ---
+
 ## HUD_FORCE_WEAPON_WHEEL
 
 ```c
@@ -14,4 +15,5 @@ Forces the weapon wheel to show/hide.
 ```
 
 ## Parameters
+
 * **show**: 

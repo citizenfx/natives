@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## REQUEST_MISSION_AUDIO_BANK
 
 ```c
@@ -11,9 +12,11 @@ BOOL REQUEST_MISSION_AUDIO_BANK(char* bankName, BOOL bOverNetwork);
 This native is marked as deprecated internally, please use [REQUEST_SCRIPT_AUDIO_BANK](#_0x2F844A8B08D76685)
 
 This native has a new argument on newer game builds:
+
 * **playerBits**:
 
 ## Parameters
+
 * **bankName**:
 * **bOverNetwork**:
 

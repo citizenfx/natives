@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_GET_FIRST_PARENT_ID_FOR_PED_TYPE"]
 ---
+
 ## GET_PED_HEAD_BLEND_FIRST_INDEX
 
 ```c
@@ -15,6 +16,7 @@ Used when calling SET_PED_HEAD_BLEND_DATA.
 ```
 
 ## Parameters
+
 * **type**: 
 
 ## Return value

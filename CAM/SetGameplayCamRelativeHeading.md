@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_GAMEPLAY_CAM_RELATIVE_HEADING
 
 ```c
@@ -14,4 +15,5 @@ Heading is alwyas 0 in aiming camera.
 ```
 
 ## Parameters
+
 * **heading**: 

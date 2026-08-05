@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HIDE_LOADING_ON_FADE_THIS_FRAME
 
 ```c

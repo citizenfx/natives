@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE6B0E8CFC3633BF0"]
 ---
+
 ## GET_VEHICLE_HOMING_LOCKON_STATE
 
 ```c
@@ -17,6 +18,7 @@ Returns a value depending on the lock-on state of vehicle weapons.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

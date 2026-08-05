@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_WINDOW_TINT
 
 ```c
@@ -22,5 +23,6 @@ enum WindowTints
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **tint**: 

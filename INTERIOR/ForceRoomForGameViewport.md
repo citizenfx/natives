@@ -2,6 +2,7 @@
 ns: INTERIOR
 aliases: ["0x920D853F3E17F1DA"]
 ---
+
 ## FORCE_ROOM_FOR_GAME_VIEWPORT
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x920D853F3E17F1DA"]
 void FORCE_ROOM_FOR_GAME_VIEWPORT(int interiorID, Hash roomHashKey);
 ```
 
-
 ## Parameters
+
 * **interiorID**: 
 * **roomHashKey**: 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_LOCKON
 
 ```c
@@ -13,6 +14,7 @@ Used to toggle the square up aim.
 ```
 
 ## Parameters
+
 * **player**: The player ID to toggle the lock on for.
 * **toggle**: Set to false to prevent lock on, set to true to allow for lock on.
 

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xD7021272EB0A451E","_PRESET_INTERIOR_AMBIENT_CACHE"]
 ---
+
 ## PRESET_INTERIOR_AMBIENT_CACHE
 
 ```c
@@ -15,4 +16,5 @@ GRAPHICS::PRESET_INTERIOR_AMBIENT_CACHE("int_carrier_hanger");
 ```
 
 ## Parameters
+
 * **timecycleModifierName**: 

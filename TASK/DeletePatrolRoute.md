@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## DELETE_PATROL_ROUTE
 
 ```c
@@ -17,4 +18,5 @@ TASK::DELETE_PATROL_ROUTE("miss_dock");
 ```
 
 ## Parameters
+
 * **patrolRoute**: 

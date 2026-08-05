@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x589F80B325CC82C5"]
 ---
+
 ## DOOR_SYSTEM_FIND_EXISTING_DOOR
 
 ```c
@@ -11,8 +12,8 @@ BOOL DOOR_SYSTEM_FIND_EXISTING_DOOR(float x, float y, float z, cs_type(Any) Hash
 
 Search radius: 0.5
 
-
 ## Parameters
+
 * **x**: The X coordinate of the door object
 * **y**: The Y coordinate of the door object
 * **z**: The Z coordinate of the door object

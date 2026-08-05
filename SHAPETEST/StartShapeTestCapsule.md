@@ -2,6 +2,7 @@
 ns: SHAPETEST
 aliases: ["_CAST_3D_RAY_POINT_TO_POINT"]
 ---
+
 ## START_SHAPE_TEST_CAPSULE
 
 ```c
@@ -11,8 +12,8 @@ int START_SHAPE_TEST_CAPSULE(float x1, float y1, float z1, float x2, float y2, f
 
 Raycast from point to point, where the ray has a radius.   
 
-
 ## Parameters
+
 * **x1**: Starting X coordinate.
 * **y1**: Starting Y coordinate.
 * **z1**: Starting Z coordinate.

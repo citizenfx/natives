@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xF8DEE0A5600CBB93","_SET_MINIMAP_REVEALED"]
 ---
+
 ## SET_MINIMAP_HIDE_FOW
 
 ```c
@@ -14,4 +15,5 @@ If true, the entire map will be revealed.
 ```
 
 ## Parameters
+
 * **toggle**: 

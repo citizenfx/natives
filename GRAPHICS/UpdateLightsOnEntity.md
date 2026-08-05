@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xDEADC0DEDEADC0DE","_ENTITY_DESCRIPTION_TEXT"]
 ---
+
 ## UPDATE_LIGHTS_ON_ENTITY
 
 ```c
@@ -10,4 +11,5 @@ void UPDATE_LIGHTS_ON_ENTITY(Entity entity);
 ```
 
 ## Parameters
+
 * **entity**: 

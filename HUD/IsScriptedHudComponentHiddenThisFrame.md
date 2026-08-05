@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x09C0403ED9A751C2"]
 ---
+
 ## IS_SCRIPTED_HUD_COMPONENT_HIDDEN_THIS_FRAME
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x09C0403ED9A751C2"]
 BOOL IS_SCRIPTED_HUD_COMPONENT_HIDDEN_THIS_FRAME(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 
 
 ## Return value

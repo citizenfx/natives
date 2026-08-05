@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## ASSISTED_MOVEMENT_IS_ROUTE_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL ASSISTED_MOVEMENT_IS_ROUTE_LOADED(char* route);
 ```
 
-
 ## Parameters
+
 * **route**: 
 
 ## Return value

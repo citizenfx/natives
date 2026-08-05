@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## BLOCK_DECISION_MAKER_EVENT
 
 ```c
@@ -14,5 +15,6 @@ This is limited to 4 blocked events at a time.
 ```
 
 ## Parameters
+
 * **name**: 
 * **eventType**: 

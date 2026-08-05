@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_CALL_SCALEFORM_MOVIE_FUNCTION_VOID"]
 ---
+
 ## CALL_SCALEFORM_MOVIE_METHOD
 
 ```c
@@ -14,5 +15,6 @@ Calls the Scaleform function.
 ```
 
 ## Parameters
+
 * **scaleform**: 
 * **method**: 

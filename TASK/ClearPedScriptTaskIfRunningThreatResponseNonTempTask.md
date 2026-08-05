@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## CLEAR_PED_SCRIPT_TASK_IF_RUNNING_THREAT_RESPONSE_NON_TEMP_TASK
 
 ```c
@@ -12,6 +13,6 @@ void CLEAR_PED_SCRIPT_TASK_IF_RUNNING_THREAT_RESPONSE_NON_TEMP_TASK(Ped ped);
 NativeDB Introduced: v3407
 ```
 
-
 ## Parameters
+
 * **ped**: 

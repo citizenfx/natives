@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS2_READ_FRIENDS_BY_ROW
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL LEADERBOARDS2_READ_FRIENDS_BY_ROW(Any* p0, Any* p1, Any p2, BOOL p3, Any p4, Any p5);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x70894BD0915C5BCA"]
 ---
+
 ## SET_FIRST_PERSON_AIM_CAM_ZOOM_FACTOR
 
 ```c
@@ -10,4 +11,5 @@ void SET_FIRST_PERSON_AIM_CAM_ZOOM_FACTOR(float zoomFactor);
 ```
 
 ## Parameters
+
 * **zoomFactor**: 

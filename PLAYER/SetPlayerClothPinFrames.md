@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_CLOTH_PIN_FRAMES
 
 ```c
@@ -8,7 +9,7 @@ ns: PLAYER
 void SET_PLAYER_CLOTH_PIN_FRAMES(Player player, cs_type(BOOL) int p1);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **p1**: 

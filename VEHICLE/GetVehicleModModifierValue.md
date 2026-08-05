@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_MOD_MODIFIER_VALUE
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 cs_type(float) int GET_VEHICLE_MOD_MODIFIER_VALUE(Vehicle vehicle, int modType, int modIndex);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **modType**: Refer to eVehicleModType in [`SET_VEHICLE_MOD`](#_0x6AF0636DDEDCB6DD).
 * **modIndex**: 

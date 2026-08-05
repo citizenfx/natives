@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_DRIVE_TO_COORD_LONGRANGE
 
 ```c
@@ -40,6 +41,7 @@ enum eDriveBehaviorFlags {
 ```
 
 ## Parameters
+
 * **ped**: Ped id for the task.
 * **vehicle**: Vehicle entity id for the task. 
 * **x**: Destination X coordinate.
@@ -50,6 +52,7 @@ enum eDriveBehaviorFlags {
 * **stopRange**: Stops in the specific range near the destination. 20.0 works fine.
 
 ## Examples
+
 ```cs
 // A short example showcasing how this native works with map marks.
 

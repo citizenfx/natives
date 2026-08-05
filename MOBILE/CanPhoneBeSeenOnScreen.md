@@ -1,6 +1,7 @@
 ---
 ns: MOBILE
 ---
+
 ## CAN_PHONE_BE_SEEN_ON_SCREEN
 
 ```c

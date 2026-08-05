@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_MODEL_MAX_TRACTION
 
 ```c
@@ -13,6 +14,7 @@ Returns max traction of the specified vehicle model.
 ```
 
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

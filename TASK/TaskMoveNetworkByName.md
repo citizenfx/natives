@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["0x2D537BA194896636","_TASK_MOVE_NETWORK"]
 ---
+
 ## TASK_MOVE_NETWORK_BY_NAME
 
 ```c
@@ -15,6 +16,7 @@ TASK::TASK_MOVE_NETWORK_BY_NAME(PLAYER::PLAYER_PED_ID(), "arm_wrestling_sweep_pa
 ```
 
 ## Parameters
+
 * **ped**: 
 * **task**: 
 * **multiplier**: 

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xD48FE545CD46F857"]
 ---
+
 ## SET_MP_GAMER_TAG_ALPHA
 
 ```c
@@ -14,6 +15,7 @@ Sets flag's sprite transparency. 0-255.
 ```
 
 ## Parameters
+
 * **gamerTagId**: 
 * **component**: 
 * **alpha**: 

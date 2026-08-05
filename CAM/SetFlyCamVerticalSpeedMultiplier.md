@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xE827B9382CFB41BA"]
 ---
+
 ## _SET_FLY_CAM_VERTICAL_SPEED_MULTIPLIER
 
 ```c
@@ -10,6 +11,7 @@ void _SET_FLY_CAM_VERTICAL_SPEED_MULTIPLIER(Cam cam, float p1, float p2, float p
 ```
 
 ## Parameters
+
 * **cam**: 
 * **p1**: 
 * **p2**: 

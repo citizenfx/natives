@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## START_PLAYER_SWITCH
 
 ```c
@@ -17,7 +18,6 @@ enum ePlayerSwitchType
 	SWITCH_TYPE_SHORT = 3
 };  
 ```
-
 
 ```c
 enum eSwitchFlags {
@@ -41,6 +41,7 @@ enum eSwitchFlags {
 ```
 
 ## Parameters
+
 * **from**: 
 * **to**: 
 * **flags**: Refer to `eSwitchFlags`

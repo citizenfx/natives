@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_SCALEFORM_MOVIE_TO_USE_SYSTEM_TIME
 
 ```c
@@ -8,7 +9,7 @@ ns: GRAPHICS
 void SET_SCALEFORM_MOVIE_TO_USE_SYSTEM_TIME(int scaleform, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **scaleform**: 
 * **toggle**: 

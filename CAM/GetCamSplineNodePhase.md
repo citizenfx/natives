@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_CAM_SPLINE_NODE_PHASE
 
 ```c
@@ -13,6 +14,7 @@ I'm pretty sure the parameter is the camera as usual, but I am not certain so I'
 ```
 
 ## Parameters
+
 * **cam**: 
 
 ## Return value

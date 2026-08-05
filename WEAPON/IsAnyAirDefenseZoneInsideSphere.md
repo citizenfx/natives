@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["0xDAB963831DBFD3F4","_IS_AIR_DEFENSE_ZONE_INSIDE_SPHERE"]
 ---
+
 ## _IS_ANY_AIR_DEFENSE_ZONE_INSIDE_SPHERE
 
 ```c
@@ -10,6 +11,7 @@ BOOL _IS_ANY_AIR_DEFENSE_ZONE_INSIDE_SPHERE(float x, float y, float z, float rad
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_NEARBY_PEDS
 
 ```c
@@ -13,6 +14,7 @@ Console/PC structure definitions and example: pastebin.com/SsFej963
 For Cfx/FiveM use-cases refer to: [`GET_GAME_POOL`](#_0x2B9D4F50).
 
 ## Parameters
+
 * **ped**: 
 * **sizeAndPeds**: 
 * **ignore**: Ped type to ignore

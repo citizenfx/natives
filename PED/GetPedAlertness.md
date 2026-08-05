@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_ALERTNESS
 
 ```c
@@ -19,6 +20,7 @@ If the Ped does not exist, returns -1.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

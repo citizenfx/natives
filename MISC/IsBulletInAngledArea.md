@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_BULLET_IN_ANGLED_AREA
 
 ```c
@@ -13,6 +14,7 @@ See [`IS_POINT_IN_ANGLED_AREA`](#_0x2A70BAE8883E4C81) for the definition of an a
 For projectiles, see: [`IS_PROJECTILE_TYPE_IN_ANGLED_AREA`](#_0xF0BC12401061DEA0)
 
 ## Parameters
+
 * **x1**: X dimension of the angled area 'origin'
 * **y1**: Y dimension of the angled area 'origin'
 * **z1**: Z dimension of the angled area 'origin'
@@ -23,4 +25,5 @@ For projectiles, see: [`IS_PROJECTILE_TYPE_IN_ANGLED_AREA`](#_0xF0BC12401061DEA0
 * **ownedByPlayer**: 
 
 ## Return value
+
 True if a bullet, as maintained by a pool within CWeaponManager, has been fired into the defined angled area.

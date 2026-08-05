@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_BLOCK_INVITES
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_BLOCK_INVITES(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x5E657EF1099EDD65"]
 ---
+
 ## DOES_LATEST_BRIEF_STRING_EXIST
 
 ```c
@@ -16,4 +17,5 @@ Values:
 2 - Mission Objective brief
 
 ## Parameters
+
 * **briefValue**: A value indicating brief text.

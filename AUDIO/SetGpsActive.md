@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_GPS_ACTIVE
 
 ```c
@@ -8,6 +9,6 @@ ns: AUDIO
 void SET_GPS_ACTIVE(BOOL active);
 ```
 
-
 ## Parameters
+
 * **active**: 

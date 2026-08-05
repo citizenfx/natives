@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x83A169EABCDB10A2"]
 ---
+
 ## SET_PED_PHONE_PALETTE_IDX
 
 ```c
@@ -26,10 +27,12 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **ped**: The Ped whose phone palette is to be set.
 * **index**: The index of the color palette to apply to the ped's phone.
 
 ## Examples
+
 ```lua
 -- Define a table with color names mapped to their corresponding palette indices for phone colors
 local PhoneColors = {

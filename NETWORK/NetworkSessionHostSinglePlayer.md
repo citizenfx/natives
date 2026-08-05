@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SESSION_HOST_SINGLE_PLAYER
 
 ```c
@@ -16,4 +17,5 @@ Appears to be patched in gtav b757 (game gets terminated) alonside with most oth
 ```
 
 ## Parameters
+
 * **p0**: 

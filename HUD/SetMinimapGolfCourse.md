@@ -2,13 +2,13 @@
 ns: HUD
 aliases: ["0x71BDB63DBAF8DA59"]
 ---
+
 ## SET_MINIMAP_GOLF_COURSE
 
 ```c
 // 0x71BDB63DBAF8DA59 0x5133A750
 void SET_MINIMAP_GOLF_COURSE(int hole);
 ```
-
 
 Not much is known so far on what it does _exactly_.
 All I know for sure is that it draws the specified hole ID on the pause menu map as well as on the mini-map/radar. This native also seems to change some other things related to the pause menu map's behaviour, for example: you can no longer set waypoints, the pause menu map starts up in a 'zoomed in' state. This native does not need to be executed every tick.
@@ -19,9 +19,11 @@ You'll also need to use the `GOLF` scaleform in order to get the correct minmap 
 Use [`SET_MINIMAP_GOLF_COURSE_OFF()`](#_0x35EDD5B2E3FF01C0) to reset the map when you no longer want to display any golf holes (you still need to unlock zoom, position and angle of the radar manually after calling this).
 
 ## Parameters
+
 * **hole**: The ID of the hole to draw on the map. ID starts with 1 for hole 1, 2 for hole 2, etc. 0 disables the golf map behaviour.
 
 ## Examples
+
 ```cs
 // draw hole 2
 SetMinimapGolfCourse(2);

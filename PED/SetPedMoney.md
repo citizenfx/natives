@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_MONEY
 
 ```c
@@ -15,5 +16,6 @@ Maximum amount that a ped can theoretically have is 65535 (0xFFFF) since the amo
 ```
 
 ## Parameters
+
 * **ped**: 
 * **amount**: 

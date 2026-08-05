@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x56176892826A4FE8"]
 ---
+
 ## _GET_AI_BLIP
 
 ```c
@@ -14,6 +15,7 @@ Returns the current AI BLIP for the specified ped
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

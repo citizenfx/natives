@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["SET_VEHICLE_MAX_STR_TRAP"]
 ---
+
 ## SET_VEHICLE_WHEELS_CAN_BREAK_OFF_WHEN_BLOW_UP
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["SET_VEHICLE_MAX_STR_TRAP"]
 void SET_VEHICLE_WHEELS_CAN_BREAK_OFF_WHEN_BLOW_UP(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

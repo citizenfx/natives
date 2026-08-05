@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_OUT_OF_CONTROL
 
 ```c
@@ -13,6 +14,7 @@ Tested on the player's current vehicle. Unless you kill the driver, the vehicle 
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **killDriver**: 
 * **explodeOnImpact**: 

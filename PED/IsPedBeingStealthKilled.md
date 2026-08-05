@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_BEING_STEALTH_KILLED
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_BEING_STEALTH_KILLED(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

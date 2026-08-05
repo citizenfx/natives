@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xAF50DA1A3F8B1BA4"]
 ---
+
 ## NETWORK_CAN_ACCESS_MULTIPLAYER
 
 ```c
@@ -16,6 +17,7 @@ Returns 1 if the multiplayer is loaded, otherwhise 0.
 ```
 
 ## Parameters
+
 * **loadingState**: 
 
 ## Return value

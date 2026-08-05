@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x3F5CC444DCAAA8F2"]
 ---
+
 ## SET_HEALTH_HUD_DISPLAY_VALUES
 
 ```c
@@ -10,6 +11,7 @@ void SET_HEALTH_HUD_DISPLAY_VALUES(int health, int capacity, BOOL wasAdded);
 ```
 
 ## Parameters
+
 * **health**: 
 * **capacity**: 
 * **wasAdded**: 

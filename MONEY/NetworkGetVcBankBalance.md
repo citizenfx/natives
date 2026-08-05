@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x76EF28DA05EA395A"]
 ---
+
 ## NETWORK_GET_VC_BANK_BALANCE
 
 ```c

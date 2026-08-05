@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## _0x7ECDF98587E92DEC
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **p0**:

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_PARTICLE_FX_SHOOTOUT_BOAT
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void SET_PARTICLE_FX_SHOOTOUT_BOAT(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

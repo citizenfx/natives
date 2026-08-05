@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x97C9E4E7024A8F2C","_NOTIFICATION_SEND_APARTMENT_INVITE","_DRAW_NOTIFICATION_APARTMENT_INVITE"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_CREWTAG
 
 ```c
@@ -45,6 +46,7 @@ iVar3 = 1;
 ```
 
 ## Parameters
+
 * **crewTypeIsPrivate**: 
 * **crewTagContainsRockstar**: 
 * **crewTag**: 

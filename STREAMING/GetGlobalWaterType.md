@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## _GET_GLOBAL_WATER_TYPE
 
 ```c

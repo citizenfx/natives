@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x79AB33F0FBFAC40C"]
 ---
+
 ## PLAYSTATS_ACQUIRED_HIDDEN_PACKAGE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x79AB33F0FBFAC40C"]
 void PLAYSTATS_ACQUIRED_HIDDEN_PACKAGE(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

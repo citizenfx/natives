@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_PS3_VERSION
 
 ```c
@@ -9,4 +10,5 @@ BOOL IS_PS3_VERSION();
 ```
 
 ## Return value
+
 Hard-coded to always return 0.

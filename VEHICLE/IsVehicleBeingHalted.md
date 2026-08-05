@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xC69BB1D832A710EF"]
 ---
+
 ## _IS_VEHICLE_BEING_HALTED
 
 ```c
@@ -19,4 +20,5 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **vehicle**:

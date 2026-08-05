@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## STOP_PLAYER_SWITCH
 
 ```c

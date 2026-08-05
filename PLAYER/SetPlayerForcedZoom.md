@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_FORCED_ZOOM
 
 ```c
@@ -8,7 +9,7 @@ ns: PLAYER
 void SET_PLAYER_FORCED_ZOOM(Player player, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **toggle**: 

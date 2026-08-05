@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x498218259FB7C72D", "_SET_UNK_FLOAT_0x104_FOR_SUBMARINE_VEHICLE_TASK"]
 ---
+
 ## SET_TRANSFORM_RATE_FOR_ANIMATION
 
 ```c
@@ -12,10 +13,12 @@ void SET_TRANSFORM_RATE_FOR_ANIMATION(Vehicle vehicle, float transformRate);
 Affects the playback speed of the submarine car conversion animations. Does not affect hardcoded animations such as the wheels being retracted. In decompiled scripts the only value used for transformRate is 2.5.
 
 ## Parameters
+
 * **vehicle**: The vehicle for which the submarine car conversion animation speed should be adjusted.
 * **transformRate**: The rate at which the submarine car conversion animations will be played.
 
 ## Examples
+
 ```lua
 -- This example sets the transform rate for the submarine car conversion animations to 2.5
 

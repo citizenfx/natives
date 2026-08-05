@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## _0x405DC2AEF6AF95B9
 
 ```c
@@ -13,4 +14,5 @@ Usage: INTERIOR::_0x405DC2AEF6AF95B9(INTERIOR::GET_KEY_FOR_ENTITY_IN_ROOM(PLAYER
 ```
 
 ## Parameters
+
 * **roomHashKey**: 

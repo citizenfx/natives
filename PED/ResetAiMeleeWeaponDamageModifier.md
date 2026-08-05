@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_AI_MELEE_WEAPON_DAMAGE_MODIFIER
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## STOP_PARTICLE_FX_LOOPED
 
 ```c
@@ -13,5 +14,6 @@ p1 is always 0 in the native scripts
 ```
 
 ## Parameters
+
 * **ptfxHandle**: 
 * **p1**: 

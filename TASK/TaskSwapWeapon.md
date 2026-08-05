@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SWAP_WEAPON
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void TASK_SWAP_WEAPON(Ped ped, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 

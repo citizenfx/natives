@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_GANGOPS_START_STRAND
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **type**:
 * **amount**:
 * **p2**:

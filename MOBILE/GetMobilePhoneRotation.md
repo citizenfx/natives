@@ -1,6 +1,7 @@
 ---
 ns: MOBILE
 ---
+
 ## GET_MOBILE_PHONE_ROTATION
 
 ```c
@@ -8,7 +9,7 @@ ns: MOBILE
 void GET_MOBILE_PHONE_ROTATION(Vector3* rotation, Vehicle p1);
 ```
 
-
 ## Parameters
+
 * **rotation**: 
 * **p1**: 

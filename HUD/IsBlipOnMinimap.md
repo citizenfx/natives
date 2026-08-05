@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_BLIP_ON_MINIMAP
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL IS_BLIP_ON_MINIMAP(Blip blip);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 
 ## Return value

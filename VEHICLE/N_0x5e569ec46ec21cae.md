@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _0x5E569EC46EC21CAE
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void _0x5E569EC46EC21CAE(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

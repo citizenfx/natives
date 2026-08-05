@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x631DC5DFF4B110E3"]
 ---
+
 ## NETWORK_IS_PLAYER_FADING
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x631DC5DFF4B110E3"]
 BOOL NETWORK_IS_PLAYER_FADING(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

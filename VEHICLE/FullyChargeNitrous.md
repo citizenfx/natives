@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## FULLY_CHARGE_NITROUS
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v3095
 Recharges the nitrous system of the specified vehicle to its maximum capacity. This action sets the nitrous charge duration to the maximum limit defined by previous settings applied through [`SET_OVERRIDE_NITROUS_LEVEL`](#_0xC8E9B6B71B8E660D).
 
 ## Parameters
+
 * **vehicle**: The vehicle whose nitrous system is to be fully recharged.
 
 ## Examples

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## NEW_LOAD_SCENE_STOP
 
 ```c

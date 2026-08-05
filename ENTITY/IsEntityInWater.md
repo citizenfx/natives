@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_IN_WATER
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL IS_ENTITY_IN_WATER(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

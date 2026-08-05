@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_LAST_MATERIAL_HIT_BY_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 Hash GET_LAST_MATERIAL_HIT_BY_ENTITY(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## HAS_SCALEFORM_CONTAINER_MOVIE_LOADED_INTO_PARENT
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 BOOL HAS_SCALEFORM_CONTAINER_MOVIE_LOADED_INTO_PARENT(int scaleformHandle);
 ```
 
-
 ## Parameters
+
 * **scaleformHandle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_TEAM
 
 ```c
@@ -14,6 +15,7 @@ Does nothing in singleplayer.
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

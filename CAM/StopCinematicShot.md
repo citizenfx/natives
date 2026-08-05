@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## STOP_CINEMATIC_SHOT
 
 ```c
@@ -8,6 +9,6 @@ ns: CAM
 void STOP_CINEMATIC_SHOT(cs_type(Any) Hash p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

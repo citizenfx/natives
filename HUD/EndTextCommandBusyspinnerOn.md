@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xBD12F8228410D9B4","_SHOW_LOADING_PROMPT","_END_TEXT_COMMAND_BUSY_STRING"]
 ---
+
 ## END_TEXT_COMMAND_BUSYSPINNER_ON
 
 ```c
@@ -21,4 +22,5 @@ enum eBusySpinnerType
 ```
 
 ## Parameters
+
 * **busySpinnerType**: 

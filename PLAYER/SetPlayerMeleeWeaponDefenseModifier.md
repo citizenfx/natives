@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_MELEE_WEAPON_DEFENSE_MODIFIER
 
 ```c
@@ -13,5 +14,6 @@ modifier's min value is 0.1
 ```
 
 ## Parameters
+
 * **player**: 
 * **modifier**: 

@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_GIVE_PLAYER_JOBSHARE_CASH
 
 ```c
@@ -8,7 +9,7 @@ ns: MONEY
 void NETWORK_GIVE_PLAYER_JOBSHARE_CASH(int amount, int* networkHandle);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 * **networkHandle**: 

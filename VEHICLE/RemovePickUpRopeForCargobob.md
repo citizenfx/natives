@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_RETRACT_CARGOBOB_HOOK"]
 ---
+
 ## REMOVE_PICK_UP_ROPE_FOR_CARGOBOB
 
 ```c
@@ -15,4 +16,5 @@ Note: after you retract it the natives for dropping the hook no longer work
 ```
 
 ## Parameters
+
 * **cargobob**: 

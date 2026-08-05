@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_ENABLE_SCUBA
 
 ```c
@@ -13,5 +14,6 @@ Enables diving motion when underwater.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

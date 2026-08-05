@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_GET_INTEGER"]
 ---
+
 ## DATAARRAY_GET_INT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_ARRAY_VALUE_GET_INTEGER"]
 int DATAARRAY_GET_INT(Any* arrayData, int arrayIndex);
 ```
 
-
 ## Parameters
+
 * **arrayData**: 
 * **arrayIndex**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_RESET_FLAG_PREFER_REAR_SEATS
 
 ```c
@@ -16,5 +17,6 @@ wouldnt the flag be the seatIndex?
 ```
 
 ## Parameters
+
 * **player**: 
 * **flags**: 

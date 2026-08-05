@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## NEW_LOAD_SCENE_START
 
 ```c
@@ -15,6 +16,7 @@ Returns True if success, used only 7 times in decompiled scripts of 1868
 ```
 
 ## Parameters
+
 * **posX**: World `x` coordinate.
 * **posY**: World `y` coordinate.
 * **posZ**: World `z` coordinate.
@@ -25,9 +27,11 @@ Returns True if success, used only 7 times in decompiled scripts of 1868
 * **p7**: 0, 1, 2, 3 or 4 used in decompiled scripts, 0 is by far the most common.
 
 ## Return value
+
 True if success, used only 7 times in decompiled scripts of 1868 (https://github.com/root-cause/v-decompiled-scripts).
 
 ## Examples
+
 Part of the `stunt_plane_races.c` script, adapted in Lua:
 
 ```lua

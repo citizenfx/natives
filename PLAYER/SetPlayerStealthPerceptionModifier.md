@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_STEALTH_PERCEPTION_MODIFIER
 
 ```c
@@ -8,7 +9,7 @@ ns: PLAYER
 void SET_PLAYER_STEALTH_PERCEPTION_MODIFIER(Player player, float value);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **value**: 

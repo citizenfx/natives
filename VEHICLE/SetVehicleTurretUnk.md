@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xC60060EB0D8AC7B1"]
 ---
+
 ## _SET_VEHICLE_TURRET_UNK
 
 ```c
@@ -18,6 +19,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **index**:
 * **toggle**:

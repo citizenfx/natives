@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x89C8553DD3274AAE","_RESET_PARTICLE_FX_ASSET_OLD_TO_NEW"]
 ---
+
 ## RESET_PARTICLE_FX_OVERRIDE
 
 ```c
@@ -14,4 +15,5 @@ Resets the effect of SET_PARTICLE_FX_OVERRIDE
 ```
 
 ## Parameters
+
 * **name**: 

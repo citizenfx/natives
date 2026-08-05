@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_PED_ALTERNATE_MOVEMENT_ANIM
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void CLEAR_PED_ALTERNATE_MOVEMENT_ANIM(Ped ped, int stance, float p2);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **stance**: 
 * **p2**: 

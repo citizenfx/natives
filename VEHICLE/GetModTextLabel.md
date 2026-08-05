@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_MOD_TEXT_LABEL
 
 ```c
@@ -14,6 +15,7 @@ Use _GET_LABEL_TEXT to get the part name in the game's language
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **modType**: Refer to eVehicleModType in [`SET_VEHICLE_MOD`](#_0x6AF0636DDEDCB6DD).
 * **modValue**: 

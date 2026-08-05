@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x0CF97F497FE7D048"]
 ---
+
 ## CLEAR_WEATHER_TYPE_NOW_PERSIST_NETWORK
 
 ```c
@@ -12,9 +13,11 @@ void CLEAR_WEATHER_TYPE_NOW_PERSIST_NETWORK(cs_type(float) int transitionTimeInM
 Clears the active weather type after a specific amount of time determined by `transitionTimeInMs`.
 
 ## Parameters
+
 * **transitionTimeInMs**: Transition time in milliseconds.
 
 ## Examples
+
 ```lua
 RegisterCommand('weathertransition', function(source, args)
     -- Set the weather type to foggy so we can see the change

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_PED_DESIRED_MOVE_BLEND_RATIO
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void SET_PED_DESIRED_MOVE_BLEND_RATIO(Ped ped, float p1);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 

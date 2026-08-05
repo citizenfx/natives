@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## CONTROL_MOUNTED_WEAPON
 
 ```c
@@ -14,6 +15,7 @@ Returns false if task is not possible.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

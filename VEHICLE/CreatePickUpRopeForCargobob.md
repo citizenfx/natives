@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_ENABLE_CARGOBOB_HOOK"]
 ---
+
 ## CREATE_PICK_UP_ROPE_FOR_CARGOBOB
 
 ```c
@@ -20,5 +21,6 @@ enum eCargobobHook
 ```
 
 ## Parameters
+
 * **cargobob**: 
 * **state**: 

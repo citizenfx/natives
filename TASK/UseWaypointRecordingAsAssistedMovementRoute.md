@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## USE_WAYPOINT_RECORDING_AS_ASSISTED_MOVEMENT_ROUTE
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void USE_WAYPOINT_RECORDING_AS_ASSISTED_MOVEMENT_ROUTE(char* name, BOOL p1, float p2, float p3);
 ```
 
-
 ## Parameters
+
 * **name**: Waypoint recording name.
 * **p1**: 
 * **p2**: 

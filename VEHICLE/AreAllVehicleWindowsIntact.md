@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_ARE_ALL_VEHICLE_WINDOWS_INTACT"]
 ---
+
 ## ARE_ALL_VEHICLE_WINDOWS_INTACT
 
 ```c
@@ -14,6 +15,7 @@ Appears to return false if any window is broken.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

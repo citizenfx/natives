@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DISPLAY_HELP_TEXT_THIS_FRAME
 
 ```c
@@ -12,5 +13,6 @@ Shows a help message for one frame.
 Do note that this message doesn't get added to the Pause Menu info section.
 
 ## Parameters
+
 * **pTextLabel**: Text label for this message.
 * **bCurvedWindow**: Unused parameter. 

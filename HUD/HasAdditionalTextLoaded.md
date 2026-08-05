@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HAS_ADDITIONAL_TEXT_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL HAS_ADDITIONAL_TEXT_LOADED(int slot);
 ```
 
-
 ## Parameters
+
 * **slot**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0x723C1CE13FBFDB67
 
 ```c
@@ -8,7 +9,7 @@ ns: STATS
 void _0x723C1CE13FBFDB67(Any p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

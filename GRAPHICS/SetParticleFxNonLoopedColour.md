@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_PARTICLE_FX_NON_LOOPED_COLOUR
 
 ```c
@@ -13,8 +14,8 @@ Only works on some fx's, while on others it might SEEM to work "properly", but t
 This doc previously stated that the set color is **NOT** networked, however it does actually turns out to be networked. Tested with all fireworks effects and several other FX effects resulted in colored fx effects on all clients when used in combination with [START_NETWORKED_PARTICLE_FX_NON_LOOPED_AT_COORD](#_0xF56B8137DF10135D).
 This might however not be the case for all types of particle fx's, so it's recommended to test this thoroughly with multiple clients before releasing your script for example.
 
-
 ## Parameters
+
 * **r**: Red (0.0 - 1.0)
 * **g**: Green (0.0 - 1.0)
 * **b**: Blue (0.0 - 1.0)

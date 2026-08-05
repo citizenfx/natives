@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## IS_VALID_INTERIOR
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_VALID_INTERIOR(int interior);
 ```
 
 ## Parameters
+
 * **interior**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_MOD_COLOR_1
 
 ```c
@@ -21,6 +22,7 @@ p3 seems to always be 0.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **paintType**: 
 * **color**: 

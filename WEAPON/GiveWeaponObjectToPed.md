@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GIVE_WEAPON_OBJECT_TO_PED
 
 ```c
@@ -8,7 +9,7 @@ ns: WEAPON
 void GIVE_WEAPON_OBJECT_TO_PED(Object weaponObject, Ped ped);
 ```
 
-
 ## Parameters
+
 * **weaponObject**: 
 * **ped**: 

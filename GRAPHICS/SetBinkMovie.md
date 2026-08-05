@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_BINK_MOVIE_REQUESTED"]
 ---
+
 ## _SET_BINK_MOVIE
 
 ```c
@@ -13,9 +14,11 @@ Creates an integer (usually 1) for a BINK movie to be called with other natives.
 [List of all BINK movies (alphabetically ordered) as of b2802](https://gist.github.com/ItsJunction/8046f28c29ea8ff2821e9e4f933f595f)
 
 ## Parameters
+
 * **name**: The BINK movie to play (with or without file extension).
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     local binkint = SetBinkMovie("casino_trailer")

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: [ "0xEFABC7722293DA7C" ]
 ---
+
 ## ADJUST_NEXT_POS_SIZE_AS_NORMALIZED_16_9
 
 ```c

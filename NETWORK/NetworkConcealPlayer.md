@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CONCEAL_PLAYER
 
 ```c
@@ -23,11 +24,13 @@ To manage player visibility with NetworkConcealPlayer, here’s a solid approach
 This setup keeps instance players separate from each other while allowing interaction with the general population.
 
 ## Parameters
+
 * **player**:
 * **toggle**:
 * **bAllowDamagingWhileConcealed**:
 
 ## Examples
+
 ```lua
 function GetPlayerInstance(player)
 	-- you can replace this with your own data

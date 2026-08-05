@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## REMOVE_WEAPON_ASSET
 
 ```c
@@ -8,6 +9,6 @@ ns: WEAPON
 void REMOVE_WEAPON_ASSET(Hash weaponHash);
 ```
 
-
 ## Parameters
+
 * **weaponHash**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_NUMBER_PLATE_TEXT
 
 ```c
@@ -13,6 +14,7 @@ Returns the license plate text from a vehicle.  8 chars maximum.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

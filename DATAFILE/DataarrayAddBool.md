@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_ADD_BOOLEAN"]
 ---
+
 ## DATAARRAY_ADD_BOOL
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["_ARRAY_VALUE_ADD_BOOLEAN"]
 void DATAARRAY_ADD_BOOL(Any* arrayData, BOOL value);
 ```
 
-
 ## Parameters
+
 * **arrayData**: 
 * **value**: 

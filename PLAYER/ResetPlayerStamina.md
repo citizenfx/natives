@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## RESET_PLAYER_STAMINA
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void RESET_PLAYER_STAMINA(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 

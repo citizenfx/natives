@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["0xF8CC1EBE0B62E29F"]
 ---
+
 ## DATAFILE_HAS_VALID_FILE_DATA
 
 ```c
@@ -10,6 +11,7 @@ BOOL DATAFILE_HAS_VALID_FILE_DATA(Any p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

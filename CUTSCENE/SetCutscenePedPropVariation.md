@@ -2,6 +2,7 @@
 ns: CUTSCENE
 aliases: ["0x0546524ADE2E9723"]
 ---
+
 ## SET_CUTSCENE_PED_PROP_VARIATION
 
 ```c
@@ -12,6 +13,7 @@ void SET_CUTSCENE_PED_PROP_VARIATION(char* cutsceneEntName, int componentId, int
 See [`SET_PED_PROP_INDEX`](#_0x93376B65A266EB5F)
 
 ## Parameters
+
 * **cutsceneEntName**: i.e Michael, Trevor, MP_1, MP_4
 * **componentId**: 
 * **drawableId**: 

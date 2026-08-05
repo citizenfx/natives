@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_STORE_ENABLED
 
 ```c
@@ -13,4 +14,5 @@ Access to the store for shark cards etc...
 ```
 
 ## Parameters
+
 * **toggle**: 

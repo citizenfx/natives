@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_GROUP_INDEX
 
 ```c
@@ -13,6 +14,7 @@ Returns the group id of which the specified ped is a member of.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

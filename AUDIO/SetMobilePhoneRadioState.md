@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_MOBILE_PHONE_RADIO_STATE
 
 ```c
@@ -8,6 +9,6 @@ ns: AUDIO
 void SET_MOBILE_PHONE_RADIO_STATE(BOOL state);
 ```
 
-
 ## Parameters
+
 * **state**: 

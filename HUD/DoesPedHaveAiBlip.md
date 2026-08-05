@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DOES_PED_HAVE_AI_BLIP
 
 ```c
@@ -14,6 +15,7 @@ It's the default blip you can see on enemies during freeroam in singleplayer (th
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

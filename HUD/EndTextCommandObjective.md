@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xCFDBDF5AE59BA0F4"]
 ---
+
 ## _END_TEXT_COMMAND_OBJECTIVE
 
 ```c
@@ -10,4 +11,5 @@ void _END_TEXT_COMMAND_OBJECTIVE(BOOL p0);
 ```
 
 ## Parameters
+
 * **p0**: 

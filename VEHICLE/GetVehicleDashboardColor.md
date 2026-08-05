@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_VEHICLE_DASHBOARD_COLOUR"]
 ---
+
 ## _GET_VEHICLE_DASHBOARD_COLOR
 
 ```c
@@ -10,5 +11,6 @@ void _GET_VEHICLE_DASHBOARD_COLOR(Vehicle vehicle, int* color);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **color**: 

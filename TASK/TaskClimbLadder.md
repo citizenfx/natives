@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_CLIMB_LADDER
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void TASK_CLIMB_LADDER(Ped ped, int p1);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 

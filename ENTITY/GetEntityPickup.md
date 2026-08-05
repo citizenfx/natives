@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## _GET_ENTITY_PICKUP
 
 ```c
@@ -17,5 +18,6 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **entity**:
 * **modelHash**:

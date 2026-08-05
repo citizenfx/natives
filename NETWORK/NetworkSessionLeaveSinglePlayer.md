@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SESSION_LEAVE_SINGLE_PLAYER
 
 ```c

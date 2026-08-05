@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_IS_CARGOBOB_HOOK_ACTIVE"]
 ---
+
 ## DOES_CARGOBOB_HAVE_PICK_UP_ROPE
 
 ```c
@@ -14,6 +15,7 @@ Returns true only when the hook is active, will return false if the magnet is ac
 ```
 
 ## Parameters
+
 * **cargobob**: 
 
 ## Return value

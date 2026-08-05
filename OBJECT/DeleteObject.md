@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## DELETE_OBJECT
 
 ```c
@@ -17,9 +18,11 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **object**: The object you want to delete.
  
 ## Examples
+
 ```lua
 local playerPed = PlayerPedId()
 local playerCoords = GetEntityCoords(playerPed)

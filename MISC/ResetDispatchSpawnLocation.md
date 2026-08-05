@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## _RESET_DISPATCH_SPAWN_LOCATION
 
 ```c

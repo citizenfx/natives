@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_NUM_CONNECTED_PLAYERS
 
 ```c

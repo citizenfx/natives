@@ -2,6 +2,7 @@
 ns: INTERIOR
 aliases: ["0x35F7DD45E8C0A16D","_IS_INTERIOR_PROP_ENABLED"]
 ---
+
 ## IS_INTERIOR_ENTITY_SET_ACTIVE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x35F7DD45E8C0A16D","_IS_INTERIOR_PROP_ENABLED"]
 BOOL IS_INTERIOR_ENTITY_SET_ACTIVE(int interior, char* entitySetName);
 ```
 
-
 ## Parameters
+
 * **interior**: 
 * **entitySetName**: 
 

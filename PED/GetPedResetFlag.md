@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_RESET_FLAG
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL GET_PED_RESET_FLAG(Ped ped, int flagId);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **flagId**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_MODEL_ACCELERATION
 
 ```c
@@ -11,6 +12,7 @@ float GET_VEHICLE_MODEL_ACCELERATION(Hash modelHash);
 Returns the acceleration of the specified model.
 
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

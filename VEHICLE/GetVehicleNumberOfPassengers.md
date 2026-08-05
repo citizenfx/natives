@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_NUMBER_OF_PASSENGERS
 
 ```c
@@ -13,6 +14,7 @@ Gets the number of passengers, NOT including the driver. Use IS_VEHICLE_SEAT_FRE
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_WIND_SPEED
 
 ```c
@@ -9,9 +10,11 @@ float GET_WIND_SPEED();
 ```
 
 ## Return value
+
 The wind speed in meters per second
 
 ## Examples
+
 ```lua
 local beaufortScale = {
     [0] = 0.2,

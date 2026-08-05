@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_FALLING
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_FALLING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

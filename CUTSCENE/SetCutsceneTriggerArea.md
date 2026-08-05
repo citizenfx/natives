@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## SET_CUTSCENE_TRIGGER_AREA
 
 ```c
@@ -13,6 +14,7 @@ Only used twice in R* scripts
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

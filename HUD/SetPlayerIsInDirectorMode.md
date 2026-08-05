@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x808519373FD336A3","_SET_DIRECTOR_MODE"]
 ---
+
 ## _SET_PLAYER_IS_IN_DIRECTOR_MODE
 
 ```c
@@ -16,4 +17,5 @@ SET_PLAYER_*
 ```
 
 ## Parameters
+
 * **toggle**: 

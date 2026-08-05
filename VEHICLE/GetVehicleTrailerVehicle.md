@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_TRAILER_VEHICLE
 
 ```c
@@ -13,6 +14,7 @@ Gets the trailer of a vehicle and puts it into the trailer parameter.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **trailer**: 
 

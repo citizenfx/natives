@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_ATTACHED_TO_CARGOBOB
 
 ```c
@@ -13,6 +14,7 @@ Returns attached vehicle (Vehicle in parameter must be cargobob)
 ```
 
 ## Parameters
+
 * **cargobob**: 
 
 ## Return value

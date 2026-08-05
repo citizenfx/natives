@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## GET_PICKUP_COORDS
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 Vector3 GET_PICKUP_COORDS(Pickup pickup);
 ```
 
-
 ## Parameters
+
 * **pickup**: 
 
 ## Return value

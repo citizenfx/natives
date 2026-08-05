@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xD2B32BE3FC1626C6"]
 ---
+
 ## CLOSE_SOCIAL_CLUB_MENU
 
 ```c

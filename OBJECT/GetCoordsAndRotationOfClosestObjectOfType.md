@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x163F8B586BC95F2A"]
 ---
+
 ## GET_COORDS_AND_ROTATION_OF_CLOSEST_OBJECT_OF_TYPE
 
 ```c
@@ -10,6 +11,7 @@ Any GET_COORDS_AND_ROTATION_OF_CLOSEST_OBJECT_OF_TYPE(float x, float y, float z,
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

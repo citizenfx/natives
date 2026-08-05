@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_BLIP_HUD_COLOUR
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 int GET_BLIP_HUD_COLOUR(Blip blip);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 
 ## Return value

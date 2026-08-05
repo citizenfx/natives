@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_JACK_TARGET
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 Ped GET_JACK_TARGET(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

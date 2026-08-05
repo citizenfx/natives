@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PLAY_ANIM_ADVANCED
 
 ```c
@@ -13,6 +14,7 @@ Similar in functionality to [`TASK_PLAY_ANIM`](#_0xEA47FE3719165B94), except the
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **ped**: The ped you want to play the animation
 * **animDictionary**: The animation dictionary
 * **animationName**: The animation name

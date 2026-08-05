@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_APPLY_PED_OVERLAY","_SET_PED_DECORATION"]
 ---
+
 ## ADD_PED_DECORATION_FROM_HASHES
 
 ```c
@@ -35,6 +36,7 @@ PED::_0x5F5D1665E352A839(PLAYER::PLAYER_PED_ID(), MISC::GET_HASH_KEY("mpbeach_ov
 ```
 
 ## Parameters
+
 * **ped**: 
 * **collection**: 
 * **overlay**: 

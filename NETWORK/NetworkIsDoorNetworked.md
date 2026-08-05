@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC01E93FAC20C3346","_NETWORK_HAS_CONTROL_OF_PAVEMENT_STATS"]
 ---
+
 ## NETWORK_IS_DOOR_NETWORKED
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xC01E93FAC20C3346","_NETWORK_HAS_CONTROL_OF_PAVEMENT_STATS"]
 BOOL NETWORK_IS_DOOR_NETWORKED(Hash doorHash);
 ```
 
-
 ## Parameters
+
 * **doorHash**: 
 
 ## Return value

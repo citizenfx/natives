@@ -15,7 +15,6 @@ Preview:
 
 ![](https://i.imgur.com/KG9k6Fk.png)
 
-
 ```
 _SHOW_FRIEND_INDICATOR_ON_BLIP* - _SHOW_HEADING_INDICATOR_ON_BLIP*
 ```
@@ -25,5 +24,6 @@ NativeDB Introduced: v2699
 ```
 
 ## Parameters
+
 * **blip**:
 * **toggle**:

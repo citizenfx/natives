@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x5DA3A8DE8CB6226F"]
 ---
+
 ## PLAYSTATS_IDLE_KICK
 
 ```c
@@ -14,4 +15,5 @@ longest time being ilde?
 ```
 
 ## Parameters
+
 * **time**: 

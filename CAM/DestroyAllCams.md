@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## DESTROY_ALL_CAMS
 
 ```c
@@ -13,4 +14,5 @@ BOOL param indicates whether the cam should be destroyed if it belongs to the ca
 ```
 
 ## Parameters
+
 * **bScriptHostCam**: 

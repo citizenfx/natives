@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## _0xB17BC6453F6CF5AC
 
 ```c
@@ -8,7 +9,7 @@ ns: ENTITY
 void _0xB17BC6453F6CF5AC(Any p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

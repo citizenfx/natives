@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_VEHICLE_NITRO_ENABLED"]
 ---
+
 ## SET_OVERRIDE_NITROUS_LEVEL
 
 ```c
@@ -20,6 +21,7 @@ NativeDB Added Parameter 5 (2060): BOOL disableSound : A boolean to disable the 
 Overrides the default settings of a vehicle's nitrous system, allowing custom control over its performance characteristics.
 
 ## Parameters
+
 * **vehicle**: The vehicle whose nitrous system is to be overridden.
 * **override**: A boolean toggle to enable or disable the override settings.
 

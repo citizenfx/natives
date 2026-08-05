@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x92F0DA1E27DB96DC","_SET_NOTIFICATION_BACKGROUND_COLOR","_THEFEED_NEXT_POST_BACKGROUND_COLOR"]
 ---
+
 ## _THEFEED_SET_NEXT_POST_BACKGROUND_COLOR
 
 ```c
@@ -22,4 +23,5 @@ Here is a list of some colors that can be used: gyazo.com/68bd384455fceb0a85a872
 ```
 
 ## Parameters
+
 * **hudColorIndex**: 

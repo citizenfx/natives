@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x697F508861875B42"]
 ---
+
 ## _NETWORK_REGISTER_TUNABLE_BOOL_HASH
 
 ```c
@@ -10,6 +11,7 @@ BOOL _NETWORK_REGISTER_TUNABLE_BOOL_HASH(cs_type(Any) Hash contextHash, cs_type(
 ```
 
 ## Parameters
+
 * **contextHash**: 
 * **nameHash**: 
 * **value**: 

@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## _SET_FIRE_SPREAD_RATE
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **p0**:

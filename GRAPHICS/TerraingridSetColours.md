@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x5CE62918F8D703C7"]
 ---
+
 ## TERRAINGRID_SET_COLOURS
 
 ```c
@@ -9,13 +10,13 @@ aliases: ["0x5CE62918F8D703C7"]
 void TERRAINGRID_SET_COLOURS(int lowR, int lowG, int lowB, int lowAlpha, int R, int G, int B, int Alpha, int highR, int highG, int highB, int highAlpha);
 ```
 
-
 This native is used along with these two natives: [`TERRAINGRID_ACTIVATE`](#_0xA356990E161C9E65) and [`TERRAINGRID_SET_PARAMS`](#_0x1C4FC5752BCD8E48). 
 This native sets the colors for the golf putting grid. the 'min...' values are for the lower areas that the grid covers, the 'max...' values are for the higher areas that the grid covers, all remaining values are for the 'normal' ground height.
 All those natives combined they will output something like this: 
 ![](https://i.imgur.com/slYthff.png)
 
 Old description:
+
 ```
 Only called in golf and golf_mp  
 parameters used are   
@@ -23,6 +24,7 @@ GRAPHICS::_0x5CE62918F8D703C7(255, 0, 0, 64, 255, 255, 255, 5, 255, 255, 0, 64);
 ```
 
 ## Parameters
+
 * **lowR**: red value for the lower level
 * **lowG**: green value for the lower level
 * **lowB**: blue value for the lower level
@@ -37,6 +39,7 @@ GRAPHICS::_0x5CE62918F8D703C7(255, 0, 0, 64, 255, 255, 255, 5, 255, 255, 0, 64);
 * **highAlpha**: alpha value for the upper level
 
 ## Examples
+
 ```cs
 N_0xa356990e161c9e65(true); // toggle on/off
 

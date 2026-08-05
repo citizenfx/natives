@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_SHOOTING_IN_AREA
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_SHOOTING_IN_AREA(Ped ped, float x1, float y1, float z1, float x2, float y2, float z2, BOOL p7, BOOL p8);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **x1**: 
 * **y1**: 

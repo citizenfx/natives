@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REQUEST_NAMED_PTFX_ASSET
 
 ```c
@@ -26,4 +27,5 @@ void REQUEST_NAMED_PTFX_ASSET(char* fxName);
 ```
 
 ## Parameters
+
 * **fxName**: 

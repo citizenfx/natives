@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x33506883545AC0DF"]
 ---
+
 ## FORCE_SUBMARINE_SURFACE_MODE
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x33506883545AC0DF"]
 void FORCE_SUBMARINE_SURFACE_MODE(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

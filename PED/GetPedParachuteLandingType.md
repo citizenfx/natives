@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_PARACHUTE_LANDING_TYPE
 
 ```c
@@ -17,6 +18,7 @@ int GET_PED_PARACHUTE_LANDING_TYPE(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

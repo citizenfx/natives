@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## START_FIRING_AMNESTY
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void START_FIRING_AMNESTY(int duration);
 ```
 
-
 ## Parameters
+
 * **duration**: 

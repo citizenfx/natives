@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x25B99872D588A101"]
 ---
+
 ## NETWORK_ADD_ENTITY_DISPLAYED_BOUNDARIES
 
 ```c
@@ -10,6 +11,7 @@ Any NETWORK_ADD_ENTITY_DISPLAYED_BOUNDARIES(float p0, float p1, float p2, float 
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

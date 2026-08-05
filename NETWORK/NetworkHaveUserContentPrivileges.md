@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x72D918C99BCACC54"]
 ---
+
 ## NETWORK_HAVE_USER_CONTENT_PRIVILEGES
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_HAVE_USER_CONTENT_PRIVILEGES(int p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

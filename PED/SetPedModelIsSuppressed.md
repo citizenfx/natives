@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_MODEL_IS_SUPPRESSED
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_MODEL_IS_SUPPRESSED(cs_type(int) Hash model, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **model**: 
 * **toggle**: 

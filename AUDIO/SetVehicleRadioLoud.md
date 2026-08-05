@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_VEHICLE_RADIO_LOUD
 
 ```c
@@ -8,7 +9,7 @@ ns: AUDIO
 void SET_VEHICLE_RADIO_LOUD(Vehicle vehicle, BOOL loud);
 ```
 
-
 ## Parameters
+
 * **vehicle**:
 * **loud**:

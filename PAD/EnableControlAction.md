@@ -1,6 +1,7 @@
 ---
 ns: PAD
 ---
+
 ## ENABLE_CONTROL_ACTION
 
 ```c
@@ -56,6 +57,7 @@ Took those in IDA Pro.Not sure in which order they go
 ```
 
 ## Parameters
+
 * **padIndex**: 
 * **control**: 
 * **enable**: 

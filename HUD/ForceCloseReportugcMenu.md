@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xEE4C0E6DBC6F2C6F"]
 ---
+
 ## FORCE_CLOSE_REPORTUGC_MENU
 
 ```c

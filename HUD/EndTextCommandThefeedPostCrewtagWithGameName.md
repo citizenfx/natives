@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x137BC35589E34E1E","_NOTIFICATION_SEND_CLAN_INVITE","_DRAW_NOTIFICATION_CLAN_INVITE"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_CREWTAG_WITH_GAME_NAME
 
 ```c
@@ -32,6 +33,7 @@ if (NETWORK_CLAN_PLAYER_IS_ACTIVE(&netHandle.netHandle))
 ```
 
 ## Parameters
+
 * **crewTypeIsPrivate**: 
 * **crewTagContainsRockstar**: 
 * **crewTag**: 

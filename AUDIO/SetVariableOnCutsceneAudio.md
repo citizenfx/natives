@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["GET_PLAYER_HEADSET_SOUND_ALTERNATE"]
 ---
+
 ## _SET_VARIABLE_ON_CUTSCENE_AUDIO
 
 ```c
@@ -14,5 +15,6 @@ SET_VARIABLE_ON_*
 ```
 
 ## Parameters
+
 * **variableName**: 
 * **value**: 

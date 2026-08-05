@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_LOOK_AT_COORD
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_LOOK_AT_COORD(Entity entity, float x, float y, float z, cs_type(float) int duration, Any p5, Any p6);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **x**: 
 * **y**: 

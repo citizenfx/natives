@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_GROUP_FORMATION
 
 ```c
@@ -21,5 +22,6 @@ void SET_GROUP_FORMATION(int groupId, int formationType);
 ```
 
 ## Parameters
+
 * **groupId**: 
 * **formationType**: 

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_CAM_SPLINE_NODE_INDEX
 
 ```c
@@ -9,6 +10,7 @@ int GET_CAM_SPLINE_NODE_INDEX(Cam cam);
 ```
 
 ## Parameters
+
 * **cam**: 
 
 ## Return value

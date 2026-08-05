@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["0xD5BB4025AE449A4E","_SET_TASK_PROPERTY_FLOAT"]
 ---
+
 ## SET_TASK_MOVE_NETWORK_SIGNAL_FLOAT
 
 ```c
@@ -18,6 +19,7 @@ Example: TASK::_D5BB4025AE449A4E(PLAYER::PLAYER_PED_ID(), "Phase", 0.5);
 ```
 
 ## Parameters
+
 * **ped**: The ped on which the task is playing.
 * **signalName**: The property name.
 * **value**: The property value to set.

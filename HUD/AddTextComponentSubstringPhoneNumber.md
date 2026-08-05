@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x761B77454205A61D","_ADD_TEXT_COMPONENT_APP_TITLE"]
 ---
+
 ## ADD_TEXT_COMPONENT_SUBSTRING_PHONE_NUMBER
 
 ```c
@@ -14,5 +15,6 @@ p1 was always -1
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 

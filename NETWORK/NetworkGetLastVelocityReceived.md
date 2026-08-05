@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x33DE49EDF4DDE77A"]
 ---
+
 ## _NETWORK_GET_LAST_VELOCITY_RECEIVED
 
 ```c
@@ -14,6 +15,7 @@ Used by NetBlender
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

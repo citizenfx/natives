@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_NAMED_RENDERTARGET_REGISTERED
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 BOOL IS_NAMED_RENDERTARGET_REGISTERED(char* name);
 ```
 
-
 ## Parameters
+
 * **name**: 
 
 ## Return value

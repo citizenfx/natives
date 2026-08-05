@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_POSITION_IN_RECORDING
 
 ```c
@@ -13,6 +14,7 @@ Distance traveled in the vehicles current recording.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

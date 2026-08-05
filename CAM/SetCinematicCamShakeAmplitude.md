@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CINEMATIC_CAM_SHAKE_AMPLITUDE
 
 ```c
@@ -8,6 +9,6 @@ ns: CAM
 void SET_CINEMATIC_CAM_SHAKE_AMPLITUDE(float p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

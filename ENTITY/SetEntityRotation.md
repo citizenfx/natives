@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_ROTATION
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **entity**: The entity to rotate.
 * **pitch**: The pitch (X-axis) rotation in degrees.
 * **roll**: The roll (Y-axis) rotation in degrees.
@@ -23,6 +25,7 @@ NativeDB Introduced: v323
 * **bDeadCheck**: Usually set to `true`. Determines whether to check if the entity is dead before applying the rotation.
 
 ## Examples
+
 ```lua
 -- Example of rotating a vehicle 360 degrees
 RegisterCommand('360', function()

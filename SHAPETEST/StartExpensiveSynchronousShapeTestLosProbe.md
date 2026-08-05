@@ -2,6 +2,7 @@
 ns: SHAPETEST
 aliases: ["_CAST_RAY_POINT_TO_POINT", "_START_SHAPE_TEST_RAY"]
 ---
+
 ## START_EXPENSIVE_SYNCHRONOUS_SHAPE_TEST_LOS_PROBE
 
 ```c
@@ -13,8 +14,8 @@ Does the same as [START_SHAPE_TEST_LOS_PROBE](#_0x7EE9F5D83DD4F90E), except bloc
 
 Use [START_SHAPE_TEST_LOS_PROBE](#_0x7EE9F5D83DD4F90E) instead. Literally. Rockstar named this correctly: it's expensive, and it's synchronous.
 
-
 ## Parameters
+
 * **x1**: Starting X coordinate.
 * **y1**: Starting Y coordinate.
 * **z1**: Starting Z coordinate.
@@ -26,4 +27,5 @@ Use [START_SHAPE_TEST_LOS_PROBE](#_0x7EE9F5D83DD4F90E) instead. Literally. Rocks
 * **p8**: A bit mask with bits 1, 2 and/or 4, relating to collider types. 4 should usually be used.
 
 ## Return value
+
 A shape test handle.

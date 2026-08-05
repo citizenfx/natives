@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x1201E8A3290A3B98"]
 ---
+
 ## _SET_CAMBERED_WHEELS_DISABLED
 
 ```c
@@ -10,5 +11,6 @@ void _SET_CAMBERED_WHEELS_DISABLED(Vehicle vehicle, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

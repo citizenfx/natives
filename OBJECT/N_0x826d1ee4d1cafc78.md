@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## _0x826D1EE4D1CAFC78
 
 ```c
@@ -8,7 +9,7 @@ ns: OBJECT
 void _0x826D1EE4D1CAFC78(Any p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

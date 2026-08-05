@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## WOULD_ENTITY_BE_OCCLUDED
 
 ```c
@@ -9,6 +10,7 @@ BOOL WOULD_ENTITY_BE_OCCLUDED(Hash entityModelHash, float x, float y, float z, B
 ```
 
 ## Parameters
+
 * **entityModelHash**: 
 * **x**: 
 * **y**: 

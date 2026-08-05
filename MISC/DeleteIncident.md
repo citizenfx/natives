@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## DELETE_INCIDENT
 
 ```c
@@ -18,4 +19,5 @@ If you try it you will crash (or) freeze.
 ```
 
 ## Parameters
+
 * **incidentId**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CONFIG_FLAG
 
 ```c
@@ -479,6 +480,7 @@ enum ePedConfigFlags {
 ```
 
 ## Parameters
+
 * **ped**: 
 * **flagId**: 
 * **value**: 

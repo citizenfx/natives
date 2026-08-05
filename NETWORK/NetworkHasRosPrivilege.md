@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xA699957E60D80214"]
 ---
+
 ## NETWORK_HAS_ROS_PRIVILEGE
 
 ```c
@@ -14,6 +15,7 @@ index is always 18 in scripts
 ```
 
 ## Parameters
+
 * **index**: 
 
 ## Return value

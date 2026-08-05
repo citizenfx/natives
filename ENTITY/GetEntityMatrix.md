@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_MATRIX
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 void GET_ENTITY_MATRIX(Entity entity, Vector3* forwardVector, Vector3* rightVector, Vector3* upVector, Vector3* position);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **forwardVector**: 
 * **rightVector**: 

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_DISPLAY
 
 ```c
@@ -29,5 +30,6 @@ Anything higher than 10 seems to be exactly the same as 10.
 Rockstar seem to only use 0, 2, 3, 4, 5 and 8 in the decompiled scripts.
 
 ## Parameters
+
 * **blip**: 
 * **displayId**: 

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_WAYPOINT_DISTANCE_ALONG_ROUTE
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 float GET_WAYPOINT_DISTANCE_ALONG_ROUTE(char* p0, int p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

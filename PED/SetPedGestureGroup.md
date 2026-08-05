@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_GESTURE_GROUP
 
 ```c
@@ -17,5 +18,6 @@ PED::SET_PED_GESTURE_GROUP(PLAYER::PLAYER_PED_ID(),
 ```
 
 ## Parameters
+
 * **ped**: 
 * **animGroupGesture**: 

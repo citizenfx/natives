@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_GET_EVC_BALANCE
 
 ```c

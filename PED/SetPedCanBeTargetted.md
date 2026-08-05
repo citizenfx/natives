@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAN_BE_TARGETTED
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_CAN_BE_TARGETTED(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

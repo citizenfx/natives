@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SHARK_CIRCLE_COORD
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
+
 * **ped**: The shark ped.
 * **x**: X coordinate to circle around
 * **y**: Y coordinate to circle around
@@ -23,6 +25,7 @@ NativeDB Introduced: v3407
 * **radius**: Radius of the circular path in meters
 
 ## Examples
+
 ```lua
 CreateThread(function()
     local sharkModel = GetHashKey("a_c_sharktiger")

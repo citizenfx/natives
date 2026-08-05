@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x99C82F8A139F3E4E","_SET_VEHICLE_HUD_SPECIAL_ABILITY_BAR_ACTIVE"]
 ---
+
 ## SET_VEHICLE_KERS_ALLOWED
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x99C82F8A139F3E4E","_SET_VEHICLE_HUD_SPECIAL_ABILITY_BAR_ACTIVE"]
 void SET_VEHICLE_KERS_ALLOWED(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_FREE_AIMING_AT_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ Gets a value indicating whether the specified player is currently aiming freely 
 ```
 
 ## Parameters
+
 * **player**: 
 * **entity**: 
 

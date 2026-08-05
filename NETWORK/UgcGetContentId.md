@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x55AA95F481D694D2","_GET_CONTENT_ID"]
 ---
+
 ## UGC_GET_CONTENT_ID
 
 ```c
@@ -14,6 +15,7 @@ Return the mission id of a job.
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

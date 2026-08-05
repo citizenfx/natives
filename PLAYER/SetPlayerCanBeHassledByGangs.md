@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_CAN_BE_HASSLED_BY_GANGS
 
 ```c
@@ -13,5 +14,6 @@ Sets whether this player can be hassled by gangs.
 ```
 
 ## Parameters
+
 * **player**: 
 * **toggle**: 

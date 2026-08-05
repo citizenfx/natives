@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x838DA0936A24ED4D"]
 ---
+
 ## _SET_NETWORK_ENABLE_VEHICLE_POSITION_CORRECTION
 
 ```c
@@ -14,5 +15,6 @@ Enables a periodic ShapeTest within the NetBlender and invokes rage::netBlenderL
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

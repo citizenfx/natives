@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## REMOVE_VEHICLE_UPSIDEDOWN_CHECK
 
 ```c
@@ -8,6 +9,6 @@ ns: VEHICLE
 void REMOVE_VEHICLE_UPSIDEDOWN_CHECK(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

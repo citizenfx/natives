@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_BONE_INDEX
 
 ```c
@@ -373,6 +374,7 @@ enum ePedBoneId : uint16_t
 ```
 
 ## Parameters
+
 * **ped**: 
 * **boneId**: 
 

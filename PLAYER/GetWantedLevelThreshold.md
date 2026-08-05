@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_WANTED_LEVEL_THRESHOLD
 
 ```c
@@ -13,6 +14,7 @@ Drft
 ```
 
 ## Parameters
+
 * **wantedLevel**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## HAS_NAMED_PTFX_ASSET_LOADED
 
 ```c
@@ -9,6 +10,7 @@ BOOL HAS_NAMED_PTFX_ASSET_LOADED(char* fxName);
 ```
 
 ## Parameters
+
 * **fxName**: 
 
 ## Return value

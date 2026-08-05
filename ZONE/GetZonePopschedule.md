@@ -1,6 +1,7 @@
 ---
 ns: ZONE
 ---
+
 ## GET_ZONE_POPSCHEDULE
 
 ```c
@@ -8,8 +9,8 @@ ns: ZONE
 int GET_ZONE_POPSCHEDULE(int zoneId);
 ```
 
-
 ## Parameters
+
 * **zoneId**: 
 
 ## Return value

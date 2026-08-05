@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x784002A632822099"]
 ---
+
 ## HAS_PED_PRELOAD_PROP_DATA_FINISHED
 
 ```c
@@ -10,6 +11,7 @@ BOOL HAS_PED_PRELOAD_PROP_DATA_FINISHED(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

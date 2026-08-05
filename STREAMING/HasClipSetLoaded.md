@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## HAS_CLIP_SET_LOADED
 
 ```c
@@ -13,6 +14,7 @@ Alias for HAS_ANIM_SET_LOADED.
 ```
 
 ## Parameters
+
 * **clipSet**: 
 
 ## Return value

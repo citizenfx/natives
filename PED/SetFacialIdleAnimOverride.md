@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_FACIAL_IDLE_ANIM_OVERRIDE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_FACIAL_IDLE_ANIM_OVERRIDE(Ped ped, char* animName, char* animDict);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **animName**: 
 * **animDict**: 

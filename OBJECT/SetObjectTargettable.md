@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## SET_OBJECT_TARGETTABLE
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_OBJECT_TARGETTABLE(Object object, BOOL targettable);
 ```
 
 ## Parameters
+
 * **object**: 
 * **targettable**: 
 

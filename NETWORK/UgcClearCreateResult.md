@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x17440AA15D1D3739"]
 ---
+
 ## UGC_CLEAR_CREATE_RESULT
 
 ```c

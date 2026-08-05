@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_ADD_OBJECT"]
 ---
+
 ## DATAARRAY_ADD_DICT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_ARRAY_VALUE_ADD_OBJECT"]
 Any* DATAARRAY_ADD_DICT(Any* arrayData);
 ```
 
-
 ## Parameters
+
 * **arrayData**: 
 
 ## Return value

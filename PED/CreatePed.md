@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CREATE_PED
 
 ```c
@@ -13,6 +14,7 @@ This ped will initially be owned by the creating script as a mission entity, and
 (e.g. using REQUEST_MODEL).
 
 ## Parameters
+
 * **pedType**: Unused. Peds get set to CIVMALE/CIVFEMALE/etc. no matter the value specified.
 * **modelHash**: The model of ped to spawn.
 * **x**: Spawn coordinate X component.
@@ -23,4 +25,5 @@ This ped will initially be owned by the creating script as a mission entity, and
 * **bScriptHostPed**: Whether to register the ped as pinned to the script host in the R* network model.
 
 ## Return value
+
 A script handle (fwScriptGuid index) for the ped, or `0` if the ped failed to be created.

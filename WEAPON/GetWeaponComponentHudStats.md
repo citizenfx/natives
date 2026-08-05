@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPON_COMPONENT_HUD_STATS
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 BOOL GET_WEAPON_COMPONENT_HUD_STATS(Hash componentHash, int* outData);
 ```
 
-
 ## Parameters
+
 * **componentHash**: 
 * **outData**: 
 

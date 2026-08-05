@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_RANDOM_FLOAT_IN_RANGE
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 float GET_RANDOM_FLOAT_IN_RANGE(float startRange, float endRange);
 ```
 
-
 ## Parameters
+
 * **startRange**: 
 * **endRange**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PLANE_CHASE
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_PLANE_CHASE(Ped pilot, Entity entityToFollow, float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **pilot**: 
 * **entityToFollow**: 
 * **x**: 

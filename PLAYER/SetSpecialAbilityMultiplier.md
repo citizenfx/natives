@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_SPECIAL_ABILITY_MULTIPLIER
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void SET_SPECIAL_ABILITY_MULTIPLIER(float multiplier);
 ```
 
-
 ## Parameters
+
 * **multiplier**: 

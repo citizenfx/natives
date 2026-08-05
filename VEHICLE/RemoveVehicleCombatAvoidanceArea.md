@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE30524E1871F481D"]
 ---
+
 ## REMOVE_VEHICLE_COMBAT_AVOIDANCE_AREA
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xE30524E1871F481D"]
 void REMOVE_VEHICLE_COMBAT_AVOIDANCE_AREA(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

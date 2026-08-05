@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_TARGET_LOSS_RESPONSE
 
 ```c
@@ -13,5 +14,6 @@ Only 1 and 2 appear in the scripts. combatbehaviour.meta seems to only have TLR_
 ```
 
 ## Parameters
+
 * **ped**: 
 * **responseType**: 

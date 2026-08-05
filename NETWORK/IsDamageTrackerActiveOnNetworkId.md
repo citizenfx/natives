@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## IS_DAMAGE_TRACKER_ACTIVE_ON_NETWORK_ID
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL IS_DAMAGE_TRACKER_ACTIVE_ON_NETWORK_ID(int netID);
 ```
 
-
 ## Parameters
+
 * **netID**: 
 
 ## Return value

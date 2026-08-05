@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xF0210268DB0974B1"]
 ---
+
 ## NETWORK_REMOVE_PRESENCE_INVITE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xF0210268DB0974B1"]
 BOOL NETWORK_REMOVE_PRESENCE_INVITE(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

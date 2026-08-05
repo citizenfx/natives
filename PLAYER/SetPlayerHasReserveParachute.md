@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_HAS_RESERVE_PARACHUTE
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void SET_PLAYER_HAS_RESERVE_PARACHUTE(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 

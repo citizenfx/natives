@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_POLY
 
 ```c
@@ -31,6 +32,7 @@ BTW: Intersecting triangles are not supported: They overlap in the order they we
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

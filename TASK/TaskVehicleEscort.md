@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_ESCORT
 
 ```c
@@ -23,6 +24,7 @@ Driving Styles guide: gtaforums.com/topic/822314-guide-driving-styles/
 ```
 
 ## Parameters
+
 * **ped**: 
 * **vehicle**: 
 * **targetVehicle**: 

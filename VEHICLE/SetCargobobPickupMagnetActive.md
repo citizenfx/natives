@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_CARGOBOB_MAGNET_GRAB_VEHICLE","_SET_CARGOBOB_PICKUP_MAGNET_ACTIVE"]
 ---
+
 ## SET_CARGOBOB_PICKUP_MAGNET_ACTIVE
 
 ```c
@@ -14,5 +15,6 @@ Won't attract or magnetize to any helicopters or planes of course, but that's co
 ```
 
 ## Parameters
+
 * **cargobob**: 
 * **isActive**: 

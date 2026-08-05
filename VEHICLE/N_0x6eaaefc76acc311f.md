@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _0x6EAAEFC76ACC311F
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 Any _0x6EAAEFC76ACC311F(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

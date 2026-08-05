@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_HELI_MISSION
 
 ```c
@@ -37,6 +38,7 @@ enum eHeliMissionFlags
 ```
 
 ## Parameters
+
 * **ped**: The ped to be tasked.
 * **heli**: The helicopters' entity handle.
 * **vehicleTarget**: The target vehicle (default is 0).

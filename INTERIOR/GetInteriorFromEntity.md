@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## GET_INTERIOR_FROM_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ Returns the handle of the interior that the entity is in. Returns 0 if outside.
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

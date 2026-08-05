@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_CREATE_LIGHTNING_THUNDER"]
 ---
+
 ## FORCE_LIGHTNING_FLASH
 
 ```c

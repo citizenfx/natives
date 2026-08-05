@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_AUDIO_FLAG
 
 ```c
@@ -11,6 +12,7 @@ void SET_AUDIO_FLAG(char* flagName, BOOL toggle);
 Generic interface to toggle audio functionality, with auto-reset on script termination and support for multiple script threads
 
 Flags used in game scripts:
+
 | Flag Name | Description of Usage | 
 | ----- | -------- |
 | ActivateSwitchWheelAudio | |
@@ -122,5 +124,6 @@ ID: 63 | Hash: 0xBFFDD2B7
 ```
 
 ## Parameters
+
 * **flagName**:
 * **toggle**:

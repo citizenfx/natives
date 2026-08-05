@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DOES_TEXT_LABEL_EXIST
 
 ```c
@@ -13,6 +14,7 @@ Checks if the passed gxt name exists in the game files.
 ```
 
 ## Parameters
+
 * **gxt**: 
 
 ## Return value

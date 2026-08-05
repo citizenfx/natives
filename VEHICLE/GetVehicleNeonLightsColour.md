@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_VEHICLE_NEON_LIGHTS_COLOUR
 
 ```c
@@ -13,6 +14,7 @@ Gets the color of the neon lights of the specified vehicle.
 See [`_SET_VEHICLE_NEON_LIGHTS_COLOUR`](#_0x8E0A582209A62695) for more information  
 
 ## Parameters
+
 * **vehicle**: 
 * **r**: 
 * **g**: 

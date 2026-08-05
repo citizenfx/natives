@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x4E3CD0EF8A489541"]
 ---
+
 ## IS_NAVIGATING_MENU_CONTENT
 
 ```c

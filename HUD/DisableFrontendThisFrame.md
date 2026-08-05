@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DISABLE_FRONTEND_THIS_FRAME
 
 ```c

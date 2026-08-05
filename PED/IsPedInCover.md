@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_COVER
 
 ```c
@@ -13,6 +14,7 @@ p1 is nearly always 0 in the scripts.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **exceptUseWeapon**: 
 

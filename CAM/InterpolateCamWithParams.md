@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## _INTERPOLATE_CAM_WITH_PARAMS
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v3258
 ```
 
 ## Parameters
+
 * **camera**: 
 * **camPosX**: 
 * **camPosY**: 

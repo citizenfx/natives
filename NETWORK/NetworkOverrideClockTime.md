@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_OVERRIDE_CLOCK_TIME
 
 ```c
@@ -13,6 +14,7 @@ Overrides the game clock time for the local player, allowing for manipulation of
 **Note:** Passing wrong data (e.g. hours above 23) will cause the game to crash.
 
 ## Parameters
+
 * **hours**: The hour to set (0-23).
 * **minutes**: The minute to set (0-59).
 * **seconds**: The second to set (0-59).

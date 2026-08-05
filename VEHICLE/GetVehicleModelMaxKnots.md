@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xC6AD107DDC9054CC"]
 ---
+
 ## _GET_VEHICLE_MODEL_MAX_KNOTS
 
 ```c
@@ -15,6 +16,7 @@ Function pertains only to aviation vehicles.
 ```
 
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

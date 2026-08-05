@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## REMOVE_MULTIPLAYER_HUD_CASH
 
 ```c

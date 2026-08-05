@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_START_SAVE_ARRAY"]
 ---
+
 ## START_SAVE_ARRAY_WITH_SIZE
 
 ```c
@@ -10,6 +11,7 @@ void START_SAVE_ARRAY_WITH_SIZE(Any* p0, int size, char* arrayName);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **size**: 
 * **arrayName**: 

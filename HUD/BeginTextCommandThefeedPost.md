@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_NOTIFICATION_TEXT_ENTRY"]
 ---
+
 ## BEGIN_TEXT_COMMAND_THEFEED_POST
 
 ```c
@@ -20,9 +21,11 @@ int ShowNotification(char *text)
 ```
 
 ## Parameters
+
 * **text**: The text label to use.
 
 ## Examples
+
 ```lua
 BeginTextCommandThefeedPost("STRING")
 AddTextComponentSubstringPlayerName("Hello " .. GetPlayerName(PlayerId()) .. ".")

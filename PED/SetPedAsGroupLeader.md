@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_AS_GROUP_LEADER
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_AS_GROUP_LEADER(Ped ped, int groupId);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **groupId**: 

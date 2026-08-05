@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _SET_BLIP_SCALE_TRANSFORMATION
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **blip**:
 * **xScale**:
 * **yScale**:

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xD4B8E3D1917BC86B","_SET_SOMETHING_MULTIPLIER_THIS_FRAME"]
 ---
+
 ## SET_DISABLE_RANDOM_TRAINS_THIS_FRAME
 
 ```c
@@ -10,4 +11,5 @@ void SET_DISABLE_RANDOM_TRAINS_THIS_FRAME(BOOL toggle);
 ```
 
 ## Parameters
+
 * **toggle**: 

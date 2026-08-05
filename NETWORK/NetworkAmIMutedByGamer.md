@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_AM_I_MUTED_BY_GAMER
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_AM_I_MUTED_BY_GAMER(Any* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_HAS_HUD_SCALEFORM_LOADED"]
 ---
+
 ## HAS_SCALEFORM_SCRIPT_HUD_MOVIE_LOADED
 
 ```c
@@ -10,6 +11,7 @@ BOOL HAS_SCALEFORM_SCRIPT_HUD_MOVIE_LOADED(int hudComponent);
 ```
 
 ## Parameters
+
 * **hudComponent**: 
 
 ## Return value

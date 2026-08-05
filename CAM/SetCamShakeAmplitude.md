@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_SHAKE_AMPLITUDE
 
 ```c
@@ -8,7 +9,7 @@ ns: CAM
 void SET_CAM_SHAKE_AMPLITUDE(Cam cam, float amplitude);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 * **amplitude**: 

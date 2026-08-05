@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x1888694923EF4591"]
 ---
+
 ## NETWORK_CLEAR_GROUP_ACTIVITY
 
 ```c

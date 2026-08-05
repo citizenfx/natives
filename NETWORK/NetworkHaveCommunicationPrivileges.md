@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xAEEF48CDF5B6CE7C"]
 ---
+
 ## NETWORK_HAVE_COMMUNICATION_PRIVILEGES
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_HAVE_COMMUNICATION_PRIVILEGES(int p0, Player player);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **player**: 
 

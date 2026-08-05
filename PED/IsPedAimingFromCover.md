@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_AIMING_FROM_COVER
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_AIMING_FROM_COVER(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

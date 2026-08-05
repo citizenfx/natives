@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## EXPLODE_PED_HEAD
 
 ```c
@@ -17,5 +18,6 @@ damage to a ped head would 'explode' it.
 Do note that this native function does not work in multiplayer/network environment.
 
 ## Parameters
+
 * **ped**: The ped to lethally injure.
 * **weaponHash**: The weapon to attribute the damage to.

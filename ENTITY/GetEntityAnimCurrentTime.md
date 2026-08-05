@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_ANIM_CURRENT_TIME
 
 ```c
@@ -19,6 +20,7 @@ Example:
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **entity**: 
 * **animDict**: 
 * **animName**: 

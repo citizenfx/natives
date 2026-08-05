@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## ADD_DECAL
 
 ```c
@@ -69,6 +70,7 @@ public enum DecalTypes
 ```
 
 ## Parameters
+
 * **decalType**: which type of decal to place, based on the ID, see `DecalTypes` enum.
 * **posX**: X position coordinate.
 * **posY**: Y position coordinate.
@@ -91,4 +93,5 @@ public enum DecalTypes
 * **useComplexColn**: use complex coloring.
 
 ## Return value
+
 An integer value representing the added decal index, will return `0` if the decal cannot be added.

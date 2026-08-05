@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xCCE26000E9A6FAD7"]
 ---
+
 ## SHUTDOWN_CREATOR_BUDGET
 
 ```c

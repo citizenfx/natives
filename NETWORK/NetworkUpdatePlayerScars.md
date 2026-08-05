@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xB7C7F6AD6424304B"]
 ---
+
 ## _NETWORK_UPDATE_PLAYER_SCARS
 
 ```c

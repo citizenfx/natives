@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0xADB57E5B663CCA8B
 
 ```c
@@ -14,6 +15,7 @@ Possibly waypoint?
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

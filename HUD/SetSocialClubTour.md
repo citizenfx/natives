@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x9E778248D6685FE0"]
 ---
+
 ## SET_SOCIAL_CLUB_TOUR
 
 ```c
@@ -17,4 +18,5 @@ HUD::SET_SOCIAL_CLUB_TOUR("Playlists");
 ```
 
 ## Parameters
+
 * **name**: 

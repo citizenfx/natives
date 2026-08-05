@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## DETACH_SYNCHRONIZED_SCENE
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void DETACH_SYNCHRONIZED_SCENE(int sceneID);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_ENTITY_PLAYER_IS_FREE_AIMING_AT
 
 ```c
@@ -14,6 +15,7 @@ Returns false if no entity found.
 ```
 
 ## Parameters
+
 * **player**: 
 * **entity**: 
 

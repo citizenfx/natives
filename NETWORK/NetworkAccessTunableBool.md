@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xAA6A47A573ABB75A"]
 ---
+
 ## NETWORK_ACCESS_TUNABLE_BOOL
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_ACCESS_TUNABLE_BOOL(char* tunableContext, char* tunableName);
 ```
 
 ## Parameters
+
 * **tunableContext**: 
 * **tunableName**: 
 

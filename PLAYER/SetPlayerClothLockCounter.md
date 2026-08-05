@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_CLOTH_LOCK_COUNTER
 
 ```c
@@ -13,4 +14,5 @@ void SET_PLAYER_CLOTH_LOCK_COUNTER(int value);
 ```
 
 ## Parameters
+
 * **value**: 

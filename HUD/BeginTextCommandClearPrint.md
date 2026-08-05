@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xE124FA80A759019C"]
 ---
+
 ## BEGIN_TEXT_COMMAND_CLEAR_PRINT
 
 ```c
@@ -14,4 +15,5 @@ clears a print text command with this text
 ```
 
 ## Parameters
+
 * **text**: 

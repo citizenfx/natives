@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## CLEAR_ALL_HELP_MESSAGES
 
 ```c

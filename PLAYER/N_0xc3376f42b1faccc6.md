@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["SET_AREAS_GENERATOR_ORIENTATION"]
 ---
+
 ## _0xC3376F42B1FACCC6
 
 ```c
@@ -14,4 +15,5 @@ void _0xC3376F42B1FACCC6(Player player);
 ```
 
 ## Parameters
+
 * **player**: 

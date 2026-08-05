@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xB782F8238512BAD5"]
 ---
+
 ## SPAWNPOINTS_GET_SEARCH_RESULT_FLAGS
 
 ```c
@@ -10,5 +11,6 @@ void SPAWNPOINTS_GET_SEARCH_RESULT_FLAGS(Any p0, Any* p1);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 

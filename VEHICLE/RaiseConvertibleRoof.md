@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## RAISE_CONVERTIBLE_ROOF
 
 ```c
@@ -19,10 +20,12 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **vehicle**: The convertible vehicle whose roof you wish to raise.
 * **instantlyRaise**: A boolean indicating whether the roof should be raised instantly without the animation transition. Set `false` to raise the roof with the animation, or `true` to raise it immediately.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 if not IsVehicleAConvertible(vehicle, false) then return end

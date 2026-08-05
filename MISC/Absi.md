@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ABSI
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 int ABSI(int value);
 ```
 
-
 ## Parameters
+
 * **value**: 
 
 ## Return value

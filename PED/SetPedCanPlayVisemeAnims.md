@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAN_PLAY_VISEME_ANIMS
 
 ```c
@@ -13,6 +14,7 @@ p2 usually 0
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 
 * **p2**: 

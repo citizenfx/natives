@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_COMBAT_HATED_TARGETS_AROUND_PED
 
 ```c
@@ -14,6 +15,7 @@ p2 seems to be always 0
 ```
 
 ## Parameters
+
 * **ped**: 
 * **radius**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_STOP_ALL_SCREEN_EFFECTS"]
 ---
+
 ## ANIMPOSTFX_STOP_ALL
 
 ```c

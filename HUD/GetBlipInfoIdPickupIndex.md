@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_BLIP_INFO_ID_PICKUP_INDEX
 
 ```c
@@ -13,6 +14,7 @@ This function is hard-coded to always return 0.
 ```
 
 ## Parameters
+
 * **blip**: 
 
 ## Return value

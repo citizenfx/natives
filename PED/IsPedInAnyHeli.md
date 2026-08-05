@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_ANY_HELI
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_IN_ANY_HELI(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

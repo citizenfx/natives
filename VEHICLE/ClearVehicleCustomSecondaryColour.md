@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## CLEAR_VEHICLE_CUSTOM_SECONDARY_COLOUR
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void CLEAR_VEHICLE_CUSTOM_SECONDARY_COLOUR(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

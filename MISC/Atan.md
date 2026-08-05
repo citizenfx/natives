@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ATAN
 
 ```c
@@ -9,6 +10,7 @@ float ATAN(float p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

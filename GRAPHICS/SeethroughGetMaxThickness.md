@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _SEETHROUGH_GET_MAX_THICKNESS
 
 ```c

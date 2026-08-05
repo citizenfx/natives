@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GAMER_HAS_HEADSET
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_GAMER_HAS_HEADSET(Any* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

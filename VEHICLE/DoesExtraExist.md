@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DOES_EXTRA_EXIST
 
 ```c
@@ -13,6 +14,7 @@ Checks via CVehicleModelInfo
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **extraId**: 
 

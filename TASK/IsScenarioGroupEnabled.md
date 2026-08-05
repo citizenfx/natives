@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_SCENARIO_GROUP_ENABLED
 
 ```c
@@ -39,6 +40,7 @@ else if (TASK::IS_SCENARIO_GROUP_ENABLED("BLIMP")) {
 ```
 
 ## Parameters
+
 * **scenarioGroup**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: SCRIPT
 aliases: ["_SET_STREAMED_SCRIPT_AS_NO_LONGER_NEEDED"]
 ---
+
 ## SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["_SET_STREAMED_SCRIPT_AS_NO_LONGER_NEEDED"]
 void SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED(Hash scriptHash);
 ```
 
-
 ## Parameters
+
 * **scriptHash**: 

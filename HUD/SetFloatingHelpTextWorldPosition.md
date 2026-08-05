@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x784BA7E0ECEB4178"]
 ---
+
 ## SET_FLOATING_HELP_TEXT_WORLD_POSITION
 
 ```c
@@ -10,6 +11,7 @@ void SET_FLOATING_HELP_TEXT_WORLD_POSITION(int hudIndex, float x, float y, float
 ```
 
 ## Parameters
+
 * **hudIndex**: 
 * **x**: 
 * **y**: 

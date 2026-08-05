@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_LOOK_AT_ENTITY
 
 ```c
@@ -15,6 +16,7 @@ param5: using 3 is fine
 ```
 
 ## Parameters
+
 * **ped**: 
 * **lookAt**: 
 * **duration**: 

@@ -2,6 +2,7 @@
 ns: SHAPETEST
 aliases: ["0xFE466162C4401D18"]
 ---
+
 ## START_SHAPE_TEST_BOX
 
 ```c
@@ -12,6 +13,7 @@ int START_SHAPE_TEST_BOX(float x, float y, float z, float x1, float y1, float z1
 For more information, see [`START_EXPENSIVE_SYNCHRONOUS_SHAPE_TEST_LOS_PROBE`](#_0x377906D8A31E5586) and [`START_SHAPE_TEST_LOS_PROBE`](#_0x7EE9F5D83DD4F90E).
 
 ## Parameters
+
 * **x**: Starting X coordinate.
 * **y**: Starting Y coordinate.
 * **z**: Starting Z coordinate.

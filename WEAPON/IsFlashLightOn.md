@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["SET_WEAPON_SMOKEGRENADE_ASSIGNED"]
 ---
+
 ## IS_FLASH_LIGHT_ON
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["SET_WEAPON_SMOKEGRENADE_ASSIGNED"]
 BOOL IS_FLASH_LIGHT_ON(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

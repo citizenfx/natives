@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SWITCH_TRAIN_TRACK
 
 ```c
@@ -27,10 +28,11 @@ Toggles whether ambient trains can spawn on the specified track or not.
 
 Tracks IDs `0` and `3` are the main tracks you find trains on during normal gameplay, all the others are used during missions and are not complete tracks.
 
-
 ## Parameters
+
 * **trackId**: The internal id of the train track to switch
 * **state**: Whether ambient trains can spawn or not
 
 ## Return value
+
 None. The original return type is `void`, but ABI compatibility makes this impossible.

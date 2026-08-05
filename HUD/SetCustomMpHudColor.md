@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_CUSTOM_MP_HUD_COLOR
 
 ```c
@@ -255,4 +256,5 @@ NativeDB Introduced: 2545
 ```
 
 ## Parameters
+
 * **hudColorId**: The ID of the custom HUD color. Use -1 (`HUD_COLOUR_INVALID`) to clear the custom color. Refer to the `eHudColours` enum for valid color IDs.

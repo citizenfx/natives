@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_PLAYER_IS_ROCKSTAR_DEV
 
 ```c
@@ -17,6 +18,7 @@ if that is present it will unlock dev stuff.
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

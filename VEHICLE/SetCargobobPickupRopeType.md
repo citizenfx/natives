@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x0D5F65A8F4EBDAB5"]
 ---
+
 ## SET_CARGOBOB_PICKUP_ROPE_TYPE
 
 ```c
@@ -10,5 +11,6 @@ void SET_CARGOBOB_PICKUP_ROPE_TYPE(Vehicle vehicle, int state);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **state**: 

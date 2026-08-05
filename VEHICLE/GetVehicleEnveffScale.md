@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_VEHICLE_PAINT_FADE"]
 ---
+
 ## GET_VEHICLE_ENVEFF_SCALE
 
 ```c
@@ -15,6 +16,7 @@ The result is a value from 0-1, where 0 is fresh paint.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

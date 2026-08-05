@@ -2,6 +2,7 @@
 ns: MOBILE
 aliases: ["_SET_PHONE_LEAN"]
 ---
+
 ## _CELL_CAM_SET_LEAN
 
 ```c
@@ -15,4 +16,5 @@ if the bool "Toggle" is "false" so the phone is not lean.
 ```
 
 ## Parameters
+
 * **toggle**: 

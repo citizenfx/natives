@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_DISPATCH_IDEAL_SPAWN_DISTANCE
 
 ```c
@@ -8,6 +9,6 @@ ns: MISC
 void SET_DISPATCH_IDEAL_SPAWN_DISTANCE(float p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

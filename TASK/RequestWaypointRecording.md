@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## REQUEST_WAYPOINT_RECORDING
 
 ```c
@@ -14,4 +15,5 @@ Max number of loaded recordings is 32.
 ```
 
 ## Parameters
+
 * **name**: 

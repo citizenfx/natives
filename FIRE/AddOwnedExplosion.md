@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## ADD_OWNED_EXPLOSION
 
 ```c
@@ -9,6 +10,7 @@ void ADD_OWNED_EXPLOSION(Ped ped, float x, float y, float z, int explosionType, 
 ```
 
 ## Parameters
+
 * **ped**: 
 * **x**: 
 * **y**: 

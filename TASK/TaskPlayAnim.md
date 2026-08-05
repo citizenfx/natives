@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PLAY_ANIM
 
 ```c
@@ -48,6 +49,7 @@ enum eScriptedAnimFlags
 ```
 
 ## Parameters
+
 * **ped**: The ped you want to play the animation
 * **animDictionary**: The animation dictionary
 * **animationName**: The animation name

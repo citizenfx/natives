@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_ALARM_ACTIVATED
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL IS_VEHICLE_ALARM_ACTIVATED(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_POINT_OBSCURED_BY_A_MISSION_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 BOOL IS_POINT_OBSCURED_BY_A_MISSION_ENTITY(float p0, float p1, float p2, float p3, float p4, float p5, Any p6);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

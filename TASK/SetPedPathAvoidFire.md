@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_PED_PATH_AVOID_FIRE
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void SET_PED_PATH_AVOID_FIRE(Ped ped, BOOL avoidFire);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **avoidFire**: 

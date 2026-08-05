@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_WAYPOINT_PLAYBACK_GOING_ON_FOR_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL IS_WAYPOINT_PLAYBACK_GOING_ON_FOR_VEHICLE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

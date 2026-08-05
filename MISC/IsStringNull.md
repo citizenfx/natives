@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_STRING_NULL
 
 ```c
@@ -8,8 +9,8 @@ ns: MISC
 BOOL IS_STRING_NULL(char* string);
 ```
 
-
 ## Parameters
+
 * **string**: 
 
 ## Return value

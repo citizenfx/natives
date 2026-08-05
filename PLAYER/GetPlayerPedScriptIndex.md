@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_PED_SCRIPT_INDEX
 
 ```c
@@ -13,6 +14,7 @@ Does the same like PLAYER::GET_PLAYER_PED
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

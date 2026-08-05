@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_VEHICLE_INDEX_FROM_ENTITY_INDEX
 
 ```c
@@ -13,6 +14,7 @@ Simply returns whatever is passed to it (Regardless of whether the handle is val
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

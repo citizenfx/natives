@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _0xC2EE020F5FB4DB53
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void _0xC2EE020F5FB4DB53(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

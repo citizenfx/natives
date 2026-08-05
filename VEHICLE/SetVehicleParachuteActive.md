@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_VEHICLE_PARACHUTE_ACTIVE
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void _SET_VEHICLE_PARACHUTE_ACTIVE(Vehicle vehicle, BOOL active);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **active**: 

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x279D50DE5652D935"]
 ---
+
 ## SET_VEHICLE_GENERATES_ENGINE_SHOCKING_EVENTS
 
 ```c
@@ -14,5 +15,6 @@ Allows creation of CEventShockingPlaneFlyby, CEventShockingHelicopterOverhead, a
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

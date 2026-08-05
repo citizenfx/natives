@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_WINDOW_TINT
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 int GET_VEHICLE_WINDOW_TINT(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_CURRENT_PLAYBACK_FOR_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 int GET_CURRENT_PLAYBACK_FOR_VEHICLE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

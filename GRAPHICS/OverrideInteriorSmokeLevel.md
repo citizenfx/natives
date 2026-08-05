@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x1600FD8CF72EBC12"]
 ---
+
 ## OVERRIDE_INTERIOR_SMOKE_LEVEL
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x1600FD8CF72EBC12"]
 void OVERRIDE_INTERIOR_SMOKE_LEVEL(float level);
 ```
 
-
 ## Parameters
+
 * **level**: 

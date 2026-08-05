@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_GANGOPS_AWARDS
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **amount**:
 * **unk**:
 * **p2**:

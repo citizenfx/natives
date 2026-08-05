@@ -18,5 +18,6 @@ NativeDB Introduced: v2699
 ```
 
 ## Parameters
+
 * **ped**:
 * **voiceGroupHash**:

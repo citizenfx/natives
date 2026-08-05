@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_ACTIVITY_PLAYER_NUM
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 int NETWORK_GET_ACTIVITY_PLAYER_NUM(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## DOES_ENTITY_HAVE_DRAWABLE
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL DOES_ENTITY_HAVE_DRAWABLE(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

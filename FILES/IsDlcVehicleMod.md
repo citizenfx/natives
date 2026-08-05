@@ -2,6 +2,7 @@
 ns: FILES
 aliases: ["0x0564B9FF9631B82C"]
 ---
+
 ## IS_DLC_VEHICLE_MOD
 
 ```c
@@ -10,6 +11,7 @@ BOOL IS_DLC_VEHICLE_MOD(cs_type(Any) Hash hash);
 ```
 
 ## Parameters
+
 * **hash**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## SET_STREAMING
 
 ```c
@@ -8,6 +9,6 @@ ns: STREAMING
 void SET_STREAMING(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

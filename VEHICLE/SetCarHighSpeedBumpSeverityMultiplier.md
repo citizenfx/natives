@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x84FD40F56075E816"]
 ---
+
 ## _SET_CAR_HIGH_SPEED_BUMP_SEVERITY_MULTIPLIER
 
 ```c
@@ -18,4 +19,5 @@ if (!sub_87a46("SET_CAR_HIGH_SPEED_BUMP_SEVERITY_MULTIPLIER")) {
 ```
 
 ## Parameters
+
 * **multiplier**: 

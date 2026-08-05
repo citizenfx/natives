@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_GLOBAL_MIN_BIRD_FLIGHT_HEIGHT
 
 ```c
@@ -13,4 +14,5 @@ Birds will try to reach the given height.
 ```
 
 ## Parameters
+
 * **height**: 

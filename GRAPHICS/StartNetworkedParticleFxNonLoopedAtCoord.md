@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_START_PARTICLE_FX_NON_LOOPED_AT_COORD_2"]
 ---
+
 ## START_NETWORKED_PARTICLE_FX_NON_LOOPED_AT_COORD
 
 ```c
@@ -20,6 +21,7 @@ NativeDB Added Parameter 12: BOOL p11
 ```
 
 ## Parameters
+
 * **effectName**: 
 * **xPos**: 
 * **yPos**: 
@@ -35,6 +37,7 @@ NativeDB Added Parameter 12: BOOL p11
 ## Return value
 
 ## Examples
+
 ```lua
 -- If the PtfxAsset hasn't been loaded yet, you'll need to load it first
 if not HasNamedPtfxAssetLoaded("scr_indep_fireworks") then

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["ADD_TREVOR_RANDOM_MODIFIER"]
 ---
+
 ## IS_MP_GAMER_TAG_FREE
 
 ```c
@@ -10,6 +11,7 @@ BOOL IS_MP_GAMER_TAG_FREE(int gamerTagId);
 ```
 
 ## Parameters
+
 * **gamerTagId**: 
 
 ## Return value

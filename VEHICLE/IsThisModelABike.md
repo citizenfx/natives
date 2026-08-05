@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_THIS_MODEL_A_BIKE
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_THIS_MODEL_A_BIKE(Hash model);
 ```
 
 ## Parameters
+
 * **model**: 
 
 ## Return value

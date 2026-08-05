@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ALLOWED_TO_DUCK
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_ALLOWED_TO_DUCK(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

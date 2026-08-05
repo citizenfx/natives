@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_H2_INSTANCE_END
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **data**:
 * **p1**:
 * **p2**:

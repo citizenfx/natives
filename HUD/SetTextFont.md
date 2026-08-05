@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_FONT
 
 ```c
@@ -24,4 +25,5 @@ enum eTextFonts
 ```
 
 ## Parameters
+
 * **fontType**: 

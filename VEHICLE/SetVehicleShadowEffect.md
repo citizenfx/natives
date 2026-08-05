@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xF0E4BA16D1DB546C"]
 ---
+
 ## _SET_VEHICLE_SHADOW_EFFECT
 
 ```c
@@ -16,6 +17,7 @@ DISABLE_*
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 
 * **p2**: 

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_PENDING_FRIEND
 
 ```c
@@ -13,6 +14,7 @@ This function is hard-coded to always return 0.
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

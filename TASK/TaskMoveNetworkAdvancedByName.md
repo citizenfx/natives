@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["0xD5B35BEA41919ACB","_TASK_MOVE_NETWORK_ADVANCED"]
 ---
+
 ## TASK_MOVE_NETWORK_ADVANCED_BY_NAME
 
 ```c
@@ -15,6 +16,7 @@ TASK::TASK_MOVE_NETWORK_ADVANCED_BY_NAME(PLAYER::PLAYER_PED_ID(), "minigame_tatt
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 * **p2**: 

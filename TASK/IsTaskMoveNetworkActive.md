@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["0x921CE12C489C4C41"]
 ---
+
 ## IS_TASK_MOVE_NETWORK_ACTIVE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x921CE12C489C4C41"]
 BOOL IS_TASK_MOVE_NETWORK_ACTIVE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

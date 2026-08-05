@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ACOS
 
 ```c
@@ -9,6 +10,7 @@ float ACOS(float p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

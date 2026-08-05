@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xBBF327DED94E4DEB"]
 ---
+
 ## SET_CURRENT_PLAYER_TCMODIFIER
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xBBF327DED94E4DEB"]
 void SET_CURRENT_PLAYER_TCMODIFIER(char* modifierName);
 ```
 
-
 ## Parameters
+
 * **modifierName**: 

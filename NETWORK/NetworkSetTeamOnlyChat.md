@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_TEAM_ONLY_CHAT
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_SET_TEAM_ONLY_CHAT(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_DRAW_ORIGIN
 
 ```c
@@ -13,12 +14,14 @@ Sets the on-screen drawing origin for draw-functions in world coordinates.
 The effect can be reset by calling [`CLEAR_DRAW_ORIGIN`](#_0xFF0B610F6BE0D7AF) and is limited to 32 different origins each frame.
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 
 * **p3**: 
 
 ## Examples
+
 ```cs
 // From now on, the screen coordinate which displays the given world coordinate on the screen is seen as x=0,y=0.  
 Vector3 boneCoord = somePed.GetBoneCoord(Bone.SKEL_Head);  

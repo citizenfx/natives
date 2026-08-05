@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x17299B63C7683A2B"]
 ---
+
 ## ADD_TEXT_COMPONENT_SUBSTRING_TEXT_LABEL_HASH_KEY
 
 ```c
@@ -14,4 +15,5 @@ It adds the localized text of the specified GXT entry name. Eg. if the argument 
 ```
 
 ## Parameters
+
 * **gxtEntryHash**: 

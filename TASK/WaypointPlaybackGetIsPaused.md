@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## WAYPOINT_PLAYBACK_GET_IS_PAUSED
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL WAYPOINT_PLAYBACK_GET_IS_PAUSED(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

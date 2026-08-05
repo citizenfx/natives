@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xA03D4ACE0A3284CE"]
 ---
+
 ## _NETWORK_EARN_FROM_GANG_PICKUP
 
 ```c
@@ -10,4 +11,5 @@ void _NETWORK_EARN_FROM_GANG_PICKUP(int amount);
 ```
 
 ## Parameters
+
 * **amount**: 

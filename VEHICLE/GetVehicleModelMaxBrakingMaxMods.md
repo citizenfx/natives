@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xBFBA3BA79CFF7EBF","_GET_VEHICLE_MODEL_HAND_BRAKE"]
 ---
+
 ## GET_VEHICLE_MODEL_MAX_BRAKING_MAX_MODS
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xBFBA3BA79CFF7EBF","_GET_VEHICLE_MODEL_HAND_BRAKE"]
 float GET_VEHICLE_MODEL_MAX_BRAKING_MAX_MODS(Hash modelHash);
 ```
 
-
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

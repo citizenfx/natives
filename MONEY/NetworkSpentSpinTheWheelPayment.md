@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_SPIN_THE_WHEEL_PAYMENT
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Removed Parameter 4: BOOL p3
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:
 * **p2**:

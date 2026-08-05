@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_PRIMARY_CLAN_DATA_START
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_GET_PRIMARY_CLAN_DATA_START(Any* p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

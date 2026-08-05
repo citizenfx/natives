@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_TV_AUDIO_FRONTEND
 
 ```c
@@ -13,4 +14,5 @@ Probably changes tvs from being a 3d audio to being "global" audio
 ```
 
 ## Parameters
+
 * **toggle**: 

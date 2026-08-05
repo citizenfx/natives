@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_PED_BEING_ARRESTED
 
 ```c
@@ -13,6 +14,7 @@ This function is hard-coded to always return 0.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

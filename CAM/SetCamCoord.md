@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_COORD
 
 ```c
@@ -13,6 +14,7 @@ Sets the position of the cam.
 ```
 
 ## Parameters
+
 * **cam**: 
 * **posX**: 
 * **posY**: 

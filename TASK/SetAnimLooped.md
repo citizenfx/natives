@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_ANIM_LOOPED
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void SET_ANIM_LOOPED(Any p0, BOOL p1, Any p2, BOOL p3);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

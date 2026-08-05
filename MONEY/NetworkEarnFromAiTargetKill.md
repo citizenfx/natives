@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x515B4A22E4D3C6D7"]
 ---
+
 ## NETWORK_EARN_FROM_AI_TARGET_KILL
 
 ```c
@@ -14,5 +15,6 @@ DSPORT
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 

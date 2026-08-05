@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_TO_INFORM_RESPECTED_FRIENDS
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_PED_TO_INFORM_RESPECTED_FRIENDS(Ped ped, float radius, int maxFriends);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **radius**: 
 * **maxFriends**: 

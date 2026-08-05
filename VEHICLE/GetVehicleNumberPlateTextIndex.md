@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_NUMBER_PLATE_TEXT_INDEX
 
 ```c
@@ -28,7 +29,9 @@ enum eVehiclePlateIndicies {
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to get the plate index of
 
 ## Return value
+
 Returns the plate index, reference `eVehiclePlateIndicies`

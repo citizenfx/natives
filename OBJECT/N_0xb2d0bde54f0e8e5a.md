@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## _0xB2D0BDE54F0E8E5A
 
 ```c
@@ -8,7 +9,7 @@ ns: OBJECT
 void _0xB2D0BDE54F0E8E5A(Object object, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **object**: 
 * **toggle**: 

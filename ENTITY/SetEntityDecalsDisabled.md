@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0x2C2E3DC128F44309"]
 ---
+
 ## _SET_ENTITY_DECALS_DISABLED
 
 ```c
@@ -14,5 +15,6 @@ SET_ENTITY_*
 ```
 
 ## Parameters
+
 * **entity**: 
 * **p1**: 

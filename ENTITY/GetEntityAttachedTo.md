@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_ATTACHED_TO
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 Entity GET_ENTITY_ATTACHED_TO(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

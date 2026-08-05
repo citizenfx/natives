@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xBA3D65906822BED5","_SET_HIDOF_ENV_BLUR_PARAMS"]
 ---
+
 ## SET_HIDOF_OVERRIDE
 
 ```c
@@ -10,6 +11,7 @@ void SET_HIDOF_OVERRIDE(BOOL p0, BOOL p1, float nearplaneOut, float nearplaneIn,
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **nearplaneOut**: 

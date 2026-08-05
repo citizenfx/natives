@@ -2,6 +2,7 @@
 ns: FILES
 aliases: ["0x073CA26B079F956E"]
 ---
+
 ## GET_SHOP_PED_OUTFIT_LOCATE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x073CA26B079F956E"]
 int GET_SHOP_PED_OUTFIT_LOCATE(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

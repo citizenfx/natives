@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## HAS_PED_RECEIVED_EVENT
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL HAS_PED_RECEIVED_EVENT(Ped ped, int eventId);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **eventId**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## POINT_CAM_AT_PED_BONE
 
 ```c
@@ -13,6 +14,7 @@ Parameters p0-p5 seems correct. The bool p6 is unknown, but through every X360 s
 ```
 
 ## Parameters
+
 * **cam**: 
 * **ped**: 
 * **boneIndex**: 

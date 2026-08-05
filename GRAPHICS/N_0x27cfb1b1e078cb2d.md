@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0x27CFB1B1E078CB2D
 
 ```c

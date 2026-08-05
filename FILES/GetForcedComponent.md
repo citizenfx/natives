@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_FORCED_COMPONENT
 
 ```c
@@ -9,6 +10,7 @@ void GET_FORCED_COMPONENT(Hash componentHash, int forcedComponentIndex, cs_type(
 ```
 
 ## Parameters
+
 * **componentHash**: 
 * **forcedComponentIndex**: 
 * **nameHash**: 

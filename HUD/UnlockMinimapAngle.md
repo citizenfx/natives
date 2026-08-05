@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## UNLOCK_MINIMAP_ANGLE
 
 ```c

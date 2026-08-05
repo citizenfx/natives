@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_SET_STRING
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL STAT_SET_STRING(Hash statName, char* value, BOOL save);
 ```
 
-
 ## Parameters
+
 * **statName**: 
 * **value**: 
 * **save**: 

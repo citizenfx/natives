@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_SEQUENCE_PROGRESS
 
 ```c
@@ -15,6 +16,7 @@ returned values:
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

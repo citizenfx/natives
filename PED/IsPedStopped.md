@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_STOPPED
 
 ```c
@@ -13,6 +14,7 @@ Returns true if the ped doesn't do any movement. If the ped is being pushed forw
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

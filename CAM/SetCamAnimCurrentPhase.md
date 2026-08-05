@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_ANIM_CURRENT_PHASE
 
 ```c
@@ -8,7 +9,7 @@ ns: CAM
 void SET_CAM_ANIM_CURRENT_PHASE(Cam cam, float phase);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 * **phase**: 

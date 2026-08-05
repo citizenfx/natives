@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_DOF_PLANES
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 void SET_CAM_DOF_PLANES(Cam cam, float p1, float p2, float p3, float p4);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 * **p1**: 
 * **p2**: 

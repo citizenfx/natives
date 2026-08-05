@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_CAM_SPLINE_PHASE
 
 ```c
@@ -14,6 +15,7 @@ Can use this with SET_CAM_SPLINE_PHASE to set the float it this native returns.
 ```
 
 ## Parameters
+
 * **cam**: 
 
 ## Return value

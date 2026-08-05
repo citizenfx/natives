@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x392183BB9EA57697"]
 ---
+
 ## _SET_TYRE_SOFTNESS_MULTIPLIER
 
 ```c
@@ -29,6 +30,7 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **wheelIndex**:
 * **multiplier**:

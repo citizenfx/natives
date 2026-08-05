@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xC208B673CE446B61"]
 ---
+
 ## SET_PLAYER_SWITCH_OUTRO
 
 ```c
@@ -10,6 +11,7 @@ void SET_PLAYER_SWITCH_OUTRO(float cameraCoordX, float cameraCoordY, float camer
 ```
 
 ## Parameters
+
 * **cameraCoordX**: 
 * **cameraCoordY**: 
 * **cameraCoordZ**: 

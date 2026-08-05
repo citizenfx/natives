@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_BEGIN_TEXT_COMPONENT"]
 ---
+
 ## BEGIN_TEXT_COMMAND_SCALEFORM_STRING
 
 ```c
@@ -28,4 +29,5 @@ GRAPHICS::END_TEXT_COMMAND_SCALEFORM_STRING();
 ```
 
 ## Parameters
+
 * **textLabel**: a GXT text label

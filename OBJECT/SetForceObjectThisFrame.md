@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## SET_FORCE_OBJECT_THIS_FRAME
 
 ```c
@@ -9,6 +10,7 @@ void SET_FORCE_OBJECT_THIS_FRAME(cs_type(Any) float x, cs_type(Any) float y, cs_
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

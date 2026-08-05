@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_CURRENT_STEALTH_NOISE
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 float GET_PLAYER_CURRENT_STEALTH_NOISE(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

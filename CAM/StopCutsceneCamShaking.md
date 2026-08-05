@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## STOP_CUTSCENE_CAM_SHAKING
 
 ```c

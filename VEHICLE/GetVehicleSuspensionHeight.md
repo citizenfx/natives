@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_VEHICLE_SUSPENSION_HEIGHT
 
 ```c
@@ -16,6 +17,7 @@ The higher the value the lower the suspension. Each 0.002 corresponds with one m
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

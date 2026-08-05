@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DOORS_LOCKED_FOR_PLAYER
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 void SET_VEHICLE_DOORS_LOCKED_FOR_PLAYER(Vehicle vehicle, Player player, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **player**: 
 * **toggle**: 

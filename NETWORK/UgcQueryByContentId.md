@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x158EC424F35EC469"]
 ---
+
 ## UGC_QUERY_BY_CONTENT_ID
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x158EC424F35EC469"]
 BOOL UGC_QUERY_BY_CONTENT_ID(char* contentId, BOOL latestVersion, char* contentTypeName);
 ```
 
-
 ## Parameters
+
 * **contentId**: 
 * **latestVersion**: 
 * **contentTypeName**: 

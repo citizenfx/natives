@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_PROFILE_SETTING
 
 ```c
@@ -9,6 +10,7 @@ int GET_PROFILE_SETTING(int profileSetting);
 ```
 
 ## Parameters
+
 * **profileSetting**: 
 
 ## Return value

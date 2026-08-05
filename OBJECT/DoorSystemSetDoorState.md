@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x6BAB9442830C7F53","_SET_DOOR_ACCELERATION_LIMIT"]
 ---
+
 ## DOOR_SYSTEM_SET_DOOR_STATE
 
 ```c
@@ -12,6 +13,7 @@ void DOOR_SYSTEM_SET_DOOR_STATE(Hash doorHash, int state, BOOL requestDoor, BOOL
 Lockstates not applied and CNetObjDoor's not created until [DOOR_SYSTEM_GET_IS_PHYSICS_LOADED](#_0xDF97CDD4FC08FD34) returns true.
 
 ### Door lock states: (v323)
+
 * **0**: UNLOCKED
 * **1**: LOCKED
 * **2**: DOORSTATE_FORCE_LOCKED_UNTIL_OUT_OF_AREA
@@ -21,6 +23,7 @@ Lockstates not applied and CNetObjDoor's not created until [DOOR_SYSTEM_GET_IS_P
 * **6**: DOORSTATE_FORCE_CLOSED_THIS_FRAME
 
 ## Parameters
+
 * **doorHash**: 
 * **state**: 
 * **requestDoor**: On true, and when door system is configured to, i.e., "persists w/o netobj", generate a CRequestDoorEvent.

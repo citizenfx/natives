@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_BUY_AIRSTRIKE
 
 ```c
@@ -14,6 +15,7 @@ p2 = 1 (always)
 ```
 
 ## Parameters
+
 * **cost**: 
 * **p1**: 
 * **p2**: 

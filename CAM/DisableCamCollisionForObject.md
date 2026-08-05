@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x49482F9FCD825AAA"]
 ---
+
 ## DISABLE_CAM_COLLISION_FOR_OBJECT
 
 ```c
@@ -10,4 +11,5 @@ void DISABLE_CAM_COLLISION_FOR_OBJECT(Entity entity);
 ```
 
 ## Parameters
+
 * **entity**: 

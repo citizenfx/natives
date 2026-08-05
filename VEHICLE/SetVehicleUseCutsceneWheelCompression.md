@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["SET_ALL_VEHICLES_SPAWN","0xE023E8AC4EF7C117"]
 ---
+
 ## SET_VEHICLE_USE_CUTSCENE_WHEEL_COMPRESSION
 
 ```c
@@ -10,6 +11,7 @@ Any SET_VEHICLE_USE_CUTSCENE_WHEEL_COMPRESSION(Vehicle p0, BOOL p1, BOOL p2, BOO
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

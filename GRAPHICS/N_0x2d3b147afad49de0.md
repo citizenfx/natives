@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0x2D3B147AFAD49DE0
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **textureDict**: inside script_txds.rpf, browse it with OpenIV
 * **textureName**: textureName
 * **x**: x position must be between 0.0 and 1.0 (1.0 being the most right side of the screen)

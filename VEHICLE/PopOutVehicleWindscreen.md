@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_DETACH_VEHICLE_WINDSCREEN"]
 ---
+
 ## POP_OUT_VEHICLE_WINDSCREEN
 
 ```c
@@ -12,4 +13,5 @@ void POP_OUT_VEHICLE_WINDSCREEN(Vehicle vehicle);
 Detaches the vehicle's windscreen.
 
 ## Parameters
+
 * **vehicle**: 

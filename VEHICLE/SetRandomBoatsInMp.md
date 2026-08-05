@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_RANDOM_BOATS_IN_MP
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **toggle**:

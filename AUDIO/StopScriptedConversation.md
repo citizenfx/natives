@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## STOP_SCRIPTED_CONVERSATION
 
 ```c
@@ -8,8 +9,8 @@ ns: AUDIO
 int STOP_SCRIPTED_CONVERSATION(BOOL finishCurrentLine);
 ```
 
-
 ## Parameters
+
 * **finishCurrentLine**:
 
 ## Return value

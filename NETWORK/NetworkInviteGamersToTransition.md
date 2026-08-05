@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_INVITE_GAMERS_TO_TRANSITION
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_INVITE_GAMERS_TO_TRANSITION(Any* p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

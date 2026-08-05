@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPONTYPE_SLOT
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 Hash GET_WEAPONTYPE_SLOT(Hash weaponHash);
 ```
 
-
 ## Parameters
+
 * **weaponHash**: 
 
 ## Return value

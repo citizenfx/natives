@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_FREE_FOR_AMBIENT_TASK
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL IS_PLAYER_FREE_FOR_AMBIENT_TASK(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_PARAMS
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 void SET_CAM_PARAMS(Cam cam, float posX, float posY, float posZ, float rotX, float rotY, float rotZ, float fieldOfView, int transitionSpeed, int p9, int p10, int rotationOrder);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 * **posX**: 
 * **posY**: 
@@ -24,6 +25,7 @@ void SET_CAM_PARAMS(Cam cam, float posX, float posY, float posZ, float rotX, flo
 * **rotationOrder**: The order of rotation, see [`GET_ENTITY_ROTATION`](#_0xAFBD61CC738D9EB9)
 
 ### Examples
+
 ```lua
 -- This is recreating the above mentioned heli transition from finale_heist2a.c
   local cam = CreateCameraWithParams('DEFAULT_SCRIPTED_CAMERA', -1659.574, -707.8544, 29.23778, -7.422939, 0.059666, -117.3886, 43.0557, false, 2)

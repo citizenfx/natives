@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x02A8BEC6FD9AF660"]
 ---
+
 ## NETWORK_GET_GAMER_STATUS_RESULT
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_GET_GAMER_STATUS_RESULT(Any* p0, Any p1);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xB2AFF10216DEFA2F"]
 ---
+
 ## SPAWNPOINTS_START_SEARCH_IN_ANGLED_AREA
 
 ```c
@@ -10,6 +11,7 @@ void SPAWNPOINTS_START_SEARCH_IN_ANGLED_AREA(float x, float y, float z, float p3
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## _DOOR_SYSTEM_GET_AUTOMATIC_DISTANCE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **doorHash**:

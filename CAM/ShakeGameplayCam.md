@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SHAKE_GAMEPLAY_CAM
 
 ```c
@@ -11,6 +12,7 @@ void SHAKE_GAMEPLAY_CAM(char* shakeName, float intensity);
 Shakes the gameplay cam with the specified shake name and intensity.
 
 List of camera shake names:
+
 ```
 ASSAULT_RIFLE_RECOIL_SHAKE
 BOAT_WATER_ENTRY_SHAKE
@@ -101,5 +103,6 @@ WOBBLY_SHAKE
 ```
 
 ## Parameters
+
 * **shakeName**: The name of the shake.
 * **intensity**: The intensity of the shake.

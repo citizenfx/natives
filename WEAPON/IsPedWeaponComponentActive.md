@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## IS_PED_WEAPON_COMPONENT_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 BOOL IS_PED_WEAPON_COMPONENT_ACTIVE(Ped ped, Hash weaponHash, Hash componentHash);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 * **componentHash**: 

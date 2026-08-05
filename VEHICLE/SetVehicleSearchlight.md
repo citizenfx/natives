@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_SEARCHLIGHT
 
 ```c
@@ -13,6 +14,7 @@ Only works during nighttime.
 ```
 
 ## Parameters
+
 * **heli**: 
 * **toggle**: 
 * **canBeUsedByAI**: 

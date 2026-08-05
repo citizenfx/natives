@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_TEXT_COMPONENT_FORMAT"]
 ---
+
 ## BEGIN_TEXT_COMMAND_DISPLAY_HELP
 
 ```c
@@ -14,4 +15,5 @@ Used to be known as _SET_TEXT_COMPONENT_FORMAT
 ```
 
 ## Parameters
+
 * **inputType**: 

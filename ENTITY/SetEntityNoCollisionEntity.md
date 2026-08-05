@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_NO_COLLISION_ENTITY
 
 ```c
@@ -15,6 +16,7 @@ The third parameter, `thisFrame`, decides whether the collision is to be disable
 ```
 
 ## Parameters
+
 * **entity1**: 
 * **entity2**: 
 * **thisFrameOnly**: 

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## DOES_SCENARIO_OF_TYPE_EXIST_IN_AREA
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL DOES_SCENARIO_OF_TYPE_EXIST_IN_AREA(float p0, float p1, float p2, char* p3, float p4, BOOL p5);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

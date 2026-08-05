@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_GET_USER_ID
 
 ```c
@@ -13,6 +14,7 @@ Needs more research. Seems to return "STAT_UNKNOWN" if no such user id exists.
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

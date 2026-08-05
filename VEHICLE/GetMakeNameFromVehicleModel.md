@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_MAKE_NAME_FROM_VEHICLE_MODEL"]
 ---
+
 ## GET_MAKE_NAME_FROM_VEHICLE_MODEL
 
 ```c
@@ -16,12 +17,15 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **modelHash**: The model hash of the vehicle.
 
 ## Return value
+
 Returns the display label of the manufacturer if the vehicle model is recognized, or "CARNOTFOUND" if the hash does not correspond to any known vehicle model.
 
 ## Examples
+
 ```lua
 -- This example prints the manufacturer of the player's current vehicle.
 

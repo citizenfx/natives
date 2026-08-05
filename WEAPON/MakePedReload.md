@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## MAKE_PED_RELOAD
 
 ```c
@@ -11,6 +12,7 @@ BOOL MAKE_PED_RELOAD(Ped ped);
 Forces a ped to reload only if they are able to; if they have a full magazine, they will not reload.
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

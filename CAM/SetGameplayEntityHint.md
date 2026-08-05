@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_GAMEPLAY_ENTITY_HINT
 
 ```c
@@ -13,6 +14,7 @@ p6 & p7 - possibly length or time
 ```
 
 ## Parameters
+
 * **entity**: 
 * **xOffset**: 
 * **yOffset**: 

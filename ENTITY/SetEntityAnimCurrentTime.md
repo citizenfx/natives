@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_ANIM_CURRENT_TIME
 
 ```c
@@ -11,6 +12,7 @@ void SET_ENTITY_ANIM_CURRENT_TIME(Entity entity, char* animDictionary, char* ani
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **entity**: 
 * **animDictionary**: 
 * **animName**: 

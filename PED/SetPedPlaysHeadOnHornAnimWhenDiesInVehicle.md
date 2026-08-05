@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_PLAYS_HEAD_ON_HORN_ANIM_WHEN_DIES_IN_VEHICLE
 
 ```c
@@ -15,5 +16,6 @@ Points to the same function as for example GET_RANDOM_VEHICLE_MODEL_IN_MEMORY an
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

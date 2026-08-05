@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_IS_THIS_MODEL_A_SUBMERSIBLE","_IS_THIS_MODEL_AN_EMERGENCY_BOAT"]
 ---
+
 ## _IS_THIS_MODEL_A_JETSKI
 
 ```c
@@ -14,6 +15,7 @@ Checks if model is a boat, then checks for FLAG_IS_JETSKI.
 ```
 
 ## Parameters
+
 * **model**: 
 
 ## Return value

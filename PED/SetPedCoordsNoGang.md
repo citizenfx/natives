@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_COORDS_NO_GANG
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_PED_COORDS_NO_GANG(Ped ped, float posX, float posY, float posZ);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **posX**: 
 * **posY**: 

@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_GET_TATTOO_ZONE"]
 ---
+
 ## GET_PED_DECORATION_ZONE_FROM_HASHES
 
 ```c
@@ -24,8 +25,10 @@ enum ePedDecorationZone
 ```
 
 ## Parameters
+
 * **collection**: 
 * **overlay**: 
 
 ## Return value
+
 Returns the doeciration zone for the specific collection and overlay combination, refer to `ePedDecorationZone`

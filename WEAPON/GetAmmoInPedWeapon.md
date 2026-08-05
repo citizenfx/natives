@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_AMMO_IN_PED_WEAPON
 
 ```c
@@ -17,6 +18,7 @@ natives.WEAPON.GET_AMMO_IN_PED_WEAPON(plyPed, WeaponHash)
 ```
 
 ## Parameters
+
 * **ped**: 
 * **weaponhash**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## DOES_GROUP_EXIST
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL DOES_GROUP_EXIST(int groupId);
 ```
 
-
 ## Parameters
+
 * **groupId**: 
 
 ## Return value

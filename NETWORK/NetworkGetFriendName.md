@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_FRIEND_NAME
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 char* NETWORK_GET_FRIEND_NAME(int friendIndex);
 ```
 
-
 ## Parameters
+
 * **friendIndex**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_PED_WAYPOINT_DISTANCE
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 float GET_PED_WAYPOINT_DISTANCE(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

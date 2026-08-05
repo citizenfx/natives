@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_WANTED_LEVEL_NOW
 
 ```c
@@ -15,5 +16,6 @@ Second parameter is unknown (always false).
 ```
 
 ## Parameters
+
 * **player**: 
 * **p1**: 

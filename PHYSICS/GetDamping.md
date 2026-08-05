@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## GET_DAMPING
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
+
 * **entity**:
 * **type**: 
 

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x7C06330BFDDA182E"]
 ---
+
 ## _STOP_BRING_VEHICLE_TO_HALT
 
 ```c
@@ -14,4 +15,5 @@ Stops CTaskBringVehicleToHalt
 ```
 
 ## Parameters
+
 * **vehicle**: 

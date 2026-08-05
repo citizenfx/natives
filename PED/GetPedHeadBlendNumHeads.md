@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_GET_NUM_PARENT_PEDS_OF_TYPE"]
 ---
+
 ## GET_PED_HEAD_BLEND_NUM_HEADS
 
 ```c
@@ -14,6 +15,7 @@ Type equals 0 for male non-dlc, 1 for female non-dlc, 2 for male dlc, and 3 for 
 ```
 
 ## Parameters
+
 * **type**: 
 
 ## Return value

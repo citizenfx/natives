@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_RECORDS_COLLISIONS
 
 ```c
@@ -8,7 +9,7 @@ ns: ENTITY
 void SET_ENTITY_RECORDS_COLLISIONS(Entity entity, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x052991E59076E4E4"]
 ---
+
 ## GET_MENU_PED_BOOL_STAT
 
 ```c
@@ -14,6 +15,7 @@ p0 was always 0xAE2602A3.
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

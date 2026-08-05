@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS_GET_CACHE_TIME
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 Any LEADERBOARDS_GET_CACHE_TIME(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

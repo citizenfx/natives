@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x3A54E33660DED67F"]
 ---
+
 ## NETWORK_CAN_BET
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x3A54E33660DED67F"]
 BOOL NETWORK_CAN_BET(int amount);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 
 ## Return value

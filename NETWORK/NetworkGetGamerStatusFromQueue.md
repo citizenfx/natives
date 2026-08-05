@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x2CC848A861D01493"]
 ---
+
 ## NETWORK_GET_GAMER_STATUS_FROM_QUEUE
 
 ```c

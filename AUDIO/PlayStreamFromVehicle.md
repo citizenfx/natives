@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PLAY_STREAM_FROM_VEHICLE
 
 ```c
@@ -10,6 +11,6 @@ void PLAY_STREAM_FROM_VEHICLE(Vehicle vehicle);
 
 Plays a preloaded stream back from the specified ped vehicle
 
-
 ## Parameters
+
 * **vehicle**:

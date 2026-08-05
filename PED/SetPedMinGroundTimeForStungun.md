@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_MIN_GROUND_TIME_FOR_STUNGUN
 
 ```c
@@ -15,10 +16,12 @@ Passing -1 into the second parameter `minTimeInMs` will reset the modifier, maki
 **NOTE**: Unlike what the native name implies, this works on any weapon that has its `DamageType` in the `weapons.meta` set to `ELECTRIC`.
 
 ## Parameters
+
 * **ped**: The ped to set the min ground time for
 * **minTimeInMs**: The minimum time the stun should last in milliseconds.
 
 ## Examples
+
 ```lua
 -- This sets the minimum stun ground time for the player's ped to 10 seconds (and re-applies it if the player's ped changes)
 

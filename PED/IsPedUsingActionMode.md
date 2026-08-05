@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_USING_ACTION_MODE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_USING_ACTION_MODE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

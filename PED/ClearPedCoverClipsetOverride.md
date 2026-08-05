@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xC79196DCB36F6121"]
 ---
+
 ## _CLEAR_PED_COVER_CLIPSET_OVERRIDE
 
 ```c
@@ -14,4 +15,5 @@ CLEAR_PED_*
 ```
 
 ## Parameters
+
 * **ped**: 

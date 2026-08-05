@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_LENGTH_OF_STRING_WITH_THIS_TEXT_LABEL
 
 ```c
@@ -13,6 +14,7 @@ Returns the string length of the string from the gxt string .
 ```
 
 ## Parameters
+
 * **gxt**: 
 
 ## Return value

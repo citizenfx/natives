@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_SYNCHRONIZED_SCENE_RATE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 float GET_SYNCHRONIZED_SCENE_RATE(int sceneID);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 
 
 ## Return value

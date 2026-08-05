@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xE43A13C9E4CCCBCF"]
 ---
+
 ## _BLOCK_PED_DEAD_BODY_SHOCKING_EVENTS
 
 ```c
@@ -10,5 +11,6 @@ void _BLOCK_PED_DEAD_BODY_SHOCKING_EVENTS(Ped ped, BOOL toggle);
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

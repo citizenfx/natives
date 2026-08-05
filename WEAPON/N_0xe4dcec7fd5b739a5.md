@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _0xE4DCEC7FD5B739A5
 
 ```c
@@ -8,6 +9,6 @@ ns: WEAPON
 void _0xE4DCEC7FD5B739A5(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

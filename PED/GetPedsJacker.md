@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PEDS_JACKER
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 Ped GET_PEDS_JACKER(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

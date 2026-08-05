@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_WETNESS_ENABLED_THIS_FRAME
 
 ```c
@@ -13,4 +14,5 @@ combined with PED::SET_PED_WETNESS_HEIGHT(), this native makes the ped drenched 
 ```
 
 ## Parameters
+
 * **ped**: 

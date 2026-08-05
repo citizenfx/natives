@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## DOES_SCRIPTED_COVER_POINT_EXIST_AT_COORDS
 
 ```c
@@ -13,6 +14,7 @@ Checks if there is a cover point at position
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

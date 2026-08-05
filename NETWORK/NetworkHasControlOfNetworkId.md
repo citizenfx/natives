@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_HAS_CONTROL_OF_NETWORK_ID
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_HAS_CONTROL_OF_NETWORK_ID(int netId);
 ```
 
-
 ## Parameters
+
 * **netId**: 
 
 ## Return value

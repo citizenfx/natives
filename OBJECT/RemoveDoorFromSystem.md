@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## REMOVE_DOOR_FROM_SYSTEM
 
 ```c
@@ -13,4 +14,5 @@ CDoor and CDoorSystemData still internally allocated (and their associations bet
 Only its NetObj removed and flag ``*(v2 + 192) |= 8u`` (1604 retail) toggled.
 
 ## Parameters
+
 * **doorHash**: 

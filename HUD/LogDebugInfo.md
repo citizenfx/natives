@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x2162C446DFDF38FD"]
 ---
+
 ## _LOG_DEBUG_INFO
 
 ```c
@@ -15,4 +16,5 @@ _LOG_DEBUG_INFO(const char* category, const char* debugText);
 ```
 
 ## Parameters
+
 * **p0**: 

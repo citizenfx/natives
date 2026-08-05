@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_GET_INT
 
 ```c
@@ -13,6 +14,7 @@ p2 appears to always be -1
 ```
 
 ## Parameters
+
 * **statHash**: 
 * **outValue**: 
 * **p2**: 

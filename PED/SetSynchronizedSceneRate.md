@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SYNCHRONIZED_SCENE_RATE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_SYNCHRONIZED_SCENE_RATE(int sceneID, float rate);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 
 * **rate**: 

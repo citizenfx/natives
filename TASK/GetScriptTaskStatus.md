@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_SCRIPT_TASK_STATUS
 
 ```c
@@ -16,6 +17,7 @@ You can set taskHash to `SCRIPT_TASK_ANY` to check if any task is active, it wil
 taskHash list: https://alloc8or.re/gta5/doc/enums/eScriptTaskHash.txt  
 
 Returns:  
+
 ```
 0 = WAITING_TO_START_TASK
 1 = PERFORMING_TASK
@@ -25,13 +27,16 @@ Returns:
 ```
 
 ## Parameters
+
 * **ped**: The ped the task is running on
 * **taskHash**: The hash of the task
 
 ## Return value
+
 The status of the script-assigned task.  
 
 ## Examples
+
 ```lua
 local playerPed = PlayerPedId()
 local coords = GetOffsetFromEntityInWorldCoords(playerPed, 0.0, 6.0, 0.0)

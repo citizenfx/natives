@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_A_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL IS_ENTITY_A_VEHICLE(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

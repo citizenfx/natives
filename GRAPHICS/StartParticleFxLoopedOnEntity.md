@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## START_PARTICLE_FX_LOOPED_ON_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 int START_PARTICLE_FX_LOOPED_ON_ENTITY(char* effectName, Entity entity, float xOffset, float yOffset, float zOffset, float xRot, float yRot, float zRot, float scale, BOOL xAxis, BOOL yAxis, BOOL zAxis);
 ```
 
-
 ## Parameters
+
 * **effectName**: 
 * **entity**: 
 * **xOffset**: 

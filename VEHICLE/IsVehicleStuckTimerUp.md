@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_STUCK_TIMER_UP
 
 ```c
@@ -13,6 +14,7 @@ p1 can be anywhere from 0 to 3 in the scripts. p2 is generally somewhere in the 
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 
 * **p2**: 

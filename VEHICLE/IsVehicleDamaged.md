@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _IS_VEHICLE_DAMAGED
 
 ```c
@@ -14,6 +15,7 @@ GET_*
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

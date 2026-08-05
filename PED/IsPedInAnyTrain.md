@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_ANY_TRAIN
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_IN_ANY_TRAIN(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

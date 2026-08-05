@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xEE066C7006C49C0A"]
 ---
+
 ## PLAY_ANIMAL_VOCALIZATION
 
 ```c
@@ -22,6 +23,7 @@ enum eAudAnimalType {
 ```
 
 ## Parameters
+
 * **pedHandle**:
 * **animalType**:
 * **speechName**:

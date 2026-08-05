@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_RANDOM_TRAINS
 
 ```c
@@ -13,9 +14,11 @@ Enables spawning random trains on the preset tracks.
 Requires [`SWITCH_TRAIN_TRACK`](#_0xFD813BB7DB977F20) and [`SET_TRAIN_TRACK_SPAWN_FREQUENCY`](#_0x21973BBF8D17EDFA) to be set.
 
 ## Parameters
+
 * **toggle**: Whether to enable random trains.
 
 ## Examples
+
 ```lua
 SwitchTrainTrack(0, true) -- Setting the Main train track(s) around LS and towards Sandy Shores active
 SwitchTrainTrack(3, true) -- Setting the Metro tracks active

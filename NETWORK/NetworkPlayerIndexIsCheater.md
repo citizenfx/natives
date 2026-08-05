@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x565E430DB3B05BEC","_NETWORK_PLAYER_SOMETHING"]
 ---
+
 ## NETWORK_PLAYER_INDEX_IS_CHEATER
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_PLAYER_INDEX_IS_CHEATER(Player player);
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

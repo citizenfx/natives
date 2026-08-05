@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_PED_IN_VEHICLE_CONTEXT
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void RESET_PED_IN_VEHICLE_CONTEXT(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

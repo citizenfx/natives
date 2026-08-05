@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_NUM_MOD_KITS
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 int GET_NUM_MOD_KITS(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

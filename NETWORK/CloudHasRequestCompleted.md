@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x4C61B39930D045DA"]
 ---
+
 ## CLOUD_HAS_REQUEST_COMPLETED
 
 ```c
@@ -10,6 +11,7 @@ BOOL CLOUD_HAS_REQUEST_COMPLETED(int handle);
 ```
 
 ## Parameters
+
 * **handle**: 
 
 ## Return value

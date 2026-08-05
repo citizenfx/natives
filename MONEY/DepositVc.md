@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xE260E0BB9CD995AC"]
 ---
+
 ## DEPOSIT_VC
 
 ```c
@@ -14,6 +15,7 @@ Does nothing and always returns false.
 ```
 
 ## Parameters
+
 * **amount**: 
 
 ## Return value

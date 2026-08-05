@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_DEFENSIVE_AREA_POSITION
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 Vector3 GET_PED_DEFENSIVE_AREA_POSITION(Ped ped, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 

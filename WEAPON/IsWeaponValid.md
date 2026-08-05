@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## IS_WEAPON_VALID
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 BOOL IS_WEAPON_VALID(Hash weaponHash);
 ```
 
-
 ## Parameters
+
 * **weaponHash**: 
 
 ## Return value

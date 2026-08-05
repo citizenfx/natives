@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_NUMBER_OF_VEHICLE_COLOURS
 
 ```c
@@ -13,6 +14,7 @@ Actually number of color combinations
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

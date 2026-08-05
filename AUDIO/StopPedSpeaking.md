@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## STOP_PED_SPEAKING
 
 ```c
@@ -14,7 +15,7 @@ This stops the ability to force ambient dialogue if set to true - however settin
 
 Nb. This does not sync over the network, it will only affect peds locally. Use [STOP_PED_SPEAKING_SYNCED](#_0xAB6781A5F3101470) if you need to affect peds on other machines too.
 
-
 ## Parameters
+
 * **ped**:
 * **shouldDisable**:

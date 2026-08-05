@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x7F2F4F13AC5257EF"]
 ---
+
 ## IS_SYNCHRONIZED_SCENE_HOLD_LAST_FRAME
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x7F2F4F13AC5257EF"]
 BOOL IS_SYNCHRONIZED_SCENE_HOLD_LAST_FRAME(int sceneID);
 ```
 
-
 ## Parameters
+
 * **sceneID**: 
 
 ## Return value

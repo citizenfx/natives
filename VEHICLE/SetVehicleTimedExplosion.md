@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_TIMED_EXPLOSION
 
 ```c
@@ -9,6 +10,7 @@ void SET_VEHICLE_TIMED_EXPLOSION(Vehicle vehicle, Ped ped, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **ped**: 
 * **toggle**: 

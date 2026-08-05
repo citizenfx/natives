@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x11B56FBBF7224868"]
 ---
+
 ## PRELOAD_CLOUD_HAT
 
 ```c
@@ -15,4 +16,5 @@ MISC::_11B56FBBF7224868("CONTRAILS");
 ```
 
 ## Parameters
+
 * **name**: 

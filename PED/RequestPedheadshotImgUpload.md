@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xF0DAEF2F545BEE25"]
 ---
+
 ## REQUEST_PEDHEADSHOT_IMG_UPLOAD
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xF0DAEF2F545BEE25"]
 BOOL REQUEST_PEDHEADSHOT_IMG_UPLOAD(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 
 
 ## Return value

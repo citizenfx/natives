@@ -1,6 +1,7 @@
 ---
 ns: PAD
 ---
+
 ## SET_PLAYERPAD_SHAKES_WHEN_CONTROLLER_DISABLED
 
 ```c
@@ -8,6 +9,6 @@ ns: PAD
 void SET_PLAYERPAD_SHAKES_WHEN_CONTROLLER_DISABLED(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

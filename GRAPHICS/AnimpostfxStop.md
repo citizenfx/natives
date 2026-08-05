@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_STOP_SCREEN_EFFECT"]
 ---
+
 ## ANIMPOSTFX_STOP
 
 ```c
@@ -12,4 +13,5 @@ void ANIMPOSTFX_STOP(char* effectName);
 See [`ANIMPOSTFX_PLAY`](#_0x2206BF9A37B7F724).
 
 ## Parameters
+
 * **effectName**: 

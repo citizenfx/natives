@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_ACCURACY
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 int GET_PED_ACCURACY(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## ANIMATED_SHAKE_CAM
 
 ```c
@@ -14,6 +15,7 @@ CAM::ANIMATED_SHAKE_CAM(l_5069, "shake_cam_all@", "light", "", 1f);
 ```
 
 ## Parameters
+
 * **cam**: 
 * **p1**: 
 * **p2**: 

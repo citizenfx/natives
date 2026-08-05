@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_CAM_FAR_DOF
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 float GET_CAM_FAR_DOF(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SCENARIO_PED_DENSITY_MULTIPLIER_THIS_FRAME
 
 ```c
@@ -11,5 +12,6 @@ void SET_SCENARIO_PED_DENSITY_MULTIPLIER_THIS_FRAME(float interiorMult, float ex
 Set the number of scenario peds on the entire map
 
 ## Parameters
+
 * **interiorMult**: Multiplier for ped scenarios inside interiors.
 * **exteriorMult**: Multiplier for ped scenarios outside interiors.

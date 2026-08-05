@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_MISSION
 
 ```c
@@ -38,6 +39,7 @@ enum eVehicleMissionType
 ```
 
 ## Parameters
+
 * **ped**: The ped to be tasked.
 * **vehicle**: The vehicles' entity handle.
 * **vehicleTarget**: The target vehicle.

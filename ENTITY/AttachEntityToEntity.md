@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## ATTACH_ENTITY_TO_ENTITY
 
 ```c
@@ -11,6 +12,7 @@ void ATTACH_ENTITY_TO_ENTITY(Entity entity1, Entity entity2, int boneIndex, floa
 Attach an entity to the specified entity.
 
 ## Parameters
+
 * **entity1**: Entity to attach.
 * **entity2**: Entity to attach ```entity1``` with.
 * **boneIndex**: This is different to boneID, use ['GET_PED_BONE_INDEX'](#_0x3F428D08BE5AAE31) to get the index from the ID. use the index for attaching to specific bones. ```entity1``` will be attached to the center of ```entity2``` if bone index given doesn't correspond to bone indexes for that entity type.

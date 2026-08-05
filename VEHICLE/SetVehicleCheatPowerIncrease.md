@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_VEHICLE_ENGINE_TORQUE_MULTIPLIER"]
 ---
+
 ## SET_VEHICLE_CHEAT_POWER_INCREASE
 
 ```c
@@ -19,5 +20,6 @@ This needs to be called every frame to take effect.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **value**: 

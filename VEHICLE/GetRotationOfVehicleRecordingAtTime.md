@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_ROTATION_OF_VEHICLE_RECORDING_AT_TIME
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 cs_type(int) Vector3 GET_ROTATION_OF_VEHICLE_RECORDING_AT_TIME(int recording, float time, cs_type(AnyPtr) char* script);
 ```
 
-
 ## Parameters
+
 * **recording**: 
 * **time**: 
 * **script**: 

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## REMOVE_PARTICLE_FX_IN_RANGE
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 void REMOVE_PARTICLE_FX_IN_RANGE(float X, float Y, float Z, float radius);
 ```
 
-
 ## Parameters
+
 * **X**: 
 * **Y**: 
 * **Z**: 

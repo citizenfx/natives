@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_LIVERY_COUNT
 
 ```c
@@ -13,6 +14,7 @@ Returns -1 if the vehicle has no livery
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

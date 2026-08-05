@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0x8A7A40100EDFEC58","_REQUEST_INTERIOR_ROOM_BY_NAME"]
 ---
+
 ## REQUEST_MODELS_IN_ROOM
 
 ```c
@@ -19,5 +20,6 @@ STREAMING::REQUEST_MODELS_IN_ROOM(l_13BC, "limbo");
 ```
 
 ## Parameters
+
 * **interior**: 
 * **roomName**: 

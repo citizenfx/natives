@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x8A7B3952DD64D2B5"]
 ---
+
 ## NETWORK_BUY_FAIRGROUND_RIDE
 
 ```c
@@ -17,6 +18,7 @@ The last 3 parameters are,
 ```
 
 ## Parameters
+
 * **amountSpent**: 
 * **p1**: 
 * **p2**: 

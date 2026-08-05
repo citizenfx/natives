@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## ADD_SHOCKING_EVENT_FOR_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ eventType: https://alloc8or.re/gta5/doc/enums/eEventType.txt
 ```
 
 ## Parameters
+
 * **eventType**: 
 * **entity**: 
 * **duration**: 

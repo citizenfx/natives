@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## TERMINATE_THREAD
 
 ```c
@@ -8,6 +9,6 @@ ns: SCRIPT
 void TERMINATE_THREAD(int threadId);
 ```
 
-
 ## Parameters
+
 * **threadId**: 

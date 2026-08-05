@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_TRANSITION_MEMBERS
 
 ```c
@@ -13,6 +14,7 @@ Returns count.
 ```
 
 ## Parameters
+
 * **data**: 
 * **dataCount**: 
 

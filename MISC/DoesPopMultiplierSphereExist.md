@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x171BAFB3C60389F4"]
 ---
+
 ## DOES_POP_MULTIPLIER_SPHERE_EXIST
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x171BAFB3C60389F4"]
 BOOL DOES_POP_MULTIPLIER_SPHERE_EXIST(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 
 
 ## Return value

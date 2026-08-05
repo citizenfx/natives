@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0xBCE595371A5FBAAF"]
 ---
+
 ## _SET_CREATE_WEAPON_OBJECT_LIGHT_SOURCE
 
 ```c
@@ -14,5 +15,6 @@ Requires a component_at_*_flsh to be attached to the weapon object
 ```
 
 ## Parameters
+
 * **object**: 
 * **toggle**: 

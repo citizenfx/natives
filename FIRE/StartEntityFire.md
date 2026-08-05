@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## START_ENTITY_FIRE
 
 ```c
@@ -8,8 +9,8 @@ ns: FIRE
 FireId START_ENTITY_FIRE(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

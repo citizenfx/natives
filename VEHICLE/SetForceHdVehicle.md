@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x97CE68CB032583F0"]
 ---
+
 ## SET_FORCE_HD_VEHICLE
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x97CE68CB032583F0"]
 void SET_FORCE_HD_VEHICLE(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

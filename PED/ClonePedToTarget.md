@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_ASSIGN_PLAYER_TO_PED"]
 ---
+
 ## CLONE_PED_TO_TARGET
 
 ```c
@@ -14,5 +15,6 @@ Copies ped's components and props to targetPed.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **targetPed**: 

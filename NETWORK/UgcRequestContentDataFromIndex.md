@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x171DF6A0C07FB3DC"]
 ---
+
 ## UGC_REQUEST_CONTENT_DATA_FROM_INDEX
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x171DF6A0C07FB3DC"]
 int UGC_REQUEST_CONTENT_DATA_FROM_INDEX(int p0, int p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## REPORT_CRIME
 
 ```c
@@ -65,6 +66,7 @@ crimeType:
 ```
 
 ## Parameters
+
 * **player**: 
 * **crimeType**: 
 * **wantedLvlThresh**: 

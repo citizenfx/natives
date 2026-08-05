@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xCFD115B373C0DF63"]
 ---
+
 ## UGC_GET_CONTENT_UPDATED_DATE
 
 ```c
@@ -10,5 +11,6 @@ void UGC_GET_CONTENT_UPDATED_DATE(Any p0, Any* p1);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 

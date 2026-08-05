@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x41B9FB92EDED32A6", "_SET_UNK_BOOL_0x102_FOR_SUBMARINE_VEHICLE_TASK"]
 ---
+
 ## SET_TRANSFORM_TO_SUBMARINE_USES_ALTERNATE_INPUT
 
 ```c
@@ -16,10 +17,12 @@ NativeDB Introduced: v1365
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle for which the submarine mode should be configured.
 * **useAlternateInput**: A boolean switch to enable/disable the use of alternate input.
 
 ## Examples
+
 ```lua
 -- This example sets the key for submarine mode transformation to special vehicle transform 
 

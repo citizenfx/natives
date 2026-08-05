@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x66C3FB05206041BA"]
 ---
+
 ## _TRIGGER_SIREN
 
 ```c
@@ -16,4 +17,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**:

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_WAYPOINT_OFF
 
 ```c

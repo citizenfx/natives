@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## _0xFFEE8FA29AB9A18E
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **player**: 

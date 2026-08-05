@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DOES_PARTICLE_FX_LOOPED_EXIST
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 BOOL DOES_PARTICLE_FX_LOOPED_EXIST(int ptfxHandle);
 ```
 
-
 ## Parameters
+
 * **ptfxHandle**: 
 
 ## Return value

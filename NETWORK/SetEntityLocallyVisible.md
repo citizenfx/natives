@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_ENTITY_LOCALLY_VISIBLE
 
 ```c
@@ -11,6 +12,7 @@ void SET_ENTITY_LOCALLY_VISIBLE(Entity entity);
 Sets the provided entity visible for yourself for the current frame.
 
 ## Parameters
+
 * **entity**: The entity to set locally visible.
 
 ## Examples

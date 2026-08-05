@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xEC6935EBE0847B90"]
 ---
+
 ## _SET_PED_SHOULD_PLAY_DIRECTED_SCENARIO_EXIT
 
 ```c
@@ -15,10 +16,12 @@ If the ped is not currently using a scenario at the time of the command or 0,0,0
 then the ped will by default attempt to direct their exit forwards.
 
 ## Parameters
+
 * **ped**: the ped who should play a normal (unhurried) exit the next time they are given a script command.
 * **x**: X Coordinate.
 * **y**: Y Coordinate.
 * **z**: Z Coordinate.
 
 ## Return value
+
 Returns true if the position was successfully set.

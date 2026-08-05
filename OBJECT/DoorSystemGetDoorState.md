@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x160AA1B32F6139B8"]
 ---
+
 ## DOOR_SYSTEM_GET_DOOR_STATE
 
 ```c
@@ -10,6 +11,7 @@ int DOOR_SYSTEM_GET_DOOR_STATE(Hash doorHash);
 ```
 
 ## Parameters
+
 * **doorHash**: 
 
 ## Return value

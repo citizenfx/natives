@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_SET_FLOAT
 
 ```c
@@ -8,7 +9,7 @@ ns: APP
 void APP_SET_FLOAT(char* property, float value);
 ```
 
-
 ## Parameters
+
 * **property**: 
 * **value**: 

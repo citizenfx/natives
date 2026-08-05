@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x77F16B447824DA6C"]
 ---
+
 ## PAUSE_MENUCEPTION_GO_DEEPER
 
 ```c
@@ -13,4 +14,5 @@ Sets current pause menu page/component to the specified value.
 Available page IDs: https://pastebin.com/qxuhwjPT
 
 ## Parameters
+
 * **pageId**: 

@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0x9EBC85ED0FFFE51C","_SET_ENTITY_COLLISION_2"]
 ---
+
 ## SET_ENTITY_COMPLETELY_DISABLE_COLLISION
 
 ```c
@@ -10,6 +11,7 @@ void SET_ENTITY_COMPLETELY_DISABLE_COLLISION(Entity entity, BOOL toggle, BOOL ke
 ```
 
 ## Parameters
+
 * **entity**: 
 * **toggle**: 
 * **keepPhysics**: 

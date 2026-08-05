@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## REMOVE_COVER_POINT
 
 ```c
@@ -8,6 +9,6 @@ ns: TASK
 void REMOVE_COVER_POINT(ScrHandle coverpoint);
 ```
 
-
 ## Parameters
+
 * **coverpoint**: 

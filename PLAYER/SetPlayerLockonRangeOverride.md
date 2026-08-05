@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_LOCKON_RANGE_OVERRIDE
 
 ```c
@@ -13,5 +14,6 @@ Affects the range of auto aim target.
 ```
 
 ## Parameters
+
 * **player**: 
 * **range**: 

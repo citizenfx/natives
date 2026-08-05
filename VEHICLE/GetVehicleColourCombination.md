@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_COLOUR_COMBINATION
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 int GET_VEHICLE_COLOUR_COMBINATION(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

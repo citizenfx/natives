@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_ANIM_RATE
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void SET_ANIM_RATE(Any p0, float p1, Any p2, BOOL p3);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

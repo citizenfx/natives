@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x5B91B229243351A8"]
 ---
+
 ## _SET_VEHICLE_CONTROLS_INVERTED
 
 ```c
@@ -15,5 +16,6 @@ Doesn't work for planes/helis.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **state**: 

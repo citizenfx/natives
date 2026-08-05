@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_SAVE_MENU_ACTIVE
 
 ```c
@@ -13,4 +14,5 @@ ignoreVehicle - bypasses vehicle check of the local player (it will not open if 
 ```
 
 ## Parameters
+
 * **ignoreVehicle**: 

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## TRACK_OBJECT_VISIBILITY
 
 ```c
@@ -8,6 +9,6 @@ ns: OBJECT
 void TRACK_OBJECT_VISIBILITY(Object object);
 ```
 
-
 ## Parameters
+
 * **object**: 

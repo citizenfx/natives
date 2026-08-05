@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_CAUSE_OF_DEATH
 
 ```c
@@ -13,6 +14,7 @@ Returns the hash of the weapon/model/object that killed the ped.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

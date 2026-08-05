@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## FORCE_PED_TO_OPEN_PARACHUTE
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void FORCE_PED_TO_OPEN_PARACHUTE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

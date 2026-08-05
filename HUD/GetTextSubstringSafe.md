@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _GET_TEXT_SUBSTRING_SAFE
 
 ```c
@@ -29,6 +30,7 @@ BOOL sub_8e5aa(char *text, int length) {
 ```
 
 ## Parameters
+
 * **text**: 
 * **position**: 
 * **length**: 

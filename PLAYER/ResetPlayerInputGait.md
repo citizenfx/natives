@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## RESET_PLAYER_INPUT_GAIT
 
 ```c
@@ -8,6 +9,6 @@ ns: PLAYER
 void RESET_PLAYER_INPUT_GAIT(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 

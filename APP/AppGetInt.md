@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_GET_INT
 
 ```c
@@ -9,4 +10,5 @@ cs_type(void) int APP_GET_INT(cs_type(ScrHandle) char* property);
 ```
 
 ## Parameters
+
 * **property**: 

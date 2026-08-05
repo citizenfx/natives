@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["0x8FD89A6240813FD0"]
 ---
+
 ## SET_PED_CAN_PLAY_AMBIENT_IDLES
 
 ```c
@@ -14,6 +15,7 @@ Prevents a ped from playing ambient idle animations.
 **Note:** This native must be called every frame.
 
 ## Parameters
+
 * **ped**: Ped index.
 * **bBlockIdleClips**: If true, prevents a ped from playing an idle animation this frame.
 * **bRemoveIdleClipIfPlaying**: If true and the ped is playing an idle animation, the clip is stopped.

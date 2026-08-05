@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE01903C47C7AC89E"]
 ---
+
 ## CLEAR_LAST_DRIVEN_VEHICLE
 
 ```c

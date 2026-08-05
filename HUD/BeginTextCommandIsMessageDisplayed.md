@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x853648FD1063A213"]
 ---
+
 ## BEGIN_TEXT_COMMAND_IS_MESSAGE_DISPLAYED
 
 ```c
@@ -20,4 +21,5 @@ return END_TEXT_COMMAND_IS_MESSAGE_DISPLAYED();
 ```
 
 ## Parameters
+
 * **text**: 

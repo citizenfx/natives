@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x1F34B0626C594380"]
 ---
+
 ## SET_CARGOBOB_EXCLUDE_FROM_PICKUP_ENTITY
 
 ```c
@@ -11,12 +12,13 @@ void SET_CARGOBOB_EXCLUDE_FROM_PICKUP_ENTITY(Vehicle cargobob, Entity entity);
 
 Prevents a specified entity from being detached from a Cargobob, even in the event of collisions.
 
-
 ## Parameters
+
 * **cargobob**: The Cargobob helicopter from which the entity is not to be detached
 * **entity**: The entity to remain attached to the Cargobob.
 
 ## Examples
+
 ```lua
 -- This example prevents a specific entity from being detached from a Cargobob, even in the event of collisions.
 

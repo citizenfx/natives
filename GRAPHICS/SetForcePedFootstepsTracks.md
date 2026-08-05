@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _SET_FORCE_PED_FOOTSTEPS_TRACKS
 
 ```c
@@ -14,4 +15,5 @@ USE_/USING_*
 ```
 
 ## Parameters
+
 * **toggle**: 

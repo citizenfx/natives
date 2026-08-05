@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_RELATIONSHIP_BETWEEN_PEDS
 
 ```c
@@ -25,6 +26,7 @@ PED::GET_RELATIONSHIP_BETWEEN_PEDS(2, 0xA49E591C, l_1017);
 ```
 
 ## Parameters
+
 * **ped1**: 
 * **ped2**: 
 

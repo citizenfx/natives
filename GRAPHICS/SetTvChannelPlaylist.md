@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xF7B38B8305F1FE8B","_LOAD_TV_CHANNEL_SEQUENCE"]
 ---
+
 ## SET_TV_CHANNEL_PLAYLIST
 
 ```c
@@ -35,6 +36,7 @@ https://pastebin.com/zUzGB6h7
 ```
 
 ## Parameters
+
 * **tvChannel**: 
 * **playlistName**: 
 * **restart**: 

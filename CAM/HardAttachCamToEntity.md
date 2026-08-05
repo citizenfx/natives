@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x202A5ED9CE01D6E7"]
 ---
+
 ## HARD_ATTACH_CAM_TO_ENTITY
 
 ```c
@@ -10,11 +11,13 @@ void HARD_ATTACH_CAM_TO_ENTITY(Cam cam, Entity entity, float xRot, float yRot, f
 ```
 
 Attaches a camera to an entity, including full matrix transformations for both rotation and position offsets.
+
 ```
 NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **cam**: The camera handle.
 * **entity**: The entity handle.
 * **xRot**: X-axis rotation.
@@ -36,7 +39,6 @@ HardAttachCamToEntity(cam, obj, 0.0, 0.0, 90.0, 10.0, 0.0, 0.0, true)
 
 -- renders the camera
 RenderScriptCams(true, false, 0, true, true)
-
 ```
 
 ```js

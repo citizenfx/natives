@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x3556041742A0DC74"]
 ---
+
 ## CLOSE_BOMB_BAY_DOORS
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x3556041742A0DC74"]
 void CLOSE_BOMB_BAY_DOORS(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

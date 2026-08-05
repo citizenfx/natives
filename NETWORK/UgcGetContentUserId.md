@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xCD67AD041A394C9C","_GET_CONTENT_USER_ID","GET_PLAYER_ADVANCED_MODIFIER_PRIVILEGES"]
 ---
+
 ## UGC_GET_CONTENT_USER_ID
 
 ```c
@@ -10,6 +11,7 @@ char* UGC_GET_CONTENT_USER_ID(int p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

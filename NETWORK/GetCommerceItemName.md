@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xB4271092CA7EDF48"]
 ---
+
 ## GET_COMMERCE_ITEM_NAME
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xB4271092CA7EDF48"]
 char* GET_COMMERCE_ITEM_NAME(int index);
 ```
 
-
 ## Parameters
+
 * **index**: 
 
 ## Return value

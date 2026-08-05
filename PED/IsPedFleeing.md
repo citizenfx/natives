@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_FLEEING
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_FLEEING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

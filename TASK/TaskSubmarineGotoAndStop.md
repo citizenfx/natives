@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## _TASK_SUBMARINE_GOTO_AND_STOP
 
 ```c
@@ -18,6 +19,7 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **p0**:
 * **submarine**:
 * **x**:

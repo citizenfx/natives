@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x634148744F385576"]
 ---
+
 ## IS_HELI_LANDING_AREA_BLOCKED
 
 ```c
@@ -10,6 +11,7 @@ BOOL IS_HELI_LANDING_AREA_BLOCKED(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

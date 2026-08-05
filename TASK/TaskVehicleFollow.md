@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["_TASK_VEHICLE_FOLLOW"]
 ---
+
 ## TASK_VEHICLE_FOLLOW
 
 ```c
@@ -15,6 +16,7 @@ drivingStyle: http://gtaforums.com/topic/822314-guide-driving-styles/
 ```
 
 ## Parameters
+
 * **driver**: 
 * **vehicle**: 
 * **targetEntity**: 

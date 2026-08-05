@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x9769F811D1785B03"]
 ---
+
 ## _NETWORK_RESPAWN_COORDS
 
 ```c
@@ -14,6 +15,7 @@ p4 and p5 are always 0 in scripts
 ```
 
 ## Parameters
+
 * **player**: 
 * **x**: 
 * **y**: 

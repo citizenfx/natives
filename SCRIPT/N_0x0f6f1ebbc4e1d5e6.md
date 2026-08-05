@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## _0x0F6F1EBBC4E1D5E6
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **scriptIndex**:
 * **p1**:

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_NOISE_MULTIPLIER
 
 ```c
@@ -8,7 +9,7 @@ ns: PLAYER
 void SET_PLAYER_NOISE_MULTIPLIER(Player player, float multiplier);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **multiplier**: 

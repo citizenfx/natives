@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x4E20D2A627011E8E"]
 ---
+
 ## _SET_VEHICLE_DAMAGE_MODIFIER
 
 ```c
@@ -14,6 +15,7 @@ SET_VEHICLE_D*
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 
 

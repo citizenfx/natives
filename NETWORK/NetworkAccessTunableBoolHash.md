@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xEA16B69D93D71A45","_NETWORK_ACCESS_TUNABLE_BOOL_HASH"]
 ---
+
 ## NETWORK_ACCESS_TUNABLE_BOOL_HASH
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xEA16B69D93D71A45","_NETWORK_ACCESS_TUNABLE_BOOL_HASH"]
 BOOL NETWORK_ACCESS_TUNABLE_BOOL_HASH(Hash tunableContext, Hash tunableName);
 ```
 
-
 ## Parameters
+
 * **tunableContext**: 
 * **tunableName**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_HELMET_FLAG
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_HELMET_FLAG(Ped ped, int helmetFlag);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **helmetFlag**: 

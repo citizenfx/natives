@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_INFINITE_AMMO_CLIP
 
 ```c
@@ -8,7 +9,7 @@ ns: WEAPON
 void SET_PED_INFINITE_AMMO_CLIP(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

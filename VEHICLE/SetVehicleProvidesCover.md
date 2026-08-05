@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_PROVIDES_COVER
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void SET_VEHICLE_PROVIDES_COVER(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

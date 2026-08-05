@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_FOLLOW_PED_CAM_VIEW_MODE
 
 ```c
@@ -21,4 +22,5 @@ enum eCamViewMode
 ```
 
 ## Return value
+
 Returns a value from the view mode enumeration

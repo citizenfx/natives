@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## HAS_ACHIEVEMENT_BEEN_PASSED
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL HAS_ACHIEVEMENT_BEEN_PASSED(int achievement);
 ```
 
-
 ## Parameters
+
 * **achievement**: 
 
 ## Return value

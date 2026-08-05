@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## ATTACH_VEHICLE_TO_TRAILER
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 void ATTACH_VEHICLE_TO_TRAILER(Vehicle vehicle, Vehicle trailer, float radius);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **trailer**: 
 * **radius**: 

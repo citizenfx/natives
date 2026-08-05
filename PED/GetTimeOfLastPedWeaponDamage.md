@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x36B77BB84687C318"]
 ---
+
 ## _GET_TIME_OF_LAST_PED_WEAPON_DAMAGE
 
 ```c
@@ -14,6 +15,7 @@ GET_TIME_*
 ```
 
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 

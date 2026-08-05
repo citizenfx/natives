@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x12995F2E53FFA601"]
 ---
+
 ## GOLF_TRAIL_SET_COLOUR
 
 ```c
@@ -10,6 +11,7 @@ void GOLF_TRAIL_SET_COLOUR(int p0, int p1, int p2, int p3, int p4, int p5, int p
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

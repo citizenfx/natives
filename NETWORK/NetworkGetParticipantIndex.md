@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_PARTICIPANT_INDEX
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 int NETWORK_GET_PARTICIPANT_INDEX(int index);
 ```
 
-
 ## Parameters
+
 * **index**: 
 
 ## Return value

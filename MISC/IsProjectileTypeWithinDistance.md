@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x34318593248C8FB2","_IS_PROJECTILE_TYPE_IN_RADIUS"]
 ---
+
 ## IS_PROJECTILE_TYPE_WITHIN_DISTANCE
 
 ```c
@@ -10,6 +11,7 @@ BOOL IS_PROJECTILE_TYPE_WITHIN_DISTANCE(float x, float y, float z, Hash projHash
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

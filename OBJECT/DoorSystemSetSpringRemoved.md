@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0xC485E07E4F0B7958"]
 ---
+
 ## DOOR_SYSTEM_SET_SPRING_REMOVED
 
 ```c
@@ -12,6 +13,7 @@ void DOOR_SYSTEM_SET_SPRING_REMOVED(Hash doorHash, BOOL removed, BOOL requestDoo
 Includes networking check: ownership vs. or the door itself **isn't** networked.
 
 ## Parameters
+
 * **doorHash**: Door system identifier 
 * **removed**: 
 * **requestDoor**:  

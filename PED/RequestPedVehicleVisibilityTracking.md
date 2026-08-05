@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["GET_PED_FLOOD_INVINCIBILITY"]
 ---
+
 ## REQUEST_PED_VEHICLE_VISIBILITY_TRACKING
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["GET_PED_FLOOD_INVINCIBILITY"]
 void REQUEST_PED_VEHICLE_VISIBILITY_TRACKING(Ped ped, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 

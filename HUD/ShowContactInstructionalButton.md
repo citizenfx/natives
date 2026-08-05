@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SHOW_CONTACT_INSTRUCTIONAL_BUTTON
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: 2545
 ```
 
 ## Parameters
+
 * **toggle**: Set to `true` to show the instructional buttons, or `false` to hide them.

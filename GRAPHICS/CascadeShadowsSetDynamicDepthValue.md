@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x02AC28F3A01FA04A"]
 ---
+
 ## CASCADE_SHADOWS_SET_DYNAMIC_DEPTH_VALUE
 
 ```c
@@ -10,4 +11,5 @@ void CASCADE_SHADOWS_SET_DYNAMIC_DEPTH_VALUE(float p0);
 ```
 
 ## Parameters
+
 * **p0**: 

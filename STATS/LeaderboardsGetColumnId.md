@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS_GET_COLUMN_ID
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 Any LEADERBOARDS_GET_COLUMN_ID(Any p0, Any p1, Any p2);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

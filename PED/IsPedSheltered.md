@@ -2,6 +2,7 @@
 ns: PED
 aliases: [ "0xB8B52E498014F5B0" ]
 ---
+
 ## IS_PED_SHELTERED
 
 ```c
@@ -13,12 +14,15 @@ Returns whether the specified ped is currently sheltered.
 A ped is considered sheltered if they are under a **roof**, a **bridge**, inside a **tunnel**, or within a **vehicle with a solid roof**, meaning they are not directly exposed to the open sky.
 
 ## Parameters
+
 * **ped**: The ped entity to check.
 
 ## Return value
+
 Returns `true` if the ped is sheltered, `false` otherwise.
 
 ## Examples
+
 ```lua
 -- Check if the player's ped is currently under a shelter.
 local playerPed = PlayerPedId()

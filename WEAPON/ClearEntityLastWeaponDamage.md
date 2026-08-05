@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## CLEAR_ENTITY_LAST_WEAPON_DAMAGE
 
 ```c
@@ -8,6 +9,6 @@ ns: WEAPON
 void CLEAR_ENTITY_LAST_WEAPON_DAMAGE(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 

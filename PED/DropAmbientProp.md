@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xAFF4710E2A0A6C12"]
 ---
+
 ## DROP_AMBIENT_PROP
 
 ```c
@@ -10,4 +11,5 @@ void DROP_AMBIENT_PROP(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 

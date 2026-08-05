@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_BLIP_INFO_ID_TYPE
 
 ```c
@@ -20,6 +21,7 @@ Returns a value based on what the blip is attached to
 ```
 
 ## Parameters
+
 * **blip**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## IS_MODEL_VALID
 
 ```c
@@ -13,6 +14,7 @@ Returns whether the specified model exists in the game.
 ```
 
 ## Parameters
+
 * **model**: 
 
 ## Return value

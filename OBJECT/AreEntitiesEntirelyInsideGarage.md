@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x85B6C850546FDDE2"]
 ---
+
 ## ARE_ENTITIES_ENTIRELY_INSIDE_GARAGE
 
 ```c
@@ -10,6 +11,7 @@ BOOL ARE_ENTITIES_ENTIRELY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, BOOL p1, 
 ```
 
 ## Parameters
+
 * **garageHash**: 
 * **p1**: 
 * **p2**: 

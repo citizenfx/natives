@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## PLACE_OBJECT_ON_GROUND_PROPERLY
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 BOOL PLACE_OBJECT_ON_GROUND_PROPERLY(Object object);
 ```
 
-
 ## Parameters
+
 * **object**: 
 
 ## Return value

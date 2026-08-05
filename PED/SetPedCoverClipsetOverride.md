@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x9DBA107B4937F809"]
 ---
+
 ## _SET_PED_COVER_CLIPSET_OVERRIDE
 
 ```c
@@ -16,5 +17,6 @@ SET_PED_MO*
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 

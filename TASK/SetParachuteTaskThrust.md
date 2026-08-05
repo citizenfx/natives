@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_PARACHUTE_TASK_THRUST
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void SET_PARACHUTE_TASK_THRUST(Ped ped, float thrust);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **thrust**: 

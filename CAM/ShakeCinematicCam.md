@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SHAKE_CINEMATIC_CAM
 
 ```c
@@ -11,5 +12,6 @@ void SHAKE_CINEMATIC_CAM(char* shakeName, float intensity);
 See [`SHAKE_GAMEPLAY_CAM`](#_0xFD55E49555E017CF) for a full list of camera shakes.
 
 ## Parameters
+
 * **shakeName**: The name of the shake.
 * **intensity**: The intensity of the shake.

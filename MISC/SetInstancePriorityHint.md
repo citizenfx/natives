@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_SET_UNK_MAP_FLAG"]
 ---
+
 ## SET_INSTANCE_PRIORITY_HINT
 
 ```c
@@ -14,4 +15,5 @@ Sets an unknown flag used by CScene in determining which entities from CMapData 
 ```
 
 ## Parameters
+
 * **flag**: 

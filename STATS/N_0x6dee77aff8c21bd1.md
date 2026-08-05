@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0x6DEE77AFF8C21BD1
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL _0x6DEE77AFF8C21BD1(cs_type(AnyPtr) int* playerAccountId, cs_type(AnyPtr) int* posixTime);
 ```
 
-
 ## Parameters
+
 * **playerAccountId**: 
 * **posixTime**: 
 

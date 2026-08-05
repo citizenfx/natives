@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## PROCESS_ENTITY_ATTACHMENTS
 
 ```c
@@ -13,4 +14,5 @@ Called to update entity attachments.
 ```
 
 ## Parameters
+
 * **entity**: 

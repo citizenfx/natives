@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x5AA3F878A178C4FC", "_GET_VEHICLE_MODEL_MOVE_RESISTANCE"]
 ---
+
 ## GET_BOAT_VEHICLE_MODEL_AGILITY
 
 ```c
@@ -16,12 +17,15 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **modelHash**: The model hash of the boat.
 
 ## Return value
+
 Returns the agility value of the specified boat as a float number.
 
 ## Examples
+
 ```lua
 -- This example prints the agility of the player's current boat.
 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## REMOVE_VEHICLE_ASSET
 
 ```c
@@ -8,6 +9,6 @@ ns: VEHICLE
 void REMOVE_VEHICLE_ASSET(int vehicleAsset);
 ```
 
-
 ## Parameters
+
 * **vehicleAsset**: 

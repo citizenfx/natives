@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DISABLE_VEHICLE_WEAPON
 
 ```c
@@ -11,12 +12,14 @@ void DISABLE_VEHICLE_WEAPON(BOOL disabled, Hash weaponHash, Vehicle vehicle, Ped
 Disables or enables a specific weapon on a vehicle for a designated ped.
 
 ## Parameters
+
 * **disabled**: A boolean indicating whether to disable (`true`) or enable (`false`) the weapon.
 * **weaponHash**: The specific hash of the vehicle weapon (e.g., `GetHashKey("VEHICLE_WEAPON_TANK")`).
 * **vehicle**: The vehicle entity handle.
 * **owner**: The ped entity for whom the weapon is disabled. This acts as a ped-specific lock; the ped does not need to be inside the vehicle or in a specific seat when this native is called.
 
 ## Examples
+
 ```lua
 -- Disables the Rhino's Tank gun for the local player
 local ped = PlayerPedId()

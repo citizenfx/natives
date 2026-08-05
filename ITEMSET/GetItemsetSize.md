@@ -1,6 +1,7 @@
 ---
 ns: ITEMSET
 ---
+
 ## GET_ITEMSET_SIZE
 
 ```c
@@ -8,8 +9,8 @@ ns: ITEMSET
 Any GET_ITEMSET_SIZE(ScrHandle x);
 ```
 
-
 ## Parameters
+
 * **x**: 
 
 ## Return value

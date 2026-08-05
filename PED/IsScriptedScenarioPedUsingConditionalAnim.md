@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_SCRIPTED_SCENARIO_PED_USING_CONDITIONAL_ANIM
 
 ```c
@@ -11,6 +12,7 @@ BOOL IS_SCRIPTED_SCENARIO_PED_USING_CONDITIONAL_ANIM(Ped ped, char* animDict, ch
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **ped**: 
 * **animDict**: 
 * **anim**: 

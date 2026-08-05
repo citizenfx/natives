@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_SEQUENCE_TO_REPEAT
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void SET_SEQUENCE_TO_REPEAT(int taskSequenceId, BOOL repeat);
 ```
 
-
 ## Parameters
+
 * **taskSequenceId**: 
 * **repeat**: 

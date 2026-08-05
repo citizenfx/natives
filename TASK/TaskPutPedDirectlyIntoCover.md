@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PUT_PED_DIRECTLY_INTO_COVER
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_PUT_PED_DIRECTLY_INTO_COVER(Ped ped, float x, float y, float z, Any timeout, BOOL p5, float p6, BOOL p7, BOOL p8, Any p9, BOOL p10);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **x**: 
 * **y**: 

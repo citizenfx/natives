@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x21973BBF8D17EDFA"]
 ---
+
 ## SET_TRAIN_TRACK_SPAWN_FREQUENCY
 
 ```c
@@ -14,5 +15,6 @@ Only called once inside main_persitant with the parameters, 0
 ```
 
 ## Parameters
+
 * **trackIndex**: 
 * **frequency**: 

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x5FBCA48327B914DF"]
 ---
+
 ## SHOW_HEADING_INDICATOR_ON_BLIP
 
 ```c
@@ -14,5 +15,6 @@ Adds the GTA: Online player heading indicator to a blip.
 ```
 
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_PTFX_ASSET_OLD_2_NEW","_SET_PARTICLE_FX_ASSET_OLD_TO_NEW"]
 ---
+
 ## SET_PARTICLE_FX_OVERRIDE
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["_SET_PTFX_ASSET_OLD_2_NEW","_SET_PARTICLE_FX_ASSET_OLD_TO_NEW"]
 void SET_PARTICLE_FX_OVERRIDE(char* oldAsset, char* newAsset);
 ```
 
-
 ## Parameters
+
 * **oldAsset**: 
 * **newAsset**: 

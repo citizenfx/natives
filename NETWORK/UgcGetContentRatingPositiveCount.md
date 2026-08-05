@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x87E5C46C187FE0AE"]
 ---
+
 ## UGC_GET_CONTENT_RATING_POSITIVE_COUNT
 
 ```c
@@ -10,6 +11,7 @@ Any UGC_GET_CONTENT_RATING_POSITIVE_COUNT(Any p0, Any p1);
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 

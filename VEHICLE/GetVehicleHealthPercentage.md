@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_VEHICLE_BODY_HEALTH_2"]
 ---
+
 ## GET_VEHICLE_HEALTH_PERCENTAGE
 
 ```c
@@ -19,6 +20,7 @@ NativeDB Added Parameter 7: float maxUnkHealth
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

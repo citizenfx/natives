@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x877C1EAEAC531023","_SET_CARGOBOB_HOOK_POSITION"]
 ---
+
 ## SET_PICKUP_ROPE_LENGTH_FOR_CARGOBOB
 
 ```c
@@ -14,6 +15,7 @@ min: 1.9f, max: 100.0f
 ```
 
 ## Parameters
+
 * **cargobob**: 
 * **length1**: 
 * **length2**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CREATE_PED_INSIDE_VEHICLE
 
 ```c
@@ -9,6 +10,7 @@ Ped CREATE_PED_INSIDE_VEHICLE(Vehicle vehicle, int pedType, Hash modelHash, int 
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **pedType**: See [`CREATE_PED`](#_0xD49F9B0955C367DE)
 * **modelHash**: 

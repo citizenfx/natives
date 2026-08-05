@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## HAS_OBJECT_BEEN_BROKEN
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **object**: 
 
 ## Return value

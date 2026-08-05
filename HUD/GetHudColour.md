@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_HUD_COLOUR
 
 ```c
@@ -13,6 +14,7 @@ Gets hud color RGBA parameter values by passing a hud color index (hudColorIndex
 HUD colors can be found [here](https://docs.fivem.net/docs/game-references/hud-colors/)  
 
 ## Parameters
+
 * **hudColorIndex**: 
 * **r**: 
 * **g**: 

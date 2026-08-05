@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_PLAYER_CONCEALED
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_IS_PLAYER_CONCEALED(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

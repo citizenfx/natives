@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_PED_STRAFING
 
 ```c
@@ -13,6 +14,7 @@ What's strafing?
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

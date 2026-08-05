@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## EXPLODE_VEHICLE_IN_CUTSCENE
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void EXPLODE_VEHICLE_IN_CUTSCENE(Vehicle vehicle, BOOL p1);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 

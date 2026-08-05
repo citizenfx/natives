@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_COMBAT_PED
 
 ```c
@@ -15,6 +16,7 @@ p3 should be 16
 ```
 
 ## Parameters
+
 * **ped**: 
 * **targetPed**: 
 * **p2**: 

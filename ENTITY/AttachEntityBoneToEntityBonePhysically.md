@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0xFD1695C5D3B05439"]
 ---
+
 ## _ATTACH_ENTITY_BONE_TO_ENTITY_BONE_PHYSICALLY
 
 ```c
@@ -10,6 +11,7 @@ void _ATTACH_ENTITY_BONE_TO_ENTITY_BONE_PHYSICALLY(Entity entity1, Entity entity
 ```
 
 ## Parameters
+
 * **entity1**: 
 * **entity2**: 
 * **entityBone**: 

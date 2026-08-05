@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## HAS_COLLISION_LOADED_AROUND_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL HAS_COLLISION_LOADED_AROUND_ENTITY(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

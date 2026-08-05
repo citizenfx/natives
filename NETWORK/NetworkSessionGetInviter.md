@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SESSION_GET_INVITER
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_SESSION_GET_INVITER(int* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 

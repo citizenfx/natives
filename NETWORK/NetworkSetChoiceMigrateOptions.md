@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x5C707A667DF8B9FA"]
 ---
+
 ## NETWORK_SET_CHOICE_MIGRATE_OPTIONS
 
 ```c
@@ -10,5 +11,6 @@ void NETWORK_SET_CHOICE_MIGRATE_OPTIONS(BOOL toggle, Player player);
 ```
 
 ## Parameters
+
 * **toggle**: 
 * **player**: 

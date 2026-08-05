@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_RECT
 
 ```c
@@ -26,6 +27,7 @@ NativeDB Added Parameter 9: BOOL p8
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **width**: 

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## SET_HD_AREA
 
 ```c
@@ -9,6 +10,7 @@ void SET_HD_AREA(float x, float y, float z, float radius);
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

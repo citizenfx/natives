@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xC8EDE9BDBCCBA6D4"]
 ---
+
 ## INIT_SYNCH_SCENE_AUDIO_WITH_POSITION
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xC8EDE9BDBCCBA6D4"]
 void INIT_SYNCH_SCENE_AUDIO_WITH_POSITION(cs_type(AnyPtr) char* audioName, float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **audioName**:
 * **x**:
 * **y**:

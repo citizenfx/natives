@@ -2,6 +2,7 @@
 ns: FILES
 aliases: ["0x341DE7ED1D2A1BFD"]
 ---
+
 ## DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG
 
 ```c
@@ -10,6 +11,7 @@ BOOL DOES_SHOP_PED_APPAREL_HAVE_RESTRICTION_TAG(Hash componentHash, Hash restric
 ```
 
 ## Parameters
+
 * **componentHash**: 
 * **restrictionTagHash**: 
 * **componentId**: 

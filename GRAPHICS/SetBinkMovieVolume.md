@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_BINK_MOVIE_UNK"]
 ---
+
 ## _SET_BINK_MOVIE_VOLUME
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **binkMovie**:
 * **value**:

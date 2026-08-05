@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x302C91AB2D477F7E"]
 ---
+
 ## _GRASS_LOD_RESET_SCRIPT_AREAS
 
 ```c

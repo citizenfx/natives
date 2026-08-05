@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_GAMEPLAY_HINT_FOV
 
 ```c
@@ -8,6 +9,6 @@ ns: CAM
 void SET_GAMEPLAY_HINT_FOV(float FOV);
 ```
 
-
 ## Parameters
+
 * **FOV**: 

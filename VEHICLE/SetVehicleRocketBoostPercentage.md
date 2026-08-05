@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_VEHICLE_ROCKET_BOOST_PERCENTAGE
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void _SET_VEHICLE_ROCKET_BOOST_PERCENTAGE(Vehicle vehicle, float percentage);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **percentage**: 

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_FOLLOW_VEHICLE_CAM_VIEW_MODE
 
 ```c

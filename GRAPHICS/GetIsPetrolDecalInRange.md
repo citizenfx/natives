@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x2F09F7976C512404"]
 ---
+
 ## GET_IS_PETROL_DECAL_IN_RANGE
 
 ```c
@@ -10,6 +11,7 @@ BOOL GET_IS_PETROL_DECAL_IN_RANGE(float xCoord, float yCoord, float zCoord, floa
 ```
 
 ## Parameters
+
 * **xCoord**: 
 * **yCoord**: 
 * **zCoord**: 

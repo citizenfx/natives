@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ACCURACY
 
 ```c
@@ -13,6 +14,7 @@ accuracy = 0-100, 100 being perfectly accurate
 ```
 
 ## Parameters
+
 * **ped**: 
 * **accuracy**: 
 

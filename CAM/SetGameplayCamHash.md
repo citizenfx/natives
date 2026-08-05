@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x425A920FDB9A0DDA"]
 ---
+
 ## _SET_GAMEPLAY_CAM_HASH
 
 ```c
@@ -18,4 +19,5 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **camName**:

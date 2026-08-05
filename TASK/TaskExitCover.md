@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_EXIT_COVER
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_EXIT_COVER(Any p0, Any p1, float p2, float p3, float p4);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

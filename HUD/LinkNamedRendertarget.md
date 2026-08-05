@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## LINK_NAMED_RENDERTARGET
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void LINK_NAMED_RENDERTARGET(Hash modelHash);
 ```
 
-
 ## Parameters
+
 * **modelHash**: 

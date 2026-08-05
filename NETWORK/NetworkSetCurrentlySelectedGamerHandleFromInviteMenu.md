@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_CURRENTLY_SELECTED_GAMER_HANDLE_FROM_INVITE_MENU
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_SET_CURRENTLY_SELECTED_GAMER_HANDLE_FROM_INVITE_MENU(Any* p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

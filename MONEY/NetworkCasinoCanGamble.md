@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_CASINO_CAN_GAMBLE
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **p0**:

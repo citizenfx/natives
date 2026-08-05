@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_END_TEXT_COMPONENT"]
 ---
+
 ## END_TEXT_COMMAND_SCALEFORM_STRING
 
 ```c

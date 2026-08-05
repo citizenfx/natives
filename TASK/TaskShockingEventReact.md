@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SHOCKING_EVENT_REACT
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void TASK_SHOCKING_EVENT_REACT(Ped ped, int eventHandle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **eventHandle**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_VAULTING
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_PED_VAULTING(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0x7F2C4CDF2E82DF4C
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL _0x7F2C4CDF2E82DF4C(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

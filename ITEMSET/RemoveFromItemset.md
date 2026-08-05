@@ -1,6 +1,7 @@
 ---
 ns: ITEMSET
 ---
+
 ## REMOVE_FROM_ITEMSET
 
 ```c
@@ -8,7 +9,7 @@ ns: ITEMSET
 void REMOVE_FROM_ITEMSET(Any p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

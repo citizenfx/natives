@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DELETE_ALL_TRAINS
 
 ```c

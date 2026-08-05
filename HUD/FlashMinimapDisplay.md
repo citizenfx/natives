@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## FLASH_MINIMAP_DISPLAY
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_NTH_CLOSEST_VEHICLE_NODE_WITH_HEADING
 
 ```c
@@ -11,6 +12,7 @@ BOOL GET_NTH_CLOSEST_VEHICLE_NODE_WITH_HEADING(float x, float y, float z, int nt
 Get the nth closest vehicle node with its heading and total lane count. If you need specific forward and backward lane counts use [`GET_CLOSEST_ROAD`](#_0x132F52BBA570FE92).
 
 ## Parameters
+
 * **x**: X coordinate
 * **y**: Y coordinate
 * **z**: Z coordinate
@@ -23,4 +25,5 @@ Get the nth closest vehicle node with its heading and total lane count. If you n
 * **zTolerance**: How far apart the Z coords have to be before `zMeasureMult` kicks in
 
 ## Return value
+
 Returns `true` if the node was found, or `false` if the node was not found, or was not streamed in.

@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_DLC_VEHICLE_MODEL
 
 ```c
@@ -13,6 +14,7 @@ dlcVehicleIndex is 0 to GET_NUM_DLC_VEHICLS()
 ```
 
 ## Parameters
+
 * **dlcVehicleIndex**: 
 
 ## Return value

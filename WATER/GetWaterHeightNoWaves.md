@@ -1,6 +1,7 @@
 ---
 ns: WATER
 ---
+
 ## GET_WATER_HEIGHT_NO_WAVES
 
 ```c
@@ -13,6 +14,7 @@ Retrieves the depth of the water beneath the specified position, disregarding wa
 **Note:** The result remains consistent across different frames as it doesn't consider wave fluctuations.
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

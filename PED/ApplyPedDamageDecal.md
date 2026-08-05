@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## APPLY_PED_DAMAGE_DECAL
 
 ```c
@@ -23,6 +24,7 @@ cs_trev1_dirt
 ```
 
 ## Parameters
+
 * **ped**: 
 * **damageZone**: Refer to `ePedDecorationZone` in [GET_PED_DECORATION_ZONE_FROM_HASHES](#_0x9FD452BFBE7A7A8B)
 * **xOffset**: 

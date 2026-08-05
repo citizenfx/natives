@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## IS_CAM_SHAKING
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 BOOL IS_CAM_SHAKING(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 
 ## Return value

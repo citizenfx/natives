@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_GET_INT
 
 ```c
@@ -8,8 +9,8 @@ ns: DECORATOR
 int DECOR_GET_INT(Entity entity, char* propertyName);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **propertyName**: 
 

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x95EB5E34F821BABE"]
 ---
+
 ## _OVERRIDE_PED_BADGE_TEXTURE
 
 ```c
@@ -14,6 +15,7 @@ Overriding ped badge texture to a passed texture. It's synced between players (e
 ```
 
 ## Parameters
+
 * **ped**: 
 * **txd**: 
 * **txn**: 

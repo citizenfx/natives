@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_EXIST_ON
 
 ```c
@@ -13,6 +14,7 @@ Returns whether or not the specified property is set for the entity.
 ```
 
 ## Parameters
+
 * **entity**: 
 * **propertyName**: 
 

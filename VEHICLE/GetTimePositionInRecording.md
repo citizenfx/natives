@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_TIME_POSITION_IN_RECORDING
 
 ```c
@@ -13,6 +14,7 @@ Can be used with GET_TOTAL_DURATION_OF_VEHICLE_RECORDING{_ID} to compute a perce
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

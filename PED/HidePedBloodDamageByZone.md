@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x62AB793144DE75DC"]
 ---
+
 ## HIDE_PED_BLOOD_DAMAGE_BY_ZONE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x62AB793144DE75DC"]
 void HIDE_PED_BLOOD_DAMAGE_BY_ZONE(Ped ped, Any p1, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 * **p2**: 

@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## HAS_ENTITY_BEEN_DAMAGED_BY_WEAPON
 
 ```c
@@ -16,6 +17,7 @@ If you want to identify any weapon (firearms, melee, rockets, etc.), second para
 ```
 
 ## Parameters
+
 * **entity**: 
 * **weaponHash**: 
 * **weaponType**: 

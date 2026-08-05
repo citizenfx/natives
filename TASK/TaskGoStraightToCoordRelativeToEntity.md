@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GO_STRAIGHT_TO_COORD_RELATIVE_TO_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_GO_STRAIGHT_TO_COORD_RELATIVE_TO_ENTITY(Entity entity1, Entity entity2, float p2, float p3, float p4, float p5, Any p6);
 ```
 
-
 ## Parameters
+
 * **entity1**: 
 * **entity2**: 
 * **p2**: 

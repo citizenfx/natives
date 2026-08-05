@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["DISABLE_VEHICLE_IMPACT_EXPLOSION_ACTIVATION","_SET_DISABLE_VEHICLE_SIREN_SOUND"]
 ---
+
 ## SET_VEHICLE_HAS_MUTED_SIRENS
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_HAS_MUTED_SIRENS(Vehicle vehicle, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

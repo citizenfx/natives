@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_ENVEFF_SCALE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 float GET_PED_ENVEFF_SCALE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

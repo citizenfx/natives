@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x2C1D8B3B19E517CC"]
 ---
+
 ## CAN_CARGOBOB_PICK_UP_ENTITY
 
 ```c
@@ -12,15 +13,17 @@ cs_type(Any) BOOL CAN_CARGOBOB_PICK_UP_ENTITY(Vehicle cargobob, Entity entity);
 Determines whether the specified Cargobob can pick up a given entity.
 
 ## Parameters
+
 * **cargobob**: The Cargobob helicopter to be checked.
 * **entity**: The entity to be checked for pick-up.
 
 ## Return value
+
 Returns `true` if the Cargobob can pick up the specified entity, `false` otherwise.
 
 ## Examples
-```lua
 
+```lua
 -- This example checks if the player is in a Cargobob and if the Cargobob can pick up the specified entity.
 
 -- Retrieve the player ped.

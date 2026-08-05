@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_MARK_TRANSITION_GAMER_AS_FULLY_JOINED
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_MARK_TRANSITION_GAMER_AS_FULLY_JOINED(Any* p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

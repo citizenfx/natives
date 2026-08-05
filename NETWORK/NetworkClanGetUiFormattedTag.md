@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xF45352426FF3A4F0"]
 ---
+
 ## NETWORK_CLAN_GET_UI_FORMATTED_TAG
 
 ```c
@@ -14,6 +15,7 @@ bufferSize is 35 in the scripts.
 ```
 
 ## Parameters
+
 * **clanDesc**: 
 * **bufferSize**: 
 * **formattedTag**: 

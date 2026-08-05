@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_CLASS_FROM_NAME
 
 ```c
@@ -16,6 +17,7 @@ const char* className = HUD::_GET_LABEL_TEXT(buffer);
 ```
 
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

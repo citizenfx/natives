@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xA7E30DE9272B6D49"]
 ---
+
 ## NETWORK_OVERRIDE_COORDS_AND_HEADING
 
 ```c
@@ -10,6 +11,7 @@ void NETWORK_OVERRIDE_COORDS_AND_HEADING(Entity entity, float x, float y, float 
 ```
 
 ## Parameters
+
 * **entity**: 
 * **x**: 
 * **y**: 

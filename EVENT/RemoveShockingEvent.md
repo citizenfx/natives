@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## REMOVE_SHOCKING_EVENT
 
 ```c
@@ -8,8 +9,8 @@ ns: EVENT
 BOOL REMOVE_SHOCKING_EVENT(ScrHandle event);
 ```
 
-
 ## Parameters
+
 * **event**: 
 
 ## Return value

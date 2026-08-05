@@ -2,6 +2,7 @@
 ns: NETWORK
 #aliases: ["_NETWORK_GET_FRIEND_NAME"]
 ---
+
 ## _NETWORK_GET_FRIEND_NAME_FROM_INDEX
 
 ```c
@@ -9,8 +10,8 @@ ns: NETWORK
 char* _NETWORK_GET_FRIEND_NAME_FROM_INDEX(int friendIndex);
 ```
 
-
 ## Parameters
+
 * **friendIndex**: 
 
 ## Return value

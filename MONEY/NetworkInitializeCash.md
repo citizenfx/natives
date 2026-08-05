@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x3DA5ECD1A56CBA6D"]
 ---
+
 ## NETWORK_INITIALIZE_CASH
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x3DA5ECD1A56CBA6D"]
 void NETWORK_INITIALIZE_CASH(int wallet, int bank);
 ```
 
-
 ## Parameters
+
 * **wallet**: 
 * **bank**: 

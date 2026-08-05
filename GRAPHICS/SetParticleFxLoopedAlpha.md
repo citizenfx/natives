@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_PARTICLE_FX_LOOPED_ALPHA
 
 ```c
@@ -8,7 +9,7 @@ ns: GRAPHICS
 void SET_PARTICLE_FX_LOOPED_ALPHA(int ptfxHandle, float alpha);
 ```
 
-
 ## Parameters
+
 * **ptfxHandle**: 
 * **alpha**: 

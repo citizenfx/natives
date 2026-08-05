@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_NEAREST_PLAYER_TO_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 Player GET_NEAREST_PLAYER_TO_ENTITY(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

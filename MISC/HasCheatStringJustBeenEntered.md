@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x557E43C447E700A8"]
 ---
+
 ## _HAS_CHEAT_STRING_JUST_BEEN_ENTERED
 
 ```c
@@ -23,6 +24,7 @@ Calling this will also set the last saved string hash to zero.
 ```
 
 ## Parameters
+
 * **hash**: 
 
 ## Return value

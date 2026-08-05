@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xCF228E2AA03099C3"]
 ---
+
 ## SET_MP_GAMER_TAG_WANTED_LEVEL
 
 ```c
@@ -14,5 +15,6 @@ displays wanted star above head
 ```
 
 ## Parameters
+
 * **gamerTagId**: 
 * **wantedlvl**: 

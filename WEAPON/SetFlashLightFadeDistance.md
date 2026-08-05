@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_FLASH_LIGHT_FADE_DISTANCE
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 Any SET_FLASH_LIGHT_FADE_DISTANCE(float distance);
 ```
 
-
 ## Parameters
+
 * **distance**: 
 
 ## Return value

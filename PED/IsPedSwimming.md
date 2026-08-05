@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_SWIMMING
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_SWIMMING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

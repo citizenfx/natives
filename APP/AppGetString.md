@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_GET_STRING
 
 ```c
@@ -8,8 +9,8 @@ ns: APP
 char* APP_GET_STRING(char* property);
 ```
 
-
 ## Parameters
+
 * **property**: 
 
 ## Return value

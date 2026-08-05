@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x042E4B70B93E6054"]
 ---
+
 ## NETWORK_GET_PRIMARY_CLAN_DATA_CANCEL
 
 ```c

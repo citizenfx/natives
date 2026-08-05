@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x8806CEBFABD3CE05"]
 ---
+
 ## NETWORK_GET_PRESENCE_INVITE_IS_TOURNAMENT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x8806CEBFABD3CE05"]
 BOOL NETWORK_GET_PRESENCE_INVITE_IS_TOURNAMENT(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

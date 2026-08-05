@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x10BDDBFC529428DD"]
 ---
+
 ## END_TEXT_COMMAND_IS_THIS_HELP_MESSAGE_BEING_DISPLAYED
 
 ```c
@@ -20,8 +21,10 @@ enum HudIndexes {
 ```
 
 ## Parameters
+
 * **hudIndex**: The hud index for help message.
 
 ## Return value
+
 `true`: Indicates if the specific help message has been displayed.  
 `false`: Indicates that the specific help message is still being displayed.

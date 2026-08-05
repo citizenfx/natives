@@ -27,9 +27,11 @@ Valid values are from `0.0` to `1.0`, with `0.5` representing a full moon.
 The moon phase can be disabled with [DISABLE_MOON_CYCLE_OVERRIDE](#_0x2BF72AD5B41AA739)
 
 ## Parameters
+
 - **phase**: A value indicating the moon cycle.
 
 ## Examples
+
 ```lua
 EnableMoonCycleOverride(0.5)
 ```

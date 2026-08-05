@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_RUNNING_RAGDOLL_TASK
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_RUNNING_RAGDOLL_TASK(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

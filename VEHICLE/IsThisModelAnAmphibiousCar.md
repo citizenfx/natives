@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _IS_THIS_MODEL_AN_AMPHIBIOUS_CAR
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL _IS_THIS_MODEL_AN_AMPHIBIOUS_CAR(Hash model);
 ```
 
-
 ## Parameters
+
 * **model**: 
 
 ## Return value

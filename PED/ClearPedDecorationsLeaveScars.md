@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xE3B27E70CEAB9F0C","_CLEAR_PED_FACIAL_DECORATIONS"]
 ---
+
 ## CLEAR_PED_DECORATIONS_LEAVE_SCARS
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xE3B27E70CEAB9F0C","_CLEAR_PED_FACIAL_DECORATIONS"]
 void CLEAR_PED_DECORATIONS_LEAVE_SCARS(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

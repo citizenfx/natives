@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ASIN
 
 ```c
@@ -9,7 +10,9 @@ float ASIN(float value);
 ```
 
 ## Parameters
+
 * **value**: 
 
 ## Return value
+
 Returns the inverse sine in radians of the specified value

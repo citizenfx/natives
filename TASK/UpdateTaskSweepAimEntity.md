@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## UPDATE_TASK_SWEEP_AIM_ENTITY
 
 ```c
@@ -8,7 +9,7 @@ ns: TASK
 void UPDATE_TASK_SWEEP_AIM_ENTITY(Ped ped, Entity entity);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **entity**: 

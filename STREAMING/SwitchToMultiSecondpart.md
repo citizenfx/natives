@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xD8295AF639FD9CB8", "_SWITCH_IN_PLAYER"]
 ---
+
 ## SWITCH_TO_MULTI_SECONDPART
 
 ```c
@@ -12,9 +13,11 @@ void SWITCH_TO_MULTI_SECONDPART(Ped ped);
 After using [`SWITCH_TO_MULTI_FIRSTPART`](#_0xAAB3200ED59016BC) , use this native to smoothly return the camera to the player's character.
 
 ## Parameters
+
 * **ped**: 
 
 ## Examples
+
 ```lua
 RegisterCommand("switchPlayer", function()
     if IsPlayerSwitchInProgress() then return end

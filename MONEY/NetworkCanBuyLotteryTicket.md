@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_CAN_BUY_LOTTERY_TICKET
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **cost**:

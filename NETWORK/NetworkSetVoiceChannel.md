@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_VOICE_CHANNEL
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void NETWORK_SET_VOICE_CHANNEL(int channel);
 ```
 
-
 ## Parameters
+
 * **channel**: 

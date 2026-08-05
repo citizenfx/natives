@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xA40F9C2623F6A8B5"]
 ---
+
 ## NETWORK_GET_VC_WALLET_BALANCE
 
 ```c
@@ -10,6 +11,7 @@ int NETWORK_GET_VC_WALLET_BALANCE(int characterSlot);
 ```
 
 ## Parameters
+
 * **characterSlot**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_SEARCHLIGHT_ON
 
 ```c
@@ -13,6 +14,7 @@ Possibly: Returns whether the searchlight (found on police vehicles) is toggled 
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

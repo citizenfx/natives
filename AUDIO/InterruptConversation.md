@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## INTERRUPT_CONVERSATION
 
 ```c
@@ -11,6 +12,7 @@ void INTERRUPT_CONVERSATION(Ped interrupterPed, cs_type(AnyPtr) char* context, c
 Handles conversation interrupts, using the code-side system for improved timing and to minimize unfriendly logic interactions.
 
 ## Parameters
+
 * **interrupterPed**: the ped speaking
 * **context**: the line to use
 * **voiceName**: the voicename for the audio asset

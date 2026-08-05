@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## CLEAR_AREA_OF_VEHICLES
 
 ```c
@@ -17,6 +18,7 @@ NativeDB Added Parameter 10: BOOL p9
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

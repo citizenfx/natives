@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_LAYOUT_HASH
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 Hash GET_VEHICLE_LAYOUT_HASH(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

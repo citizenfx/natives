@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## GET_TIME_OFFSET
 
 ```c
@@ -13,6 +14,7 @@ Adds the first argument to the second.
 ```
 
 ## Parameters
+
 * **timeA**: 
 * **timeB**: 
 

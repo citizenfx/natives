@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x06FAACD625D80CAA"]
 ---
+
 ## NETWORK_REGISTER_ENTITY_AS_NETWORKED
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x06FAACD625D80CAA"]
 void NETWORK_REGISTER_ENTITY_AS_NETWORKED(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 

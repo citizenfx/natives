@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_HAS_VEHICLE_GOT_DECAL","_DOES_VEHICLE_HAVE_DECAL"]
 ---
+
 ## DOES_VEHICLE_HAVE_CREW_EMBLEM
 
 ```c
@@ -10,6 +11,7 @@ BOOL DOES_VEHICLE_HAVE_CREW_EMBLEM(Vehicle vehicle, int p1);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 
 

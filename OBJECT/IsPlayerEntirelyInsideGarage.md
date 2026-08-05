@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x024A60DEB0EA69F0"]
 ---
+
 ## IS_PLAYER_ENTIRELY_INSIDE_GARAGE
 
 ```c
@@ -10,6 +11,7 @@ BOOL IS_PLAYER_ENTIRELY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, Player playe
 ```
 
 ## Parameters
+
 * **garageHash**: 
 * **player**: 
 * **p2**: 

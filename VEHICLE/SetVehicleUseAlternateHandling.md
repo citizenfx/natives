@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x1D97D1E3A70A649F"]
 ---
+
 ## SET_VEHICLE_USE_ALTERNATE_HANDLING
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_USE_ALTERNATE_HANDLING(Vehicle vehicle, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

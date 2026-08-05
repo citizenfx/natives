@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_FLYING_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_IN_FLYING_VEHICLE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

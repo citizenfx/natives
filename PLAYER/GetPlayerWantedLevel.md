@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_WANTED_LEVEL
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 int GET_PLAYER_WANTED_LEVEL(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

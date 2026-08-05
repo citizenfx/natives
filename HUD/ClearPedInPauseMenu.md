@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## CLEAR_PED_IN_PAUSE_MENU
 
 ```c

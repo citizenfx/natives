@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x6F697A66CE78674E"]
 ---
+
 ## NETWORK_OVERRIDE_TEAM_RESTRICTIONS
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x6F697A66CE78674E"]
 void NETWORK_OVERRIDE_TEAM_RESTRICTIONS(int team, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **team**: 
 * **toggle**: 

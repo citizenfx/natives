@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DOES_VEHICLE_HAVE_STUCK_VEHICLE_CHECK
 
 ```c
@@ -13,6 +14,7 @@ Maximum amount of vehicles with vehicle stuck check appears to be 16.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

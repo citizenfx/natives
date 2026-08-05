@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x0AD973CA1E077B60","_LOAD_TV_CHANNEL"]
 ---
+
 ## _IS_TV_PLAYLIST_ITEM_PLAYING
 
 ```c
@@ -14,6 +15,7 @@ IS_*
 ```
 
 ## Parameters
+
 * **videoCliphash**: 
 
 ## Return value

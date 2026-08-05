@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_STOLEN
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL IS_VEHICLE_STOLEN(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_CAN_USE_COVER
 
 ```c
@@ -13,6 +14,7 @@ Sets whether this player can take cover.
 ```
 
 ## Parameters
+
 * **player**: 
 * **toggle**: 
 

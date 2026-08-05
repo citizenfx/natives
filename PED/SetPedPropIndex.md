@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_PROP_INDEX
 
 ```c
@@ -11,6 +12,7 @@ void SET_PED_PROP_INDEX(Ped ped, int componentId, int drawableId, int textureId,
 This native is used to set prop variation on a ped. Components, drawables and textures IDs are related to the ped model.
 
 ### MP Freemode list of props
+
 **0**: Hats
 **1**: Glasses
 **2**: Ears
@@ -18,6 +20,7 @@ This native is used to set prop variation on a ped. Components, drawables and te
 **7**: Bracelets
 
 List of Prop IDs
+
 ```c
 enum eAnchorPoints
 {
@@ -39,6 +42,7 @@ enum eAnchorPoints
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **componentId**: The component that you want to set. Refer to [SET_PED_COMPONENT_VARIATION](#_0x262B14F48D29DE80).
 * **drawableId**: The drawable id that is going to be set. Refer to [GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS](#_0x5FAF9754E789FB47).

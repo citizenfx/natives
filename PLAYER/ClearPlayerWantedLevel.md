@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## CLEAR_PLAYER_WANTED_LEVEL
 
 ```c
@@ -14,4 +15,5 @@ PLAYER::GET_PLAYER_WANTED_LEVEL(player); executes in less than half the time. Wh
 ```
 
 ## Parameters
+
 * **player**: 

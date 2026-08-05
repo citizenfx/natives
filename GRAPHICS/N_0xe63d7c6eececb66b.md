@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0xE63D7C6EECECB66B
 
 ```c
@@ -13,4 +14,5 @@ TOGGLE_*
 ```
 
 ## Parameters
+
 * **toggle**: 

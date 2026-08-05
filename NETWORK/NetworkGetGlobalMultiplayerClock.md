@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x6D03BFBD643B2A02","_NETWORK_GET_SERVER_TIME"]
 ---
+
 ## NETWORK_GET_GLOBAL_MULTIPLAYER_CLOCK
 
 ```c
@@ -10,6 +11,7 @@ void NETWORK_GET_GLOBAL_MULTIPLAYER_CLOCK(int* hours, int* minutes, int* seconds
 ```
 
 ## Parameters
+
 * **hours**: 
 * **minutes**: 
 * **seconds**: 

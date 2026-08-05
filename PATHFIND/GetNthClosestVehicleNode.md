@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_NTH_CLOSEST_VEHICLE_NODE
 
 ```c
@@ -11,6 +12,7 @@ BOOL GET_NTH_CLOSEST_VEHICLE_NODE(float x, float y, float z, int nthClosest, Vec
 Same as [`GET_CLOSEST_VEHICLE_NODE`](#_0x240A18690AE96513), but returns the nth closest node instead of the first.
 
 ## Parameters
+
 * **x**: X coordinate
 * **y**: Y coordinate
 * **z**: Z coordinate
@@ -21,4 +23,5 @@ Same as [`GET_CLOSEST_VEHICLE_NODE`](#_0x240A18690AE96513), but returns the nth 
 * **zTolerance**: How far apart the Z coords have to be before `zMeasureMult` kicks in
 
 ## Return value
+
 Returns the nth closest vehicle node.

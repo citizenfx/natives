@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## HAS_COLLISION_FOR_MODEL_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: STREAMING
 BOOL HAS_COLLISION_FOR_MODEL_LOADED(Hash model);
 ```
 
-
 ## Parameters
+
 * **model**: 
 
 ## Return value

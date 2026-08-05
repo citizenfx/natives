@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_SET_PED_HAIR_COLOR"]
 ---
+
 ## SET_PED_HAIR_TINT
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **ped**: The Ped whose hair tint is to be set.
 * **colorID**: The tint index for the primary hair color.
 * **highlightColorID**: The tint index for the hair highlight color.

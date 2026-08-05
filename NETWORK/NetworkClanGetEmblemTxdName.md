@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x5835D9CD92E83184","_NETWORK_GET_PLAYER_CREW_EMBLEM_TXD_NAME"]
 ---
+
 ## NETWORK_CLAN_GET_EMBLEM_TXD_NAME
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_CLAN_GET_EMBLEM_TXD_NAME(Any* netHandle, cs_type(AnyPtr) char* txdN
 ```
 
 ## Parameters
+
 * **netHandle**: 
 * **txdName**: 
 

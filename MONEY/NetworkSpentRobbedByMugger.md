@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x995A65F15F581359"]
 ---
+
 ## NETWORK_SPENT_ROBBED_BY_MUGGER
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x995A65F15F581359"]
 void NETWORK_SPENT_ROBBED_BY_MUGGER(int amount, BOOL p1, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 * **p1**: 
 * **p2**: 

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS_CACHE_DATA_ROW
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL LEADERBOARDS_CACHE_DATA_ROW(Any* p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

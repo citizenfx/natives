@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## GET_CLOSEST_FIRE_POS
 
 ```c
@@ -13,6 +14,7 @@ Returns TRUE if it found something. FALSE if not.
 ```
 
 ## Parameters
+
 * **outPosition**: 
 * **x**: 
 * **y**: 

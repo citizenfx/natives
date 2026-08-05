@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## GET_ROPE_VERTEX_COUNT
 
 ```c
@@ -8,8 +9,8 @@ ns: PHYSICS
 int GET_ROPE_VERTEX_COUNT(int ropeId);
 ```
 
-
 ## Parameters
+
 * **ropeId**: 
 
 ## Return value

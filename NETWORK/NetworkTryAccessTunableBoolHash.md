@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC7420099936CE286","_NETWORK_ACCESS_TUNABLE_BOOL_HASH_FAIL_VAL"]
 ---
+
 ## NETWORK_TRY_ACCESS_TUNABLE_BOOL_HASH
 
 ```c
@@ -14,6 +15,7 @@ Returns defaultValue if the tunable doesn't exist.
 ```
 
 ## Parameters
+
 * **tunableContext**: 
 * **tunableName**: 
 * **defaultValue**: 

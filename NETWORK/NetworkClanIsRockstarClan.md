@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x7543BB439F63792B"]
 ---
+
 ## NETWORK_CLAN_IS_ROCKSTAR_CLAN
 
 ```c
@@ -14,6 +15,7 @@ bufferSize is 35 in the scripts.
 ```
 
 ## Parameters
+
 * **clanDesc**: 
 * **bufferSize**: 
 

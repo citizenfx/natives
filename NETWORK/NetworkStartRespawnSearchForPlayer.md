@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x5A6FFA2433E2F14C"]
 ---
+
 ## NETWORK_START_RESPAWN_SEARCH_FOR_PLAYER
 
 ```c
@@ -17,6 +18,7 @@ Then it calls a function that is used in some tasks and ped based functions.
 p5, p6, p7 is another coordinate (or zero), often related to ``GET_BLIP_COORDS``, in the decompiled scripts.
 
 ## Parameters
+
 * **player**: 
 * **x**: 
 * **y**: 

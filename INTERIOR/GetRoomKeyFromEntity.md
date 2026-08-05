@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## GET_ROOM_KEY_FROM_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ Gets the room hash key from the room that the specified entity is in. Each room 
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

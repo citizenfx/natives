@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## STOP_ANIM_TASK
 
 ```c
@@ -11,6 +12,7 @@ void STOP_ANIM_TASK(Ped ped, char* animDictionary, char* animationName, float an
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **ped**: 
 * **animDictionary**: 
 * **animationName**: 

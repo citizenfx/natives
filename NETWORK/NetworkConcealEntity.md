@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _NETWORK_CONCEAL_ENTITY
 
 ```c
@@ -8,7 +9,7 @@ ns: NETWORK
 void _NETWORK_CONCEAL_ENTITY(Entity entity, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

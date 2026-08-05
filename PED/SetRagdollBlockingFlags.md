@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x26695EC767728D84","_SET_PED_RAGDOLL_BLOCKING_FLAGS"]
 ---
+
 ## SET_RAGDOLL_BLOCKING_FLAGS
 
 ```c
@@ -19,5 +20,6 @@ There seem to be 26 flags
 ```
 
 ## Parameters
+
 * **ped**: 
 * **flags**: 

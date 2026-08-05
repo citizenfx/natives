@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x79DF7E806202CE01"]
 ---
+
 ## SET_VEHICLE_EXTENDED_REMOVAL_RANGE
 
 ```c
@@ -14,5 +15,6 @@ Max value is 32767
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **range**: 

@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xAFE08B35EC0C9EAE"]
 ---
+
 ## NETWORK_PAY_UTILITY_BILL
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xAFE08B35EC0C9EAE"]
 void NETWORK_PAY_UTILITY_BILL(int amount, BOOL p1, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **amount**: 
 * **p1**: 
 * **p2**: 

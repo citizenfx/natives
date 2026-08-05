@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x551DF99658DB6EE8"]
 ---
+
 ## _RACE_GALLERY_ADD_BLIP
 
 ```c
@@ -14,6 +15,7 @@ Add a BLIP_GALLERY at the specific coordinate. Used in fm_maintain_transition_pl
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_IN_ZONE
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 BOOL IS_ENTITY_IN_ZONE(Entity entity, char* zone);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **zone**: 
 

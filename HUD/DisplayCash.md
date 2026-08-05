@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DISPLAY_CASH
 
 ```c
@@ -14,4 +15,5 @@ void DISPLAY_CASH(BOOL display);
 ```
 
 ## Parameters
+
 * **display**: 

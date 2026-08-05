@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_FOLLOW_PED_CAM_ZOOM_LEVEL
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_CHASE
 
 ```c
@@ -15,5 +16,6 @@ Makes ped (needs to be in vehicle) chase targetEnt.
 ```
 
 ## Parameters
+
 * **driver**: 
 * **targetEnt**: 

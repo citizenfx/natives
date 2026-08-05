@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_MINIMAP_BLOCK_WAYPOINT
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void SET_MINIMAP_BLOCK_WAYPOINT(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

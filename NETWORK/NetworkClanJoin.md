@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CLAN_JOIN
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_CLAN_JOIN(int clanDesc);
 ```
 
-
 ## Parameters
+
 * **clanDesc**: 
 
 ## Return value

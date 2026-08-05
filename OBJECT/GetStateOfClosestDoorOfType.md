@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## GET_STATE_OF_CLOSEST_DOOR_OF_TYPE
 
 ```c
@@ -17,6 +18,7 @@ the locked bool is either 0(unlocked)(false) or 1(locked)(true)
 ```
 
 ## Parameters
+
 * **type**: 
 * **x**: 
 * **y**: 

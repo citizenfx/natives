@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x1A78AD3D8240536F"]
 ---
+
 ## SET_CONVERTIBLE_ROOF_LATCH_STATE
 
 ```c
@@ -16,10 +17,12 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle whose convertible roof latch state is to be set.
 * **bLatched**: A boolean value indicating the desired latch state of the roof. Set to `true` to latch (lock) the roof, preventing it from being opened. Set to `false` to unlatch (unlock) the roof, allowing it to be opened or closed.
 
 ## Examples
+
 ```lua
 -- To latch (lock) the convertible roof, preventing it from being opened
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)

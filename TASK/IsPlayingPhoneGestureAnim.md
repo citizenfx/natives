@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_PLAYING_PHONE_GESTURE_ANIM
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL IS_PLAYING_PHONE_GESTURE_ANIM(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

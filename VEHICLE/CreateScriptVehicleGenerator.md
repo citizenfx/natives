@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## CREATE_SCRIPT_VEHICLE_GENERATOR
 
 ```c
@@ -26,6 +27,7 @@ Vector3 coords = GET_ENTITY_COORDS(PLAYER_PED_ID(), 0);	CREATE_SCRIPT_VEHICLE_GE
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

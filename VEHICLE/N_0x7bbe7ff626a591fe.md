@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _0x7BBE7FF626A591FE
 
 ```c
@@ -8,6 +9,6 @@ ns: VEHICLE
 void _0x7BBE7FF626A591FE(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

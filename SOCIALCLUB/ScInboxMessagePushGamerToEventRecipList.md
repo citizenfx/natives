@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["0xDA024BDBD600F44A"]
 ---
+
 ## _SC_INBOX_MESSAGE_PUSH_GAMER_TO_EVENT_RECIP_LIST
 
 ```c
@@ -10,4 +11,5 @@ void _SC_INBOX_MESSAGE_PUSH_GAMER_TO_EVENT_RECIP_LIST(int* networkHandle);
 ```
 
 ## Parameters
+
 * **networkHandle**: 

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## SLIDE_OBJECT
 
 ```c
@@ -16,6 +17,7 @@ Has to be looped until it returns true.
 ```
 
 ## Parameters
+
 * **object**: 
 * **toX**: 
 * **toY**: 

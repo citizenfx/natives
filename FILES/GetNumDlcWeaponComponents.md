@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_NUM_DLC_WEAPON_COMPONENTS
 
 ```c
@@ -13,6 +14,7 @@ Returns the total number of DLC weapon components.
 ```
 
 ## Parameters
+
 * **dlcWeaponIndex**: 
 
 ## Return value

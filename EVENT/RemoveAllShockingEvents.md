@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## REMOVE_ALL_SHOCKING_EVENTS
 
 ```c
@@ -8,6 +9,6 @@ ns: EVENT
 void REMOVE_ALL_SHOCKING_EVENTS(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

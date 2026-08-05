@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CLEAR_TRANSITION_CREATOR_HANDLE
 
 ```c

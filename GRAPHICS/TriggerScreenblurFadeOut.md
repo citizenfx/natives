@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_TRANSITION_FROM_BLURRED"]
 ---
+
 ## TRIGGER_SCREENBLUR_FADE_OUT
 
 ```c
@@ -10,6 +11,7 @@ BOOL TRIGGER_SCREENBLUR_FADE_OUT(float transitionTime);
 ```
 
 ## Parameters
+
 * **transitionTime**: 
 
 ## Return value

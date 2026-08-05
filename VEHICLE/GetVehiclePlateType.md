@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_PLATE_TYPE
 
 ```c
@@ -23,7 +24,9 @@ enum eVehiclePlateType
 Motorcycles with no visible plates will sometimes return a 2 for unknown reasons.
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value
+
 Returns the vehicle plate type, refer to `eVehiclePlateType`

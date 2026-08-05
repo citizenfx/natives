@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xF8BDBF3D573049A1","_SET_GAMEPLAY_HINT_ANIM_OFFSETZ"]
 ---
+
 ## SET_GAMEPLAY_HINT_FOLLOW_DISTANCE_SCALAR
 
 ```c
@@ -10,4 +11,5 @@ void SET_GAMEPLAY_HINT_FOLLOW_DISTANCE_SCALAR(float value);
 ```
 
 ## Parameters
+
 * **value**: 

@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## SUPPRESS_AGITATION_EVENTS_NEXT_FRAME
 
 ```c

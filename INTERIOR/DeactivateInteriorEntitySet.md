@@ -2,6 +2,7 @@
 ns: INTERIOR
 aliases: ["0x420BD37289EEE162","_DISABLE_INTERIOR_PROP"]
 ---
+
 ## DEACTIVATE_INTERIOR_ENTITY_SET
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["0x420BD37289EEE162","_DISABLE_INTERIOR_PROP"]
 void DEACTIVATE_INTERIOR_ENTITY_SET(int interior, char* entitySetName);
 ```
 
-
 ## Parameters
+
 * **interior**: 
 * **entitySetName**: 

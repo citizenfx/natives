@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x68F01422BE1D838F","_STAT_SET_PROFILE_SETTING"]
 ---
+
 ## STAT_SET_PROFILE_SETTING_VALUE
 
 ```c
@@ -15,5 +16,6 @@ profileSetting seems to only be 936, 937 and 938 in scripts
 ```
 
 ## Parameters
+
 * **profileSetting**: 
 * **value**: 

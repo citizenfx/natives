@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## SET_INTERIOR_ACTIVE
 
 ```c
@@ -8,7 +9,7 @@ ns: STREAMING
 void SET_INTERIOR_ACTIVE(int interiorID, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **interiorID**: 
 * **toggle**: 

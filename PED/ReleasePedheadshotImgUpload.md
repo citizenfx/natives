@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x5D517B27CF6ECD04"]
 ---
+
 ## RELEASE_PEDHEADSHOT_IMG_UPLOAD
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x5D517B27CF6ECD04"]
 void RELEASE_PEDHEADSHOT_IMG_UPLOAD(int id);
 ```
 
-
 ## Parameters
+
 * **id**: 

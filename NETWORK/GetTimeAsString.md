@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["_FORMAT_TIME"]
 ---
+
 ## GET_TIME_AS_STRING
 
 ```c
@@ -10,6 +11,7 @@ char* GET_TIME_AS_STRING(int time);
 ```
 
 ## Parameters
+
 * **time**: 
 
 ## Return value

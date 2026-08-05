@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x6D4CB481FAC835E8"]
 ---
+
 ## _UGC_QUERY_RECENTLY_CREATED_CONTENT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x6D4CB481FAC835E8"]
 BOOL _UGC_QUERY_RECENTLY_CREATED_CONTENT(int offset, int count, char* contentTypeName, int p3);
 ```
 
-
 ## Parameters
+
 * **offset**: 
 * **count**: 
 * **contentTypeName**: 

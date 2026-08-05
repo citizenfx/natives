@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_CUSTOM_SECONDARY_COLOUR
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 void GET_VEHICLE_CUSTOM_SECONDARY_COLOUR(Vehicle vehicle, int* r, int* g, int* b);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **r**: 
 * **g**: 

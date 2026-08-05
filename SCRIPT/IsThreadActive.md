@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## IS_THREAD_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: SCRIPT
 BOOL IS_THREAD_ACTIVE(int threadId);
 ```
 
-
 ## Parameters
+
 * **threadId**: 
 
 ## Return value

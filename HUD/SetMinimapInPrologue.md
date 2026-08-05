@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_DRAW_MAP_VISIBLE","_SET_NORTH_YANKTON_MAP"]
 ---
+
 ## SET_MINIMAP_IN_PROLOGUE
 
 ```c
@@ -14,4 +15,5 @@ Toggles the North Yankton map
 ```
 
 ## Parameters
+
 * **toggle**: 

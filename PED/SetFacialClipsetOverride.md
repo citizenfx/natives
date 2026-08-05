@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x5687C7F05B39E401"]
 ---
+
 ## _SET_FACIAL_CLIPSET_OVERRIDE
 
 ```c
@@ -25,5 +26,6 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **ped**:
 * **animDict**:

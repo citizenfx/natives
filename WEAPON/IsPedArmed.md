@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## IS_PED_ARMED
 
 ```c
@@ -19,8 +20,10 @@ Checks if the ped is currently equipped with a weapon matching a bit specified u
 Not specifying any bit will lead to the native *always* returning 'false', and for example specifying '4 | 2' will check for any weapon except fists and melee weapons.
 
 ## Parameters
+
 * **ped**: The ped to check armed state on.
 * **typeFlags**: Type flags to check.
 
 ## Return value
+
 Whether or not the ped is currently equipped with any weapon matching typeFlags.

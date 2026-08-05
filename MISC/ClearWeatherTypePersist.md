@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## CLEAR_WEATHER_TYPE_PERSIST
 
 ```c

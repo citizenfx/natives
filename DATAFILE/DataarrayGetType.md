@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_GET_TYPE"]
 ---
+
 ## DATAARRAY_GET_TYPE
 
 ```c
@@ -21,6 +22,7 @@ Types:
 ```
 
 ## Parameters
+
 * **arrayData**: 
 * **arrayIndex**: 
 

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xF06EBB91A81E09E3"]
 ---
+
 ## PAUSE_MENU_SET_WARN_ON_TAB_CHANGE
 
 ```c
@@ -13,4 +14,5 @@ Shows this warning message when trying to switch pause menu header tabs:
 ![](https://imgur.com/a/5jugFi9)
 
 ## Parameters
+
 * **setWarn**: Wether to show the message or not.

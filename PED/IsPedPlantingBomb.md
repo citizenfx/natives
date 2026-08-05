@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_PLANTING_BOMB
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_PLANTING_BOMB(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_NOTIFICATION_MESSAGE"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT
 
 ```c
@@ -37,6 +38,7 @@ iconTypes:
 ```
 
 ## Parameters
+
 * **textureDict**: The texture dictionary for the icon.
 * **textureName**: The texture name for the icon.
 * **flash**: Flash, doesn't seem to work no matter what.
@@ -45,9 +47,11 @@ iconTypes:
 * **subject**: The notification subtitle.
 
 ## Return value
+
 The notification handle.
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     -- Get the ped headshot image.

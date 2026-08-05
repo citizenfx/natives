@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xBFE5756E7407064A","_SHOOT_SINGLE_BULLET_BETWEEN_COORDS_WITH_EXTRA_PARAMS"]
 ---
+
 ## SHOOT_SINGLE_BULLET_BETWEEN_COORDS_IGNORE_ENTITY_NEW
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Added Parameter 21: Any p20
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

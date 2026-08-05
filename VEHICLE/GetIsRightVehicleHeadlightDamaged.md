@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_IS_HEADLIGHT_R_BROKEN"]
 ---
+
 ## GET_IS_RIGHT_VEHICLE_HEADLIGHT_DAMAGED
 
 ```c
@@ -14,6 +15,7 @@ From the driver's perspective, is the right headlight broken.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

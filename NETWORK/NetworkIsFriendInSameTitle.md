@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_FRIEND_IN_SAME_TITLE
 
 ```c
@@ -13,6 +14,7 @@ In scripts R* calls 'NETWORK_GET_FRIEND_NAME' in this param.
 ```
 
 ## Parameters
+
 * **friendName**: 
 
 ## Return value

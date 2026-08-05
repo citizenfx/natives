@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HIDE_HUD_AND_RADAR_THIS_FRAME
 
 ```c

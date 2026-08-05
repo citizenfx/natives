@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_BULLET_IN_AREA
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_BULLET_IN_AREA(float x, float y, float z, float radius, BOOL ownedByPlay
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

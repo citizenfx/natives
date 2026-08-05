@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_ATTACH_SYNCHRONISED_SCENE_TO_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 void NETWORK_ATTACH_SYNCHRONISED_SCENE_TO_ENTITY(int netScene, Entity entity, int bone);
 ```
 
-
 ## Parameters
+
 * **netScene**: 
 * **entity**: 
 * **bone**: 

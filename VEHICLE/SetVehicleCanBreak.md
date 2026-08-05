@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_CAN_BREAK
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void SET_VEHICLE_CAN_BREAK(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

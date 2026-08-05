@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xBC3CCA5844452B06"]
 ---
+
 ## SET_LIGHTS_CUTOFF_DISTANCE_TWEAK
 
 ```c
@@ -10,4 +11,5 @@ void SET_LIGHTS_CUTOFF_DISTANCE_TWEAK(float distance);
 ```
 
 ## Parameters
+
 * **distance**: 

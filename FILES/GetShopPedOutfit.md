@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_SHOP_PED_OUTFIT
 
 ```c
@@ -8,7 +9,7 @@ ns: FILES
 void GET_SHOP_PED_OUTFIT(Any p0, Any* p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

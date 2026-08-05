@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_PLANE_CONTROL_SECTIONS_SHOULD_BREAK_OFF_FROM_EXPLOSIONS
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
+
 * **plane**: 
 * **toggle**: 

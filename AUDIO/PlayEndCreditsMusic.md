@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PLAY_END_CREDITS_MUSIC
 
 ```c
@@ -8,6 +9,6 @@ ns: AUDIO
 void PLAY_END_CREDITS_MUSIC(BOOL bActive);
 ```
 
-
 ## Parameters
+
 * **bActive**:

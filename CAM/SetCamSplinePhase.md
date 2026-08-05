@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_SPLINE_PHASE
 
 ```c
@@ -8,7 +9,7 @@ ns: CAM
 void SET_CAM_SPLINE_PHASE(Cam cam, float p1);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 * **p1**: 

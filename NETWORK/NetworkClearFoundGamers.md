@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CLEAR_FOUND_GAMERS
 
 ```c

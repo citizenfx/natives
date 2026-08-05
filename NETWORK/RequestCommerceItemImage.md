@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xA2F952104FC6DD4B"]
 ---
+
 ## REQUEST_COMMERCE_ITEM_IMAGE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0xA2F952104FC6DD4B"]
 BOOL REQUEST_COMMERCE_ITEM_IMAGE(int index);
 ```
 
-
 ## Parameters
+
 * **index**: 
 
 ## Return value

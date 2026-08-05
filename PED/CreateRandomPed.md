@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CREATE_RANDOM_PED
 
 ```c
@@ -20,6 +21,7 @@ Ped will not act until SET_PED_AS_NO_LONGER_NEEDED is called.
 ```
 
 ## Parameters
+
 * **posX**: 
 * **posY**: 
 * **posZ**: 

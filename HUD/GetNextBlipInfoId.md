@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_NEXT_BLIP_INFO_ID
 
 ```c
@@ -9,12 +10,15 @@ Blip GET_NEXT_BLIP_INFO_ID(int blipSprite);
 ```
 
 ## Parameters
+
 * **blipSprite**: Sprite ID, see the [Game Reference](https://docs.fivem.net/docs/game-references/blips/) for the full list.
 
 ## Return value
+
 Returns the next blip ID in an interator that has the specified blip sprite.
 
 ## Examples
+
 ```lua
 function GetAllBlipsWithSprite(blip_sprite)
   local current_blip = GetFirstBlipInfoId(blip_sprite)

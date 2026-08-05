@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_VEHICLE_WAYPOINT_TARGET_POINT
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 int GET_VEHICLE_WAYPOINT_TARGET_POINT(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

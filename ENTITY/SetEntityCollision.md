@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_COLLISION
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 void SET_ENTITY_COLLISION(Entity entity, BOOL toggle, BOOL keepPhysics);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **toggle**: 
 * **keepPhysics**: 

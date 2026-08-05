@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x17330EBF2F2124A8"]
 ---
+
 ## _RESET_GHOSTED_ENTITY_ALPHA
 
 ```c

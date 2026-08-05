@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_LENGTH_OF_LITERAL_STRING
 
 ```c
@@ -13,6 +14,7 @@ Returns the length of the string passed (much like strlen).
 ```
 
 ## Parameters
+
 * **string**: 
 
 ## Return value

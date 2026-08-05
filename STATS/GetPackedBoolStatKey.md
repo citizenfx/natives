@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x80C75307B1C42837","_GET_PSTAT_BOOL_HASH"]
 ---
+
 ## GET_PACKED_BOOL_STAT_KEY
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x80C75307B1C42837","_GET_PSTAT_BOOL_HASH"]
 Hash GET_PACKED_BOOL_STAT_KEY(int index, BOOL spStat, BOOL charStat, int character);
 ```
 
-
 ## Parameters
+
 * **index**: 
 * **spStat**: 
 * **charStat**: 

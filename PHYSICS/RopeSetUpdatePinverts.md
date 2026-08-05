@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## ROPE_SET_UPDATE_PINVERTS
 
 ```c
@@ -8,6 +9,6 @@ ns: PHYSICS
 void ROPE_SET_UPDATE_PINVERTS(int ropeId);
 ```
 
-
 ## Parameters
+
 * **ropeId**: 

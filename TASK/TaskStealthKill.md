@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_STEALTH_KILL
 
 ```c
@@ -27,6 +28,7 @@ Also it may be important to note, that each time this task is called, it's follo
 ```
 
 ## Parameters
+
 * **killer**: 
 * **target**: 
 * **actionType**: 

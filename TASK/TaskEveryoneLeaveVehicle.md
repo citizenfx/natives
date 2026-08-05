@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_EVERYONE_LEAVE_VEHICLE
 
 ```c
@@ -8,6 +9,6 @@ ns: TASK
 void TASK_EVERYONE_LEAVE_VEHICLE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

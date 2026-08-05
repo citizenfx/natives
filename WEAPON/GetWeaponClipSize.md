@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPON_CLIP_SIZE
 
 ```c
@@ -25,6 +26,7 @@ if (WEAPON::GET_CURRENT_PED_WEAPON(playerPed, &cur, 1))
 ```
 
 ## Parameters
+
 * **weaponHash**: 
 
 ## Return value

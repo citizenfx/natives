@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SEEK_COVER_TO_COORDS
 
 ```c
@@ -17,6 +18,7 @@ TASK::TASK_SEEK_COVER_TO_COORDS(ped, -2231.011474609375, 263.6326599121094, 173.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **x1**: 
 * **y1**: 

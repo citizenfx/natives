@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## GET_DECAL_WASH_LEVEL
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 float GET_DECAL_WASH_LEVEL(int decal);
 ```
 
-
 ## Parameters
+
 * **decal**: 
 
 ## Return value

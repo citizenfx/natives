@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_COLLISION_NORMAL_OF_LAST_HIT_FOR_ENTITY
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 Vector3 GET_COLLISION_NORMAL_OF_LAST_HIT_FOR_ENTITY(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

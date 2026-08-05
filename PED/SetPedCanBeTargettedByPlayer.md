@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAN_BE_TARGETTED_BY_PLAYER
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void SET_PED_CAN_BE_TARGETTED_BY_PLAYER(Ped ped, Player player, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **player**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0x4DF7CFFF471A7FB1
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL _0x4DF7CFFF471A7FB1(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

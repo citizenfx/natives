@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x953563CE563143AF"]
 ---
+
 ## REGISTER_PEDHEADSHOT_TRANSPARENT
 
 ```c
@@ -16,12 +17,15 @@ Similar to REGISTER_PEDHEADSHOT but creates a transparent background instead of 
 ![](https://i.imgur.com/TDV7XMx.png)
 
 ## Parameters
+
 * **ped**: A ped handle.
 
 ## Return value
+
 The Pedheadshot handle.
 
 ## Examples
+
 ```lua
 CreateThread(function()
     -- Get the ped headshot image.

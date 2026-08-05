@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_DRAW_TEXT"]
 ---
+
 ## END_TEXT_COMMAND_DISPLAY_TEXT
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Added Parameter 3: int p2
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_MINIMAP_COMPONENT
 
 ```c
@@ -29,14 +30,17 @@ Component IDs 6 through 14 are used by the freemode event King of the Castle in 
 * **15** Fort Zancudo
 
 ## Parameters
+
 * **componentID**: The component ID to change.
 * **toggle**: True to enable/colorize, false to disable.
 * **hudColor**: The hudcolor index, the list of hud colors can be found [here](https://docs.fivem.net/docs/game-references/hud-colors/).
 
 ## Return value
+
 Hardcoded to always return 1 (int)
 
 ## Examples
+
 ```lua
 -- Enables Fort Zancudo on the map
 SetMinimapComponent(15, true, 0)

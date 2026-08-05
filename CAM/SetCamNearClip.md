@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_NEAR_CLIP
 
 ```c
@@ -8,7 +9,7 @@ ns: CAM
 void SET_CAM_NEAR_CLIP(Cam cam, float nearClip);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 * **nearClip**: 

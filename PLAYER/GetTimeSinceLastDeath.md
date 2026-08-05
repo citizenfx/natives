@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_TIME_SINCE_LAST_DEATH
 
 ```c

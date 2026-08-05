@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## IS_SHOCKING_EVENT_IN_SPHERE
 
 ```c
@@ -13,6 +14,7 @@ eventType: https://alloc8or.re/gta5/doc/enums/eEventType.txt
 ```
 
 ## Parameters
+
 * **eventType**: 
 * **x**: 
 * **y**: 

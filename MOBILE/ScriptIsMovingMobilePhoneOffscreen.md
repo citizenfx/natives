@@ -1,6 +1,7 @@
 ---
 ns: MOBILE
 ---
+
 ## SCRIPT_IS_MOVING_MOBILE_PHONE_OFFSCREEN
 
 ```c
@@ -14,4 +15,5 @@ If bool Toggle = false so the mobile is show to screen.
 ```
 
 ## Parameters
+
 * **toggle**: 

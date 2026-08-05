@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NET_TO_ENT
 
 ```c
@@ -13,6 +14,7 @@ gets the entity id of a network id
 ```
 
 ## Parameters
+
 * **netHandle**: 
 
 ## Return value

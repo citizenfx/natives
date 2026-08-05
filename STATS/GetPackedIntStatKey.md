@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x61E111E323419E07","_GET_PSTAT_INT_HASH"]
 ---
+
 ## GET_PACKED_INT_STAT_KEY
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x61E111E323419E07","_GET_PSTAT_INT_HASH"]
 Hash GET_PACKED_INT_STAT_KEY(int index, BOOL spStat, BOOL charStat, int character);
 ```
 
-
 ## Parameters
+
 * **index**: 
 * **spStat**: 
 * **charStat**: 

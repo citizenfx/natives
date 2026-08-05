@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_CLASS_MAX_TRACTION
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 float GET_VEHICLE_CLASS_MAX_TRACTION(int vehicleClass);
 ```
 
-
 ## Parameters
+
 * **vehicleClass**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x16B5E274BDE402F8"]
 ---
+
 ## ATTACH_VEHICLE_ON_TO_TRAILER
 
 ```c
@@ -10,6 +11,7 @@ void ATTACH_VEHICLE_ON_TO_TRAILER(Vehicle vehicle, Vehicle trailer, float offset
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to attach to the trailer
 * **trailer**: The trailer to attach the vehicle to
 * **offsetX**: The x offset of the vehicle
@@ -26,6 +28,7 @@ void ATTACH_VEHICLE_ON_TO_TRAILER(Vehicle vehicle, Vehicle trailer, float offset
 This is the proper way of attaching vehicles to the car carrier, it's what Rockstar uses. [Video Demo](https://www.youtube.com/watch?v=2lVEIzf7bgo)
 
 ## Examples
+
 ```lua
 -- Request the model before creating it
 local truckTrailer = CreateVehicle(`tr2`, GetOffsetFromEntityInWorldCoords(PlayerPedId(), 0.0, 8.0, 0.0), true)

@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_EARN_FROM_HOLDUPS
 
 ```c
@@ -8,6 +9,6 @@ ns: MONEY
 void NETWORK_EARN_FROM_HOLDUPS(int amount);
 ```
 
-
 ## Parameters
+
 * **amount**: 

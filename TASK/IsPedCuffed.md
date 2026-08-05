@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_PED_CUFFED
 
 ```c
@@ -9,6 +10,7 @@ BOOL IS_PED_CUFFED(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

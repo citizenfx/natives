@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_OFFSET_FROM_ENTITY_GIVEN_WORLD_COORDS
 
 ```c
@@ -19,6 +20,7 @@ All three returned coords will then be in range of [-20,20] depending on rotatio
 ```
 
 ## Parameters
+
 * **entity**: 
 * **posX**: 
 * **posY**: 

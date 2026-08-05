@@ -1,6 +1,7 @@
 ---
 ns: CLOCK
 ---
+
 ## PAUSE_CLOCK
 
 ```c
@@ -8,6 +9,6 @@ ns: CLOCK
 void PAUSE_CLOCK(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

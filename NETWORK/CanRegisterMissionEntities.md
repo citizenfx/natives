@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## CAN_REGISTER_MISSION_ENTITIES
 
 ```c
@@ -9,6 +10,7 @@ BOOL CAN_REGISTER_MISSION_ENTITIES(int ped_amt, int vehicle_amt, int object_amt,
 ```
 
 ## Parameters
+
 * **ped_amt**: 
 * **vehicle_amt**: 
 * **object_amt**: 

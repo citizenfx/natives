@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xF9ACF4A08098EA25"]
 ---
+
 ## SPECIAL_FUNCTION_DO_NOT_USE
 
 ```c
@@ -13,5 +14,6 @@ Kicks the ped from the current vehicle and keeps the rendering-focus on this ped
 Only to be used in very specific situations where the ped needs to be inside the car still but not attached.
 
 ## Parameters
+
 * **ped**: 
 * **noCollisionUntilClear**: 

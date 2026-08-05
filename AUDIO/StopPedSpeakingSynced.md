@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xAB6781A5F3101470"]
 ---
+
 ## STOP_PED_SPEAKING_SYNCED
 
 ```c
@@ -15,7 +16,7 @@ This stops the ability to force ambient dialogue if set to true - however settin
 
 The ped will also be prevented from speaking on remote machines. Use [STOP_PED_SPEAKING](#_0x9D64D7405520E3D3) if you just want to affect the local machine.
 
-
 ## Parameters
+
 * **ped**:
 * **shouldDisable**:

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HIDE_NUMBER_ON_BLIP
 
 ```c
@@ -8,6 +9,6 @@ ns: HUD
 void HIDE_NUMBER_ON_BLIP(Blip blip);
 ```
 
-
 ## Parameters
+
 * **blip**: 

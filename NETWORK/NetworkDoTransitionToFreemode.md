@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_DO_TRANSITION_TO_FREEMODE
 
 ```c
@@ -14,6 +15,7 @@ p2 is true 3/4 of the occurrences I found.
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["SET_HELI_TAIL_EXPLODE_THROW_DASHBOARD", "WAS_COUNTER_ACTIVATED","0x3EC8BF18AA453FE9"]
 ---
+
 ## SET_HELI_TAIL_BOOM_CAN_BREAK_OFF
 
 ```c
@@ -16,10 +17,12 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **heli**: The helicopter for which the tail boom can break off.
 * **toggle**: Determines whether the helicopter's tail boom can break off.
 
 ## Examples
+
 ```lua
 local heli = GetVehiclePedIsIn(PlayerPedId(), false)
 if heli == 0 or GetVehicleType(heli) ~= "heli" then return end

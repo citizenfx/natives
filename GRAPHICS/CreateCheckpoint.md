@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## CREATE_CHECKPOINT
 
 ```c
@@ -48,6 +49,7 @@ If using type 42-44, reserved sets number / number and shape to display
 [Checkpoint Types](https://docs.fivem.net/docs/game-references/checkpoints/) as of game build 2189
 
 ## Parameters
+
 * **type**: 
 * **posX1**: 
 * **posY1**: 

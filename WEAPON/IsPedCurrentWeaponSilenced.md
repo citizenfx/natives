@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## IS_PED_CURRENT_WEAPON_SILENCED
 
 ```c
@@ -14,6 +15,7 @@ Ped ped = The ped whose weapon you want to check.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

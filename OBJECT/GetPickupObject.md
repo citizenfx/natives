@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x5099BC55630B25AE"]
 ---
+
 ## GET_PICKUP_OBJECT
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x5099BC55630B25AE"]
 Object GET_PICKUP_OBJECT(Pickup pickup);
 ```
 
-
 ## Parameters
+
 * **pickup**: 
 
 ## Return value

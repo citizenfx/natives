@@ -2,12 +2,14 @@
 ns: VEHICLE
 aliases: ["0x53AF99BAA671CA47","_GET_VEHICLE_MAX_SPEED"]
 ---
+
 ## GET_VEHICLE_ESTIMATED_MAX_SPEED
 
 ```c
 // 0x53AF99BAA671CA47 0x7D1A0616
 float GET_VEHICLE_ESTIMATED_MAX_SPEED(Vehicle vehicle);
 ```
+
 Retrieves a static value representing the estimated max speed of a specific vehicle, including any vehicle mods. This value does not change dynamically during gameplay.
 
 ```
@@ -15,12 +17,15 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle for which to obtain the estimated max speed.
 
 ## Return value
+
 Returns the estimated maximum speed of the specified vehicle as a float number.
 
 ## Examples
+
 ```lua
 -- This example prints the estimated max speed of the player's current vehicle.
 

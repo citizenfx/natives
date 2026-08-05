@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_ACTIVE_WITH_INTERP
 
 ```c
@@ -13,6 +14,7 @@ Previous declaration void SET_CAM_ACTIVE_WITH_INTERP(Cam camTo, Cam camFrom, int
 ```
 
 ## Parameters
+
 * **camTo**: 
 * **camFrom**: 
 * **duration**: 

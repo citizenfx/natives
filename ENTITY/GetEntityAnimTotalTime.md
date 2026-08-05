@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_ANIM_TOTAL_TIME
 
 ```c
@@ -18,6 +19,7 @@ return 20800.000000
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **entity**: 
 * **animDict**: 
 * **animName**: 

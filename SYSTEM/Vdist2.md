@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## VDIST2
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **x1**: X coordinate of the first point.
 * **y1**: Y coordinate of the first point.
 * **z1**: Z coordinate of the first point. Represents the height or elevation at the first point.
@@ -23,4 +25,5 @@ NativeDB Introduced: v323
 * **z2**: Z coordinate of the second point. Represents the height or elevation at the second point.
 
 ## Return value
+
 Returns the distance as a float between the two points (`x1`, `y1`, `z1`) and (`x2`, `y2`, `z2`) in the game world.

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## REMOVE_MODEL_HIDE
 
 ```c
@@ -13,8 +14,8 @@ Makes all objects of the specified model that were hidden using [`CREATE_MODEL_H
 If lazy is false, all matching objects currently in scope are restored immediately.
 If lazy is true, objects will only reappear when their map is reloaded.
 
-
 ## Parameters
+
 * **x**: X Coordinate of the sphere center.
 * **y**: Y Coordinate of the sphere center.
 * **z**: Z Coordinate of the sphere center.
@@ -23,6 +24,7 @@ If lazy is true, objects will only reappear when their map is reloaded.
 * **lazy**: false to apply the change immediately.
 
 ## Examples
+
 ```lua
 -- This could be any coordinates, in this example I am using the players ped coordinates
 local playerPedCoords = GetEntityCoords(PlayerPedId())

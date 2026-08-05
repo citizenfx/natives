@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_NAME_FROM_TEXT_FILE
 
 ```c
@@ -13,5 +14,6 @@ Doesn't work if the label text of gxtEntry is >= 80.
 ```
 
 ## Parameters
+
 * **blip**: 
 * **gxtEntry**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## RESET_VEHICLE_STUCK_TIMER
 
 ```c
@@ -34,5 +35,6 @@ break;
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **nullAttributes**: 

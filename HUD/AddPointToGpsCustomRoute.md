@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x311438A071DD9B1A"]
 ---
+
 ## ADD_POINT_TO_GPS_CUSTOM_ROUTE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x311438A071DD9B1A"]
 void ADD_POINT_TO_GPS_CUSTOM_ROUTE(float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

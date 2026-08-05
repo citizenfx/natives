@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_START_PARTICLE_FX_NON_LOOPED_ON_PED_BONE_2"]
 ---
+
 ## START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_PED_BONE
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_START_PARTICLE_FX_NON_LOOPED_ON_PED_BONE_2"]
 BOOL START_NETWORKED_PARTICLE_FX_NON_LOOPED_ON_PED_BONE(char* effectName, Ped ped, float offsetX, float offsetY, float offsetZ, float rotX, float rotY, float rotZ, int boneIndex, float scale, BOOL axisX, BOOL axisY, BOOL axisZ);
 ```
 
-
 ## Parameters
+
 * **effectName**: 
 * **ped**: 
 * **offsetX**: 

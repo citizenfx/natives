@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## REMOVE_DECALS_FROM_OBJECT_FACING
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 void REMOVE_DECALS_FROM_OBJECT_FACING(Object obj, float x, float y, float z);
 ```
 
-
 ## Parameters
+
 * **obj**: 
 * **x**: 
 * **y**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_STRAFE_CLIPSET
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_STRAFE_CLIPSET(Ped ped, char* clipSet);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **clipSet**: 

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_HELI_ENGINE_HEALTH"]
 ---
+
 ## GET_HELI_TAIL_BOOM_HEALTH
 
 ```c
@@ -15,6 +16,7 @@ At -100 both helicopter rotors will stall.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_BLIP_FROM_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ Returns the Blip handle of given Entity.
 ```
 
 ## Parameters
+
 * **entity**: 
 
 ## Return value

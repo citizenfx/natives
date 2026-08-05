@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_MAX_AMMO_IN_CLIP
 
 ```c
@@ -13,6 +14,7 @@ p2 is mostly 1 in the scripts.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **weaponHash**: 
 * **p2**: 

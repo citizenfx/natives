@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_HELICOPTER_ROLL_PITCH_YAW_MULT
 
 ```c
@@ -13,5 +14,6 @@ value between 0.0 and 1.0
 ```
 
 ## Parameters
+
 * **helicopter**: 
 * **multiplier**: 

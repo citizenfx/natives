@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## IS_NAVMESH_LOADED_IN_AREA
 
 ```c
@@ -14,6 +15,7 @@ If you can re-word this so it makes more sense, please do. I'm horrible with wor
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

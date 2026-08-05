@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_CHATTING_IN_PLATFORM_PARTY
 
 ```c
@@ -15,6 +16,7 @@ This would be nice to see if someone is in party chat, but 2 sad notes.
 ```
 
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

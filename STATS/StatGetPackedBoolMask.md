@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0xF4D8E7AC2A27758C"]
 ---
+
 ## _STAT_GET_PACKED_BOOL_MASK
 
 ```c
@@ -14,6 +15,7 @@ Needs more research. Possibly used to calculate the "mask" when calling "STAT_SE
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_BONE_INDEX_BY_NAME
 
 ```c
@@ -57,6 +58,7 @@ I doubt that the function is case-sensitive, since I found a "Chassis" and a "ch
 ```
 
 ## Parameters
+
 * **entity**: 
 * **boneName**: 
 

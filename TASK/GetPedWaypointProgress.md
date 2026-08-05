@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_PED_WAYPOINT_PROGRESS
 
 ```c
@@ -9,6 +10,7 @@ int GET_PED_WAYPOINT_PROGRESS(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

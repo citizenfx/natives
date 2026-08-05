@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xD80A80346A45D761", "_GET_SCALEFORM_MOVIE_METHOD_RETURN_VALUE_BOOL"]
 ---
+
 ## GET_SCALEFORM_MOVIE_METHOD_RETURN_VALUE_BOOL
 
 ```c
@@ -10,7 +11,9 @@ BOOL GET_SCALEFORM_MOVIE_METHOD_RETURN_VALUE_BOOL(int methodReturn);
 ```
 
 ## Parameters
+
 * **methodReturn**: Operation handle returned by [`END_SCALEFORM_MOVIE_METHOD_RETURN_VALUE`](#_0xC50AA39A577AF886)
 
 ## Return value
+
 The return value passed from actionscript to game code.

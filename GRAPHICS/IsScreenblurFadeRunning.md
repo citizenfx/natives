@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x7B226C785A52A0A9"]
 ---
+
 ## IS_SCREENBLUR_FADE_RUNNING
 
 ```c

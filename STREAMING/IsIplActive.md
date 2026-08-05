@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## IS_IPL_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: STREAMING
 BOOL IS_IPL_ACTIVE(char* iplName);
 ```
 
-
 ## Parameters
+
 * **iplName**: 
 
 ## Return value

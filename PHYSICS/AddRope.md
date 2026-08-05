@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## ADD_ROPE
 
 ```c
@@ -31,6 +32,7 @@ enum ePhysicsRopeType {
 ```
 
 ## Parameters
+
 * **x**: Spawn coordinate X component.
 * **y**: Spawn coordinate Y component.
 * **z**: Spawn coordinate Z component.
@@ -50,9 +52,11 @@ enum ePhysicsRopeType {
 * **unkPtr**: Unknown pointer, always 0 in original scrips.
 
 ## Return value
+
 A script handle for the rope
 
 ## Examples
+
 ```lua
 local function cleanup_rope_textures()
 	-- we only want to cleanup if there are no other ropes still left on the map

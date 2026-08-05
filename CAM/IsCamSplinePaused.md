@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## IS_CAM_SPLINE_PAUSED
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 BOOL IS_CAM_SPLINE_PAUSED(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

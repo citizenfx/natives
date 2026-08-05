@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_FIRE_AMMO_THIS_FRAME
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_FIRE_AMMO_THIS_FRAME(Player player);
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

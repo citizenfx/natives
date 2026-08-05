@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## SET_REDUCE_PED_MODEL_BUDGET
 
 ```c
@@ -8,6 +9,6 @@ ns: STREAMING
 void SET_REDUCE_PED_MODEL_BUDGET(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

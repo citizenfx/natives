@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xA73667484D7037C3"]
 ---
+
 ## NETWORK_SESSION_BLOCK_JOIN_REQUESTS
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xA73667484D7037C3"]
 void NETWORK_SESSION_BLOCK_JOIN_REQUESTS(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_OBJECT_VALUE_GET_STRING"]
 ---
+
 ## DATADICT_GET_STRING
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_OBJECT_VALUE_GET_STRING"]
 char* DATADICT_GET_STRING(Any* objectData, char* key);
 ```
 
-
 ## Parameters
+
 * **objectData**: 
 * **key**: 
 

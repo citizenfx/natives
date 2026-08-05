@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## RESERVE_NETWORK_MISSION_PEDS
 
 ```c
@@ -8,6 +9,6 @@ ns: NETWORK
 void RESERVE_NETWORK_MISSION_PEDS(int amount);
 ```
 
-
 ## Parameters
+
 * **amount**: 

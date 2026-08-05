@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME
 
 ```c

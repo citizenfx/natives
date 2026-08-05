@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_GROUP
 
 ```c
@@ -13,6 +14,7 @@ Returns the group ID the player is member of.
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

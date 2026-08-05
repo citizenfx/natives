@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x2B6D467DAB714E8D"]
 ---
+
 ## _SET_BLIP_SHRINK
 
 ```c
@@ -15,5 +16,6 @@ SET_BLIP_AS_*
 ```
 
 ## Parameters
+
 * **blip**: 
 * **toggle**: 

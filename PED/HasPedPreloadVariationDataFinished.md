@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x66680A92700F43DF"]
 ---
+
 ## HAS_PED_PRELOAD_VARIATION_DATA_FINISHED
 
 ```c
@@ -10,6 +11,7 @@ BOOL HAS_PED_PRELOAD_VARIATION_DATA_FINISHED(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

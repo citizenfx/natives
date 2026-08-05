@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## PLAYSTATS_CHEAT_APPLIED
 
 ```c
@@ -8,6 +9,6 @@ ns: STATS
 void PLAYSTATS_CHEAT_APPLIED(char* cheat);
 ```
 
-
 ## Parameters
+
 * **cheat**: 

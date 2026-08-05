@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_PTFX_ASSET_NEXT_CALL","_USE_PARTICLE_FX_ASSET_NEXT_CALL"]
 ---
+
 ## USE_PARTICLE_FX_ASSET
 
 ```c
@@ -21,4 +22,5 @@ From the b678d decompiled scripts:
 ```
 
 ## Parameters
+
 * **name**: 

@@ -1,6 +1,7 @@
 ---
 ns: BRAIN
 ---
+
 ## DISABLE_SCRIPT_BRAIN_SET
 
 ```c
@@ -8,6 +9,6 @@ ns: BRAIN
 void DISABLE_SCRIPT_BRAIN_SET(int brainSet);
 ```
 
-
 ## Parameters
+
 * **brainSet**: 

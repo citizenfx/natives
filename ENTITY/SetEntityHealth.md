@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_HEALTH
 
 ```c
@@ -14,10 +15,11 @@ When setting the health for non-player peds or entities, the maximum health will
 
 Default health for male peds is `200`, for female peds it is `175`.
 
-
 ### Added parameters
+
 * **inflictor**: The handle for the entity that caused the damage.
 
 ## Parameters
+
 * **entity**: The entity handle.
 * **health**: The health we should set this entity to.

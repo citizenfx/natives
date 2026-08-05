@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_UPRIGHT_VALUE
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 float GET_ENTITY_UPRIGHT_VALUE(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

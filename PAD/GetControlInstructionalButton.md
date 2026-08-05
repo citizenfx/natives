@@ -2,6 +2,7 @@
 ns: PAD
 aliases: ["0x0499D7B09FC9B407"]
 ---
+
 ## GET_CONTROL_INSTRUCTIONAL_BUTTON
 
 ```c
@@ -22,6 +23,7 @@ gtaforums.com/topic/819070-c-draw-instructional-buttons-scaleform-movie/#entry10
 ```
 
 ## Parameters
+
 * **padIndex**: 
 * **control**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x21E253A7F8DA5DFB"]
 ---
+
 ## _SET_GAMEPLAY_CAM_VEHICLE_CAMERA
 
 ```c
@@ -17,4 +18,5 @@ CAM::_21E253A7F8DA5DFB("SPEEDO");
 ```
 
 ## Parameters
+
 * **vehicleName**: 

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_BLIP_INFO_ID_DISPLAY
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 int GET_BLIP_INFO_ID_DISPLAY(Blip blip);
 ```
 
-
 ## Parameters
+
 * **blip**: 
 
 ## Return value

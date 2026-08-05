@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPON_OBJECT_TINT_INDEX
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 int GET_WEAPON_OBJECT_TINT_INDEX(Object weapon);
 ```
 
-
 ## Parameters
+
 * **weapon**: 
 
 ## Return value

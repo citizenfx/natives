@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## SET_PED_PATHS_IN_AREA
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Added Parameter 8: Any p7
 ```
 
 ## Parameters
+
 * **x1**: 
 * **y1**: 
 * **z1**: 

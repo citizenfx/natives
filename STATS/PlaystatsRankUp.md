@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## PLAYSTATS_RANK_UP
 
 ```c
@@ -8,6 +9,6 @@ ns: STATS
 void PLAYSTATS_RANK_UP(int rank);
 ```
 
-
 ## Parameters
+
 * **rank**: 

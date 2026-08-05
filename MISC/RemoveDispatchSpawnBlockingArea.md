@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## REMOVE_DISPATCH_SPAWN_BLOCKING_AREA
 
 ```c
@@ -8,6 +9,6 @@ ns: MISC
 void REMOVE_DISPATCH_SPAWN_BLOCKING_AREA(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

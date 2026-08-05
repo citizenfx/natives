@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_COMBAT_FLOAT
 
 ```c
@@ -39,6 +40,7 @@ p1:
 ```
 
 ## Parameters
+
 * **ped**: 
 * **p1**: 
 

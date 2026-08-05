@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0x228E5C6AD4D74BFD"]
 ---
+
 ## _SET_ALL_PATHS_CACHE_BOUNDINGSTRUCT
 
 ```c
@@ -14,4 +15,5 @@ Toggles a global boolean, name is probably a hash collision but describes its fu
 ```
 
 ## Parameters
+
 * **toggle**: 

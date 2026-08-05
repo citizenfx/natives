@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPON_TINT_COUNT
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 int GET_WEAPON_TINT_COUNT(Hash weaponHash);
 ```
 
-
 ## Parameters
+
 * **weaponHash**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## SIN
 
 ```c
@@ -11,12 +12,15 @@ float SIN(float value);
 Returns the sine of the given number.
 
 ## Parameters
+
 * **value**: The number of degrees (in degrees, not radians)
 
 ## Return value
+
 The sine of the given number
 
 ## Examples
+
 ```lua
 -- Get the heading
 local heading = GetEntityHeading(PlayerPedId())

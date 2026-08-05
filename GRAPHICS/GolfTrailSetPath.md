@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x312342E1A4874F3F"]
 ---
+
 ## GOLF_TRAIL_SET_PATH
 
 ```c
@@ -14,6 +15,7 @@ p8 seems to always be false.
 ```
 
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

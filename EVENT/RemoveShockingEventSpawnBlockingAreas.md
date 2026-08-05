@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## REMOVE_SHOCKING_EVENT_SPAWN_BLOCKING_AREAS
 
 ```c

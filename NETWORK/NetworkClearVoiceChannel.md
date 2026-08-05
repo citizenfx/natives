@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xE036A705F989E049"]
 ---
+
 ## NETWORK_CLEAR_VOICE_CHANNEL
 
 ```c

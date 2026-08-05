@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x190428512B240692"]
 ---
+
 ## CLEAR_OBJECTS_INSIDE_GARAGE
 
 ```c
@@ -10,6 +11,7 @@ void CLEAR_OBJECTS_INSIDE_GARAGE(cs_type(Any) Hash garageHash, BOOL vehicles, BO
 ```
 
 ## Parameters
+
 * **garageHash**: 
 * **vehicles**: 
 * **peds**: 

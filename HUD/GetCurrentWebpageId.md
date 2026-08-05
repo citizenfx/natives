@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x01A358D9128B7A86","_GET_ACTIVE_WEBSITE_ID"]
 ---
+
 ## GET_CURRENT_WEBPAGE_ID
 
 ```c

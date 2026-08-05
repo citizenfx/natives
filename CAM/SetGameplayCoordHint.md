@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_GAMEPLAY_COORD_HINT
 
 ```c
@@ -9,6 +10,7 @@ void SET_GAMEPLAY_COORD_HINT(float x, float y, float z, int duration, int blendO
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

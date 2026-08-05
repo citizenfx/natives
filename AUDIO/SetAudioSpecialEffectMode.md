@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x12561FCBB62D5B9C"]
 ---
+
 ## SET_AUDIO_SPECIAL_EFFECT_MODE
 
 ```c
@@ -27,4 +28,5 @@ enum eAudSpecialEffectMode
 ```
 
 ## Parameters
+
 * **mode**: Audio mode to apply this frame

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_IS_WANTED
 
 ```c
@@ -13,5 +14,6 @@ Sets the wanted state of this vehicle.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **state**: 

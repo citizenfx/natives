@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x27E32866E9A5C416"]
 ---
+
 ## SET_PARTICLE_FX_BULLET_IMPACT_SCALE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x27E32866E9A5C416"]
 void SET_PARTICLE_FX_BULLET_IMPACT_SCALE(float scale);
 ```
 
-
 ## Parameters
+
 * **scale**: 

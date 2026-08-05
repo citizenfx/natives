@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_TYRE_SMOKE_COLOR
 
 ```c
@@ -19,6 +20,7 @@ setting r,g,b to 0 will give the car independance day tyre smoke
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **r**: 
 * **g**: 

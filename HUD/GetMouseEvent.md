@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x632B2940C67F4EA9", "_GET_SCALEFORM_MOVIE_CURSOR_SELECTION"]
 ---
+
 ## GET_MOUSE_EVENT
  
 ```c
@@ -26,18 +27,22 @@ MOUSE_WHEEL_UP = 10;
 MOUSE_WHEEL_DOWN = 11;
  
 Scaleforms that this works with: 
+
 - COLOUR_SWITCHER_02
 - MP_RESULTS_PANEL
 - MP_NEXT_JOB_SELECTION
 - SC_LEADERBOARD
+
 Probably works with other scaleforms, needs more research.
 In order to use this Native you MUST have controls 239, 240, 237, 238 enabled!
 This native, due to its erroneous redundancy of the returned boolean value, works differently in C#: shifting the parameters (where `received` becomes `selectionType` and so on making the fourth parameter unused and always 0).
 
 ## Examples
+
 ```lua
 local success, _eventType, _context, _itemId = GetMouseEvent(scaleform)
 ```
+
 ```cs
 int eventType = 0;
 int itemId = 0;
@@ -48,6 +53,7 @@ var success = GetMouseEvent(scaleform.Handle, ref eventType, ref context, ref it
 ```
 
 ## Parameters
+
 * **scaleformHandle**: Handle of the scaleform
 * **received**: Returns a boolean indicating if the data was received successfully (in Lua).
 * **selectionType**: The type of MouseEvent specified above.
@@ -55,4 +61,5 @@ var success = GetMouseEvent(scaleform.Handle, ref eventType, ref context, ref it
 * **slotIndex**: Index of the slot the mouse is hovering on.
 
 ## Return value
+
 * **retVal** Returns true if MOUSE_EVENT callback from Scaleforms has been called.

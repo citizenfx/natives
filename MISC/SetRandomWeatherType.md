@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_RANDOM_WEATHER_TYPE
 
 ```c

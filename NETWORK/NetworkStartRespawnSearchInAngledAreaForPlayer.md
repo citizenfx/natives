@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x4BA92A18502BCA61"]
 ---
+
 ## NETWORK_START_RESPAWN_SEARCH_IN_ANGLED_AREA_FOR_PLAYER
 
 ```c
@@ -12,6 +13,7 @@ BOOL NETWORK_START_RESPAWN_SEARCH_IN_ANGLED_AREA_FOR_PLAYER(Player player, float
 p8, p9, p10 is another coordinate, or zero, often related to ``GET_BLIP_COORDS`` in the decompiled scripts.
 
 ## Parameters
+
 * **player**: 
 * **x1**: X dimension of the angled area 'origin'
 * **y1**: Y dimension of the angled area 'origin'

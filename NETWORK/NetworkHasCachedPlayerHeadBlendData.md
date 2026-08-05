@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x237D5336A9A54108"]
 ---
+
 ## NETWORK_HAS_CACHED_PLAYER_HEAD_BLEND_DATA
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["0x237D5336A9A54108"]
 BOOL NETWORK_HAS_CACHED_PLAYER_HEAD_BLEND_DATA(Player player);
 ```
 
-
 ## Parameters
+
 * **player**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_CAN_ATTACK_FRIENDLY
 
 ```c
@@ -16,6 +17,7 @@ p1 = true & p2 = false for able to aim at.
 ```
 
 ## Parameters
+
 * **ped**: 
 * **toggle**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x1C9D7949FA533490"]
 ---
+
 ## STOP_SCRIPT_GLOBAL_SHAKING
 
 ```c
@@ -16,21 +17,25 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **bStopImmediately**: A boolean indicating whether the camera shake should stop instantly (TRUE) or gradually fade out (FALSE).
 
 ## Examples
+
 ```lua
 -- Stops the currently active global camera shake with a gradual fade out
 if IsScriptGlobalShaking() then
     StopScriptGlobalShaking(false)
 end
 ```
+
 ```js
 // Stops the currently active global camera shake with a gradual fade out
 if (IsScriptGlobalShaking()) {
     StopScriptGlobalShaking(false);
 }
 ```
+
 ```cs
 using static CitizenFX.Core.Native.API;
 

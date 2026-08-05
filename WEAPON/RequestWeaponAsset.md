@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## REQUEST_WEAPON_ASSET
 
 ```c
@@ -14,6 +15,7 @@ REQUEST_WEAPON_ASSET(iLocal_1888, 31, 26);
 ```
 
 ## Parameters
+
 * **weaponHash**: 
 * **p1**: 
 * **p2**: 

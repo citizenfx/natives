@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0xC153C43EA202C8C1","_DOES_DOOR_EXIST"]
 ---
+
 ## IS_DOOR_REGISTERED_WITH_SYSTEM
 
 ```c
@@ -17,6 +18,7 @@ if (OBJECT::IS_DOOR_REGISTERED_WITH_SYSTEM(doorHash))
 ```
 
 ## Parameters
+
 * **doorHash**: 
 
 ## Return value

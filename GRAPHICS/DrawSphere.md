@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x799017F9E3B10112"]
 ---
+
 ## _DRAW_SPHERE
 
 ```c
@@ -19,6 +20,7 @@ DrawSphere(35.45, 172.66, 126.22, 1.0, 0, 0, 255, 0.2)
 ```
 
 ## Parameters
+
 * **x**: X coordinate of the sphere
 * **y**: Y coordinate of the sphere
 * **z**: Z coordinate of the sphere

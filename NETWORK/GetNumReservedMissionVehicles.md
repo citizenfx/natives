@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## GET_NUM_RESERVED_MISSION_VEHICLES
 
 ```c
@@ -17,6 +18,7 @@ NativeDB Added Parameter 2: Any p1
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

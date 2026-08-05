@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x7D7A2E43E74E2EB8"]
 ---
+
 ## REQUEST_PED_VISIBILITY_TRACKING
 
 ```c
@@ -10,4 +11,5 @@ void REQUEST_PED_VISIBILITY_TRACKING(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 

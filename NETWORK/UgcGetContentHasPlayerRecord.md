@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x70EA8DA57840F9BE"]
 ---
+
 ## UGC_GET_CONTENT_HAS_PLAYER_RECORD
 
 ```c
@@ -10,6 +11,7 @@ BOOL UGC_GET_CONTENT_HAS_PLAYER_RECORD(Any p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

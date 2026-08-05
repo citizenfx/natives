@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_AIM_GUN_AT_COORD
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void TASK_AIM_GUN_AT_COORD(Ped ped, float x, float y, float z, int time, BOOL bInstantBlendToAim, BOOL bPlayAimIntro);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **x**: 
 * **y**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DETACH_VEHICLE_FROM_TOW_TRUCK
 
 ```c
@@ -13,5 +14,6 @@ First two parameters swapped. Scripts verify that towTruck is the first paramete
 ```
 
 ## Parameters
+
 * **towTruck**: 
 * **vehicle**: 

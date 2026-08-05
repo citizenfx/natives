@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_IS_VEHICLE_SECONDARY_COLOUR_CUSTOM
 
 ```c
@@ -13,6 +14,7 @@ Check if Vehicle Secondary is avaliable for customize
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x8D474C8FAEFF6CDE","_IS_VEHICLE_SHOP_RESPRAY_ALLOWED"]
 ---
+
 ## IS_VEHICLE_SPRAYABLE
 
 ```c
@@ -14,6 +15,7 @@ Returns false if the vehicle has the FLAG_NO_RESPRAY flag set.
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

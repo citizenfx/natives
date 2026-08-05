@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_TEXT_ENTRY_2"]
 ---
+
 ## BEGIN_TEXT_COMMAND_PRINT
 
 ```c
@@ -20,4 +21,5 @@ void ShowSubtitle(char *text)
 ```
 
 ## Parameters
+
 * **GxtEntry**: 

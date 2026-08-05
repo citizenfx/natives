@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x438B3D7CA026FE91","_SET_VEHICLE_TRANSFORM_STATE", "_SET_VEHICLE_HOVER_TRANSFORM_PERCENTAGE"]
 ---
+
 ## SET_SPECIAL_FLIGHT_MODE_TARGET_RATIO
 
 ```c
@@ -13,6 +14,7 @@ According to decompiled scripts this should work with the `deluxo` and `oppresso
 Does nothing when used on `oppressor2`.
 
 For the deluxo:
+
 - Set `state` to `0.0`: Fully transform to a 'road' vehicle (non-hover mode).
 - Set `state` to `1.0`: Fully transform to a 'flying' vehicle (hover mode).
 
@@ -22,12 +24,13 @@ This doesn't need to be called every tick, just once and the vehicle will transf
 
 Once this native is used then players will just be able to hit the vehicle transform key to toggle the transformation cycle; it won't block users from using the key.
 
-
 ## Parameters
+
 * **vehicle**: The vehicle (a deluxo or oppressor2).
 * **state**: The transform state (value between 0.0 and 1.0).
 
 ## Examples
+
 ```lua
 -- In this case we are enabling the hover mode for the deluxo (fyling mode)
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)

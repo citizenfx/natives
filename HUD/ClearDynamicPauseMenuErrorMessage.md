@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x7792424AA0EAC32E"]
 ---
+
 ## CLEAR_DYNAMIC_PAUSE_MENU_ERROR_MESSAGE
 
 ```c

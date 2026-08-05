@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x993CBE59D350D225"]
 ---
+
 ## UGC_GET_CONTENT_HAS_PLAYER_BOOKMARKED
 
 ```c
@@ -10,6 +11,7 @@ BOOL UGC_GET_CONTENT_HAS_PLAYER_BOOKMARKED(Any p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

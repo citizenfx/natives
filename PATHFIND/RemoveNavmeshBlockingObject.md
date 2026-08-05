@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## REMOVE_NAVMESH_BLOCKING_OBJECT
 
 ```c
@@ -8,6 +9,6 @@ ns: PATHFIND
 void REMOVE_NAVMESH_BLOCKING_OBJECT(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

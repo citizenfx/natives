@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## WAIT
 
 ```c
@@ -13,4 +14,5 @@ Pauses execution of the current script, please note this behavior is only seen w
 ```
 
 ## Parameters
+
 * **ms**: 

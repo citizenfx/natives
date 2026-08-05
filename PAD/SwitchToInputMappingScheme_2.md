@@ -2,6 +2,7 @@
 ns: PAD
 aliases: ["0x4683149ED1DDE7A1"]
 ---
+
 ## _SWITCH_TO_INPUT_MAPPING_SCHEME_2
 
 ```c
@@ -16,6 +17,7 @@ S*
 ```
 
 ## Parameters
+
 * **name**: 
 
 ## Return value

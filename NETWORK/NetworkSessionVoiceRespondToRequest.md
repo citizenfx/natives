@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["NETWORK_SET_KEEP_FOCUSPOINT"]
 ---
+
 ## NETWORK_SESSION_VOICE_RESPOND_TO_REQUEST
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["NETWORK_SET_KEEP_FOCUSPOINT"]
 void NETWORK_SESSION_VOICE_RESPOND_TO_REQUEST(BOOL p0, int p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

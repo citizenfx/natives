@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xFC18DB55AE19E046"]
 ---
+
 ## NETWORK_SET_IN_FREE_CAM_MODE
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0xFC18DB55AE19E046"]
 void NETWORK_SET_IN_FREE_CAM_MODE(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

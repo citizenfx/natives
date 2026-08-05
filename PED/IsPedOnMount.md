@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_ON_MOUNT
 
 ```c
@@ -13,6 +14,7 @@ Same function call as PED::GET_MOUNT, aka just returns 0
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

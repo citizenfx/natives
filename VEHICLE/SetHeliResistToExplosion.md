@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_HELI_RESIST_TO_EXPLOSION
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: 2545
 ```
 
 ## Parameters
+
 * **helicopter**: The helicopter to apply resistance to.
 * **bResistToExplosion**: Set to `true` to make the helicopter resistant to explosions, or `false` to disable this resistance.

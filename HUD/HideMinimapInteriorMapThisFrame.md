@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x20FE7FDFEEAD38C0"]
 ---
+
 ## HIDE_MINIMAP_INTERIOR_MAP_THIS_FRAME
 
 ```c

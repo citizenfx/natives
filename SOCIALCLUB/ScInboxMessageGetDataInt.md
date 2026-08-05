@@ -1,6 +1,7 @@
 ---
 ns: SOCIALCLUB
 ---
+
 ## SC_INBOX_MESSAGE_GET_DATA_INT
 
 ```c
@@ -8,8 +9,8 @@ ns: SOCIALCLUB
 BOOL SC_INBOX_MESSAGE_GET_DATA_INT(int p0, char* context, int* out);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **context**: 
 * **out**: 

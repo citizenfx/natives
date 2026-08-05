@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## PLAYSTATS_FRIEND_ACTIVITY
 
 ```c
@@ -8,7 +9,7 @@ ns: STATS
 void PLAYSTATS_FRIEND_ACTIVITY(Any p0, Any p1);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 

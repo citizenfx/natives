@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_IS_SEETHROUGH_ACTIVE"]
 ---
+
 ## GET_USINGSEETHROUGH
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: ITEMSET
 ---
+
 ## DESTROY_ITEMSET
 
 ```c
@@ -8,6 +9,6 @@ ns: ITEMSET
 void DESTROY_ITEMSET(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

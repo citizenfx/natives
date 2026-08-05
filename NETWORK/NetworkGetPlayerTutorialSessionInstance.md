@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x3B39236746714134"]
 ---
+
 ## NETWORK_GET_PLAYER_TUTORIAL_SESSION_INSTANCE
 
 ```c
@@ -10,6 +11,7 @@ int NETWORK_GET_PLAYER_TUTORIAL_SESSION_INSTANCE(Player player);
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

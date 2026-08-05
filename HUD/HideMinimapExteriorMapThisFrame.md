@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_DISABLE_RADAR_THIS_FRAME"]
 ---
+
 ## HIDE_MINIMAP_EXTERIOR_MAP_THIS_FRAME
 
 ```c

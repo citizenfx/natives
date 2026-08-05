@@ -2,6 +2,7 @@
 ns: SYSTEM
 aliases: ["0x42B65DEEF2EDF2A1"]
 ---
+
 ## _SET_THREAD_PRIORITY
 
 ```c
@@ -16,4 +17,5 @@ void _SET_THREAD_PRIORITY(int priority);
 ```
 
 ## Parameters
+
 * **priority**: 

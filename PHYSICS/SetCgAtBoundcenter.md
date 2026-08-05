@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## SET_CG_AT_BOUNDCENTER
 
 ```c
@@ -8,6 +9,6 @@ ns: PHYSICS
 void SET_CG_AT_BOUNDCENTER(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 

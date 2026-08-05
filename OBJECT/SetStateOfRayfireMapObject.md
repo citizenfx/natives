@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x5C29F698D404C5E1", "_SET_DES_OBJECT_STATE"]
 ---
+
 ## SET_STATE_OF_RAYFIRE_MAP_OBJECT
 
 ```c
@@ -19,5 +20,6 @@ State 9 == End of the animation
 ```
 
 ## Parameters
+
 * **object**: 
 * **state**: 

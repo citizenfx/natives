@@ -2,6 +2,7 @@
 ns: CUTSCENE
 aliases: ["0x971D7B15BCDBEF99", "_GET_CUTSCENE_END_TIME"]
 ---
+
 ## GET_CUTSCENE_END_TIME
 
 ```c

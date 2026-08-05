@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_NUMBER_OF_VEHICLE_DOORS
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 int _GET_NUMBER_OF_VEHICLE_DOORS(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

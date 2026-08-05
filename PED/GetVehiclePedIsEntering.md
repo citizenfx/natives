@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["SET_EXCLUSIVE_PHONE_RELATIONSHIPS"]
 ---
+
 ## GET_VEHICLE_PED_IS_ENTERING
 
 ```c
@@ -10,6 +11,7 @@ Vehicle GET_VEHICLE_PED_IS_ENTERING(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

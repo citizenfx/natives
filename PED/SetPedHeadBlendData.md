@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_HEAD_BLEND_DATA
 
 ```c
@@ -15,12 +16,14 @@ For more info and the list of faceIDs please refer to [this](https://gtaforums.c
 IDs start at zero and go Male Non-DLC, Female Non-DLC, Male DLC, and Female DLC.
 
 This native function is often called prior to calling natives such as:
+
 - [`SetPedHairColor`](#_0xA23FE32C)
 - [`SetPedHeadOverlayColor`](#_0x78935A27)
 - [`SetPedHeadOverlay`](#_0xD28DBA90)
 - [`SetPedFaceFeature`](#_0x6C8D4458)
 
 ## Parameters
+
 * **ped**: The ped entity
 * **shapeFirstID**: Controls the shape of the first ped's face
 * **shapeSecondID**: Controls the shape of the second ped's face
@@ -34,6 +37,7 @@ This native function is often called prior to calling natives such as:
 * **isParent**: IsParent is set for "children" of the player character's grandparents during old-gen character creation. It has unknown effect otherwise.
 
 ## Examples
+
 ```lua
 -- Unfortunately, there's no clear way of getting the head blend data in lua out of the box, but there are wrappers:
 -- https://forum.cfx.re/t/small-c-export-event-wrapper-for-getpedheadblenddata/214611

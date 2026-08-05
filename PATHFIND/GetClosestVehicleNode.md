@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_CLOSEST_VEHICLE_NODE
 
 ```c
@@ -20,6 +21,7 @@ enum eGetClosestNodeFlags {
 ```
 
 ## Parameters
+
 * **x**: X coordinate
 * **y**: Y coordinate
 * **z**: Z coordinate
@@ -29,4 +31,5 @@ enum eGetClosestNodeFlags {
 * **zTolerance**: How far apart the Z coords have to be before `zMeasureMult` kicks in
 
 ## Return value
+
 Returns the closest vehicle node matching the node flags.

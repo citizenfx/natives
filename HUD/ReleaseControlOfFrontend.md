@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x14621BB1DF14E2B2"]
 ---
+
 ## RELEASE_CONTROL_OF_FRONTEND
 
 ```c

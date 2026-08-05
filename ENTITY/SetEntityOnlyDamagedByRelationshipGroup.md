@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_ONLY_DAMAGED_BY_RELATIONSHIP_GROUP
 
 ```c
@@ -8,8 +9,8 @@ ns: ENTITY
 void SET_ENTITY_ONLY_DAMAGED_BY_RELATIONSHIP_GROUP(Entity entity, BOOL p1, Hash relationshipHash);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 * **p1**: 
 * **relationshipHash**: 

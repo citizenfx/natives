@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0x29C24BFBED8AB8FB"]
 ---
+
 ## _GET_HEIGHTMAP_TOP_Z_FOR_POSITION
 
 ```c
@@ -14,6 +15,7 @@ Returns CGameWorldHeightMap's maximum Z value at specified point (grid node).
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 

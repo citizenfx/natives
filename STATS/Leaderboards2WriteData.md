@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS2_WRITE_DATA
 
 ```c
@@ -8,8 +9,8 @@ ns: STATS
 BOOL LEADERBOARDS2_WRITE_DATA(Any* p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

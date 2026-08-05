@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0x8339643499D1222E"]
 ---
+
 ## _SET_ENTITY_ANGULAR_VELOCITY
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **entity**:
 * **x**:
 * **y**:

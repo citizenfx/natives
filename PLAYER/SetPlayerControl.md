@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_CONTROL
 
 ```c
@@ -26,6 +27,7 @@ See: https://alloc8or.re/gta5/doc/enums/eSetPlayerControlFlag.txt
 ```
 
 ## Parameters
+
 * **player**: 
 * **bHasControl**: 
 * **flags**: 

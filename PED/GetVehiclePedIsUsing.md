@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_VEHICLE_PED_IS_USING
 
 ```c
@@ -13,6 +14,7 @@ Gets ID of vehicle player using. It means it can get ID at any interaction with 
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

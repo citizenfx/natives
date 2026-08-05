@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## WAYPOINT_PLAYBACK_START_AIMING_AT_PED
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 void WAYPOINT_PLAYBACK_START_AIMING_AT_PED(Any p0, Any p1, BOOL p2);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x1FD09E7390A74D54", "_SET_VEHICLE_LIGHTS_MODE"]
 ---
+
 ## SET_VEHICLE_HEADLIGHT_SHADOWS
 
 ```c
@@ -28,11 +29,12 @@ enum eVehicleHeadlightShadowFlags {
 ```
 
 ## Parameters
+
 * **vehicle**: The target vehicle.
 * **flag**: A value from `eVehicleHeadlightShadowFlags` representing the desired headlight shadow flag.
 
-
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 if not vehicle then return end

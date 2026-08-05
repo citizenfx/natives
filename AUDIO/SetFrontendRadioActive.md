@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_FRONTEND_RADIO_ACTIVE
 
 ```c
@@ -11,4 +12,5 @@ void SET_FRONTEND_RADIO_ACTIVE(BOOL active);
 Allows the radio to be played in the frontend.
 
 ## Parameters
+
 * **active**:

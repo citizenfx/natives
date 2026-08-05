@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_FATALLY_INJURED
 
 ```c
@@ -14,6 +15,7 @@ If the handle is invalid, the function returns true.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

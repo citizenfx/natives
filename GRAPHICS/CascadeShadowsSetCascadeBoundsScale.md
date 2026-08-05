@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x5F0F3F56635809EF"]
 ---
+
 ## CASCADE_SHADOWS_SET_CASCADE_BOUNDS_SCALE
 
 ```c
@@ -10,4 +11,5 @@ void CASCADE_SHADOWS_SET_CASCADE_BOUNDS_SCALE(float p0);
 ```
 
 ## Parameters
+
 * **p0**: 

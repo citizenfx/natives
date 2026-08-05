@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_ENTITY_IS_LOCAL
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 BOOL NETWORK_GET_ENTITY_IS_LOCAL(Entity entity);
 ```
 
-
 ## Parameters
+
 * **entity**: 
 
 ## Return value

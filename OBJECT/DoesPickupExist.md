@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## DOES_PICKUP_EXIST
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 BOOL DOES_PICKUP_EXIST(Pickup pickup);
 ```
 
-
 ## Parameters
+
 * **pickup**: 
 
 ## Return value

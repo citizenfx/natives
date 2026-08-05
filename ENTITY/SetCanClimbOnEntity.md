@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0xA80AE305E0A3044F"]
 ---
+
 ## SET_CAN_CLIMB_ON_ENTITY
 
 ```c
@@ -10,5 +11,6 @@ void SET_CAN_CLIMB_ON_ENTITY(Entity entity, BOOL toggle);
 ```
 
 ## Parameters
+
 * **entity**: 
 * **toggle**: 

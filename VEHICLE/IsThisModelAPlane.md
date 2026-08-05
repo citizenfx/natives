@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_THIS_MODEL_A_PLANE
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL IS_THIS_MODEL_A_PLANE(Hash model);
 ```
 
-
 ## Parameters
+
 * **model**: 
 
 ## Return value

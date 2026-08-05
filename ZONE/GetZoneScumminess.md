@@ -1,6 +1,7 @@
 ---
 ns: ZONE
 ---
+
 ## GET_ZONE_SCUMMINESS
 
 ```c
@@ -23,6 +24,7 @@ enum eZoneScumminess
 ```
 
 ## Parameters
+
 * **zoneId**: The zone id
 
 ## Return value

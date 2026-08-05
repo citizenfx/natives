@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## STOP_ROPE_WINDING
 
 ```c
@@ -8,6 +9,6 @@ ns: PHYSICS
 void STOP_ROPE_WINDING(int ropeId);
 ```
 
-
 ## Parameters
+
 * **ropeId**: 

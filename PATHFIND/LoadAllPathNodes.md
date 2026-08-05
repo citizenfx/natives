@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## LOAD_ALL_PATH_NODES
 
 ```c
@@ -13,6 +14,7 @@ This native has been removed in v1180.
 ```
 
 ## Parameters
+
 * **keepInMemory**: if true, all path nodes will be loaded and be kept in memory; otherwise, all path nodes will be loaded, but unloaded as the game sees fit.  
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REMOVE_PED_FROM_GROUP
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void REMOVE_PED_FROM_GROUP(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

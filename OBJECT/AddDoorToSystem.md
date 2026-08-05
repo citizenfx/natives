@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## ADD_DOOR_TO_SYSTEM
 
 ```c
@@ -15,6 +16,7 @@ If scriptDoor is true, register the door on the script handler host (note: there
 A simple "localized" door-system (with hundreds/thousands of doors) can be created by setting p5, p6, and p7 to false and using EventHandlers to synchronize the states to: [DOOR_SYSTEM_SET_DOOR_STATE](#_0x6BAB9442830C7F53), [DOOR_SYSTEM_SET_OPEN_RATIO](#_0xB6E6FBA95C7324AC), [DOOR_SYSTEM_SET_HOLD_OPEN](#_0xD9B71952F78A2640), etc.
 
 ## Parameters
+
 * **doorHash**: A (unique) door system identifier
 * **modelHash**: Entity model hash
 * **x**: The X coordinate of the door object

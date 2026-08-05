@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## _GET_ENTITY_BONE_ROTATION_LOCAL
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **entity**:
 * **boneIndex**:

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_LOD_MULTIPLIER
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_LOD_MULTIPLIER(Ped ped, float multiplier);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **multiplier**: 

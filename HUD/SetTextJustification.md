@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x4E096588B13FFECA"]
 ---
+
 ## SET_TEXT_JUSTIFICATION
 
 ```c
@@ -18,4 +19,5 @@ Right-Justify requires SET_TEXT_WRAP, otherwise it will draw to the far right of
 ```
 
 ## Parameters
+
 * **justifyType**: 

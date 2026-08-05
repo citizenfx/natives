@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_INFINITE_AMMO
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 void SET_PED_INFINITE_AMMO(Ped ped, BOOL toggle, Hash weaponHash);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 
 * **weaponHash**: 

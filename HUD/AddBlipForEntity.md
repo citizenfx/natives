@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## ADD_BLIP_FOR_ENTITY
 
 ```c
@@ -17,12 +18,15 @@ Example of friend:
 ![friend](https://i.imgur.com/XrCuvZP.png)
 
 ## Parameters
+
 * **entity**: The entity handle to create the blip.
 
 ## Return value
+
 A blip handle.
 
 ## Examples
+
 ```lua
 local blip = AddBlipForEntity(PlayerPedId()) -- This adds an enemy blip to yourself
 ```

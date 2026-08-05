@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_PLAYERS_LAST_VEHICLE
 
 ```c
@@ -9,6 +10,7 @@ cs_type(Any) void SET_PLAYERS_LAST_VEHICLE(Vehicle vehicle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

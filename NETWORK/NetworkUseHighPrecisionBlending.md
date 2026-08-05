@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x2B1813ABA29016C5","_NETWORK_SET_NETWORK_ID_DYNAMIC"]
 ---
+
 ## NETWORK_USE_HIGH_PRECISION_BLENDING
 
 ```c
@@ -14,5 +15,6 @@ Old name: _NETWORK_SET_NETWORK_ID_DYNAMIC
 ```
 
 ## Parameters
+
 * **netID**: 
 * **toggle**: 

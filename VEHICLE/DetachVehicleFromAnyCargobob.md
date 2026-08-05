@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DETACH_VEHICLE_FROM_ANY_CARGOBOB
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL DETACH_VEHICLE_FROM_ANY_CARGOBOB(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

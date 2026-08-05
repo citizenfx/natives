@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## SET_CUTSCENE_FADE_VALUES
 
 ```c
@@ -8,8 +9,8 @@ ns: CUTSCENE
 void SET_CUTSCENE_FADE_VALUES(BOOL p0, BOOL p1, BOOL p2, BOOL p3);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 * **p1**: 
 * **p2**: 

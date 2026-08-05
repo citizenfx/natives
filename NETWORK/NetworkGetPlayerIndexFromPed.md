@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x6C0E2E0125610278"]
 ---
+
 ## NETWORK_GET_PLAYER_INDEX_FROM_PED
 
 ```c
@@ -14,6 +15,7 @@ Returns the Player associated to a given Ped when in an online session.
 ```
 
 ## Parameters
+
 * **ped**: 
 
 ## Return value

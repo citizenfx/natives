@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## GET_PLAYER_SWITCH_STATE
 
 ```c
@@ -9,10 +10,12 @@ int GET_PLAYER_SWITCH_STATE();
 ```
 
 ## Return value
+
 - Returns 5 if the player is in the air (in a state of switch).
 - Returns 12 if the player is either not in the air or if the switch is completed.
 
 ## Examples
+
 ```lua	
 local stateSwitch = GetPlayerSwitchState()
 if stateSwitch == 5 then

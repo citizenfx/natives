@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_DISABLE_AUTOMATIC_RESPAWN"]
 ---
+
 ## PAUSE_DEATH_ARREST_RESTART
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["_DISABLE_AUTOMATIC_RESPAWN"]
 void PAUSE_DEATH_ARREST_RESTART(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_CREATE_RANDOM_COPS_NOT_ON_SCENARIOS
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void SET_CREATE_RANDOM_COPS_NOT_ON_SCENARIOS(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

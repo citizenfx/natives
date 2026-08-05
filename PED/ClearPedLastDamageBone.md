@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_PED_LAST_DAMAGE_BONE
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void CLEAR_PED_LAST_DAMAGE_BONE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 

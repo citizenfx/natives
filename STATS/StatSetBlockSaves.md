@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0xF434A10BA01C37D0"]
 ---
+
 ## STAT_SET_BLOCK_SAVES
 
 ```c
@@ -10,4 +11,5 @@ void STAT_SET_BLOCK_SAVES(BOOL toggle);
 ```
 
 ## Parameters
+
 * **toggle**: 

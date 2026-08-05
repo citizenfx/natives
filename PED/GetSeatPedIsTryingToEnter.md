@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_SEAT_PED_IS_TRYING_TO_ENTER
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 int GET_SEAT_PED_IS_TRYING_TO_ENTER(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

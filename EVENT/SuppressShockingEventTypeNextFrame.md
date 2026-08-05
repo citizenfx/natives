@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## SUPPRESS_SHOCKING_EVENT_TYPE_NEXT_FRAME
 
 ```c
@@ -13,4 +14,5 @@ eventType: https://alloc8or.re/gta5/doc/enums/eEventType.txt
 ```
 
 ## Parameters
+
 * **eventType**: 

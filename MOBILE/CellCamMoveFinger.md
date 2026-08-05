@@ -2,6 +2,7 @@
 ns: MOBILE
 aliases: ["_MOVE_FINGER"]
 ---
+
 ## _CELL_CAM_MOVE_FINGER
 
 ```c
@@ -23,9 +24,11 @@ enum eCellInput {
 ```
 
 ## Parameters
+
 * **direction**: The direction to swipe to, refer to `eCellInput` enum.
 
 ## Examples
+
 ```lua
 CreateThread(function()
 	local eCellInput = {

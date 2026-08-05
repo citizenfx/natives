@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x06F761EA47C1D3ED"]
 ---
+
 ## GOLF_TRAIL_SET_FACING
 
 ```c
@@ -9,6 +10,6 @@ aliases: ["0x06F761EA47C1D3ED"]
 void GOLF_TRAIL_SET_FACING(BOOL p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 

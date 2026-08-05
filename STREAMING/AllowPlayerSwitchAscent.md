@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0x8E2A065ABDAE6994"]
 ---
+
 ## ALLOW_PLAYER_SWITCH_ASCENT
 
 ```c

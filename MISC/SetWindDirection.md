@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_WIND_DIRECTION
 
 ```c
@@ -11,9 +12,11 @@ void SET_WIND_DIRECTION(float direction);
 Sets the wind direction. The wind direction will stay persistent until it is reset (see examples).
 
 ## Parameters
+
 * **direction**: the [wind direction](https://en.wikipedia.org/wiki/Wind_direction) in radians
 
 ## Examples
+
 ```lua
 -- 180 degrees, wind will blow from the south
 SetWindDirection(math.rad(180.0))

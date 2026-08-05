@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_ENTITY_KILLER_OF_PLAYER
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 Entity NETWORK_GET_ENTITY_KILLER_OF_PLAYER(Player player, Hash* weaponHash);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **weaponHash**: 
 

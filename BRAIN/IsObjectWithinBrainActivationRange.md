@@ -1,6 +1,7 @@
 ---
 ns: BRAIN
 ---
+
 ## IS_OBJECT_WITHIN_BRAIN_ACTIVATION_RANGE
 
 ```c
@@ -8,8 +9,8 @@ ns: BRAIN
 BOOL IS_OBJECT_WITHIN_BRAIN_ACTIVATION_RANGE(Object object);
 ```
 
-
 ## Parameters
+
 * **object**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_NEW_WAYPOINT
 
 ```c
@@ -8,7 +9,7 @@ ns: HUD
 void SET_NEW_WAYPOINT(float x, float y);
 ```
 
-
 ## Parameters
+
 * **x**: 
 * **y**: 

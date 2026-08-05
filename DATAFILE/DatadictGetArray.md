@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_OBJECT_VALUE_GET_ARRAY"]
 ---
+
 ## DATADICT_GET_ARRAY
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_OBJECT_VALUE_GET_ARRAY"]
 Any* DATADICT_GET_ARRAY(Any* objectData, char* key);
 ```
 
-
 ## Parameters
+
 * **objectData**: 
 * **key**: 
 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_HANGING_ON_TO_VEHICLE
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_HANGING_ON_TO_VEHICLE(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

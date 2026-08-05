@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## ADD_BLIP_FOR_PICKUP
 
 ```c
@@ -8,8 +9,8 @@ ns: HUD
 Blip ADD_BLIP_FOR_PICKUP(Pickup pickup);
 ```
 
-
 ## Parameters
+
 * **pickup**: 
 
 ## Return value

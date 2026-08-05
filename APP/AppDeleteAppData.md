@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_DELETE_APP_DATA
 
 ```c
@@ -8,8 +9,8 @@ ns: APP
 BOOL APP_DELETE_APP_DATA(char* appName);
 ```
 
-
 ## Parameters
+
 * **appName**: 
 
 ## Return value

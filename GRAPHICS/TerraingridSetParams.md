@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x1C4FC5752BCD8E48"]
 ---
+
 ## TERRAINGRID_SET_PARAMS
 
 ```c
@@ -17,6 +18,7 @@ All those natives combined they will output something like this:
 ![](https://i.imgur.com/slYthff.png)
 
 ## Parameters
+
 * **x**: Grid center x coord.
 * **y**: Grid center y coord.
 * **z**: Grid center z coord.
@@ -32,6 +34,7 @@ All those natives combined they will output something like this:
 * **heightDiff**: This is the height difference/margin used for line color changes. 0.2 works fine (normalHeight + 0.2 = yellow, normalHeight - 0.2 = red).
 
 ## Examples
+
 ```cs
 N_0xa356990e161c9e65(true); // toggle on/off
 

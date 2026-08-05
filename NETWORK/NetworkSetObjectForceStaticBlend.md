@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x0379DAF89BA09AA5"]
 ---
+
 ## _NETWORK_SET_OBJECT_FORCE_STATIC_BLEND
 
 ```c
@@ -18,5 +19,6 @@ have a remote clone created.
 Once a remote clone is created, changing this value will not have any effect on said clone.
 
 ## Parameters
+
 * **object**: The object to set forced blending state for.
 * **enabled**: `true` to enable forced blending.

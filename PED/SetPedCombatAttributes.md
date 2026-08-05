@@ -1,13 +1,13 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_COMBAT_ATTRIBUTES
 
 ```c
 // 0x9F7794730795E019 0x81D64248
 void SET_PED_COMBAT_ATTRIBUTES(Ped ped, int attributeIndex, BOOL enabled);
 ```
-
 
 These combat attributes seem to be the same as the BehaviourFlags from combatbehaviour.meta.
 
@@ -185,6 +185,7 @@ enum eCombatAttribute
 ```
 
 ## Parameters
+
 * **ped**: The ped to set attributes to.
 * **attributeIndex**: The attribute index to set. See `eCombatAttribute` enum.
 * **enabled**: A boolean to enable/disable the attribute (true/false).

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_THIS_SCRIPT_CAN_BE_PAUSED
 
 ```c
@@ -8,6 +9,6 @@ ns: MISC
 void SET_THIS_SCRIPT_CAN_BE_PAUSED(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

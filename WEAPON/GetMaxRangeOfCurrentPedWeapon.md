@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_MAX_RANGE_OF_CURRENT_PED_WEAPON
 
 ```c
@@ -8,8 +9,8 @@ ns: WEAPON
 float GET_MAX_RANGE_OF_CURRENT_PED_WEAPON(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## IS_TRACKED_POINT_VISIBLE
 
 ```c
@@ -8,8 +9,8 @@ ns: GRAPHICS
 BOOL IS_TRACKED_POINT_VISIBLE(int point);
 ```
 
-
 ## Parameters
+
 * **point**: 
 
 ## Return value

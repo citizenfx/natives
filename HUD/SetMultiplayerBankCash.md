@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_MULTIPLAYER_BANK_CASH
 
 ```c

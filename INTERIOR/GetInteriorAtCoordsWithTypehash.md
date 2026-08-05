@@ -2,6 +2,7 @@
 ns: INTERIOR
 aliases: ["0xF0F77ADB9F67E79D","_UNK_GET_INTERIOR_AT_COORDS"]
 ---
+
 ## GET_INTERIOR_AT_COORDS_WITH_TYPEHASH
 
 ```c
@@ -14,6 +15,7 @@ Hashed version of GET_INTERIOR_AT_COORDS_WITH_TYPE
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

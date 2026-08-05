@@ -2,6 +2,7 @@
 ns: SHAPETEST
 aliases: ["0x7EE9F5D83DD4F90E"]
 ---
+
 ## START_SHAPE_TEST_LOS_PROBE
 
 ```c
@@ -46,6 +47,7 @@ NOTE: Raycasts that intersect with mission_entities (flag = 2) has limited range
 Use the handle with [GET_SHAPE_TEST_RESULT](#_0x3D87450E15D98694) or [GET_SHAPE_TEST_RESULT_INCLUDING_MATERIAL](#_0x65287525D951F6BE) until it returns 0 or 2.
 
 ## Parameters
+
 * **x1**: Starting X coordinate.
 * **y1**: Starting Y coordinate.
 * **z1**: Starting Z coordinate.
@@ -57,4 +59,5 @@ Use the handle with [GET_SHAPE_TEST_RESULT](#_0x3D87450E15D98694) or [GET_SHAPE_
 * **optionFlags**: Refer to `eTraceOptionFlags`, this defines additional options for the shape test
 
 ## Return value
+
 A shape test handle.

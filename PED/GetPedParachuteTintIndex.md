@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_PARACHUTE_TINT_INDEX
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void GET_PED_PARACHUTE_TINT_INDEX(Ped ped, int* outTintIndex);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **outTintIndex**: 

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_POPULATION_TYPE
 
 ```c
@@ -11,7 +12,9 @@ int GET_ENTITY_POPULATION_TYPE(Entity entity);
 A population type, from the following enum: https://alloc8or.re/gta5/doc/enums/ePopulationType.txt
 
 ## Parameters
+
 * **entity**: The entity to obtain the population type from.
 
 ## Return value
+
 A population type, from the enumeration above.

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_GENERATES_DEAD_BODY_EVENTS
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_PED_GENERATES_DEAD_BODY_EVENTS(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

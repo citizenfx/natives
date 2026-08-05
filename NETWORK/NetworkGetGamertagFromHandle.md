@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_GAMERTAG_FROM_HANDLE
 
 ```c
@@ -8,8 +9,8 @@ ns: NETWORK
 char* NETWORK_GET_GAMERTAG_FROM_HANDLE(int* networkHandle);
 ```
 
-
 ## Parameters
+
 * **networkHandle**: 
 
 ## Return value

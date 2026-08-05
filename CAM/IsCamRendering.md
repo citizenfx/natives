@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## IS_CAM_RENDERING
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 BOOL IS_CAM_RENDERING(Cam cam);
 ```
 
-
 ## Parameters
+
 * **cam**: 
 
 ## Return value

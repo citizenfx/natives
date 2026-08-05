@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x06C0023BED16DD6B"]
 ---
+
 ## SET_SCRIPT_UPDATE_DOOR_AUDIO
 
 ```c
@@ -10,5 +11,6 @@ void SET_SCRIPT_UPDATE_DOOR_AUDIO(cs_type(Any) Hash doorHash, BOOL toggle);
 ```
 
 ## Parameters
+
 * **doorHash**: 
 * **toggle**: 

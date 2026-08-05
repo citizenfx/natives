@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REQUEST_ACTION_MODE_ASSET
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void REQUEST_ACTION_MODE_ASSET(char* asset);
 ```
 
-
 ## Parameters
+
 * **asset**: 

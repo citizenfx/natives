@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## HAS_VEHICLE_RECORDING_BEEN_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL HAS_VEHICLE_RECORDING_BEEN_LOADED(int recording, cs_type(AnyPtr) char* script);
 ```
 
-
 ## Parameters
+
 * **recording**: 
 * **script**: 
 

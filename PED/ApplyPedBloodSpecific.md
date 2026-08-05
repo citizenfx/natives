@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xEF0D582CBF2D9B0F"]
 ---
+
 ## APPLY_PED_BLOOD_SPECIFIC
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **ped** The Ped to which blood damage is applied.
 * **component** Specific component or body part.
 * **u** UV texture coordinates for placing the decal in the specified zone.

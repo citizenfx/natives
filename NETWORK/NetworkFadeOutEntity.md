@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_FADE_OUT_ENTITY
 
 ```c
@@ -14,6 +15,7 @@ slow - transition like when you walk into a mission
 ```
 
 ## Parameters
+
 * **entity**: 
 * **normal**: 
 * **slow**: 

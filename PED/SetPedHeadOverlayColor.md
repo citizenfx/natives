@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _SET_PED_HEAD_OVERLAY_COLOR
 
 ```c
@@ -18,6 +19,7 @@ Called after SET_PED_HEAD_OVERLAY().
 You may need to call [`SetPedHeadBlendData`](#_0x9414E18B9434C2FE) prior to calling this native in order for it to work.
 
 ## Parameters
+
 * **ped**: The ped entity
 * **overlayID**: An integer representing the overlay id
 * **colorType**: 1 for eyebrows, beards, makeup, and chest hair; 2 for blush and lipstick; and 0 otherwise, though not called in those cases. 

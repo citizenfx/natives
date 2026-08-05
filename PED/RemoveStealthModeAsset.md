@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REMOVE_STEALTH_MODE_ASSET
 
 ```c
@@ -8,6 +9,6 @@ ns: PED
 void REMOVE_STEALTH_MODE_ASSET(char* asset);
 ```
 
-
 ## Parameters
+
 * **asset**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DETACH_VEHICLE_FROM_CARGOBOB
 
 ```c
@@ -8,7 +9,7 @@ ns: VEHICLE
 void DETACH_VEHICLE_FROM_CARGOBOB(Vehicle cargobob, Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **cargobob**: 
 * **vehicle**: 

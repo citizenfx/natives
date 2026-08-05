@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## IS_DOOR_CLOSED
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 BOOL IS_DOOR_CLOSED(Hash doorHash);
 ```
 
-
 ## Parameters
+
 * **doorHash**: 
 
 ## Return value

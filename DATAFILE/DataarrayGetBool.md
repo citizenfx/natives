@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_GET_BOOLEAN"]
 ---
+
 ## DATAARRAY_GET_BOOL
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["_ARRAY_VALUE_GET_BOOLEAN"]
 BOOL DATAARRAY_GET_BOOL(Any* arrayData, int arrayIndex);
 ```
 
-
 ## Parameters
+
 * **arrayData**: 
 * **arrayIndex**: 
 

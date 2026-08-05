@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## IS_CINEMATIC_SHOT_ACTIVE
 
 ```c
@@ -8,8 +9,8 @@ ns: CAM
 BOOL IS_CINEMATIC_SHOT_ACTIVE(Any p0);
 ```
 
-
 ## Parameters
+
 * **p0**: 
 
 ## Return value

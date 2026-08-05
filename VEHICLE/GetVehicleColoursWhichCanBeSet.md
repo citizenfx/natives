@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xEEBFC7A7EFDC35B4"]
 ---
+
 ## GET_VEHICLE_COLOURS_WHICH_CAN_BE_SET
 
 ```c
@@ -20,7 +21,9 @@ enum eColourBitField {
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle handle
 
 ## Return value
+
 Returns a bitfield of the colours supported by the vehicle's shader.

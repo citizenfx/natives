@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["SET_PED_PATHS_WIDTH_PLANT"]
 ---
+
 ## SET_PED_PATH_MAY_ENTER_WATER
 
 ```c
@@ -9,7 +10,7 @@ aliases: ["SET_PED_PATHS_WIDTH_PLANT"]
 void SET_PED_PATH_MAY_ENTER_WATER(Ped ped, BOOL mayEnterWater);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **mayEnterWater**: 

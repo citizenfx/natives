@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x715135F4B82AC90D"]
 ---
+
 ## REMOVE_ALL_STICKY_BOMBS_FROM_ENTITY
 
 ```c
@@ -18,4 +19,5 @@ NativeDB Added Parameter 2: Ped ped
 ```
 
 ## Parameters
+
 * **entity**: 

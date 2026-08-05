@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE41033B25D003A07","_SET_VEHICLE_HEADLIGHTS_COLOUR","_SET_VEHICLE_XENON_LIGHTS_COLOUR"]
 ---
+
 ## _SET_VEHICLE_XENON_LIGHTS_COLOR
 
 ```c
@@ -14,10 +15,12 @@ Paint index goes from 0 to 12.
 You can find the list of colors and ids here: [_GET_VEHICLE_HEADLIGHTS_COLOUR](#_0x3DFF319A831E0CDB)
 
 ## Parameters
+
 * **vehicle**: The vehicle handle.
 * **color**: The paint index.
 
 **Result**:
+
 > ![](https://i.imgur.com/yV3cpG9.png)
 
 ## Examples

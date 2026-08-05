@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x2BC54A8188768488"]
 ---
+
 ## _DRAW_INTERACTIVE_SPRITE
 
 ```c
@@ -11,6 +12,7 @@ void _DRAW_INTERACTIVE_SPRITE(char* textureDict, char* textureName, float screen
 
 Similar to [_DRAW_SPRITE](#_0xE7FFAE5EBF23D890), but seems to be some kind of "interactive" sprite, at least used by render targets.
 These seem to be the only dicts ever requested by this native:
+
 ```
 prop_screen_biker_laptop
 Prop_Screen_GR_Disruption
@@ -25,6 +27,7 @@ And a few others
 ```
 
 ## Parameters
+
 * **textureDict**: Name of texture dictionary to load texture from
 * **textureName**: Name of texture to load from texture dictionary
 * **screenX**: Screen X

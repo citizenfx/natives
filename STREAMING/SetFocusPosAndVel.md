@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["_SET_FOCUS_AREA"]
 ---
+
 ## SET_FOCUS_POS_AND_VEL
 
 ```c
@@ -15,6 +16,7 @@ p3, p4 and p5 are usually set to 0.0
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["0x8F5EA1C01D65A100"]
 ---
+
 ## DATAFILE_DELETE_REQUESTED_FILE
 
 ```c
@@ -10,6 +11,7 @@ BOOL DATAFILE_DELETE_REQUESTED_FILE(Any p0);
 ```
 
 ## Parameters
+
 * **p0**: 
 
 ## Return value

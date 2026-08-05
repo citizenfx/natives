@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _GET_TEXT_SUBSTRING_SLICE
 
 ```c
@@ -18,6 +19,7 @@ subStr = HUD::_GET_TEXT_SUBSTRING_SLICE("MY_STRING", 3, 10); // "STRING_"?
 ```
 
 ## Parameters
+
 * **text**: 
 * **startPosition**: 
 * **endPosition**: 

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_FADE_IN_AFTER_DEATH_ARREST
 
 ```c
@@ -13,4 +14,5 @@ Sets whether the game should fade in after the player dies or is arrested.
 ```
 
 ## Parameters
+
 * **toggle**: 

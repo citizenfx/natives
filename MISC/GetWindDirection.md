@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_WIND_DIRECTION
 
 ```c
@@ -11,9 +12,11 @@ Vector3 GET_WIND_DIRECTION();
 Used for hunting in singleplayer and for golfing in both sp and online. The [`GET_HEADING_FROM_VECTOR_2D`](#_0x2FFB6B224F4B2926) native can be used to get the wind heading from the direction.
 
 ## Return value
+
 The wind direction
 
 ## Examples
+
 ```lua
 CreateThread(function()
     while true do

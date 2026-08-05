@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## DOES_ROPE_EXIST
 
 ```c
@@ -11,7 +12,9 @@ BOOL DOES_ROPE_EXIST(int* ropeId);
 For an example on how to use this native please refer to [ADD_ROPE](#_0xE832D760399EB220)
 
 ## Parameters
+
 * **ropeId**: The handle of the rope to check
 
 ## Return value
+
 Returns `true` if the rope exists, `false` otherwise.

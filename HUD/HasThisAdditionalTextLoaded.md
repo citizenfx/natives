@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HAS_THIS_ADDITIONAL_TEXT_LOADED
 
 ```c
@@ -13,6 +14,7 @@ Checks if the specified gxt has loaded into the passed slot.
 ```
 
 ## Parameters
+
 * **gxt**: 
 * **slot**: 
 

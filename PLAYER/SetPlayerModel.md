@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_MODEL
 
 ```c
@@ -13,10 +14,12 @@ Set the model for a specific Player. Note that this will destroy the current Ped
 As per usual, make sure to request the model first and wait until it has loaded.
 
 ## Parameters
+
 * **player**: The player to set the model for 
 * **model**: The model to use
 
 ## Examples
+
 ```lua
 local model = `a_f_m_beach_01`
 if IsModelInCdimage(model) and IsModelValid(model) then

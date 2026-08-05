@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_ENABLE_PED_ENVEFF_SCALE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void SET_ENABLE_PED_ENVEFF_SCALE(Ped ped, BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **toggle**: 

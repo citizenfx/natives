@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x4967A516ED23A5A1"]
 ---
+
 ## GET_VEHICLE_MOD_COLOR_2_NAME
 
 ```c
@@ -14,6 +15,7 @@ returns a string which is the codename of the vehicle's currently selected secon
 ```
 
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

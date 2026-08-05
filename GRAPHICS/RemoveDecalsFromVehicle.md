@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## REMOVE_DECALS_FROM_VEHICLE
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void REMOVE_DECALS_FROM_VEHICLE(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 

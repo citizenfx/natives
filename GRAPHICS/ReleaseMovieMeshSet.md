@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## RELEASE_MOVIE_MESH_SET
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void RELEASE_MOVIE_MESH_SET(int movieMeshSet);
 ```
 
-
 ## Parameters
+
 * **movieMeshSet**: 

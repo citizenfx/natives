@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x428BACCDF5E26EAD"]
 ---
+
 ## SET_VEHICLE_CAN_SAVE_IN_GARAGE
 
 ```c
@@ -10,5 +11,6 @@ void SET_VEHICLE_CAN_SAVE_IN_GARAGE(Vehicle vehicle, BOOL toggle);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 

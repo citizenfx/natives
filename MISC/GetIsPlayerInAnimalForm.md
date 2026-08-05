@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x9689123E3F213AA5"]
 ---
+
 ## _GET_IS_PLAYER_IN_ANIMAL_FORM
 
 ```c

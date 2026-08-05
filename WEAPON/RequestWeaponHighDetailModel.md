@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## REQUEST_WEAPON_HIGH_DETAIL_MODEL
 
 ```c
@@ -8,6 +9,6 @@ ns: WEAPON
 void REQUEST_WEAPON_HIGH_DETAIL_MODEL(Entity weaponObject);
 ```
 
-
 ## Parameters
+
 * **weaponObject**: 

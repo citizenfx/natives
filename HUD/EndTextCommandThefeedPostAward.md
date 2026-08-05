@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xAA295B6F28BD587D","_DRAW_NOTIFICATION_ICON","_DRAW_NOTIFICATION_AWARD"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_AWARD
 
 ```c
@@ -13,9 +14,8 @@ Shows an "award" notification above the minimap, lua example result:
 
 ![](https://i.imgur.com/9U2x4ek.png)
 
-
-
 Old description:
+
 ```
 Example:  
 UI::_SET_NOTIFICATION_TEXT_ENTRY("HUNT");  
@@ -23,6 +23,7 @@ UI::_0xAA295B6F28BD587D("Hunting", "Hunting_Gold_128", 0, 109, "HUD_MED_UNLKED")
 ```
 
 ## Parameters
+
 * **textureDict**: The texture dictionary name for the icon on the left.
 * **textureName**: The texture name for the icon on the left.
 * **rpBonus**: The gained "RP" amount that will be displayed on the right side of the notification.
@@ -30,9 +31,11 @@ UI::_0xAA295B6F28BD587D("Hunting", "Hunting_Gold_128", 0, 109, "HUD_MED_UNLKED")
 * **titleLabel**: The label that will be displayed at the top of the notification (title).
 
 ## Return value
+
 The notification handle.
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     -- Get the ped headshot image.

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## PLAY_FACIAL_ANIM
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 void PLAY_FACIAL_ANIM(Ped ped, char* animName, char* animDict);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 * **animName**: 
 * **animDict**: 

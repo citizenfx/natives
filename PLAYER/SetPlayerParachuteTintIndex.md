@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_PARACHUTE_TINT_INDEX
 
 ```c
@@ -28,5 +29,6 @@ Sunrise = 13,
 ```
 
 ## Parameters
+
 * **player**: 
 * **tintIndex**: 

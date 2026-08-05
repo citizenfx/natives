@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## HAS_BULLET_IMPACTED_IN_AREA
 
 ```c
@@ -13,6 +14,7 @@ p3 - possibly radius?
 ```
 
 ## Parameters
+
 * **x**: 
 * **y**: 
 * **z**: 

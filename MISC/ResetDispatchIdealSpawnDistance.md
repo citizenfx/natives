@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## RESET_DISPATCH_IDEAL_SPAWN_DISTANCE
 
 ```c

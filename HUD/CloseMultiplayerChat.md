@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_ABORT_TEXT_CHAT"]
 ---
+
 ## _CLOSE_MULTIPLAYER_CHAT
 
 ```c

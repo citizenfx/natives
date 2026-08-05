@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## IS_OBJECT_VISIBLE
 
 ```c
@@ -8,8 +9,8 @@ ns: OBJECT
 BOOL IS_OBJECT_VISIBLE(Object object);
 ```
 
-
 ## Parameters
+
 * **object**: 
 
 ## Return value

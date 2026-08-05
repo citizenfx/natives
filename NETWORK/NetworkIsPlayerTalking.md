@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_PLAYER_TALKING
 
 ```c
@@ -13,6 +14,7 @@ returns true if someone is screaming or talking in a microphone
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

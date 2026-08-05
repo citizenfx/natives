@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xF796359A959DF65D","_DISPLAY_DISTANT_VEHICLES"]
 ---
+
 ## SET_DISTANT_CARS_ENABLED
 
 ```c
@@ -14,4 +15,5 @@ Toggles to render distant vehicles. They may not be vehicles but images to look 
 ```
 
 ## Parameters
+
 * **toggle**: 

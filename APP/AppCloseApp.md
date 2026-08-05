@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_CLOSE_APP
 
 ```c

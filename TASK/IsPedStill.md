@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## IS_PED_STILL
 
 ```c
@@ -8,8 +9,8 @@ ns: TASK
 BOOL IS_PED_STILL(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

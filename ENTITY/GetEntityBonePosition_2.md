@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0x46F8696933A63C9B","_GET_WORLD_POSITION_OF_ENTITY_BONE_2"]
 ---
+
 ## _GET_ENTITY_BONE_POSITION_2
 
 ```c
@@ -15,6 +16,7 @@ This native is used in casinoroulette.c but I don't know yet what is the differe
 ```
 
 ## Parameters
+
 * **entity**: 
 * **boneIndex**: 
 

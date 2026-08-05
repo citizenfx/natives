@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_FOLLOW_NAV_MESH_TO_COORD
 
 ```c
@@ -61,6 +62,7 @@ enum eNavScriptFlags {
 ```
 
 ## Parameters
+
 * **ped**: Ped Index.
 * **x**: X Position Coordinate.
 * **y**: Y Position Coordinate.

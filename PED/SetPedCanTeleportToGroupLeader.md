@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_CAN_TELEPORT_TO_GROUP_LEADER
 
 ```c
@@ -14,6 +15,7 @@ Only works in singleplayer
 ```
 
 ## Parameters
+
 * **pedHandle**: 
 * **groupHandle**: 
 * **toggle**: 

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_CAUSE_OF_DESTRUCTION
 
 ```c
@@ -8,14 +9,16 @@ ns: VEHICLE
 Hash GET_VEHICLE_CAUSE_OF_DESTRUCTION(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: The vehicle to get the cause of destruction of.
 
 ## Return value
+
 A hash representing the destruction cause. These can be weapon hashes.
 
 ## Examples
+
 ```lua
 local destructionCauseHash = GetVehicleCauseOfDestruction(GetVehiclePedIsIn(PlayerPedId(), true))
 if destructionCauseHash == GetHashKey("weapon_stickybomb") then

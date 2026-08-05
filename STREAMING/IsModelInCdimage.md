@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## IS_MODEL_IN_CDIMAGE
 
 ```c
@@ -13,6 +14,7 @@ Check if model is in cdimage(rpf)
 ```
 
 ## Parameters
+
 * **model**: 
 
 ## Return value

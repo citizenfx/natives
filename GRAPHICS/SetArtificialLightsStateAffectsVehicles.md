@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _SET_ARTIFICIAL_LIGHTS_STATE_AFFECTS_VEHICLES
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **toggle**:

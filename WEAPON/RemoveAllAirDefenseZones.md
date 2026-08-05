@@ -2,6 +2,7 @@
 ns: WEAPON
 aliases: ["0x1E45B34ADEBEE48E"]
 ---
+
 ## _REMOVE_ALL_AIR_DEFENSE_ZONES
 
 ```c

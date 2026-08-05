@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xD801CC02177FA3F1"]
 ---
+
 ## FREE_MEMORY_FOR_HIGH_QUALITY_PHOTO
 
 ```c

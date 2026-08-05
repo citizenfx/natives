@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _0xAE3FEE8709B39DCB
 
 ```c
@@ -8,8 +9,8 @@ ns: VEHICLE
 BOOL _0xAE3FEE8709B39DCB(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**: 
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## HAS_ACTION_MODE_ASSET_LOADED
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL HAS_ACTION_MODE_ASSET_LOADED(char* asset);
 ```
 
-
 ## Parameters
+
 * **asset**: 
 
 ## Return value

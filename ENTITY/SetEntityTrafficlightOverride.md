@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_TRAFFICLIGHT_OVERRIDE
 
 ```c
@@ -23,5 +24,6 @@ enum eTrafficlightOverrideMode
 ```
 
 ## Parameters
+
 * **entity**: 
 * **state**: 

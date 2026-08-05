@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_NOISEOVERIDE
 
 ```c
@@ -8,6 +9,6 @@ ns: GRAPHICS
 void SET_NOISEOVERIDE(BOOL toggle);
 ```
 
-
 ## Parameters
+
 * **toggle**: 

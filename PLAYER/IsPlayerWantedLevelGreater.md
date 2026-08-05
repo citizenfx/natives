@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## IS_PLAYER_WANTED_LEVEL_GREATER
 
 ```c
@@ -8,8 +9,8 @@ ns: PLAYER
 BOOL IS_PLAYER_WANTED_LEVEL_GREATER(Player player, int wantedLevel);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **wantedLevel**: 
 

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_VEHICLE_MODEL_MAX_NUMBER_OF_PASSENGERS"]
 ---
+
 ## GET_VEHICLE_MODEL_NUMBER_OF_SEATS
 
 ```c
@@ -14,6 +15,7 @@ Returns max number of passengers (including the driver) for the specified vehicl
 ```
 
 ## Parameters
+
 * **modelHash**: 
 
 ## Return value

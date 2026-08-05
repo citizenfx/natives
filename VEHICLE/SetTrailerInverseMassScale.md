@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x2A8F319B392E7B3F"]
 ---
+
 ## SET_TRAILER_INVERSE_MASS_SCALE
 
 ```c
@@ -10,5 +11,6 @@ void SET_TRAILER_INVERSE_MASS_SCALE(Vehicle vehicle, float p1);
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **p1**: 

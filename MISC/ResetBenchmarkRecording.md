@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x437138B6A830166A"]
 ---
+
 ## _RESET_BENCHMARK_RECORDING
 
 ```c

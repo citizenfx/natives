@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_PARACHUTE_PACK_MODEL_OVERRIDE
 
 ```c
@@ -8,7 +9,7 @@ ns: PLAYER
 void SET_PLAYER_PARACHUTE_PACK_MODEL_OVERRIDE(Player player, Hash model);
 ```
 
-
 ## Parameters
+
 * **player**: 
 * **model**: 

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_JACKING
 
 ```c
@@ -8,8 +9,8 @@ ns: PED
 BOOL IS_PED_JACKING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**: 
 
 ## Return value

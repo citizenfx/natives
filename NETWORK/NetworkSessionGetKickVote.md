@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["_NETWORK_SESSION_ARE_PLAYERS_VOTING_TO_KICK","_NETWORK_SESSION_IS_PLAYER_VOTED_TO_KICK"]
 ---
+
 ## NETWORK_SESSION_GET_KICK_VOTE
 
 ```c
@@ -10,6 +11,7 @@ BOOL NETWORK_SESSION_GET_KICK_VOTE(Player player);
 ```
 
 ## Parameters
+
 * **player**: 
 
 ## Return value

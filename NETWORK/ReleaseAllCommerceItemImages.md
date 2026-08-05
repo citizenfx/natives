@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x72D0706CD6CCDB58"]
 ---
+
 ## RELEASE_ALL_COMMERCE_ITEM_IMAGES
 
 ```c

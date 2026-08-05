@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## PLAY_SYNCHRONIZED_MAP_ENTITY_ANIM
 
 ```c
@@ -11,6 +12,7 @@ BOOL PLAY_SYNCHRONIZED_MAP_ENTITY_ANIM(float x, float y, float z, float radius, 
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **x**:
 * **y**:
 * **z**:

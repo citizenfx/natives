@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x41062318F23ED854"]
 ---
+
 ## SET_VEHICLE_EXCLUSIVE_DRIVER
 
 ```c
@@ -20,5 +21,6 @@ NativeDB Removed Parameter 2: int index
 ```
 
 ## Parameters
+
 * **vehicle**: 
 * **toggle**: 
