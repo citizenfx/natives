@@ -1,12 +1,10 @@
-GTA V Natives Documentation
-===========================
+# GTA V Natives Documentation
 
 Documentation of GTA V's native function database.
 
 https://docs.fivem.net/natives/
 
-Contributing
-------------
+## Contributing
 
 Contributions are greatly appreciated! Before you submit a pull request, please read [CONTRIBUTING.md][contributing].
 

@@ -1,5 +1,4 @@
-Contributing
-============
+# Contributing
 
 Contributions are greatly appreciated! Some topics to contribute on:
 
@@ -9,8 +8,7 @@ Contributions are greatly appreciated! Some topics to contribute on:
 - Adding example code to natives
 - Reviewing existing pull requests
 
-Guidelines
-----------
+## Guidelines
 
 Before you create a pull request, please adhere to these guidelines.
 
@@ -72,8 +70,7 @@ Natives from the CFX namespace can be found in the [FiveM source][cfx-natives].
 - Don't use double hashes to declare new markdown headers in description blocks (it's not supported), use triple hashes instead.
 - Try to avoid entering values that other readers won't be able to understand. Research the value on a site such as [Wolfram Alpha](https://wolframalpha.com) to see if there's an underlying reason for it, for example a value of `0.017453292`, would be `π/180` or simply `3.14159265359/180`.
 
-Submitting a pull request
--------------------------
+## Submitting a pull request
 
 With over 5000 natives, it's hard for us to manually review and test all contributions. We love to see a well tested example to validate your change in the pull request description. Doing so will allow us to review your change much faster, and avoids untested or wrong information. This includes:
 
@@ -81,8 +78,7 @@ With over 5000 natives, it's hard for us to manually review and test all contrib
 - Screenshots showcasing what the change is about
 - Source material of used information
 
-Example documentation
----------------------
+## Example documentation
 
 Below an example of how natives are documented. Other good examples are [GET_ENTITY_COORDS](../ENTITY/GetEntityCoords.md) and [GET_PLAYER_PED](../PLAYER/GetPlayerPed.md).
 
