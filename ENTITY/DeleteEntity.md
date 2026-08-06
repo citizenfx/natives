@@ -14,7 +14,7 @@ You might want to check if the entity exists before with [DOES_ENTITY_EXIST](#_0
 
 ## Parameters
 
-- **entity**: The entity to delete.
+* **entity**: The entity to delete.
 
 ## Examples
 

@@ -13,8 +13,8 @@ Set the heading of an entity in degrees also known as "Yaw".
 
 ## Parameters
 
-- **entity**: The entity to set the heading for.
-- **heading**: The heading in degrees.
+* **entity**: The entity to set the heading for.
+* **heading**: The heading in degrees.
 
 ## Examples
 

@@ -28,7 +28,7 @@ The moon phase can be disabled with [DISABLE_MOON_CYCLE_OVERRIDE](#_0x2BF72AD5B4
 
 ## Parameters
 
-- **phase**: A value indicating the moon cycle.
+* **phase**: A value indicating the moon cycle.
 
 ## Examples
 
