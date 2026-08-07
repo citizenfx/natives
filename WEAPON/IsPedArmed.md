@@ -12,7 +12,7 @@ BOOL IS_PED_ARMED(Ped ped, int typeFlags);
 Checks if the ped is currently equipped with a weapon matching a bit specified using a bitwise-or in typeFlags.
 
 | Bit value | Effect            |
-|-----------|-------------------|
+| --------- | ----------------- |
 | 1         | Melee weapons     |
 | 2         | Explosive weapons |
 | 4         | Any other weapons |

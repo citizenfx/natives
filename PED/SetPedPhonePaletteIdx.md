@@ -13,14 +13,14 @@ void SET_PED_PHONE_PALETTE_IDX(Ped ped, int index);
 Sets the palette index of a ped's phone.
 
 | Value | Color      |
-| :---: | :-----:    |
-|  `0`  | Light Blue |
-|  `1`  | Green      |
-|  `2`  | Red        |
-|  `3`  | Orange     |
-|  `4`  | Grey       |
-|  `5`  | Purple     |
-|  `6`  | Pink       |
+| :---: | ---------- |
+| `0`   | Light Blue |
+| `1`   | Green      |
+| `2`   | Red        |
+| `3`   | Orange     |
+| `4`   | Grey       |
+| `5`   | Purple     |
+| `6`   | Pink       |
 
 ```
 NativeDB Introduced: v323

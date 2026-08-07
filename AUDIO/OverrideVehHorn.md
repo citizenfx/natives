@@ -15,8 +15,8 @@ When changing this hash on a vehicle, [`_GET_VEHICLE_HORN_HASH`](#_0xACB5DCCA1EC
 
 List of possible hashes (found in decompiled scripts):
 
-|        signed |     unsigned |      hex     |
-|--------------:|-------------:|:------------:|
+|        signed |     unsigned |     hex      |
+| ------------: | -----------: | :----------: |
 |  `1604822495` | `1604822495` | `0x5FA7A5DF` |
 | `-1262465009` | `3032502287` | `0xB4C0500F` |
 |  `-889553789` | `3405413507` | `0xCAFA7C83` |

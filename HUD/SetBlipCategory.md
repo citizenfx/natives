@@ -31,13 +31,13 @@ Blips with categories `7`, `10`, `11` or `12 - 254` (custom categories) will all
 
 **Legend entries**
 
-| index | Legend entry | Label |
-| --- | --- | --- |
-| 7 | Other Players | `BLIP_OTHPLYR` |
-| 10 | Property | `BLIP_PROPCAT` |
-| 11 | Owned Property | `BLIP_APARTCAT` |
-| 12 - 133 | Custom categories (Named) | `BLIP_CAT_` + `index` |
-| 134 - 254 | Custom categories (Unnamed) | `-` |
+| index     | Legend entry                | Label                 |
+| --------- | --------------------------- | --------------------- |
+| 7         | Other Players               | `BLIP_OTHPLYR`        |
+| 10        | Property                    | `BLIP_PROPCAT`        |
+| 11        | Owned Property              | `BLIP_APARTCAT`       |
+| 12 - 133  | Custom categories (Named)   | `BLIP_CAT_` + `index` |
+| 134 - 254 | Custom categories (Unnamed) | `-`                   |
 
 ## Parameters
 

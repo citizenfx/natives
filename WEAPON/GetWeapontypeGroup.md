@@ -21,7 +21,7 @@ Note that the group is **not** the same as the location on the weapon wheel.
 Returns the hash of the group of the weapon. Hashes:
 
 | Group                  | Unsigned   | Signed      | Example                 |
-|:----------------------:|:----------:|:-----------:|:-----------------------:|
+| ---------------------- | ---------- | ----------- | ----------------------- |
 | GROUP_DIGISCANNER      | 3539449195 | -755518101  | WEAPON_DIGISCANNER      |
 | GROUP_FIREEXTINGUISHER | 4257178988 | -37788308   | WEAPON_FIREEXTINGUISHER |
 | GROUP_HACKINGDEVICE    | 1175761940 | 1175761940  | WEAPON_HACKINGDEVICE    |
