@@ -14,7 +14,7 @@ Checks if a crew/membership for a player, from the cache (i.e. downloaded via NE
 ## Parameters
 
 * **networkHandle**: A player network handle.
-* **membershipIndex**: If the player has multiple crews/memberships, use [0-9], or -1 to get the active crew/membership.
+* **membershipIndex**: If the player has multiple crews/memberships, use \[0-9\], or -1 to get the active crew/membership.
 
 ## Return value
 

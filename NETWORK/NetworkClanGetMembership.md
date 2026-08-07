@@ -18,7 +18,7 @@ https://pastebin.com/CD8wni4C
 
 * **networkHandle**: A player network handle.
 * **clanMembership**: Output buffer for the membership data. Also known as "desc".
-* **membershipIndex**: If the player has multiple crews/memberships, use [0-9], or -1 to get the active crew/membership.
+* **membershipIndex**: If the player has multiple crews/memberships, use \[0-9\], or -1 to get the active crew/membership.
 
 ## Return value
 

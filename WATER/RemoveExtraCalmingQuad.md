@@ -16,4 +16,4 @@ ADD_EXTRA_CALMING_QUAD returns -1 when it fails, so make sure you're not trying 
 
 ## Parameters
 
-* **extraQuad**: The value returned from ADD_EXTRA_CALMING_QUAD (not including -1). Value must be in range [0,7] otherwise game bugs will occur.
+* **extraQuad**: The value returned from ADD_EXTRA_CALMING_QUAD (not including -1). Value must be in range \[0,7\] otherwise game bugs will occur.
