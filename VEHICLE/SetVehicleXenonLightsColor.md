@@ -14,14 +14,14 @@ Paint index goes from 0 to 12.
 
 You can find the list of colors and ids here: [_GET_VEHICLE_HEADLIGHTS_COLOUR](#_0x3DFF319A831E0CDB)
 
+**Result**:
+
+> ![](https://i.imgur.com/yV3cpG9.png)
+
 ## Parameters
 
 * **vehicle**: The vehicle handle.
 * **color**: The paint index.
-
-**Result**:
-
-> ![](https://i.imgur.com/yV3cpG9.png)
 
 ## Examples
 

@@ -37,6 +37,18 @@ Probably works with other scaleforms, needs more research.
 In order to use this Native you MUST have controls 239, 240, 237, 238 enabled!
 This native, due to its erroneous redundancy of the returned boolean value, works differently in C#: shifting the parameters (where `received` becomes `selectionType` and so on making the fourth parameter unused and always 0).
 
+## Parameters
+
+* **scaleformHandle**: Handle of the scaleform
+* **received**: Returns a boolean indicating if the data was received successfully (in Lua).
+* **selectionType**: The type of MouseEvent specified above.
+* **context**: Context of the slot the mouse is hovering on.
+* **slotIndex**: Index of the slot the mouse is hovering on.
+
+## Return value
+
+* **retVal** Returns true if MOUSE_EVENT callback from Scaleforms has been called.
+
 ## Examples
 
 ```lua
@@ -51,15 +63,3 @@ int unused = 0;
 
 var success = GetMouseEvent(scaleform.Handle, ref eventType, ref context, ref itemId, ref unused);
 ```
-
-## Parameters
-
-* **scaleformHandle**: Handle of the scaleform
-* **received**: Returns a boolean indicating if the data was received successfully (in Lua).
-* **selectionType**: The type of MouseEvent specified above.
-* **context**: Context of the slot the mouse is hovering on.
-* **slotIndex**: Index of the slot the mouse is hovering on.
-
-## Return value
-
-* **retVal** Returns true if MOUSE_EVENT callback from Scaleforms has been called.

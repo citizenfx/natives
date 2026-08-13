@@ -9,11 +9,11 @@ ns: VEHICLE
 void _SET_VEHICLE_USE_HORN_BUTTON_FOR_NITROUS(Vehicle vehicle, BOOL bToggle);
 ```
 
+Enables or disables the use of the vehicle's horn button for activating the nitrous system.
+
 ```
 NativeDB Introduced: v3095
 ```
-
-Enables or disables the use of the vehicle's horn button for activating the nitrous system.
 
 ## Parameters
 

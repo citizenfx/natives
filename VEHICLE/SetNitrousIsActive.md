@@ -9,12 +9,12 @@ ns: VEHICLE
 void SET_NITROUS_IS_ACTIVE(Vehicle vehicle, BOOL isActive);
 ```
 
+Activates or deactivates the nitrous system in the specified vehicle, based on the boolean value provided.
+You can clear the nitrous with [`CLEAR_NITROUS`](#_0xC889AE921400E1ED), if you want to have more control on the nitrous and those settings, use [`SET_OVERRIDE_NITROUS_LEVEL`](#_0xC8E9B6B71B8E660D)
+
 ```
 NativeDB Introduced: 3095
 ```
-
-Activates or deactivates the nitrous system in the specified vehicle, based on the boolean value provided.
-You can clear the nitrous with [`CLEAR_NITROUS`](#_0xC889AE921400E1ED), if you want to have more control on the nitrous and those settings, use [`SET_OVERRIDE_NITROUS_LEVEL`](#_0xC8E9B6B71B8E660D)
 
 ## Parameters
 

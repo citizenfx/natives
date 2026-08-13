@@ -11,10 +11,6 @@ void SET_VEHICLE_DOORS_LOCKED(Vehicle vehicle, int doorLockStatus);
 
 Locks the doors of a specified vehicle to a defined lock state, affecting how players and NPCs can interact with the vehicle.
 
-```
-NativeDB Introduced: v323
-```
-
 ```c
 enum eVehicleLockState {
     // No specific lock state, vehicle behaves according to the game's default settings.
@@ -40,6 +36,10 @@ enum eVehicleLockState {
     // Vehicle is completely locked, preventing entry entirely, even if previously inside.
     VEHICLELOCK_CANNOT_ENTER = 10
 };
+```
+
+```
+NativeDB Introduced: v323
 ```
 
 ## Parameters

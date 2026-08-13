@@ -32,9 +32,8 @@ True if success, used only 7 times in decompiled scripts of 1868 (https://github
 
 ## Examples
 
-Part of the `stunt_plane_races.c` script, adapted in Lua:
-
 ```lua
+-- Part of the `stunt_plane_races.c` script, adapted in Lua:
 function func_8(vParam0)
     return (-(Sin(vParam0.z)) * Cos(vParam0.x)), (Cos(vParam0.z) * Cos(vParam0.x)), Sin(vParam0.x)
 end

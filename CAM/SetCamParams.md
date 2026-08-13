@@ -24,7 +24,7 @@ void SET_CAM_PARAMS(Cam cam, float posX, float posY, float posZ, float rotX, flo
 * **p10**:
 * **rotationOrder**: The order of rotation, see [`GET_ENTITY_ROTATION`](#_0xAFBD61CC738D9EB9)
 
-### Examples
+## Examples
 
 ```lua
 -- This is recreating the above mentioned heli transition from finale_heist2a.c

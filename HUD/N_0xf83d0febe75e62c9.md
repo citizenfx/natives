@@ -9,11 +9,6 @@ ns: HUD
 void _0xF83D0FEBE75E62C9(cs_type(Any) Blip blip, Any p1, Any p2, cs_type(Any) float width, Any p4, cs_type(Any) float length, cs_type(Any) float heading, Any p7);
 ```
 
-```
-NativeDB Added Parameter 9: int hudColour
-NativeDB Introduced: v1290
-```
-
 Sets the 'data' for a cone for a blip
 
 See [here](https://docs.fivem.net/docs/game-references/hud-colors/) for the hud colours for the cone
@@ -25,6 +20,11 @@ For people who don't know how to convert degrees to radians and the other way ar
 ```
 degrees = radians * 180 / pi
 radians = degrees * pi / 180
+```
+
+```
+NativeDB Added Parameter 9: int hudColour
+NativeDB Introduced: v1290
 ```
 
 ## Parameters

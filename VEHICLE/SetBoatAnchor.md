@@ -11,11 +11,11 @@ void SET_BOAT_ANCHOR(Vehicle boat, BOOL toggle);
 
 Sets the anchor state for a boat.
 
+**Note**: You might want to check if you can use your anchor before with [CAN_ANCHOR_BOAT_HERE](#_0x26C10ECBDA5D043B).
+
 ```
 NativeDB Introduced: v323
 ```
-
-**Note**: You might want to check if you can use your anchor before with [CAN_ANCHOR_BOAT_HERE](#_0x26C10ECBDA5D043B).
 
 ## Parameters
 

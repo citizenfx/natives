@@ -12,10 +12,6 @@ void SET_VEHICLE_HEADLIGHT_SHADOWS(Vehicle vehicle, int flag);
 
 Sets the vehicle headlight shadow flags.
 
-```
-NativeDB Introduced: v323
-```
-
 ```c
 enum eVehicleHeadlightShadowFlags {
     // Default (Lights can be toggled between off, normal and high beams)
@@ -26,6 +22,10 @@ enum eVehicleHeadlightShadowFlags {
     HEADLIGHTS_CAST_STATIC_SHADOWS = 2,
     HEADLIGHTS_CAST_FULL_SHADOWS = 3
 };
+```
+
+```
+NativeDB Introduced: v323
 ```
 
 ## Parameters

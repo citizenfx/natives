@@ -11,13 +11,6 @@ void CLEAR_AREA_OF_PROJECTILES(float x, float y, float z, float radius, cs_type(
 
 Clears an area of projectiles at the given coordinates and radius.
 
-## Examples
-
-```lua
--- Clear the area, do also create an event
-ClearAreaOfProjectiles(0.0, 0.0, 0.0, 10000.0, true)
-```
-
 ## Parameters
 
 * **x**: The x coordinate of where to clear projectiles.
@@ -25,3 +18,10 @@ ClearAreaOfProjectiles(0.0, 0.0, 0.0, 10000.0, true)
 * **z**: The z coordinate of where to clear projectiles.
 * **radius**: The area radius to clear projectiles.
 * **createNetEvent**: specifies whether a `CClearAreaEvent` event of should be created for online use.
+
+## Examples
+
+```lua
+-- Clear the area, do also create an event
+ClearAreaOfProjectiles(0.0, 0.0, 0.0, 10000.0, true)
+```

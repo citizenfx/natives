@@ -10,6 +10,8 @@ aliases: ["_SET_VEHICLE_NITRO_ENABLED"]
 void SET_OVERRIDE_NITROUS_LEVEL(Vehicle vehicle, BOOL override);
 ```
 
+Overrides the default settings of a vehicle's nitrous system, allowing custom control over its performance characteristics.
+
 ```
 NativeDB Introduced: v1604
 NativeDB Added Parameter 2 (2060): float durationMod : A multiplier applied to the default nitrous duration (default is 3 seconds).
@@ -17,8 +19,6 @@ NativeDB Added Parameter 3 (2060): float power : A multiplier applied to the def
 NativeDB Added Parameter 4 (2060): float rechargeTime : A multiplier applied to the default nitrous recharge rate.
 NativeDB Added Parameter 5 (2060): BOOL disableSound : A boolean to disable the default nitrous sound when the nitrous is active.
 ```
-
-Overrides the default settings of a vehicle's nitrous system, allowing custom control over its performance characteristics.
 
 ## Parameters
 

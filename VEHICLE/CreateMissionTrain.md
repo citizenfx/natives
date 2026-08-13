@@ -17,11 +17,6 @@ The `Lua` usage example provided down below has been provided in such way so use
 
 ### Newly added parameters (seen in 2372 build)
 
-```
-NativeDB Added Parameter 6: BOOL isNetwork
-NativeDB Added Parameter 7: BOOL netMissionEntity
-```
-
 * **isNetwork**: Whether to create a network object for the train. If false, the train exists only locally.
 * **netMissionEntity**: Whether to register the train as pinned to the script host in the R* network model.
 
@@ -44,6 +39,11 @@ NativeDB Added Parameter 7: BOOL netMissionEntity
 * 17. Very long train and freight variation.
 * 18. Freight train only.
 * 26. Double metro train (with both models flipped opposite to each other). This used to be `25` before the 2802 build, it also used to be `24` before the 2372 build.
+
+```
+NativeDB Added Parameter 6: BOOL isNetwork
+NativeDB Added Parameter 7: BOOL netMissionEntity
+```
 
 ## Parameters
 

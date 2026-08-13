@@ -9,11 +9,11 @@ ns: VEHICLE
 float _GET_REMAINING_NITROUS_DURATION(Vehicle vehicle);
 ```
 
+Retrieves the remaining duration of nitrous boost available for the specified vehicle.
+
 ```
 NativeDB Introduced: 3095
 ```
-
-Retrieves the remaining duration of nitrous boost available for the specified vehicle.
 
 ## Parameters
 
@@ -22,6 +22,8 @@ Retrieves the remaining duration of nitrous boost available for the specified ve
 ## Return value
 
 The amount of time that the nitrous boost can still be active for the given vehicle. If there is no nitrous system active or available, this may return `0`.
+
+## Examples
 
 ```lua
 CreateThread(function()

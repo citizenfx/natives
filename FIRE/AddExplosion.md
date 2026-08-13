@@ -10,10 +10,6 @@ void ADD_EXPLOSION(float x, float y, float z, int explosionType, float damageSca
 ```
 
 ```
-NativeDB Added Parameter 9: BOOL noDamage
-```
-
-```
 BOOL isAudible = If explosion makes a sound.  
 BOOL isInvisible = If the explosion is invisible or not.
 BOOL noDamage = false: damage || nodamage = true: no damage
@@ -108,6 +104,10 @@ enum eExplosionTag
     SUBMARINE_BIG = 82,
     EMPLAUNCHER_EMP = 83
 };
+```
+
+```
+NativeDB Added Parameter 9: BOOL noDamage
 ```
 
 ## Parameters

@@ -15,10 +15,6 @@ Draws a 3D sphere, typically seen in the GTA:O freemode event "Penned In".
 Example:
 ![](https://i.imgur.com/nCbtS4H.png)
 
-```lua
-DrawSphere(35.45, 172.66, 126.22, 1.0, 0, 0, 255, 0.2)
-```
-
 ## Parameters
 
 * **x**: X coordinate of the sphere
@@ -29,3 +25,9 @@ DrawSphere(35.45, 172.66, 126.22, 1.0, 0, 0, 255, 0.2)
 * **g**: Color green `0`-`255`
 * **b**: Color blue `0`-`255`
 * **opacity**: Opacity from `0.0`-`1.0`
+
+## Examples
+
+```lua
+DrawSphere(35.45, 172.66, 126.22, 1.0, 0, 0, 255, 0.2)
+```

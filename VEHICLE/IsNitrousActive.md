@@ -9,11 +9,11 @@ ns: VEHICLE
 BOOL IS_NITROUS_ACTIVE(Vehicle vehicle);
 ```
 
+Determines if the nitrous is currently activated in the specified vehicle.
+
 ```
 NativeDB Introduced: 3095
 ```
-
-Determines if the nitrous is currently activated in the specified vehicle.
 
 ## Parameters
 

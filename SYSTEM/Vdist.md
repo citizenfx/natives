@@ -24,6 +24,10 @@ NativeDB Introduced: v323
 * **y2**: Y coordinate of the second point.
 * **z2**: Z coordinate of the second point. Represents the height or elevation at the second point.
 
+## Return value
+
+Returns the distance as a float between the two points (`x1`, `y1`, `z1`) and (`x2`, `y2`, `z2`) in the game world.
+
 ## Examples
 
 ```lua
@@ -90,7 +94,3 @@ else
     Debug.WriteLine("You are far from the coordinates");
 }
 ```
-
-## Return value
-
-Returns the distance as a float between the two points (`x1`, `y1`, `z1`) and (`x2`, `y2`, `z2`) in the game world.

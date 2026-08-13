@@ -9,13 +9,13 @@ ns: TASK
 void TASK_WARP_PED_INTO_VEHICLE(Ped ped, Vehicle vehicle, int seatIndex);
 ```
 
-```
-NativeDB Introduced: v323
-```
-
 Warp a ped into a vehicle.
 
 **Note**: It's better to use [`TASK_ENTER_VEHICLE`](#_0xC20E50AA46D09CA8) with the flag "warp" flag instead of this native.
+
+```
+NativeDB Introduced: v323
+```
 
 ## Parameters
 

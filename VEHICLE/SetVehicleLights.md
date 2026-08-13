@@ -11,10 +11,6 @@ void SET_VEHICLE_LIGHTS(Vehicle vehicle, int state);
 
 Sets the vehicle lights state. Allowing for different lighting modes.
 
-```
-NativeDB Introduced: v323
-```
-
 ```c
 enum eVehicleLightSetting {
     // Normal light behavior. Lights cycle through off, then low beams, then high beams.
@@ -31,6 +27,10 @@ enum eVehicleLightSetting {
     // Sets vehicle lights off. Behaves like normal lights (same as 0).
     SET_VEHICLE_LIGHTS_OFF    = 4
 };
+```
+
+```
+NativeDB Introduced: v323
 ```
 
 ## Parameters
