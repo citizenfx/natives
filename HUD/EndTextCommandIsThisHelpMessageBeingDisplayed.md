@@ -26,5 +26,5 @@ enum HudIndexes {
 
 ## Return value
 
-`true`: Indicates if the specific help message has been displayed.\
-`false`: Indicates that the specific help message is still being displayed.
+- `true`: Indicates if the specific help message has been displayed.
+- `false`: Indicates that the specific help message is still being displayed.

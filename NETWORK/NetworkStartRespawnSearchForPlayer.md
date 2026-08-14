@@ -15,7 +15,7 @@ One of the first things it does is get the players ped.
 Then it calls a function that is used in some tasks and ped based functions.  
 ```
 
-p5, p6, p7 is another coordinate (or zero), often related to ``GET_BLIP_COORDS``, in the decompiled scripts.
+p5, p6, p7 is another coordinate (or zero), often related to `GET_BLIP_COORDS`, in the decompiled scripts.
 
 ## Parameters
 

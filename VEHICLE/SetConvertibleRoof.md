@@ -15,7 +15,7 @@ If you want to lock or unlock the roof mechanism, use [`SET_CONVERTIBLE_ROOF_LAT
 
 You can check if the vehicle has a roof with [`DOES_VEHICLE_HAVE_ROOF`](#_0x8AC862B0B32C5B80).
 
-#### Vehicles with both roofed and roofless versions (others may exist; this list is compiled from decompiled scripts).
+Vehicles with both roofed and roofless versions (others may exist; this list is compiled from decompiled scripts):
 
 * chino
 * voltic

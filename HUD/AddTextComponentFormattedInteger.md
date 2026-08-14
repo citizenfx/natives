@@ -10,7 +10,7 @@ aliases: ["0x0E4C749FF9DE9CC4"]
 void ADD_TEXT_COMPONENT_FORMATTED_INTEGER(int value, BOOL commaSeparated);
 ```
 
-Adds a formatted integer as a text component placeholder, replacing ~a~ in the current text command's text label.
+Adds a formatted integer as a text component placeholder, replacing `~a~` in the current text command's text label.
 
 ## Parameters
 

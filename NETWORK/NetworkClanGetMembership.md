@@ -23,5 +23,3 @@ https://pastebin.com/CD8wni4C
 ## Return value
 
 Returns true on success, false otherwise.
-
-## Examples

@@ -12,7 +12,7 @@ void TASK_WARP_PED_DIRECTLY_INTO_COVER(Ped ped, int time, BOOL canPeekAndAim, BO
 This task warps a ped directly into a cover position closest to the specified point. This can be used to quickly place peds in strategic positions during gameplay.
 
 ```
-NativeDB Introduced: 2545
+NativeDB Introduced: v2545
 ```
 
 ## Parameters

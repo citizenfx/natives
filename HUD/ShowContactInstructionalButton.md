@@ -12,7 +12,7 @@ void SHOW_CONTACT_INSTRUCTIONAL_BUTTON(BOOL toggle);
 Controls the visibility of the "Contact" instructional buttons on the map screen.
 
 ```
-NativeDB Introduced: 2545
+NativeDB Introduced: v2545
 ```
 
 ## Parameters

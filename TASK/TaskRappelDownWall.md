@@ -13,7 +13,9 @@ void _TASK_RAPPEL_DOWN_WALL(Ped ped, float x1, float y1, float z1, float x2, flo
 Attaches a ped to a rope and allows player control to rappel down a wall.
 Disables all collisions while on the rope.
 
+```
 NativeDB Introduced: v1868
+```
 
 ## Parameters
 

@@ -50,7 +50,7 @@ else
 end
 ```
 
-```javascript
+```js
 // Define a set of coordinates
 const coords = [145.0, 200.0, 1000.0];
 

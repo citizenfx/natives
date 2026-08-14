@@ -252,7 +252,7 @@ enum eHudColours {
 ```
 
 ```
-NativeDB Introduced: 2545
+NativeDB Introduced: v2545
 ```
 
 ## Parameters

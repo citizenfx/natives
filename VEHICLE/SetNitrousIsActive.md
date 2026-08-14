@@ -13,7 +13,7 @@ Activates or deactivates the nitrous system in the specified vehicle, based on t
 You can clear the nitrous with [`CLEAR_NITROUS`](#_0xC889AE921400E1ED), if you want to have more control on the nitrous and those settings, use [`SET_OVERRIDE_NITROUS_LEVEL`](#_0xC8E9B6B71B8E660D)
 
 ```
-NativeDB Introduced: 3095
+NativeDB Introduced: v3095
 ```
 
 ## Parameters

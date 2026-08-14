@@ -47,7 +47,7 @@ This native, due to its erroneous redundancy of the returned boolean value, work
 
 ## Return value
 
-* **retVal** Returns true if MOUSE_EVENT callback from Scaleforms has been called.
+Returns true if MOUSE_EVENT callback from Scaleforms has been called.
 
 ## Examples
 

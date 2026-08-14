@@ -12,7 +12,7 @@ float _GET_REMAINING_NITROUS_DURATION(Vehicle vehicle);
 Retrieves the remaining duration of nitrous boost available for the specified vehicle.
 
 ```
-NativeDB Introduced: 3095
+NativeDB Introduced: v3095
 ```
 
 ## Parameters

@@ -10,7 +10,7 @@ BOOL IS_JAPANESE_VERSION();
 ```
 
 ```
-NativeDB Introduced: 2545
+NativeDB Introduced: v2545
 ```
 
 ## Return value

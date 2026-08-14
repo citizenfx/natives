@@ -12,17 +12,19 @@ void _SET_OBJECT_STUNT_PROP_SPEEDUP(Object object, int intensity);
 
 Sets the intensity of Speed Boost and Slow Down props.
 
-The corresponding values for Speed Boosts in the Creator are:\
-Weak: `15`\
-Normal: `25`\
-Strong: `35`\
-Extra Strong: `45`\
-Ultra Strong: `100`
+The corresponding values for Speed Boosts in the Creator are:
 
-For Slow Downs:\
-Weak: `44`\
-Normal: `30`\
-Strong: `16`
+- Weak: `15`
+- Normal: `25`
+- Strong: `35`
+- Extra Strong: `45`
+- Ultra Strong: `100`
+
+For Slow Downs:
+
+- Weak: `44`
+- Normal: `30`
+- Strong: `16`
 
 ## Parameters
 

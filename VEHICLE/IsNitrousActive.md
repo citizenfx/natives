@@ -12,7 +12,7 @@ BOOL IS_NITROUS_ACTIVE(Vehicle vehicle);
 Determines if the nitrous is currently activated in the specified vehicle.
 
 ```
-NativeDB Introduced: 3095
+NativeDB Introduced: v3095
 ```
 
 ## Parameters
@@ -53,7 +53,7 @@ if (vehicle == 0) return;
 console.log(IsNitrousActive(vehicle));
 ```
 
-```csharp
+```cs
 using static CitizenFX.Core.Native.API;
 
 // Retrieve the player ped

@@ -22,7 +22,7 @@ This basically allows you to hide certain menu sections, or things like instruct
 
 See the old description below for more info.
 
-----------------------
+---
 
 ```
 Seems to add/set the current menu context (to show/hide buttons?)

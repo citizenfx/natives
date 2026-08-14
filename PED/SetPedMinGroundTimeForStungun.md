@@ -89,3 +89,4 @@ private async Task OnTick()
 
     await BaseScript.Delay(1000);
 }
+```

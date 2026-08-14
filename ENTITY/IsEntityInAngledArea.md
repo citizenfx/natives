@@ -23,7 +23,7 @@ See [`IS_POINT_IN_ANGLED_AREA`](#_0x2A70BAE8883E4C81) for the definition of an a
 * **y2**: Y dimension of the angled area 'extent'
 * **z2**: Z dimension of the angled area 'extent'
 * **width**: Width of the angled area
-* **debug**: a debug flag invoking functions in the same path as ``DRAW_MARKER``
+* **debug**: a debug flag invoking functions in the same path as `DRAW_MARKER`
 * **includez**: If true, include the Z dimension when doing the height check; otherwise the query becomes two-dimensional
 * **p10**:
 
