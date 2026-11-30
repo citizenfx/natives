@@ -22,13 +22,16 @@ The value shifted left by bitShift bits.
 ## Examples
 ```lua
 local shifted = ShiftLeft(1, 4) -- 16
+local shiftedLua = 1 << 4 -- 16
 ```
 
 ```js
 const shifted = ShiftLeft(1, 4); // 16
+const shiftedJs = 1 << 4; // 16
 ```
 
 ```cs
 using static CitizenFX.Core.Native.API;
 int shifted = ShiftLeft(1, 4); // 16
+int shiftedCs = 1 << 4; // 16
 ```

@@ -25,13 +25,17 @@ The base-10 logarithm of value.
 ## Examples
 ```lua
 local log = Log10(100.0) -- 2.0
+local logLua = math.log(100.0, 10) -- 2.0
 ```
 
 ```js
 const log = Log10(100.0); // 2
+const logJs = Math.log10(100.0); // 2
 ```
 
 ```cs
+using System;
 using static CitizenFX.Core.Native.API;
 float log = Log10(100.0f); // 2
+float logCs = (float)Math.Log10(100.0); // 2
 ```

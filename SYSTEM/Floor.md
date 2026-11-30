@@ -21,13 +21,17 @@ The value rounded down to the nearest whole number.
 ## Examples
 ```lua
 local floored = Floor(1.7) -- 1
+local flooredLua = math.floor(1.7) -- 1
 ```
 
 ```js
 const floored = Floor(1.7); // 1
+const flooredJs = Math.floor(1.7); // 1
 ```
 
 ```cs
+using System;
 using static CitizenFX.Core.Native.API;
 int floored = Floor(1.7f); // 1
+int flooredCs = (int)Math.Floor(1.7); // 1
 ```

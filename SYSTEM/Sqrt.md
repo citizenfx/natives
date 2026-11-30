@@ -21,13 +21,17 @@ The square root of value.
 ## Examples
 ```lua
 local root = Sqrt(16.0) -- 4.0
+local rootLua = math.sqrt(16.0) -- 4.0
 ```
 
 ```js
 const root = Sqrt(16.0); // 4
+const rootJs = Math.sqrt(16.0); // 4
 ```
 
 ```cs
+using System;
 using static CitizenFX.Core.Native.API;
 float root = Sqrt(16.0f); // 4
+float rootCs = (float)Math.Sqrt(16.0); // 4
 ```

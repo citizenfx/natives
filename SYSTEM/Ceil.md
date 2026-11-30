@@ -21,13 +21,17 @@ The value rounded up to the nearest whole number.
 ## Examples
 ```lua
 local ceiled = Ceil(1.2) -- 2
+local ceiledLua = math.ceil(1.2) -- 2
 ```
 
 ```js
 const ceiled = Ceil(1.2); // 2
+const ceiledJs = Math.ceil(1.2); // 2
 ```
 
 ```cs
+using System;
 using static CitizenFX.Core.Native.API;
 int ceiled = Ceil(1.2f); // 2
+int ceiledCs = (int)Math.Ceiling(1.2); // 2
 ```

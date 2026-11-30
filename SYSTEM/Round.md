@@ -22,15 +22,19 @@ The value rounded to the nearest whole number.
 ```lua
 local rounded = Round(1.5) -- 2
 local roundedNeg = Round(-1.5) -- -1 (halves round up)
+local roundedLua = math.round(1.5) -- 2
 ```
 
 ```js
 const rounded = Round(1.5); // 2
 const roundedNeg = Round(-1.5); // -1 (halves round up)
+const roundedJs = Math.round(1.5); // 2
 ```
 
 ```cs
+using System;
 using static CitizenFX.Core.Native.API;
 int rounded = Round(1.5f); // 2
 int roundedNeg = Round(-1.5f); // -1 (halves round up)
+int roundedCs = (int)Math.Round(1.5, MidpointRounding.ToPositiveInfinity); // 2
 ```
