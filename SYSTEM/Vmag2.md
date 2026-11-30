@@ -23,13 +23,16 @@ The squared magnitude of the vector, equal to x * x + y * y + z * z.
 ## Examples
 ```lua
 local squaredMagnitude = Vmag2(3.0, 4.0, 0.0) -- 25.0
+local squaredMagnitudeLua = 3.0 * 3.0 + 4.0 * 4.0 + 0.0 * 0.0 -- 25.0
 ```
 
 ```js
 const squaredMagnitude = Vmag2(3.0, 4.0, 0.0); // 25
+const squaredMagnitudeJs = 3.0 * 3.0 + 4.0 * 4.0 + 0.0 * 0.0; // 25
 ```
 
 ```cs
 using static CitizenFX.Core.Native.API;
 float squaredMagnitude = Vmag2(3.0f, 4.0f, 0.0f); // 25
+float squaredMagnitudeCs = 3.0f * 3.0f + 4.0f * 4.0f + 0.0f * 0.0f; // 25
 ```
