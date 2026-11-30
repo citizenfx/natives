@@ -10,7 +10,7 @@ int SHIFT_LEFT(int value, int bitShift);
 
 Left bit shifts a value.
 
-Note: Prefer the `<<` operator, available in Lua, JS, and C#.
+> Note: Prefer the `<<` operator, available in Lua, JS, and C#.
 
 ## Parameters
 * **value**: The integer to shift.
