@@ -26,7 +26,7 @@ end
 ```js
 RequestStreamedTextureDict("CommonMenu", false);
 while (!HasStreamedTextureDictLoaded("CommonMenu")) {
-    Wait(0);
+    await Delay(0);
 }
 ```
 
@@ -34,6 +34,6 @@ while (!HasStreamedTextureDictLoaded("CommonMenu")) {
 RequestStreamedTextureDict("CommonMenu", false);
 while (!HasStreamedTextureDictLoaded("CommonMenu"))
 {
-    Wait(0);
+    await Delay(0);
 }
 ```

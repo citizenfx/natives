@@ -28,7 +28,7 @@ EndScaleformMovieMethod()
 ```js
 const scaleform = RequestScaleformMovie("instructional_buttons");
 while (!HasScaleformMovieLoaded(scaleform)) {
-    Wait(0);
+    await Delay(0);
 }
 
 BeginScaleformMovieMethod(scaleform, "SET_ICON");
@@ -40,7 +40,7 @@ EndScaleformMovieMethod();
 int scaleform = RequestScaleformMovie("instructional_buttons");
 while (!HasScaleformMovieLoaded(scaleform))
 {
-    Wait(0);
+    await Delay(0);
 }
 
 BeginScaleformMovieMethod(scaleform, "SET_ICON");

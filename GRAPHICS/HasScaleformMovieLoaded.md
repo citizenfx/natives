@@ -26,7 +26,7 @@ end
 ```js
 const scaleform = RequestScaleformMovie("instructional_buttons");
 while (!HasScaleformMovieLoaded(scaleform)) {
-    Wait(0);
+    await Delay(0);
 }
 ```
 
@@ -34,6 +34,6 @@ while (!HasScaleformMovieLoaded(scaleform)) {
 int scaleform = RequestScaleformMovie("instructional_buttons");
 while (!HasScaleformMovieLoaded(scaleform))
 {
-    Wait(0);
+    await Delay(0);
 }
 ```

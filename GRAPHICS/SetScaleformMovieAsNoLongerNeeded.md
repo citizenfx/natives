@@ -24,7 +24,7 @@ SetScaleformMovieAsNoLongerNeeded(scaleform)
 ```js
 const scaleform = RequestScaleformMovie("instructional_buttons");
 while (!HasScaleformMovieLoaded(scaleform)) {
-    Wait(0);
+    await Delay(0);
 }
 SetScaleformMovieAsNoLongerNeeded(scaleform);
 ```
@@ -33,7 +33,7 @@ SetScaleformMovieAsNoLongerNeeded(scaleform);
 int scaleform = RequestScaleformMovie("instructional_buttons");
 while (!HasScaleformMovieLoaded(scaleform))
 {
-    Wait(0);
+    await Delay(0);
 }
 SetScaleformMovieAsNoLongerNeeded(ref scaleform);
 ```
