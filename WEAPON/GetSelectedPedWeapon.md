@@ -8,8 +8,23 @@ ns: WEAPON
 Hash GET_SELECTED_PED_WEAPON(Ped ped);
 ```
 
+Gets the weapon hash of the ped's currently selected weapon.
+
 ## Parameters
-* **ped**: 
+* **ped**: The ped to get the selected weapon from.
 
 ## Return value
-Hash: The weapon hash of the currently selected weapon.
+The weapon hash of the ped's currently selected weapon.
+
+## Examples
+```lua
+local selectedWeapon = GetSelectedPedWeapon(PlayerPedId())
+```
+
+```js
+const selectedWeapon = GetSelectedPedWeapon(PlayerPedId());
+```
+
+```cs
+uint selectedWeapon = GetSelectedPedWeapon(PlayerPedId());
+```
