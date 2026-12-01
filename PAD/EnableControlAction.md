@@ -8,55 +8,37 @@ ns: PAD
 void ENABLE_CONTROL_ACTION(int padIndex, int control, BOOL enable);
 ```
 
-```
-control values and meaning: https://github.com/scripthookvdotnet/scripthookvdotnet/blob/47f8bb02a50e27d4bb982f43a78091feac59b21c/source/scripting_v3/GTA/Control.cs
-and  
-https://docs.fivem.net/docs/game-references/controls/
-0, 1 and 2 used in the scripts.  
-Control values from the decompiled scripts:   
-0,1,2,3,4,5,6,8,9,10,11,14,15,16,17,19,21,22,24,25,26,30,31,32,33,34,35,36,  
-37,44,46,47,59,60,65,68,69,70,71,72,73,74,75,76,79,80,81,82,86,95,98,99,100  
-,101,114,140,141,143,172,173,174,175,176,177,178,179,180,181,187,188,189,19  
-0,195,196,197,198,199,201,202,203,204,205,206,207,208,209,210,217,218,219,2  
-20,221,225,228,229,230,231,234,235,236,237,238,239,240,241,242,245,246,257,  
-261,262,263,264,286,287,288,289,337,338,339,340,341,342,343  
-INPUTGROUP_MOVE  
-INPUTGROUP_LOOK  
-INPUTGROUP_WHEEL  
-INPUTGROUP_CELLPHONE_NAVIGATE  
-INPUTGROUP_CELLPHONE_NAVIGATE_UD  
-INPUTGROUP_CELLPHONE_NAVIGATE_LR  
-INPUTGROUP_FRONTEND_DPAD_ALL  
-INPUTGROUP_FRONTEND_DPAD_UD  
-INPUTGROUP_FRONTEND_DPAD_LR  
-INPUTGROUP_FRONTEND_LSTICK_ALL  
-INPUTGROUP_FRONTEND_RSTICK_ALL  
-INPUTGROUP_FRONTEND_GENERIC_UD  
-INPUTGROUP_FRONTEND_GENERIC_LR  
-INPUTGROUP_FRONTEND_GENERIC_ALL  
-INPUTGROUP_FRONTEND_BUMPERS  
-INPUTGROUP_FRONTEND_TRIGGERS  
-INPUTGROUP_FRONTEND_STICKS  
-INPUTGROUP_SCRIPT_DPAD_ALL  
-INPUTGROUP_SCRIPT_DPAD_UD  
-INPUTGROUP_SCRIPT_DPAD_LR  
-INPUTGROUP_SCRIPT_LSTICK_ALL  
-INPUTGROUP_SCRIPT_RSTICK_ALL  
-INPUTGROUP_SCRIPT_BUMPERS  
-INPUTGROUP_SCRIPT_TRIGGERS  
-INPUTGROUP_WEAPON_WHEEL_CYCLE  
-INPUTGROUP_FLY  
-INPUTGROUP_SUB  
-INPUTGROUP_VEH_MOVE_ALL  
-INPUTGROUP_CURSOR  
-INPUTGROUP_CURSOR_SCROLL  
-INPUTGROUP_SNIPER_ZOOM_SECONDARY  
-INPUTGROUP_VEH_HYDRAULICS_CONTROL  
-Took those in IDA Pro.Not sure in which order they go  
-```
+Sets whether the specified control action is enabled for the given pad. Pass true to enable the control, or false to disable it. Like [`DISABLE_CONTROL_ACTION`](#_0xFE99B66D079CF6BC), this must be called every frame, as the game resets the control state each frame.
 
 ## Parameters
-* **padIndex**: 
-* **control**: 
-* **enable**: 
+* **padIndex**: The control system instance to use. See [`ENABLE_ALL_CONTROL_ACTIONS`](#_0xA5FFE9B05F199DE7).
+* **control**: The [control ID](https://docs.fivem.net/docs/game-references/controls/#controls) to enable or disable.
+* **enable**: True to enable the control, false to disable it.
 
+## Examples
+```lua
+CreateThread(function()
+    while true do
+        EnableControlAction(0, 24, true) -- enable INPUT_ATTACK
+        Wait(0)
+    end
+end)
+```
+
+```js
+setTick(() => {
+    EnableControlAction(0, 24, true); // enable INPUT_ATTACK
+});
+```
+
+```cs
+public Main()
+{
+    Tick += OnTick;
+}
+
+private async Task OnTick()
+{
+    EnableControlAction(0, 24, true); // enable INPUT_ATTACK
+}
+```
