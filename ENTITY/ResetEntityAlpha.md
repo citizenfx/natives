@@ -8,7 +8,23 @@ ns: ENTITY
 cs_type(Any) void RESET_ENTITY_ALPHA(Entity entity);
 ```
 
-## Parameters
-* **entity**: 
+Resets the entity's alpha back to fully opaque, undoing any transparency applied by [`SET_ENTITY_ALPHA`](#_0x44A0870B7E92D7C0).
 
-## Return value
+## Parameters
+* **entity**: The entity whose alpha should be reset.
+
+## Examples
+```lua
+local entity = PlayerPedId()
+ResetEntityAlpha(entity)
+```
+
+```js
+const entity = PlayerPedId();
+ResetEntityAlpha(entity);
+```
+
+```cs
+int entity = PlayerPedId();
+ResetEntityAlpha(entity);
+```
