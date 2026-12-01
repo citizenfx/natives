@@ -8,7 +8,11 @@ ns: TASK
 void TASK_PLAY_ANIM(Ped ped, char* animDictionary, char* animationName, float blendInSpeed, float blendOutSpeed, int duration, int flag, float playbackRate, BOOL lockX, BOOL lockY, BOOL lockZ);
 ```
 
-[Animations list](https://alexguirre.github.io/animations-list/)  
+Plays an animation task on the specified ped. The animation dictionary must be loaded first with [REQUEST_ANIM_DICT](#_0xD3BD40951412FEF6) and [HAS_ANIM_DICT_LOADED](#_0xD031A9162D01088C). Stop the animation with [STOP_ANIM_TASK](#_0x97FF36A1D40EA00A).
+
+[Animations list](https://alexguirre.github.io/animations-list/)
+
+### Animation flags
 
 ```c
 enum eScriptedAnimFlags
@@ -48,15 +52,46 @@ enum eScriptedAnimFlags
 ```
 
 ## Parameters
-* **ped**: The ped you want to play the animation
-* **animDictionary**: The animation dictionary
-* **animationName**: The animation name
-* **blendInSpeed**: The speed at which the animation blends in. Lower is slower and higher is faster, 1.0 is normal, 8.0 is basically instant
-* **blendOutSpeed**: The speed at which the animation blends out. Lower is slower and higher is faster, 1.0 is normal, 8.0 is basically instant
-* **duration**: The duration of the animation in milliseconds. -1 will play the animation until canceled
-* **flag**: The animation flags (see enum)
-* **playbackRate**: The playback rate (between 0.0 and 1.0)
-* **lockX**: 
-* **lockY**: 
-* **lockZ**: 
+* **ped**: The ped you want to play the animation.
+* **animDictionary**: The animation dictionary.
+* **animationName**: The animation name.
+* **blendInSpeed**: The speed at which the animation blends in. Lower is slower and higher is faster; 1.0 is normal and 8.0 is almost instant.
+* **blendOutSpeed**: The speed at which the animation blends out. Typically a negative value such as -8.0; values with a larger magnitude blend out faster.
+* **duration**: The duration of the animation in milliseconds. -1 plays the animation until it is stopped.
+* **flag**: The animation flags (see enum).
+* **playbackRate**: The playback rate of the animation.
+* **lockX**: Locks the ped's position on the X axis while the animation plays. Usually `false`.
+* **lockY**: Locks the ped's position on the Y axis while the animation plays. Usually `false`.
+* **lockZ**: Locks the ped's position on the Z axis while the animation plays. Usually `false`.
 
+## Examples
+```lua
+local dict = "mini@strip_club@pole_dance@pole_a_2_stage"
+local anim = "pole_a_2_stage"
+RequestAnimDict(dict)
+while not HasAnimDictLoaded(dict) do
+    Citizen.Wait(0)
+end
+TaskPlayAnim(PlayerPedId(), dict, anim, 8.0, -8.0, -1, 0, 0.0, false, false, false)
+```
+
+```js
+const dict = "mini@strip_club@pole_dance@pole_a_2_stage";
+const anim = "pole_a_2_stage";
+RequestAnimDict(dict);
+while (!HasAnimDictLoaded(dict)) {
+    await Delay(0);
+}
+TaskPlayAnim(PlayerPedId(), dict, anim, 8.0, -8.0, -1, 0, 0.0, false, false, false);
+```
+
+```cs
+string dict = "mini@strip_club@pole_dance@pole_a_2_stage";
+string anim = "pole_a_2_stage";
+RequestAnimDict(dict);
+while (!HasAnimDictLoaded(dict))
+{
+    await Delay(0);
+}
+TaskPlayAnim(PlayerPedId(), dict, anim, 8.0f, -8.0f, -1, 0, 0.0f, false, false, false);
+```
