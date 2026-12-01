@@ -8,21 +8,33 @@ ns: ENTITY
 BOOL IS_ENTITY_PLAYING_ANIM(Entity entity, char* animDict, char* animName, int taskFlag);
 ```
 
-See also [`IS_SCRIPTED_SCENARIO_PED_USING_CONDITIONAL_ANIM`](#_0x6EC47A344923E1ED)
+Checks whether the entity is currently playing the given animation from the given animation dictionary.
 
-```
-Taken from ENTITY::IS_ENTITY_PLAYING_ANIM(PLAYER::PLAYER_PED_ID(), "creatures@shark@move", "attack_player", 3)  
-p4 is always 3 in the scripts.  
-taskFlag:  
-2 - Check synchronized scene  
-```
+See also [`IS_SCRIPTED_SCENARIO_PED_USING_CONDITIONAL_ANIM`](#_0x6EC47A344923E1ED).
 
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
-* **entity**: 
-* **animDict**: 
-* **animName**: 
-* **taskFlag**: 
+* **entity**: The entity to check.
+* **animDict**: The animation dictionary name, e.g. `creatures@shark@move`.
+* **animName**: The animation name within the dictionary, e.g. `attack_player`.
+* **taskFlag**: The animation task flag to check. Most scripts pass `3`; `2` checks synchronized scene animations.
 
 ## Return value
+`true` if the entity is playing the animation, otherwise `false`.
+
+## Examples
+```lua
+local entity = PlayerPedId()
+local isPlaying = IsEntityPlayingAnim(entity, "creatures@shark@move", "attack_player", 3)
+```
+
+```js
+const entity = PlayerPedId();
+const isPlaying = IsEntityPlayingAnim(entity, "creatures@shark@move", "attack_player", 3);
+```
+
+```cs
+int entity = PlayerPedId();
+bool isPlaying = IsEntityPlayingAnim(entity, "creatures@shark@move", "attack_player", 3);
+```

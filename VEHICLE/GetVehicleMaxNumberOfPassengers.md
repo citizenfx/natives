@@ -8,8 +8,26 @@ ns: VEHICLE
 int GET_VEHICLE_MAX_NUMBER_OF_PASSENGERS(Vehicle vehicle);
 ```
 
+Gets the maximum number of passengers that can ride in the vehicle, not counting the driver.
 
 ## Parameters
-* **vehicle**: 
+* **vehicle**: The vehicle to check.
 
 ## Return value
+The number of passenger seats in the vehicle, excluding the driver.
+
+## Examples
+```lua
+local vehicle = GetVehiclePedIsIn(PlayerPedId())
+local maxPassengers = GetVehicleMaxNumberOfPassengers(vehicle)
+```
+
+```js
+const vehicle = GetVehiclePedIsIn(PlayerPedId());
+const maxPassengers = GetVehicleMaxNumberOfPassengers(vehicle);
+```
+
+```cs
+int vehicle = GetVehiclePedIsIn(PlayerPedId());
+int maxPassengers = GetVehicleMaxNumberOfPassengers(vehicle);
+```
