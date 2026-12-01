@@ -8,7 +8,9 @@ ns: SYSTEM
 float VDIST(float x1, float y1, float z1, float x2, float y2, float z2);
 ```
 
-Calculates the distance between two points in 3D space. For performance reasons, consider using direct mathematical calculations for distance, as they can be more efficient than calling this native function.
+Calculates the distance between two points in 3D space.
+
+> Note: Prefer composing the distance from built-in math functions (e.g. `Math.hypot(x2 - x1, y2 - y1, z2 - z1)` in JS).
 
 ```
 NativeDB Introduced: v323
@@ -36,6 +38,7 @@ local coordsPlayer = GetEntityCoords(playerPed, false)
 
 -- Calculate the distance between the player and the coordinates
 local distance = Vdist(coordsPlayer.x, coordsPlayer.y, coordsPlayer.z, coords.x, coords.y, coords.z)
+local distanceLua = math.sqrt((coordsPlayer.x - coords.x) ^ 2 + (coordsPlayer.y - coords.y) ^ 2 + (coordsPlayer.z - coords.z) ^ 2)
 
 if (distance < 10.0) then
     print("You are close to the coordinates")
@@ -56,6 +59,7 @@ const coordsPlayer = GetEntityCoords(playerPed, false);
 
 // Calculate the distance between the player and the coordinates
 const distance = Vdist(coordsPlayer[0], coordsPlayer[1], coordsPlayer[2], coords[0], coords[1], coords[2]);
+const distanceJs = Math.hypot(coordsPlayer[0] - coords[0], coordsPlayer[1] - coords[1], coordsPlayer[2] - coords[2]);
 
 if (distance < 10.0) {
     console.log("You are close to the coordinates");
@@ -65,6 +69,7 @@ if (distance < 10.0) {
 ```
 
 ```cs
+using System;
 using static CitizenFX.Core.Native.API;
 
 // Define a set of coordinates
@@ -78,6 +83,7 @@ Vector3 coordsPlayer = GetEntityCoords(playerPed, false);
 
 // Calculate the distance between the player and the coordinates
 float distance = Vdist(coordsPlayer.X, coordsPlayer.Y, coordsPlayer.Z, coords.X, coords.Y, coords.Z);
+float distanceCs = (float)Math.Sqrt((coordsPlayer.X - coords.X) * (coordsPlayer.X - coords.X) + (coordsPlayer.Y - coords.Y) * (coordsPlayer.Y - coords.Y) + (coordsPlayer.Z - coords.Z) * (coordsPlayer.Z - coords.Z));
 
 if (distance < 10.0f)
 {
