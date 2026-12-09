@@ -9,66 +9,100 @@ ns: VEHICLE
 void SET_VEHICLE_MOD(Vehicle vehicle, int modType, int modIndex, BOOL customTires);
 ```
 
-```c
-// eVehicleModType values modified to conform to script native reorganization (see 0x140D25327 in 1604).
-enum eVehicleModType
-{
-    VMT_SPOILER = 0,
-    VMT_BUMPER_F = 1,
-    VMT_BUMPER_R = 2,
-    VMT_SKIRT = 3,
-    VMT_EXHAUST = 4,
-    VMT_CHASSIS = 5,
-    VMT_GRILL = 6,
-    VMT_BONNET = 7,
-    VMT_WING_L = 8,
-    VMT_WING_R = 9,
-    VMT_ROOF = 10,
-    VMT_ENGINE = 11,
-    VMT_BRAKES = 12,
-    VMT_GEARBOX = 13,
-    VMT_HORN = 14,
-    VMT_SUSPENSION = 15,
-    VMT_ARMOUR = 16,
-    VMT_NITROUS = 17,
-    VMT_TURBO = 18,
-    VMT_SUBWOOFER = 19,
-    VMT_TYRE_SMOKE = 20,
-    VMT_HYDRAULICS = 21,
-    VMT_XENON_LIGHTS = 22,
-    VMT_WHEELS = 23,
-    VMT_WHEELS_REAR_OR_HYDRAULICS = 24,
-    VMT_PLTHOLDER = 25,
-    VMT_PLTVANITY = 26,
-    VMT_INTERIOR1 = 27,
-    VMT_INTERIOR2 = 28,
-    VMT_INTERIOR3 = 29,
-    VMT_INTERIOR4 = 30,
-    VMT_INTERIOR5 = 31,
-    VMT_SEATS = 32,
-    VMT_STEERING = 33,
-    VMT_KNOB = 34,
-    VMT_PLAQUE = 35,
-    VMT_ICE = 36,
-    VMT_TRUNK = 37,
-    VMT_HYDRO = 38,
-    VMT_ENGINEBAY1 = 39,
-    VMT_ENGINEBAY2 = 40,
-    VMT_ENGINEBAY3 = 41,
-    VMT_CHASSIS2 = 42,
-    VMT_CHASSIS3 = 43,
-    VMT_CHASSIS4 = 44,
-    VMT_CHASSIS5 = 45,
-    VMT_DOOR_L = 46,
-    VMT_DOOR_R = 47,
-    VMT_LIVERY_MOD = 48,
-    VMT_LIGHTBAR = 49,
-};
-```
+Applies a mod to a vehicle, replacing whatever mod is currently installed in the given `modType` slot. `modIndex` is a 0-based index into the list of mods available for that `modType`; use [`GET_NUM_VEHICLE_MODS`](#_0xE38E9162A2500646) to get the valid range, or pass `-1` to remove the mod. `customTires` only applies to wheel mods (`modType` 23 or 24).
+
+### modType values
+
+- `0`: Spoiler
+- `1`: Front bumper
+- `2`: Rear bumper
+- `3`: Side skirt
+- `4`: Exhaust
+- `5`: Chassis
+- `6`: Grille
+- `7`: Bonnet
+- `8`: Left wing
+- `9`: Right wing
+- `10`: Roof
+- `11`: Engine
+- `12`: Brakes
+- `13`: Gearbox
+- `14`: Horn
+- `15`: Suspension
+- `16`: Armour
+- `17`: Nitrous
+- `18`: Turbo
+- `19`: Subwoofer
+- `20`: Tyre smoke
+- `21`: Hydraulics
+- `22`: Xenon lights
+- `23`: Wheels
+- `24`: Rear wheels (or hydraulics)
+- `25`: Plate holder
+- `26`: Plate vanity
+- `27`: Interior 1
+- `28`: Interior 2
+- `29`: Interior 3
+- `30`: Interior 4
+- `31`: Interior 5
+- `32`: Seats
+- `33`: Steering wheel
+- `34`: Knob
+- `35`: Plaque
+- `36`: ICE
+- `37`: Trunk
+- `38`: Hydro
+- `39`: Engine bay 1
+- `40`: Engine bay 2
+- `41`: Engine bay 3
+- `42`: Chassis 2
+- `43`: Chassis 3
+- `44`: Chassis 4
+- `45`: Chassis 5
+- `46`: Left door
+- `47`: Right door
+- `48`: Livery
+- `49`: Lightbar
 
 ## Parameters
 
-* **vehicle**:
-* **modType**:
-* **modIndex**:
-* **customTires**:
+* **vehicle**: The vehicle to modify.
+* **modType**: The mod slot to change (see the `modType` values above).
+* **modIndex**: The 0-based index of the mod to install, or `-1` to remove the mod. Valid values range from `0` to `GET_NUM_VEHICLE_MODS(vehicle, modType) - 1`.
+* **customTires**: Whether to use custom tires. Only relevant for wheel mods (`modType` 23 or 24); pass `false` otherwise.
+
+## Examples
+
+```lua
+local vehicle = GetPlayersLastVehicle()
+local modType = 0 -- spoiler
+local numMods = GetNumVehicleMods(vehicle, modType)
+
+if numMods > 0 then
+    -- Install the last available spoiler mod
+    SetVehicleMod(vehicle, modType, numMods - 1, false)
+end
+```
+
+```js
+const vehicle = GetPlayersLastVehicle();
+const modType = 0; // spoiler
+const numMods = GetNumVehicleMods(vehicle, modType);
+
+if (numMods > 0) {
+    // Install the last available spoiler mod
+    SetVehicleMod(vehicle, modType, numMods - 1, false);
+}
+```
+
+```cs
+int vehicle = GetPlayersLastVehicle();
+int modType = 0; // spoiler
+int numMods = GetNumVehicleMods(vehicle, modType);
+
+if (numMods > 0)
+{
+    // Install the last available spoiler mod
+    SetVehicleMod(vehicle, modType, numMods - 1, false);
+}
+```
