@@ -30,8 +30,6 @@ if (IsScreenFadedIn()) {
 ```
 
 ```cs
-using static CitizenFX.Core.Native.API;
-
 if (IsScreenFadedIn())
 {
     Debug.WriteLine("The screen is fully faded in");

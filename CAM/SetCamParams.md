@@ -45,8 +45,6 @@ SetCamParams(cam, -1660.919, -710.7487, 28.88381, -7.50235, 0.059666, -111.7328,
 ```
 
 ```cs
-using static CitizenFX.Core.Native.API;
-
 // This recreates the heli camera transition from finale_heist2a.c
 int cam = CreateCameraWithParams("DEFAULT_SCRIPTED_CAMERA", -1659.574f, -707.8544f, 29.23778f, -7.422939f, 0.059666f, -117.3886f, 43.0557f, false, 2);
 SetCamActive(cam, true);

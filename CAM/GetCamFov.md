@@ -34,8 +34,6 @@ console.log(`Camera FOV: ${fov}`);
 ```
 
 ```cs
-using static CitizenFX.Core.Native.API;
-
 int cam = CreateCam("DEFAULT_SCRIPTED_CAMERA", true);
 float fov = GetCamFov(cam);
 Debug.WriteLine($"Camera FOV: {fov}");

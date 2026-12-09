@@ -28,8 +28,6 @@ console.log(`Gameplay camera position: x: ${camCoord.x}, y: ${camCoord.y}, z: ${
 ```
 
 ```cs
-using static CitizenFX.Core.Native.API;
-
 Vector3 camCoord = GetGameplayCamCoord();
 Debug.WriteLine($"Gameplay camera position: x: {camCoord.X}, y: {camCoord.Y}, z: {camCoord.Z}");
 ```

@@ -28,8 +28,6 @@ console.log(`Gameplay camera FOV: ${fov}`);
 ```
 
 ```cs
-using static CitizenFX.Core.Native.API;
-
 float fov = GetGameplayCamFov();
 Debug.WriteLine($"Gameplay camera FOV: {fov}");
 ```

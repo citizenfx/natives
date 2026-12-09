@@ -28,8 +28,6 @@ console.log(`Relative camera heading: ${relativeHeading}`);
 ```
 
 ```cs
-using static CitizenFX.Core.Native.API;
-
 float relativeHeading = GetGameplayCamRelativeHeading();
 Debug.WriteLine($"Relative camera heading: {relativeHeading}");
 ```
