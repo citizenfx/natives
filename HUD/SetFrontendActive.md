@@ -9,6 +9,32 @@ ns: HUD
 void SET_FRONTEND_ACTIVE(BOOL active);
 ```
 
+Sets whether the frontend (pause menu) is active. Passing `false` closes the pause menu. To open the pause menu, use [ACTIVATE_FRONTEND_MENU](#_0xEF01D36B9C9D0C7B) instead.
+
 ## Parameters
 
-* **active**:
+* **active**: Whether the frontend should be active. `true` shows it, `false` closes it.
+
+## Examples
+
+```lua
+-- Close the pause menu if it is currently open
+if IsPauseMenuActive() then
+    SetFrontendActive(false)
+end
+```
+
+```js
+// Close the pause menu if it is currently open
+if (IsPauseMenuActive()) {
+    SetFrontendActive(false);
+}
+```
+
+```cs
+// Close the pause menu if it is currently open
+if (IsPauseMenuActive())
+{
+    SetFrontendActive(false);
+}
+```

@@ -9,16 +9,39 @@ ns: GRAPHICS
 void REQUEST_STREAMED_TEXTURE_DICT(char* textureDict, BOOL p1);
 ```
 
-```
-This function can requests texture dictonaries from following RPFs:
-scaleform_generic.rpf
-scaleform_minigames.rpf
-scaleform_minimap.rpf
-scaleform_web.rpf
-last param isnt a toggle
-```
+Requests the named texture dictionary to be streamed in. Pair with [HAS_STREAMED_TEXTURE_DICT_LOADED](#_0x0145F696AAAAD2E4) to wait until it is available, and release it with [SET_STREAMED_TEXTURE_DICT_AS_NO_LONGER_NEEDED](#_0xBE2CACCF5A8AA805) when finished.
 
 ## Parameters
 
-* **textureDict**:
-* **p1**:
+* **textureDict**: The name of the texture dictionary to load, without its file extension.
+* **p1**: Purpose unknown. Typically `false`.
+
+## Examples
+
+```lua
+RequestStreamedTextureDict("CommonMenu", false)
+while not HasStreamedTextureDictLoaded("CommonMenu") do
+    Wait(0)
+end
+-- Use the texture dictionary...
+SetStreamedTextureDictAsNoLongerNeeded("CommonMenu")
+```
+
+```js
+RequestStreamedTextureDict("CommonMenu", false);
+while (!HasStreamedTextureDictLoaded("CommonMenu")) {
+    await Delay(0);
+}
+// Use the texture dictionary...
+SetStreamedTextureDictAsNoLongerNeeded("CommonMenu");
+```
+
+```cs
+RequestStreamedTextureDict("CommonMenu", false);
+while (!HasStreamedTextureDictLoaded("CommonMenu"))
+{
+    await BaseScript.Delay(0);
+}
+// Use the texture dictionary...
+SetStreamedTextureDictAsNoLongerNeeded("CommonMenu");
+```

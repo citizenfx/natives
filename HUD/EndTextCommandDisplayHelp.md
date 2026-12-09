@@ -10,6 +10,8 @@ aliases: ["_DISPLAY_HELP_TEXT_FROM_STRING_LABEL"]
 void END_TEXT_COMMAND_DISPLAY_HELP(int shape, BOOL loop, BOOL beep, int duration);
 ```
 
+Renders the help text accumulated by [BEGIN_TEXT_COMMAND_DISPLAY_HELP](#_0x8509B634FBE7DA11) and any `ADD_TEXT_COMPONENT_*` calls, showing it in the top-left help text area or as a floating help box depending on `shape`.
+
 ## Parameters
 
 * **shape**: 0 for a normal rectangle shape, 1 and 2 has rounded edges, and can be used for floating help text hud component `FLOATING_HELP_TEXT_1` and `FLOATING_HELP_TEXT_2`. Use 1 for `FLOATING_HELP_TEXT_1` and 2 for `FLOATING_HELP_TEXT_2`, otherwise the help text will be reset to a normal help text on the top left corner on your screen.
@@ -32,4 +34,34 @@ SetFloatingHelpTextWorldPosition(0, vector3(100, 100, 100))
 SetFloatingHelpTextStyle(0, true, 2, -1, 3, 0)
 BeginTextCommandDisplayHelp('FloatingHelpText')
 EndTextCommandDisplayHelp(1, false, false, -1)
+```
+
+```js
+// Help texts support text formatting, check out https://docs.fivem.net/docs/game-references/text-formatting/
+AddTextEntry('HelpMsg', 'Press ~INPUT_CONTEXT~ to do something.');
+
+BeginTextCommandDisplayHelp('HelpMsg');
+EndTextCommandDisplayHelp(0, false, true, -1);
+
+// Shows a floating help text which uses FLOATING_HELP_TEXT_1 hud component.
+AddTextEntry('FloatingHelpText', 'Press E to show respect.');
+SetFloatingHelpTextWorldPosition(0, 100.0, 100.0, 100.0);
+SetFloatingHelpTextStyle(0, true, 2, -1, 3, 0);
+BeginTextCommandDisplayHelp('FloatingHelpText');
+EndTextCommandDisplayHelp(1, false, false, -1);
+```
+
+```cs
+// Help texts support text formatting, check out https://docs.fivem.net/docs/game-references/text-formatting/
+AddTextEntry("HelpMsg", "Press ~INPUT_CONTEXT~ to do something.");
+
+BeginTextCommandDisplayHelp("HelpMsg");
+EndTextCommandDisplayHelp(0, false, true, -1);
+
+// Shows a floating help text which uses FLOATING_HELP_TEXT_1 hud component.
+AddTextEntry("FloatingHelpText", "Press E to show respect.");
+SetFloatingHelpTextWorldPosition(0, 100f, 100f, 100f);
+SetFloatingHelpTextStyle(0, 1, 2, -1, 3, 0);
+BeginTextCommandDisplayHelp("FloatingHelpText");
+EndTextCommandDisplayHelp(1, false, false, -1);
 ```
