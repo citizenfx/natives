@@ -10,9 +10,7 @@ aliases: ["_DRAW_TEXT"]
 void END_TEXT_COMMAND_DISPLAY_TEXT(float x, float y);
 ```
 
-```
-After applying the properties to the text (See UI::SET_TEXT_), this will draw the text in the applied position. Also 0.0f < x, y < 1.0f, percentage of the axis.  
-```
+Draws the text accumulated since the matching [BEGIN_TEXT_COMMAND_DISPLAY_TEXT](#_0x25FBB336DF1804CB) call. `x` and `y` are the screen position as fractions of the screen width and height, from `0.0` to `1.0`; `0.0, 0.0` is the top-left corner and `1.0, 1.0` is the bottom-right. The text renders for the current frame only, so call this every frame to keep it visible.
 
 ```
 NativeDB Added Parameter 3: int p2
@@ -20,5 +18,44 @@ NativeDB Added Parameter 3: int p2
 
 ## Parameters
 
-* **x**:
-* **y**:
+* **x**: Horizontal position, from `0.0` (left edge) to `1.0` (right edge).
+* **y**: Vertical position, from `0.0` (top edge) to `1.0` (bottom edge).
+
+## Examples
+
+```lua
+CreateThread(function()
+    while true do
+        SetTextScale(0.0, 0.5)
+        SetTextFont(0)
+        SetTextColour(255, 255, 255, 255)
+        BeginTextCommandDisplayText("STRING")
+        AddTextComponentSubstringPlayerName("Hello world")
+        EndTextCommandDisplayText(0.5, 0.5)
+        Wait(0)
+    end
+end)
+```
+
+```js
+setTick(() => {
+    SetTextScale(0.0, 0.5);
+    SetTextFont(0);
+    SetTextColour(255, 255, 255, 255);
+    BeginTextCommandDisplayText("STRING");
+    AddTextComponentSubstringPlayerName("Hello world");
+    EndTextCommandDisplayText(0.5, 0.5);
+});
+```
+
+```cs
+Tick += (sender, e) =>
+{
+    SetTextScale(0.0f, 0.5f);
+    SetTextFont(0);
+    SetTextColour(255, 255, 255, 255);
+    BeginTextCommandDisplayText("STRING");
+    AddTextComponentSubstringPlayerName("Hello world");
+    EndTextCommandDisplayText(0.5f, 0.5f);
+};
+```
