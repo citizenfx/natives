@@ -9,7 +9,29 @@ ns: NETWORK
 void NETWORK_SET_IN_SPECTATOR_MODE(BOOL toggle, Ped playerPed);
 ```
 
+Puts the local player into spectator mode, or takes them out of it. While spectating, the player's camera follows the specified ped.
+
 ## Parameters
 
-* **toggle**:
-* **playerPed**:
+* **toggle**: Whether to enter (`true`) or leave (`false`) spectator mode.
+* **playerPed**: The ped to spectate.
+
+## Examples
+
+```lua
+NetworkSetInSpectatorMode(true, targetPed)
+-- camera now follows targetPed
+NetworkSetInSpectatorMode(false, targetPed)
+```
+
+```js
+NetworkSetInSpectatorMode(true, targetPed);
+// camera now follows targetPed
+NetworkSetInSpectatorMode(false, targetPed);
+```
+
+```cs
+NetworkSetInSpectatorMode(true, targetPed);
+// camera now follows targetPed
+NetworkSetInSpectatorMode(false, targetPed);
+```
