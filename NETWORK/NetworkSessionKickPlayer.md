@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SESSION_KICK_PLAYER
 
 ```c
@@ -13,5 +14,5 @@ Only works as host.
 ```
 
 ## Parameters
-* **player**: 
 
+* **player**:

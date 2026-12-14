@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_WORLD_POSITION_OF_ENTITY_BONE
 
 ```c
@@ -13,7 +14,8 @@ Returns the coordinates of an entity-bone.
 ```
 
 ## Parameters
-* **entity**: 
-* **boneIndex**: 
+
+* **entity**:
+* **boneIndex**:
 
 ## Return value

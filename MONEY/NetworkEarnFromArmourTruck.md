@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xF514621E8EA463D0"]
 ---
+
 ## _NETWORK_EARN_FROM_ARMOUR_TRUCK
 
 ```c
@@ -15,5 +16,5 @@ Most likely NETWORK_EARN_FROM_ROB***
 ```
 
 ## Parameters
-* **amount**: 
 
+* **amount**:

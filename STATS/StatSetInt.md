@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_SET_INT
 
 ```c
@@ -9,13 +10,15 @@ BOOL STAT_SET_INT(Hash statName, int value, BOOL save);
 ```
 
 ## Parameters
-* **statName**: 
-* **value**: 
-* **save**: 
+
+* **statName**:
+* **value**:
+* **save**:
 
 ## Return value
 
 ## Examples
+
 ```lua
 StatSetInt(`MPPLY_KILLS_PLAYERS`, 1337, true)
 StatSetInt(`MP0_SHOOTING_ABILITY`, 100, true)

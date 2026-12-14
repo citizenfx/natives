@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## CREATE_PICKUP_ROTATE
 
 ```c
@@ -16,17 +17,18 @@ flags:
 ```
 
 ## Parameters
-* **pickupHash**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
-* **flag**: 
-* **amount**: 
-* **p9**: 
-* **p10**: 
-* **modelHash**: 
+
+* **pickupHash**:
+* **posX**:
+* **posY**:
+* **posZ**:
+* **rotX**:
+* **rotY**:
+* **rotZ**:
+* **flag**:
+* **amount**:
+* **p9**:
+* **p10**:
+* **modelHash**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x6F44CBF56D79FAC0"]
 ---
+
 ## GET_COMMERCE_ITEM_CAT
 
 ```c
@@ -14,7 +15,8 @@ index2 is unused
 ```
 
 ## Parameters
-* **index**: 
-* **index2**: 
+
+* **index**:
+* **index2**:
 
 ## Return value

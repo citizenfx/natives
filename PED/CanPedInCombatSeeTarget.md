@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CAN_PED_IN_COMBAT_SEE_TARGET
 
 ```c
@@ -8,9 +9,9 @@ ns: PED
 BOOL CAN_PED_IN_COMBAT_SEE_TARGET(Ped ped, Ped target);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **target**: 
+
+* **ped**:
+* **target**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PLAY_SYNCHRONIZED_AUDIO_EVENT
 
 ```c
@@ -8,8 +9,8 @@ ns: AUDIO
 BOOL PLAY_SYNCHRONIZED_AUDIO_EVENT(int sceneId);
 ```
 
-
 ## Parameters
+
 * **sceneId**:
 
 ## Return value

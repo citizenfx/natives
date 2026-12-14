@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_HANGAR_STAFF_CHARGES
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:
 * **p2**:

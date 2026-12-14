@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["_GET_PED_HEAD_BLEND_DATA"]
 ---
+
 ## GET_PED_HEAD_BLEND_DATA
 
 ```c
@@ -21,7 +22,8 @@ typedef struct
 ```
 
 ## Parameters
-* **ped**: 
-* **headBlendData**: 
+
+* **ped**:
+* **headBlendData**:
 
 ## Return value

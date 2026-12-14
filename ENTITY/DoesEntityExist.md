@@ -13,7 +13,7 @@ Checks whether an entity exists in the game world.
 
 ## Parameters
 
-- **entity**: The entity to check if it exists.
+* **entity**: The entity to check if it exists.
 
 ## Return value
 

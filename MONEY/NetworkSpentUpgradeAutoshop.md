@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xDD829AA198FDC46C"]
 ---
+
 ## _NETWORK_SPENT_UPGRADE_AUTOSHOP
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

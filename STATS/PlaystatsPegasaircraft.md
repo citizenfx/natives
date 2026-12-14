@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_PEGASAIRCRAFT
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **modelHash**:

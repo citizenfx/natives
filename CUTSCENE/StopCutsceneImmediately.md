@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## STOP_CUTSCENE_IMMEDIATELY
 
 ```c

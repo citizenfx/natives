@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_PROP_TEXTURE_INDEX
 
 ```c
@@ -9,6 +10,7 @@ int GET_PED_PROP_TEXTURE_INDEX(Ped ped, int componentId);
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **componentId**: The component id to get the prop texture index from. Refer to [SET_PED_COMPONENT_VARIATION](#_0x262B14F48D29DE80).
 

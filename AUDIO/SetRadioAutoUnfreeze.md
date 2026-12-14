@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_RADIO_AUTO_UNFREEZE
 
 ```c
@@ -8,7 +9,6 @@ ns: AUDIO
 void SET_RADIO_AUTO_UNFREEZE(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: if true the radio will automatically unfreeze as soon as the player gets in a vehicle
 
+* **toggle**: if true the radio will automatically unfreeze as soon as the player gets in a vehicle

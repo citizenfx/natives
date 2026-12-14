@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x0D6CA79EEEBD8CA3"]
 ---
+
 ## GET_STATUS_OF_TAKE_HIGH_QUALITY_PHOTO
 
 ```c

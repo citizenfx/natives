@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## GET_ROPE_VERTEX_COORD
 
 ```c
@@ -8,9 +9,9 @@ ns: PHYSICS
 Vector3 GET_ROPE_VERTEX_COORD(int ropeId, int vertex);
 ```
 
-
 ## Parameters
-* **ropeId**: 
-* **vertex**: 
+
+* **ropeId**:
+* **vertex**:
 
 ## Return value

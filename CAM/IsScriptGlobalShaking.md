@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xC912AF078AF19212"]
 ---
+
 ## IS_SCRIPT_GLOBAL_SHAKING
 
 ```c
@@ -16,17 +17,21 @@ NativeDB Introduced: v323
 ```
 
 ## Return value
+
 Returns `true` if a scripted global camera shake is currently in effect, otherwise `false`.
 
 ## Examples
+
 ```lua
 -- Print whether a global camera shake is currently active
 print(IsScriptGlobalShaking())
 ```
+
 ```js
 // Print whether a global camera shake is currently active
 console.log(IsScriptGlobalShaking());
 ```
+
 ```cs
 using static CitizenFX.Core.Native.API;
 

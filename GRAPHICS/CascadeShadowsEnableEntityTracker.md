@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_FAR_SHADOWS_SUPPRESSED"]
 ---
+
 ## CASCADE_SHADOWS_ENABLE_ENTITY_TRACKER
 
 ```c
@@ -15,5 +16,5 @@ When OFF, they draw from a further distance.
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

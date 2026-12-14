@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SCENARIO_PEDS_SPAWN_IN_SPHERE_AREA
 
 ```c
@@ -8,11 +9,10 @@ ns: PED
 void SET_SCENARIO_PEDS_SPAWN_IN_SPHERE_AREA(float x, float y, float z, float range, int p4);
 ```
 
-
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **range**: 
-* **p4**: 
 
+* **x**:
+* **y**:
+* **z**:
+* **range**:
+* **p4**:

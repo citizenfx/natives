@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x0BBB9A7A8FFE931B"]
 ---
+
 ## SET_PLANE_SECTION_DAMAGE_SCALE
 
 ```c
@@ -35,9 +36,11 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**: Plane to which the damage scale adjustment will be applied.
 * **damageSection**: Specific section of the plane, as defined in the `ePlaneDamageSection` enum, where the damage scale will be adjusted.
 * **damageScale**: A float value representing the scale of damage to be applied to the specified section.
 
 ## Return value
+
 This native does not return any value.

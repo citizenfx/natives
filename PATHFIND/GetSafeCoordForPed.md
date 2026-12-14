@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_SAFE_COORD_FOR_PED
 
 ```c
@@ -26,6 +27,7 @@ enum eSafePositionFlags {
 ```
 
 ## Parameters
+
 * **x**: The X coordinate of the point to check.
 * **y**: The Y coordinate of the point to check.
 * **z**: The Z coordinate of the point to check.
@@ -34,4 +36,5 @@ enum eSafePositionFlags {
 * **flags**: The search flags.
 
 ## Return value
+
 Returns true if a safe coord was found and false otherwise.

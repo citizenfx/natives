@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## LOWER_CONVERTIBLE_ROOF
 
 ```c
@@ -17,10 +18,12 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **vehicle**: The convertible vehicle whose roof you want to lower.
 * **instantlyLower**: A boolean value indicating whether the roof should be lowered instantly without transitioning through the animation. Set to `false` to lower the roof with the animation or `true` to lower it instantly.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 if not IsVehicleAConvertible(vehicle, false) then return end

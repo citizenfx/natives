@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_RADAR_AS_INTERIOR_THIS_FRAME
 
 ```c
@@ -14,9 +15,9 @@ Not for every interior zoom > 0 available.
 ```
 
 ## Parameters
-* **interior**: 
-* **x**: 
-* **y**: 
-* **heading**: 
-* **zoom**: 
 
+* **interior**:
+* **x**:
+* **y**:
+* **heading**:
+* **zoom**:

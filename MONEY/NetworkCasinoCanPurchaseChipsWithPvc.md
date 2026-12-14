@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_CASINO_CAN_PURCHASE_CHIPS_WITH_PVC
 
 ```c
@@ -14,4 +15,3 @@ NETWORK_C*
 ```
 NativeDB Introduced: v1734
 ```
-

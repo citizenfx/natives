@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_INHERIT_ROLL_VEHICLE
 
 ```c
@@ -16,6 +17,6 @@ In the exile1 script.
 ```
 
 ## Parameters
-* **cam**: 
-* **p1**: 
 
+* **cam**:
+* **p1**:

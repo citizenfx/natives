@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_DLC_WEAPON_DATA
 
 ```c
@@ -34,7 +35,8 @@ char upperCaseNameLabel[64];
 ```
 
 ## Parameters
-* **dlcWeaponIndex**: 
-* **outData**: 
+
+* **dlcWeaponIndex**:
+* **outData**:
 
 ## Return value

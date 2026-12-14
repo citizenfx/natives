@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS
 
 ```c
@@ -16,9 +17,10 @@ z = up/down
 ```
 
 ## Parameters
-* **entity**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
+
+* **entity**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
 
 ## Return value

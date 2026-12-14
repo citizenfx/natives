@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _IS_PLAYLIST_UNK
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **tvChannel**:
 * **p1**:

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_WHEEL_TYPE
 
 ```c
@@ -33,7 +34,9 @@ enum eVehicleWheelType
 ```
 
 ## Parameters
+
 * **vehicle**:
 
 ## Return value
+
 Returns an eVehicleWheelType integer value.

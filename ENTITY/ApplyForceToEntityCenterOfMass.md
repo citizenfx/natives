@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## APPLY_FORCE_TO_ENTITY_CENTER_OF_MASS
 
 ```c
@@ -11,6 +12,7 @@ void APPLY_FORCE_TO_ENTITY_CENTER_OF_MASS(Entity entity, int forceType, float x,
 Apply a force to an entities center of mass.
 
 ## Parameters
+
 * **entity**: The entity handle
 * **forceType**: The force type, see [`APPLY_FORCE_TO_ENTITY`](#_0xC5F68BE9613E2D18)
 * **x**: The x component of the force to apply

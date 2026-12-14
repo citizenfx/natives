@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _0x5BBCF35BF6E456F7
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **toggle**:

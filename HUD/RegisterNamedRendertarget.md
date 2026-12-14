@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## REGISTER_NAMED_RENDERTARGET
 
 ```c
@@ -8,9 +9,9 @@ ns: HUD
 BOOL REGISTER_NAMED_RENDERTARGET(char* name, BOOL p1);
 ```
 
-
 ## Parameters
-* **name**: 
-* **p1**: 
+
+* **name**:
+* **p1**:
 
 ## Return value

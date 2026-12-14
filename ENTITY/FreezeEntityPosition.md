@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## FREEZE_ENTITY_POSITION
 
 ```c
@@ -11,6 +12,7 @@ void FREEZE_ENTITY_POSITION(Entity entity, BOOL toggle);
 Freezes or unfreezes an entity preventing its coordinates to change by the player if set to `true`. You can still change the entity position using [`SET_ENTITY_COORDS`](#_0x06843DA7060A026B).
 
 ## Parameters
+
 * **entity**: The entity to freeze/unfreeze.
 * **toggle**: Freeze or unfreeze entity.
 
@@ -20,7 +22,7 @@ Freezes or unfreezes an entity preventing its coordinates to change by the playe
 -- Freeze the local player.
 
 -- Retrieve the player ped
-local playerPed = PlayerPedId() 
+local playerPed = PlayerPedId()
 
 -- Freeze the ped
 FreezeEntityPosition(playerPed, true)

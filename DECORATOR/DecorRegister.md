@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_REGISTER
 
 ```c
@@ -20,6 +21,6 @@ enum eDecorType
 ```
 
 ## Parameters
-* **propertyName**: 
-* **type**: 
 
+* **propertyName**:
+* **type**:

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_REDUCE_DRIFT_VEHICLE_SUSPENSION
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **enable**:

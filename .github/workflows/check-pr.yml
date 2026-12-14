@@ -12,7 +12,7 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/checkout@v2
-        with: 
+        with:
           path: './'
           fetch-depth: 0
       - uses: actions/setup-node@v2

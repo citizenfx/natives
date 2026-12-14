@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_BEACH_PARTY_GENERIC
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **p0**:

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xA5EAFE473E45C442"]
 ---
+
 ## NETWORK_ADD_PED_TO_SYNCHRONISED_SCENE_WITH_IK
 
 ```c
@@ -17,6 +18,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **ped**: Index of the ped to add to the scene.
 * **netSceneID**: Network scene ID returned by [`NETWORK_CREATE_SYNCHRONISED_SCENE`](#_0x7CD6BC4C2BBDD526).
 * **animDict**: Which anim dictionary to use on this ped.

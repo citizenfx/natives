@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_GANGOPS_JOBS_PREP_PARTICIPATION
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **amount**:

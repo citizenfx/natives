@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IGNORE_NEXT_RESTART
 
 ```c
@@ -8,7 +9,6 @@ ns: MISC
 void IGNORE_NEXT_RESTART(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

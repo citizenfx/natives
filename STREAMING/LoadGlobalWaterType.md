@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## _LOAD_GLOBAL_WATER_TYPE
 
 ```c
@@ -16,4 +17,5 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **waterType**:

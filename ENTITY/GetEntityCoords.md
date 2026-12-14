@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_COORDS
 
 ```c
@@ -11,6 +12,7 @@ Vector3 GET_ENTITY_COORDS(Entity entity, BOOL alive);
 Gets the current coordinates (world position) for a specified entity.
 
 ## Parameters
+
 * **entity**: The entity to get the coordinates from.
 * **alive**: Unused by the game, potentially used by debug builds of GTA in order to assert whether or not an entity was alive.
 

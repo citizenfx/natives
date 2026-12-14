@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x8BDC7BFC57A81E76","_GET_GROUND_Z_COORD_WITH_OFFSETS"]
 ---
+
 ## GET_GROUND_Z_AND_NORMAL_FOR_3D_COORD
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **x**: X-coordinate of the point to check.
 * **y**: Y-coordinate of the point to check.
 * **z**: Z-coordinate of the point to check.
@@ -23,9 +25,11 @@ NativeDB Introduced: v323
 * **normal**: A pointer to a Vector3 structure where the surface normal at the ground point will be stored.
 
 ## Return value
+
 Returns `true` if ground is found below the given coordinates and the surface normal could be determined, otherwise `false`.
 
 ## Examples
+
 ```lua
 local x, y, z = 100.0, -200.0, 50.0
 local success, groundZ, normal = GetGroundZAndNormalFor_3dCoord(x, y, z)

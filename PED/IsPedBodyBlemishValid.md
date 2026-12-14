@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x09E7ECA981D9B210"]
 ---
+
 ## _IS_PED_BODY_BLEMISH_VALID
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **colorID**:

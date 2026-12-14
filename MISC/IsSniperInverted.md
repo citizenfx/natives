@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_SNIPER_INVERTED
 
 ```c

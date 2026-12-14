@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_DISTANCE_BETWEEN_COORDS
 
 ```c
@@ -13,6 +14,7 @@ If useZ is false, only the 2D plane (X-Y) will be considered for calculating the
 Consider using this faster native instead: SYSTEM::VDIST - DVIST always takes in consideration the 3D coordinates.
 
 ## Parameters
+
 * **x1**: The X coordinate of the first point.
 * **y1**: The Y coordinate of the first point.
 * **z1**: The Z coordinate of the first point.
@@ -22,9 +24,11 @@ Consider using this faster native instead: SYSTEM::VDIST - DVIST always takes in
 * **useZ**: Whether or not to use the Z coordinate.
 
 ## Return value
+
 The distance between the passed points in units.
 
 ## Examples
+
 ```lua
 local dist = GetDistanceBetweenCoords(0.0, 0.0, 0.0, 5.0, 5.0, 5.0, true)
 
@@ -35,6 +39,7 @@ local secondVec = vector3(5.0, 5.0, 5.0)
 local dist = #(firstVec - secondVec) -- Use Z
 local dist = #(firstVec.xy - secondVec.xy) -- Do not use Z
 ```
+
 ```cs
 float dist = GetDistanceBetweenCoords(0f, 0f, 0f, 5f, 5f, 5f, true)
 

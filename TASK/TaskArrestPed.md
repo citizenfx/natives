@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_ARREST_PED
 
 ```c
@@ -20,6 +21,6 @@ Looks like only the player can be arrested this way. Peds react and try to arres
 ```
 
 ## Parameters
-* **ped**: 
-* **target**: 
 
+* **ped**:
+* **target**:

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_CHECKPOINT_ICON_RGBA"]
 ---
+
 ## SET_CHECKPOINT_RGBA2
 
 ```c
@@ -14,9 +15,9 @@ Sets the checkpoint icon color.
 ```
 
 ## Parameters
-* **checkpoint**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
 
+* **checkpoint**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

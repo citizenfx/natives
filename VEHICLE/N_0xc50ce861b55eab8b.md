@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _0xC50CE861B55EAB8B
 
 ```c
@@ -13,6 +14,6 @@ SET_VEHICLE_LI*
 ```
 
 ## Parameters
-* **vehicle**: 
-* **p1**: 
 
+* **vehicle**:
+* **p1**:

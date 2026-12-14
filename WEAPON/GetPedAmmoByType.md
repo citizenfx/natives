@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_PED_AMMO_BY_TYPE
 
 ```c
@@ -9,7 +10,8 @@ int GET_PED_AMMO_BY_TYPE(Ped ped, cs_type(Any) Hash ammoType);
 ```
 
 ## Parameters
-* **ped**: 
-* **ammoType**: 
+
+* **ped**:
+* **ammoType**:
 
 ## Return value

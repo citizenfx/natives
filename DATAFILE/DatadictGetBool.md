@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_OBJECT_VALUE_GET_BOOLEAN"]
 ---
+
 ## DATADICT_GET_BOOL
 
 ```c
@@ -9,9 +10,9 @@ aliases: ["_OBJECT_VALUE_GET_BOOLEAN"]
 BOOL DATADICT_GET_BOOL(Any* objectData, char* key);
 ```
 
-
 ## Parameters
-* **objectData**: 
-* **key**: 
+
+* **objectData**:
+* **key**:
 
 ## Return value

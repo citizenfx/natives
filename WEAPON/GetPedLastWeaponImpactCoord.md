@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_PED_LAST_WEAPON_IMPACT_COORD
 
 ```c
@@ -15,7 +16,8 @@ The return will determine whether there was a coord found or not.
 ```
 
 ## Parameters
-* **ped**: 
-* **coords**: 
+
+* **ped**:
+* **coords**:
 
 ## Return value

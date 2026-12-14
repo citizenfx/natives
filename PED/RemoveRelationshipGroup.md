@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REMOVE_RELATIONSHIP_GROUP
 
 ```c
@@ -8,7 +9,6 @@ ns: PED
 void REMOVE_RELATIONSHIP_GROUP(Hash groupHash);
 ```
 
-
 ## Parameters
-* **groupHash**: 
 
+* **groupHash**:

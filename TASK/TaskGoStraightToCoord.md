@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GO_STRAIGHT_TO_COORD
 
 ```c
@@ -9,6 +10,7 @@ void TASK_GO_STRAIGHT_TO_COORD(Ped ped, float x, float y, float z, float speed, 
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **x**: The x coordinate.
 * **y**: The y coordinate.

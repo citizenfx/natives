@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _GET_NUM_HAIR_COLORS
 
 ```c

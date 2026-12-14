@@ -2,6 +2,7 @@
 ns: DLC
 aliases: ["0xD7C10C4A637992C9","_LOAD_SP_DLC_MAPS"]
 ---
+
 ## ON_ENTER_SP
 
 ```c
@@ -15,4 +16,3 @@ The original (and wrong) definition is below:
 This unload the GTA:O DLC map parts (like high end garages/apartments).
 Works in singleplayer.
 ```
-

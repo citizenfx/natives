@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xCB968B53FC7F916D"]
 ---
+
 ## SET_FORCE_STEP_TYPE
 
 ```c
@@ -9,10 +10,9 @@ aliases: ["0xCB968B53FC7F916D"]
 void SET_FORCE_STEP_TYPE(Ped ped, BOOL p1, int type, int p3);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **p1**: 
-* **type**: 
-* **p3**: 
 
+* **ped**:
+* **p1**:
+* **type**:
+* **p3**:

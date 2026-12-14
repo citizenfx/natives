@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _NETWORK_OVERRIDE_CLOCK_MILLISECONDS_PER_GAME_MINUTE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **ms**:

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## _SET_OBJECT_LIGHT_COLOR
 
 ```c
@@ -18,6 +19,7 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **object**:
 * **p1**:
 * **r**:

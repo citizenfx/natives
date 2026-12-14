@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_BLEND_FROM_PARENTS
 
 ```c
@@ -8,11 +9,10 @@ ns: PED
 void SET_PED_BLEND_FROM_PARENTS(Ped ped, Ped father, Ped mother, float fathersSide, float mothersSide);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **father**: 
-* **mother**: 
-* **fathersSide**: 
-* **mothersSide**: 
 
+* **ped**:
+* **father**:
+* **mother**:
+* **fathersSide**:
+* **mothersSide**:

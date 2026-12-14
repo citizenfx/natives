@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _0x9FCB3CBFB3EAD69A
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

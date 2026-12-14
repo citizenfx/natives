@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x82CEDC33687E1F50"]
 ---
+
 ## DISPLAY_PLAYER_NAME_TAGS_ON_BLIPS
 
 ```c
@@ -14,4 +15,5 @@ Doesn't need to be called every frame.
 Make sure to call SET_BLIP_CATEGORY with index 7 for this to work on the desired blip.
 
 ## Parameters
+
 * **toggle**: the toggle boolean

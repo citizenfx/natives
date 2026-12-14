@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## CREATE_CAM_WITH_PARAMS
 
 ```c
@@ -13,6 +14,7 @@ Create a camera with the specified cam name/type, You can use `SET_CAM_` natives
 Take a look at [CREATE_CAM](#_0xC3981DCE61D9E13F) if you would like to see the available camera names.
 
 ## Parameters
+
 * **camName**: A string representing the camera type, the game will convert the string into a joaat hash upon native execution.
 * **posX**: The x position of the camera (you can also send a vector3 instead of the bulk coordinates)
 * **posY**: The y position of the camera (you can also send a vector3 instead of the bulk coordinates)
@@ -25,10 +27,11 @@ Take a look at [CREATE_CAM](#_0xC3981DCE61D9E13F) if you would like to see the a
 * **rotationOrder**: The order of rotation, see [`GET_ENTITY_ROTATION`](#_0xAFBD61CC738D9EB9)
 
 ## Return value
+
 A camera handle.
 
-
 ## Examples
+
 ```lua
 local cam = CreateCamWithParams("DEFAULT_SCRIPTED_CAMERA", 561.3, 301.3, 63.0, 0.0, 0.0, 0.0, 90.0)
 ```

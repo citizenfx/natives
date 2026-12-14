@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xEBB376779A760AA8"]
 ---
+
 ## IS_PEDHEADSHOT_IMG_UPLOAD_AVAILABLE
 
 ```c

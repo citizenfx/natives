@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_COORDS_KEEP_VEHICLE
 
 ```c
@@ -13,8 +14,8 @@ teleports ped to coords along with the vehicle ped is in
 ```
 
 ## Parameters
-* **ped**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
 
+* **ped**:
+* **posX**:
+* **posY**:
+* **posZ**:

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_BONE_INDEX
 
 ```c
@@ -369,11 +370,12 @@ enum ePedBoneId : uint16_t
     FB_L_Lip_Bot_001 = 0xB93B,
     FB_R_Lip_Bot_001 = 0xC33B,
     FB_Tongue_001 = 0xB987
-}; 
+};
 ```
 
 ## Parameters
-* **ped**: 
-* **boneId**: 
+
+* **ped**:
+* **boneId**:
 
 ## Return value

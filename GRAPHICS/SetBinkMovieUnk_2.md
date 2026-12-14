@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _SET_BINK_MOVIE_UNK_2
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **binkMovie**:
 * **p1**:

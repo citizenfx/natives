@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## DISABLE_POLICE_RESTART
 
 ```c
@@ -16,6 +17,6 @@ toggle: true to enable the spawn point, false to disable.
 ```
 
 ## Parameters
-* **policeIndex**: 
-* **toggle**: 
 
+* **policeIndex**:
+* **toggle**:

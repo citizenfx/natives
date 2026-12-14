@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_NITROUS_IS_ACTIVE
 
 ```c
@@ -8,14 +9,15 @@ ns: VEHICLE
 void SET_NITROUS_IS_ACTIVE(Vehicle vehicle, BOOL isActive);
 ```
 
-```
-NativeDB Introduced: 3095
-```
-
 Activates or deactivates the nitrous system in the specified vehicle, based on the boolean value provided.
 You can clear the nitrous with [`CLEAR_NITROUS`](#_0xC889AE921400E1ED), if you want to have more control on the nitrous and those settings, use [`SET_OVERRIDE_NITROUS_LEVEL`](#_0xC8E9B6B71B8E660D)
 
+```
+NativeDB Introduced: v3095
+```
+
 ## Parameters
+
 * **vehicle**: The vehicle whose nitrous system is to be controlled.
 * **isActive**: A boolean value where `true` activates the nitrous system and `false` deactivates it.
 
@@ -25,7 +27,7 @@ You can clear the nitrous with [`CLEAR_NITROUS`](#_0xC889AE921400E1ED), if you w
 -- Retrieve the player ped
 local playerPed = PlayerPedId()
 
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- Check if the vehicle exists in the game world.

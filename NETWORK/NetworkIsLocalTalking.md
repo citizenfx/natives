@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC0D2AF00BCC234CA"]
 ---
+
 ## NETWORK_IS_LOCAL_TALKING
 
 ```c

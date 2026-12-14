@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## CAN_PED_HEAR_PLAYER
 
 ```c
@@ -8,9 +9,9 @@ ns: PLAYER
 BOOL CAN_PED_HEAR_PLAYER(Player player, Ped ped);
 ```
 
-
 ## Parameters
-* **player**: 
-* **ped**: 
+
+* **player**:
+* **ped**:
 
 ## Return value

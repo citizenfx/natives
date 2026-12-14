@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _0xFAB944D4D481ACCB
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **ped**:
 * **toggle**:

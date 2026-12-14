@@ -1,6 +1,7 @@
 ---
 ns: SOCIALCLUB
 ---
+
 ## SC_INBOX_MESSAGE_GET_UGCDATA
 
 ```c
@@ -8,9 +9,9 @@ ns: SOCIALCLUB
 BOOL SC_INBOX_MESSAGE_GET_UGCDATA(Any p0, Any* p1);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

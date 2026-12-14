@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x15803FEC3B9A872B","_DRAW_FRONTEND_ALERT"]
 ---
+
 ## _SET_WARNING_MESSAGE_WITH_ALERT
 
 ```c
@@ -10,6 +11,7 @@ cs_type(Any) void _SET_WARNING_MESSAGE_WITH_ALERT(char* labelTitle, char* labelM
 ```
 
 instructionalKey enum list:
+
 ```
 Buttons = {
       Empty = 0,
@@ -55,11 +57,12 @@ Alt = {
 }
 ```
 
-**Result of the example code:** 
+**Result of the example code:**
 ![](https://i.imgur.com/Cw5GoGs.png)
 
 ## Parameters
-* **labelTitle**: Label of the alert's title. 
+
+* **labelTitle**: Label of the alert's title.
 * **labelMsg**: Label of the alert's message.
 * **p2**: This is an enum, check the description for a list.
 * **p3**: This is an enum, check the description for a list.
@@ -73,14 +76,15 @@ Alt = {
 * **errorCode**: Error code, shown at the bottom left if set to value other than 0.
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
-	AddTextEntry("FACES_WARNH2", "Nice title")
-	AddTextEntry("QM_NO_0", "Cool message")
-	AddTextEntry("QM_NO_3", "Cool message 2")
-	while true do
-		Citizen.Wait(0)
-		DrawFrontendAlert("FACES_WARNH2", "QM_NO_0", 3, 3, "QM_NO_3", 2, -1, false, "FM_NXT_RAC", "QM_NO_1", true, 10)
-	end
+    AddTextEntry("FACES_WARNH2", "Nice title")
+    AddTextEntry("QM_NO_0", "Cool message")
+    AddTextEntry("QM_NO_3", "Cool message 2")
+    while true do
+        Citizen.Wait(0)
+        DrawFrontendAlert("FACES_WARNH2", "QM_NO_0", 3, 3, "QM_NO_3", 2, -1, false, "FM_NXT_RAC", "QM_NO_1", true, 10)
+    end
 end)
 ```

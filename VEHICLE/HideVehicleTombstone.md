@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _HIDE_VEHICLE_TOMBSTONE
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **toggle**:

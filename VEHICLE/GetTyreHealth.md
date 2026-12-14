@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_TYRE_HEALTH
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **wheelIndex**:

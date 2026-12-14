@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_ANIM_SPEED
 
 ```c
@@ -8,10 +9,9 @@ ns: ENTITY
 void SET_ENTITY_ANIM_SPEED(Entity entity, char* animDictionary, char* animName, float speedMultiplier);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **animDictionary**: 
-* **animName**: 
-* **speedMultiplier**: 
 
+* **entity**:
+* **animDictionary**:
+* **animName**:
+* **speedMultiplier**:

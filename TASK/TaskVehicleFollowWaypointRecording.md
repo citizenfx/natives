@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING
 
 ```c
@@ -22,14 +23,14 @@ p11 = 1073741824
 ```
 
 ## Parameters
-* **ped**: 
-* **vehicle**: 
-* **WPRecording**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
-* **p6**: 
-* **p7**: 
-* **p8**: 
-* **p9**: 
 
+* **ped**:
+* **vehicle**:
+* **WPRecording**:
+* **p3**:
+* **p4**:
+* **p5**:
+* **p6**:
+* **p7**:
+* **p8**:
+* **p9**:

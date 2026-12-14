@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x24DA7D7667FD7B09"]
 ---
+
 ## _GET_GLOBAL_CHAR_BUFFER
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SEETHROUGH_RESET
 
 ```c
@@ -11,4 +12,3 @@ void SEETHROUGH_RESET();
 ```
 NativeDB Introduced: v323
 ```
-

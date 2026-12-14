@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## CREATE_PICKUP
 
 ```c
@@ -11,13 +12,14 @@ Pickup CREATE_PICKUP(Hash pickupHash, float posX, float posY, float posZ, int p4
 Pickup hashes can be found [here](https://gist.github.com/4mmonium/1eabfb6b3996e3aa6b9525a3eccf8a0b).
 
 ## Parameters
-* **pickupHash**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **p4**: 
-* **value**: 
-* **p6**: 
-* **modelHash**: 
+
+* **pickupHash**:
+* **posX**:
+* **posY**:
+* **posZ**:
+* **p4**:
+* **value**:
+* **p6**:
+* **modelHash**:
 
 ## Return value

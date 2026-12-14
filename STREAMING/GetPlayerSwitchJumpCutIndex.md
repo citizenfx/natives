@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0x78C0D93253149435"]
 ---
+
 ## GET_PLAYER_SWITCH_JUMP_CUT_INDEX
 
 ```c

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x890E2C5ABED7236D"]
 ---
+
 ## _NETWORK_SET_VEHICLE_WHEELS_DESTRUCTIBLE
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Introduced: v1365
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **toggle**:

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_MODEL
 
 ```c
@@ -8,9 +9,9 @@ ns: PED
 BOOL IS_PED_IN_MODEL(Ped ped, Hash modelHash);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **modelHash**: 
+
+* **ped**:
+* **modelHash**:
 
 ## Return value

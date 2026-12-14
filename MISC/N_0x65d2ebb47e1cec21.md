@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## _0x65D2EBB47E1CEC21
 
 ```c
@@ -15,5 +16,5 @@ SET_S*
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

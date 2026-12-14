@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## REMOVE_MULTIPLAYER_HUD_CASH
 
 ```c
@@ -11,4 +12,3 @@ void REMOVE_MULTIPLAYER_HUD_CASH();
 ```
 Removes multiplayer cash hud each frame  
 ```
-

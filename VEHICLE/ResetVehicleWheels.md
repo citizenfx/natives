@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## RESET_VEHICLE_WHEELS
 
 ```c
@@ -8,8 +9,7 @@ ns: VEHICLE
 void RESET_VEHICLE_WHEELS(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
-* **vehicle**: 
-* **toggle**: 
 
+* **vehicle**:
+* **toggle**:

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_HANDS_UP
 
 ```c
@@ -15,9 +16,9 @@ Also facingPed can be 0 or -1 so ped will just raise hands up.
 ```
 
 ## Parameters
-* **ped**: 
-* **duration**: 
-* **facingPed**: 
-* **p3**: 
-* **p4**: 
 
+* **ped**:
+* **duration**:
+* **facingPed**:
+* **p3**:
+* **p4**:

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_NUM_MOD_COLORS
 
 ```c
@@ -19,7 +20,8 @@ paintType:
 ```
 
 ## Parameters
-* **paintType**: 
-* **p1**: 
+
+* **paintType**:
+* **p1**:
 
 ## Return value

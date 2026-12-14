@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_NIGHTCLUB_ENTRY_FEE
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **player**:
 * **amount**:
 * **p1**:

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _IS_VEHICLE_NEON_LIGHT_ENABLED
 
 ```c
@@ -17,7 +18,8 @@ indices:
 ```
 
 ## Parameters
-* **vehicle**: 
-* **index**: 
+
+* **vehicle**:
+* **index**:
 
 ## Return value

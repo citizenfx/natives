@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_SCRIPTED_SPEECH_PLAYING
 
 ```c
@@ -8,9 +9,10 @@ ns: AUDIO
 BOOL IS_SCRIPTED_SPEECH_PLAYING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**:
 
 ## Return value
+
 Returns true if scripted speech is currently playing from the given ped.

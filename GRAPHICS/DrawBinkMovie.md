@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _DRAW_BINK_MOVIE
 
 ```c
@@ -11,6 +12,7 @@ void _DRAW_BINK_MOVIE(int binkMovie, float posX, float posY, float scaleX, float
 Must be called each frame, will play at specified position on screen when called with [`_PLAY_BINK_MOVIE`](#_0x70D2CC8A542A973C)
 
 ## Parameters
+
 * **binkMovie**: The movie to be drawn (from [`_SET_BINK_MOVIE`](#_0x338D9F609FD632DB)).
 * **posX**: The centered x position of the movie (0.0 - 1.0).
 * **posY**: The centered y position of the movie (0.0 - 1.0).
@@ -23,6 +25,7 @@ Must be called each frame, will play at specified position on screen when called
 * **a**: The alpha value of the movie (0 - 255).
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     local binkint = SetBinkMovie("casino_trailer") -- BINK movie, list can be found at https://gist.github.com/ItsJunction/8046f28c29ea8ff2821e9e4f933f595f

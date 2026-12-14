@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_HELP_MESSAGE_ON_SCREEN
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REQUEST_COLLISION_AT_COORD
 
 ```c
@@ -9,8 +10,9 @@ cs_type(Any) void REQUEST_COLLISION_AT_COORD(float x, float y, float z);
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
+
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

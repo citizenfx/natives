@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PED_SLIDE_TO_COORD
 
 ```c
@@ -8,12 +9,11 @@ ns: TASK
 void TASK_PED_SLIDE_TO_COORD(Ped ped, float x, float y, float z, float heading, float duration);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
-* **duration**: 
 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
+* **duration**:

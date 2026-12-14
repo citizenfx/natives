@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## _0xFDC07C58E8AAB715
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **pickupHash**:

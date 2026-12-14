@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xD9D2CFFF49FAB35F"]
 ---
+
 ## IS_PLAYER_SWITCH_IN_PROGRESS
 
 ```c

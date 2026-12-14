@@ -2,6 +2,7 @@
 ns: DECORATOR
 aliases: ["_DECOR_GET_FLOAT"]
 ---
+
 ## DECOR_GET_FLOAT
 
 ```c
@@ -10,7 +11,8 @@ float DECOR_GET_FLOAT(Entity entity, char* propertyName);
 ```
 
 ## Parameters
-* **entity**: 
-* **propertyName**: 
+
+* **entity**:
+* **propertyName**:
 
 ## Return value

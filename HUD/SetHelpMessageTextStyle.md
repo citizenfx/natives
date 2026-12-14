@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xB9C362BABECDDC7A"]
 ---
+
 ## _SET_HELP_MESSAGE_TEXT_STYLE
 
 ```c
@@ -10,9 +11,9 @@ void _SET_HELP_MESSAGE_TEXT_STYLE(int style, int hudColor, int alpha, int p3, in
 ```
 
 ## Parameters
-* **style**: 
-* **hudColor**: 
-* **alpha**: 
-* **p3**: 
-* **p4**: 
 
+* **style**:
+* **hudColor**:
+* **alpha**:
+* **p3**:
+* **p4**:

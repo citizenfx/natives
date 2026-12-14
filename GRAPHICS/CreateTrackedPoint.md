@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## CREATE_TRACKED_POINT
 
 ```c

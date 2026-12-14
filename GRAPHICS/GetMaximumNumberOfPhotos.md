@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## GET_MAXIMUM_NUMBER_OF_PHOTOS
 
 ```c

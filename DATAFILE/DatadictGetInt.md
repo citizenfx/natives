@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_OBJECT_VALUE_GET_INTEGER"]
 ---
+
 ## DATADICT_GET_INT
 
 ```c
@@ -9,9 +10,9 @@ aliases: ["_OBJECT_VALUE_GET_INTEGER"]
 int DATADICT_GET_INT(Any* objectData, char* key);
 ```
 
-
 ## Parameters
-* **objectData**: 
-* **key**: 
+
+* **objectData**:
+* **key**:
 
 ## Return value

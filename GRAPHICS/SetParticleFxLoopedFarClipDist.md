@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_SET_PARTICLE_FX_LOOPED_RANGE"]
 ---
+
 ## SET_PARTICLE_FX_LOOPED_FAR_CLIP_DIST
 
 ```c
@@ -9,8 +10,7 @@ aliases: ["_SET_PARTICLE_FX_LOOPED_RANGE"]
 void SET_PARTICLE_FX_LOOPED_FAR_CLIP_DIST(int ptfxHandle, float range);
 ```
 
-
 ## Parameters
-* **ptfxHandle**: 
-* **range**: 
 
+* **ptfxHandle**:
+* **range**:

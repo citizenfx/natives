@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_IS_TASK_ACTIVE
 
 ```c
@@ -13,7 +14,8 @@ Task index enum: https://alloc8or.re/gta5/doc/enums/eTaskTypeIndex.txt
 ```
 
 ## Parameters
-* **ped**: 
-* **taskIndex**: 
+
+* **ped**:
+* **taskIndex**:
 
 ## Return value

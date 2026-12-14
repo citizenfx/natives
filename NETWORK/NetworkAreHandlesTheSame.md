@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_ARE_HANDLES_THE_SAME
 
 ```c
@@ -8,9 +9,9 @@ ns: NETWORK
 BOOL NETWORK_ARE_HANDLES_THE_SAME(int* netHandle1, int* netHandle2);
 ```
 
-
 ## Parameters
-* **netHandle1**: 
-* **netHandle2**: 
+
+* **netHandle1**:
+* **netHandle2**:
 
 ## Return value

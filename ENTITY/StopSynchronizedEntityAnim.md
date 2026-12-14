@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## STOP_SYNCHRONIZED_ENTITY_ANIM
 
 ```c
@@ -13,8 +14,9 @@ p1 sync task id?
 ```
 
 ## Parameters
-* **entity**: 
-* **p1**: 
-* **p2**: 
+
+* **entity**:
+* **p1**:
+* **p2**:
 
 ## Return value

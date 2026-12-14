@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_SMUGGLING
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:
 * **p2**:

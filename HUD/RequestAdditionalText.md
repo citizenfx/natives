@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## REQUEST_ADDITIONAL_TEXT
 
 ```c
@@ -13,6 +14,6 @@ Request a gxt into the passed slot.
 ```
 
 ## Parameters
-* **gxt**: 
-* **slot**: 
 
+* **gxt**:
+* **slot**:

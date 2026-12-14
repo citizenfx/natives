@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_NOTIFICATION_MESSAGE_CLAN_TAG_2"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT_WITH_CREW_TAG_AND_ADDITIONAL_ICON
 
 ```c
@@ -37,15 +38,16 @@ int IconNotification(char *text, char *text2, char *Subject)
 ```
 
 ## Parameters
-* **picTxd**: 
-* **picTxn**: 
-* **flash**: 
-* **iconType1**: 
-* **nameStr**: 
-* **subtitleStr**: 
-* **duration**: 
-* **crewPackedStr**: 
-* **iconType2**: 
-* **textColor**: 
+
+* **picTxd**:
+* **picTxn**:
+* **flash**:
+* **iconType1**:
+* **nameStr**:
+* **subtitleStr**:
+* **duration**:
+* **crewPackedStr**:
+* **iconType2**:
+* **textColor**:
 
 ## Return value

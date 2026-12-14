@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PERFORM_SEQUENCE_FROM_PROGRESS
 
 ```c
@@ -8,14 +9,15 @@ ns: TASK
 void TASK_PERFORM_SEQUENCE_FROM_PROGRESS(Ped ped, int taskIndex, int progress1, int progress2);
 ```
 
-
 ## Parameters
+
 * **ped**: The ped to perform the task on
 * **taskIndex**:
 * **progress1**: The progress to start from
 * **progress2**: Unknown what it does, it has to be set higher than 0 to not break the sequence
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     local animDict = 'timetable@ron@ig_5_p3'
@@ -64,6 +66,7 @@ Citizen.CreateThread(function()
     RemoveAnimDict(animDict)
 end)
 ```
+
 ```cs
 using CitizenFX.Core;
 using static CitizenFX.Core.Native.API;
@@ -72,7 +75,7 @@ string animDict = "timetable@ron@ig_5_p3";
 RequestAnimDict(animDict);
 while (!HasAnimDictLoaded(animDict))
 {
-	await BaseScript.Delay(0);
+    await BaseScript.Delay(0);
 }
 
 int ped = PlayerPedId();
@@ -84,8 +87,8 @@ uint hash = Game.GenerateHashASCII("prop_bench_01a");
 int obj = GetClosestObjectOfType(pos.X, pos.Y, pos.Z, 5.0f, hash, false, false, false);
 if (obj == 0)
 {
-	Debug.WriteLine("No valid object within range!");
-	return;
+    Debug.WriteLine("No valid object within range!");
+    return;
 }
 
 Vector3 tgtPos = GetOffsetFromEntityInWorldCoords(obj, 0.0f, -0.7f, 0.0f);

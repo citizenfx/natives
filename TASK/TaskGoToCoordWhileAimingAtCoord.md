@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD
 
 ```c
@@ -11,6 +12,7 @@ void TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD(Ped ped, float x, float y, float z, 
 Will make the ped move to a coordinate while aiming (and optionally shooting) at given coordinates.
 
 ## Parameters
+
 * **ped**: Ped to task
 * **x**: Destination X position
 * **y**: Destination Y position
@@ -24,6 +26,5 @@ Will make the ped move to a coordinate while aiming (and optionally shooting) at
 * **p10**: Usually 0.5f
 * **p11**: If true ped will stay still; false - will not
 * **flags**: 0 / 512 / 513, etc
-* **p13**: 
+* **p13**:
 * **firingPattern**: ${firing_pattern_full_auto}, 0xC6EE6B4C
-

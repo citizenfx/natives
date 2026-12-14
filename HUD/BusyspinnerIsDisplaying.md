@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xB2A592B04648A9CB"]
 ---
+
 ## BUSYSPINNER_IS_DISPLAYING
 
 ```c

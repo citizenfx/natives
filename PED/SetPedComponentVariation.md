@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_COMPONENT_VARIATION
 
 ```c
@@ -11,6 +12,7 @@ void SET_PED_COMPONENT_VARIATION(Ped ped, int componentId, int drawableId, int t
 This native is used to set component variation on a ped. Components, drawables and textures IDs are related to the ped model.
 
 ### MP Freemode list of components
+
 **0**: Face
 **1**: Mask
 **2**: Hair
@@ -25,6 +27,7 @@ This native is used to set component variation on a ped. Components, drawables a
 **11**: Torso 2
 
 List of Component IDs
+
 ```c
 // Components
 enum ePedVarComp
@@ -47,6 +50,7 @@ enum ePedVarComp
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **componentId**: The component that you want to set.
 * **drawableId**: The drawable id that is going to be set. Refer to [GET_NUMBER_OF_PED_DRAWABLE_VARIATIONS](#_0x27561561732A7842).

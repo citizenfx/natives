@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_TRANSITION_TO_BLURRED"]
 ---
+
 ## TRIGGER_SCREENBLUR_FADE_IN
 
 ```c
@@ -10,6 +11,7 @@ BOOL TRIGGER_SCREENBLUR_FADE_IN(float transitionTime);
 ```
 
 ## Parameters
+
 * **transitionTime**: Time in milliseconds to transition into a fully blurred screen
 
 ## Return value

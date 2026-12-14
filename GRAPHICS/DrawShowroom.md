@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x98C4FE6EC34154CA"]
 ---
+
 ## _DRAW_SHOWROOM
 
 ```c
@@ -15,11 +16,12 @@ p0 was always "CELEBRATION_WINNER"
 ```
 
 ## Parameters
-* **p0**: 
-* **ped**: 
-* **p2**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
+
+* **p0**:
+* **ped**:
+* **p2**:
+* **posX**:
+* **posY**:
+* **posZ**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MOBILE
 ---
+
 ## _0xA2CCBE62CD4C91A4
 
 ```c
@@ -23,5 +24,5 @@ else
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

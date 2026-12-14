@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_CLEAR_DEFENSIVE_AREA
 
 ```c
@@ -8,7 +9,6 @@ ns: TASK
 void TASK_CLEAR_DEFENSIVE_AREA(Any p0);
 ```
 
-
 ## Parameters
-* **p0**: 
 
+* **p0**:

@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_VARIABLE_ON_STREAM
 
 ```c
@@ -17,6 +18,6 @@ From the scripts, p0:
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
 
+* **p0**:
+* **p1**:

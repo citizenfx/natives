@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## PLAYSTATS_MATCH_STARTED
 
 ```c
@@ -16,11 +17,11 @@ NativeDB Removed Parameter 7: Any p6
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
-* **p6**: 
 
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:
+* **p6**:

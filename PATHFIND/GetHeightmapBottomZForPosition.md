@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0x336511A34F2E5185"]
 ---
+
 ## _GET_HEIGHTMAP_BOTTOM_Z_FOR_POSITION
 
 ```c
@@ -14,7 +15,8 @@ Returns CGameWorldHeightMap's minimum Z value at specified point (grid node).
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
+
+* **x**:
+* **y**:
 
 ## Return value

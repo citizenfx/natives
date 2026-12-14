@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## _0x12DED8CA53D47EA5
 
 ```c
@@ -13,5 +14,5 @@ Hardcoded to only work in multiplayer.
 ```
 
 ## Parameters
-* **p0**: 
 
+* **p0**:

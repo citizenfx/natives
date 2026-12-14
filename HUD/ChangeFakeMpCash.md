@@ -1,7 +1,8 @@
 ---
 ns: HUD
-aliases: ["_SET_SINGLEPLAYER_HUD_CASH", "_SET_PLAYER_CASH_CHANGE"]
+aliases: ["_SET_SINGLEPLAYER_HUD_CASH","_SET_PLAYER_CASH_CHANGE"]
 ---
+
 ## CHANGE_FAKE_MP_CASH
 
 ```c
@@ -14,6 +15,6 @@ Displays cash change notifications on HUD.
 ```
 
 ## Parameters
-* **cash**: 
-* **bank**: 
 
+* **cash**:
+* **bank**:

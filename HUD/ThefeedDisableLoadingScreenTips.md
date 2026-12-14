@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x32888337579A5970","_THEFEED_DISABLE"]
 ---
+
 ## _THEFEED_DISABLE_LOADING_SCREEN_TIPS
 
 ```c
@@ -10,4 +11,3 @@ void _THEFEED_DISABLE_LOADING_SCREEN_TIPS();
 ```
 
 Stops loading screen tips shown by invoking either `0x488043841BBE156F` or `0x15CFA549788D35EF`
-

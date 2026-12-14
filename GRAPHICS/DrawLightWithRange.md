@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_LIGHT_WITH_RANGE
 
 ```c
@@ -8,14 +9,13 @@ ns: GRAPHICS
 void DRAW_LIGHT_WITH_RANGE(float posX, float posY, float posZ, int colorR, int colorG, int colorB, float range, float intensity);
 ```
 
-
 ## Parameters
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **colorR**: 
-* **colorG**: 
-* **colorB**: 
-* **range**: 
-* **intensity**: 
 
+* **posX**:
+* **posY**:
+* **posZ**:
+* **colorR**:
+* **colorG**:
+* **colorB**:
+* **range**:
+* **intensity**:

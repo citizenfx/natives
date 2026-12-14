@@ -1,7 +1,8 @@
 ---
 ns: VEHICLE
-aliases: ["0x068F64F2470F9656", "_SET_VEHICLE_CREATES_MONEY_PICKUPS_WHEN_EXPLODED"]
+aliases: ["0x068F64F2470F9656","_SET_VEHICLE_CREATES_MONEY_PICKUPS_WHEN_EXPLODED"]
 ---
+
 ## SET_VEHICLE_DROPS_MONEY_WHEN_BLOWN_UP
 
 ```c
@@ -17,6 +18,6 @@ https://youtu.be/3arlUxzHl5Y
 ![](https://i.imgur.com/KsaWO6E.png)
 
 ## Parameters
-* **vehicle**: 
-* **toggle**: 
 
+* **vehicle**:
+* **toggle**:

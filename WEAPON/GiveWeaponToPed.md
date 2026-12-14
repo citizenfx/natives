@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GIVE_WEAPON_TO_PED
 
 ```c
@@ -9,9 +10,9 @@ void GIVE_WEAPON_TO_PED(Ped ped, Hash weaponHash, int ammoCount, BOOL isHidden, 
 ```
 
 ## Parameters
-* **ped**: 
-* **weaponHash**: 
-* **ammoCount**: 
-* **isHidden**: 
-* **bForceInHand**: 
 
+* **ped**:
+* **weaponHash**:
+* **ammoCount**:
+* **isHidden**:
+* **bForceInHand**:

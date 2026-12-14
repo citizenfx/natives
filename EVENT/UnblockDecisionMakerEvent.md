@@ -1,6 +1,7 @@
 ---
 ns: EVENT
 ---
+
 ## UNBLOCK_DECISION_MAKER_EVENT
 
 ```c
@@ -13,6 +14,6 @@ eventType: https://alloc8or.re/gta5/doc/enums/eEventType.txt
 ```
 
 ## Parameters
-* **name**: 
-* **eventType**: 
 
+* **name**:
+* **eventType**:

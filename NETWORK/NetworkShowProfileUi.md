@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SHOW_PROFILE_UI
 
 ```c
@@ -16,5 +17,5 @@ NETWORK_SHOW_PROFILE_UI(&playerHandle);
 ```
 
 ## Parameters
-* **networkHandle**: 
 
+* **networkHandle**:

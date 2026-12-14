@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_ANIM_INITIAL_OFFSET_POSITION
 
 ```c
@@ -11,15 +12,16 @@ Vector3 GET_ANIM_INITIAL_OFFSET_POSITION(char* animDict, char* animName, float x
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
-* **animDict**: 
-* **animName**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **p8**: 
-* **p9**: 
+
+* **animDict**:
+* **animName**:
+* **x**:
+* **y**:
+* **z**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **p8**:
+* **p9**:
 
 ## Return value

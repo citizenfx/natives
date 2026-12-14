@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_HANDLE_FROM_MEMBER_ID
 
 ```c
@@ -14,7 +15,7 @@ Returns a NetworkHandle* from the specified member ID and stores it in a given b
 ```
 
 ## Parameters
-* **memberId**: 
-* **networkHandle**: 
-* **bufferSize**: 
 
+* **memberId**:
+* **networkHandle**:
+* **bufferSize**:

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## UPDATE_PED_HEAD_BLEND_DATA
 
 ```c
@@ -11,8 +12,8 @@ void UPDATE_PED_HEAD_BLEND_DATA(Ped ped, float shapeMix, float skinMix, float th
 See [`SET_PED_HEAD_BLEND_DATA`](#_0x9414E18B9434C2FE)
 
 ## Parameters
-* **ped**: 
-* **shapeMix**: 
-* **skinMix**: 
-* **thirdMix**: 
 
+* **ped**:
+* **shapeMix**:
+* **skinMix**:
+* **thirdMix**:

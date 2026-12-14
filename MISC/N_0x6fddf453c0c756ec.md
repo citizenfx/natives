@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## _0x6FDDF453C0C756EC
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_FRAME_COUNT
 
 ```c
@@ -11,9 +12,11 @@ int GET_FRAME_COUNT();
 Gets the number of the current frame being displayed.
 
 ## Return value
+
 The number of the current frame being displayed.
 
 ## Examples
+
 ```lua
 -- Create a thread
 Citizen.CreateThread(function()

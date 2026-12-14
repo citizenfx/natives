@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_ENABLE_HANDCUFFS
 
 ```c
@@ -13,10 +14,12 @@ Sets the IsHandCuffed (120) config flag on the ped. This blocks the ped from swi
 Used in combination with [SET_ENABLE_BOUND_ANKLES](#_0xC52E0F855C58FC2E) in decompiled scripts.
 
 ## Parameters
+
 * **ped**: The ped to toggle handcuffs on
 * **toggle**: true to enable handcuffs, false to disable
 
 ## Examples
+
 ```lua
 local playerId = PlayerId()
 local isHandcuffed = false

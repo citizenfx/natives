@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## STOP_CUTSCENE
 
 ```c
@@ -9,5 +10,5 @@ void STOP_CUTSCENE(BOOL p0);
 ```
 
 ## Parameters
-* **p0**: Always false
 
+* **p0**: Always false

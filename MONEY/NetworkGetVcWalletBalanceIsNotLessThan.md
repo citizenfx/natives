@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_GET_VC_WALLET_BALANCE_IS_NOT_LESS_THAN
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **amount**:
 * **characterSlot**:

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0xCA59CCAE5D01E4CE
 
 ```c
@@ -13,4 +14,3 @@ NETWORK_S*
 ```
 NativeDB Introduced: v1734
 ```
-

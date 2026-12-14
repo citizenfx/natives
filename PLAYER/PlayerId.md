@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## PLAYER_ID
 
 ```c
@@ -11,4 +12,5 @@ Player PLAYER_ID();
 Returns the player index for the local player.
 
 ## Return value
+
 The local player's player index.

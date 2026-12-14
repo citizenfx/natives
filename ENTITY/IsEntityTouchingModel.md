@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_TOUCHING_MODEL
 
 ```c
@@ -8,9 +9,9 @@ ns: ENTITY
 BOOL IS_ENTITY_TOUCHING_MODEL(Entity entity, Hash modelHash);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **modelHash**: 
+
+* **entity**:
+* **modelHash**:
 
 ## Return value

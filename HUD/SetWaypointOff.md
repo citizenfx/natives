@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_WAYPOINT_OFF
 
 ```c
@@ -16,4 +17,3 @@ Function.Call(Hash.SET_WAYPOINT_OFF);
 C++:
 HUD::SET_WAYPOINT_OFF();
 ```
-

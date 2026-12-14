@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xEC69ADF931AAE0C3"]
 ---
+
 ## _IS_VEHICLE_ENGINE_ON_FIRE
 
 ```c
@@ -17,14 +18,15 @@ It sometimes doesn't return true when the vehicle engine has been on fire, and h
 This usually returns true even if there are no visible flames yet (engine health > 0). However if you monitor engine health you'll see that it starts decreasing as soon as this returns true.
 
 ## Parameters
+
 * **vehicle**: The vehicle to check.
 
-
 ## Return value
+
 Returns true when the engine of your vehicle is on fire. Returns false if it's not on fire.
 
-
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 SetVehicleEngineHealth(vehicle, 99)

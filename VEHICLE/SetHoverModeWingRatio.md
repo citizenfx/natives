@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_SPECIALFLIGHT_WING_RATIO"]
 ---
+
 ## SET_HOVER_MODE_WING_RATIO
 
 ```c
@@ -11,11 +12,10 @@ void SET_HOVER_MODE_WING_RATIO(Vehicle vehicle, float ratio);
 
 This native allows opening or closing the wings of the Deluxo/Oppressor. For the Deluxo, wing deployment depends on sufficient altitude.
 
-
 ## Parameters
+
 * **vehicle**: The vehicle to which the ratio will be applied.
 * **ratio**: Between 0.0 and 1.0. 0.0 is wings closed, 1.0 is wings open.
-
 
 ## Examples
 

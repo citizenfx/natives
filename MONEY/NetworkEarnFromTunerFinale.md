@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xBCB266247193AC61"]
 ---
+
 ## _NETWORK_EARN_FROM_TUNER_FINALE
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

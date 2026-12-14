@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xEDF7F927136C224B"]
 ---
+
 ## UGC_GET_QUERY_RESULT
 
 ```c

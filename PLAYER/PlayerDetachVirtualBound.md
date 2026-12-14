@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## PLAYER_DETACH_VIRTUAL_BOUND
 
 ```c
@@ -11,4 +12,3 @@ void PLAYER_DETACH_VIRTUAL_BOUND();
 ```
 1.0.335.2, 1.0.350.1/2, 1.0.372.2, 1.0.393.2, 1.0.393.4, 1.0.463.1;  
 ```
-

@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## REGISTER_SYNCHRONISED_SCRIPT_SPEECH
 
 ```c

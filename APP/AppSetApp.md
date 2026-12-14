@@ -1,6 +1,7 @@
 ---
 ns: APP
 ---
+
 ## APP_SET_APP
 
 ```c
@@ -15,5 +16,5 @@ APP::APP_SET_APP("dog");
 ```
 
 ## Parameters
-* **appName**: 
 
+* **appName**:

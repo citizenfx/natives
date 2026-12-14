@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## SET_VEHICLE_POPULATION_BUDGET
 
 ```c
@@ -8,7 +9,6 @@ ns: STREAMING
 void SET_VEHICLE_POPULATION_BUDGET(int p0);
 ```
 
-
 ## Parameters
-* **p0**: 
 
+* **p0**:

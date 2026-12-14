@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x3DFF319A831E0CDB","_GET_VEHICLE_HEADLIGHTS_COLOUR","_GET_VEHICLE_XENON_LIGHTS_COLOUR"]
 ---
+
 ## _GET_VEHICLE_XENON_LIGHTS_COLOR
 
 ```c
@@ -33,7 +34,9 @@ enum eHeadlightColors {
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to get the headlight color from.
 
 ## Return value
+
 Returns the xenons light color, refer to `eHeadlightColors`

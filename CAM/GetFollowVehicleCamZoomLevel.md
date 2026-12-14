@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_FOLLOW_VEHICLE_CAM_ZOOM_LEVEL
 
 ```c

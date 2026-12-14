@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["SET_TIME_IDLE_DROP"]
 ---
+
 ## _0x9DFE13ECDC1EC196
 
 ```c
@@ -14,6 +15,6 @@ SET_FOLLOW_*
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
 
+* **p0**:
+* **p1**:

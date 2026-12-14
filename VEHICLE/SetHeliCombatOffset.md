@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x0A3F820A9A9A9AC5"]
 ---
+
 ## SET_HELI_COMBAT_OFFSET
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **vehicle**: Helicopter for which the combat offset is being set.
 * **x**: Offset along the X-axis (left/right) relative to the helicopter's current position and orientation
 * **y**: Offset along the Y-axis (forward/backward) relative to the helicopter's current position and orientation

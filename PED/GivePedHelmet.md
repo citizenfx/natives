@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GIVE_PED_HELMET
 
 ```c
@@ -36,6 +37,7 @@ enum ePedCompFlags {
 ```
 
 ## Parameters
+
 * **ped**: Ped index.
 * **cannotRemove**: Can remove helmet or not.
 * **helmetFlag**: Flag for the helmet, the helmet appearance depends on the ped it's being applied on.

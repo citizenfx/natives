@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x82A3D6D9CC2CB8E3"]
 ---
+
 ## SET_PED_CLOTH_PRONE
 
 ```c
@@ -9,8 +10,7 @@ aliases: ["0x82A3D6D9CC2CB8E3"]
 void SET_PED_CLOTH_PRONE(Any p0, Any p1);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **p1**: 
 
+* **p0**:
+* **p1**:

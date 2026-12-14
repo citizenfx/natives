@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## STOP_ENTITY_ANIM
 
 ```c
@@ -13,9 +14,10 @@ RAGEPluginHook list: docs.ragepluginhook.net/html/62951c37-a440-478c-b389-c47123
 ```
 
 ## Parameters
-* **entity**: 
-* **animation**: 
-* **animGroup**: 
-* **p3**: 
+
+* **entity**:
+* **animation**:
+* **animGroup**:
+* **p3**:
 
 ## Return value

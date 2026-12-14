@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x120364DE2845DAF8"]
 ---
+
 ## NETWORK_GET_PLATFORM_PARTY_MEMBERS
 
 ```c
@@ -9,9 +10,9 @@ aliases: ["0x120364DE2845DAF8"]
 int NETWORK_GET_PLATFORM_PARTY_MEMBERS(Any* data, int dataSize);
 ```
 
-
 ## Parameters
-* **data**: 
-* **dataSize**: 
+
+* **data**:
+* **dataSize**:
 
 ## Return value

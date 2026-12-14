@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0x03300B57FCAC6DDB
 
 ```c
@@ -8,7 +9,6 @@ ns: GRAPHICS
 void _0x03300B57FCAC6DDB(BOOL p0);
 ```
 
-
 ## Parameters
-* **p0**: 
 
+* **p0**:

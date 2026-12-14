@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_SMUG_MISSION_ENDED
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **data**:

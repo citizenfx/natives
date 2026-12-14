@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0xEA8C0DDB10E2822A
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

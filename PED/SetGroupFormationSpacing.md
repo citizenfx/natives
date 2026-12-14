@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_GROUP_FORMATION_SPACING
 
 ```c
@@ -8,10 +9,9 @@ ns: PED
 void SET_GROUP_FORMATION_SPACING(int groupId, float p1, float p2, float p3);
 ```
 
-
 ## Parameters
-* **groupId**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
 
+* **groupId**:
+* **p1**:
+* **p2**:
+* **p3**:

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_CALL_SCALEFORM_MOVIE_FUNCTION_MIXED_PARAMS"]
 ---
+
 ## CALL_SCALEFORM_MOVIE_METHOD_WITH_NUMBER_AND_STRING
 
 ```c
@@ -21,16 +22,16 @@ GRAPHICS::_CALL_SCALEFORM_MOVIE_FUNCTION_MIXED_PARAMS(scaleform, "MY_FUNCTION_2"
 ```
 
 ## Parameters
-* **scaleform**: 
-* **methodName**: 
-* **floatParam1**: 
-* **floatParam2**: 
-* **floatParam3**: 
-* **floatParam4**: 
-* **floatParam5**: 
-* **stringParam1**: 
-* **stringParam2**: 
-* **stringParam3**: 
-* **stringParam4**: 
-* **stringParam5**: 
 
+* **scaleform**:
+* **methodName**:
+* **floatParam1**:
+* **floatParam2**:
+* **floatParam3**:
+* **floatParam4**:
+* **floatParam5**:
+* **stringParam1**:
+* **stringParam2**:
+* **stringParam3**:
+* **stringParam4**:
+* **stringParam5**:

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## ADD_CAM_SPLINE_NODE
 
 ```c
@@ -16,14 +17,14 @@ p9 != 0 seems to override the rotation/pitch (bool?)
 ```
 
 ## Parameters
-* **camera**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **length**: 
-* **p8**: 
-* **transitionType**: 
 
+* **camera**:
+* **x**:
+* **y**:
+* **z**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **length**:
+* **p8**:
+* **transitionType**:

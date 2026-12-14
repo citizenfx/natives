@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_EXPLOSIVE_AMMO_THIS_FRAME
 
 ```c
@@ -8,7 +9,6 @@ ns: MISC
 void SET_EXPLOSIVE_AMMO_THIS_FRAME(Player player);
 ```
 
-
 ## Parameters
-* **player**: 
 
+* **player**:

@@ -2,6 +2,7 @@
 ns: DLC
 aliases: ["_NULLIFY"]
 ---
+
 ## HAS_CLOUD_REQUESTS_FINISHED
 
 ```c
@@ -15,7 +16,8 @@ Always returns true.
 ```
 
 ## Parameters
-* **variable**: 
-* **unused**: 
+
+* **variable**:
+* **unused**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _GET_TIME_BEFORE_VEHICLE_WEAPON_RELOAD_FINISHES
 
 ```c
@@ -13,6 +14,6 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
-* **vehicle**: 
-* **seat**: 
 
+* **vehicle**:
+* **seat**:

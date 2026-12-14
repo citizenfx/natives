@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## _0x36CCB9BE67B970FD
 
 ```c
@@ -13,6 +14,6 @@ ROPE_*
 ```
 
 ## Parameters
-* **ropeId**: 
-* **p1**: 
 
+* **ropeId**:
+* **p1**:

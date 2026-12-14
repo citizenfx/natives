@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REMOVE_GROUP
 
 ```c
@@ -8,7 +9,6 @@ ns: PED
 void REMOVE_GROUP(int groupId);
 ```
 
-
 ## Parameters
-* **groupId**: 
 
+* **groupId**:

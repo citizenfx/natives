@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_SPENT_PAY_VEHICLE_INSURANCE_PREMIUM
 
 ```c
@@ -19,9 +20,9 @@ bool hasTheMoney = MONEY::_GET_BANK_BALANCE() < carCost.
 ```
 
 ## Parameters
-* **amount**: 
-* **vehicleModel**: 
-* **networkHandle**: 
-* **notBankrupt**: 
-* **hasTheMoney**: 
 
+* **amount**:
+* **vehicleModel**:
+* **networkHandle**:
+* **notBankrupt**:
+* **hasTheMoney**:

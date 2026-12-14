@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_WRITHE
 
 ```c
@@ -14,8 +15,8 @@ NativeDB Added Parameter 6: Any p5
 ```
 
 ## Parameters
-* **ped**: 
-* **target**: 
-* **time**: 
-* **p3**: 
 
+* **ped**:
+* **target**:
+* **time**:
+* **p3**:

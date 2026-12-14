@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE
 
 ```c
@@ -13,6 +14,6 @@ Hides the players weapon during a cutscene.
 ```
 
 ## Parameters
-* **ped**: 
-* **toggle**: 
 
+* **ped**:
+* **toggle**:

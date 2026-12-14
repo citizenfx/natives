@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## REQUEST_SCRIPT_AUDIO_BANK
 
 ```c
@@ -9,11 +10,14 @@ BOOL REQUEST_SCRIPT_AUDIO_BANK(char* bankName, BOOL bOverNetwork);
 ```
 
 This native has a new argument on newer game builds:
+
 * **playerBits**:
 
 ## Parameters
+
 * **bankName**:
 * **bOverNetwork**:
 
 ## Return value
+
 Requests and returns true/false if the script audio bank has laoded

@@ -2,6 +2,7 @@
 ns: SOCIALCLUB
 aliases: ["0xBFA0A56A817C6C7D"]
 ---
+
 ## _SET_HANDLE_ROCKSTAR_MESSAGE_VIA_SCRIPT
 
 ```c
@@ -9,7 +10,6 @@ aliases: ["0xBFA0A56A817C6C7D"]
 void _SET_HANDLE_ROCKSTAR_MESSAGE_VIA_SCRIPT(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

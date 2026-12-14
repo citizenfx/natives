@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xE3A7742E0B7A2F8B","_SHOOT_SINGLE_BULLET_BETWEEN_COORDS_PRESET_PARAMS"]
 ---
+
 ## SHOOT_SINGLE_BULLET_BETWEEN_COORDS_IGNORE_ENTITY
 
 ```c
@@ -18,18 +19,18 @@ NativeDB Added Parameter 15: Any p14
 ```
 
 ## Parameters
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **damage**: 
-* **p7**: 
-* **weaponHash**: 
-* **ownerPed**: 
-* **isAudible**: 
-* **isInvisible**: 
-* **speed**: 
-* **entity**: 
 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **damage**:
+* **p7**:
+* **weaponHash**:
+* **ownerPed**:
+* **isAudible**:
+* **isInvisible**:
+* **speed**:
+* **entity**:

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## CLEAR_ADDITIONAL_TEXT
 
 ```c
@@ -8,8 +9,7 @@ ns: HUD
 void CLEAR_ADDITIONAL_TEXT(int p0, BOOL p1);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **p1**: 
 
+* **p0**:
+* **p1**:

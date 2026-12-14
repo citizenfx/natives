@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _HAS_SCALEFORM_MOVIE_NAMED_LOADED
 
 ```c
@@ -15,9 +16,10 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
+
 * **scaleformHandle**: Scaleform movie handle
 * **scaleformName**: Name of the Scaleform movie to check
 
-
 ## Return value
+
 Returns `true` if the named Scaleform movie is loaded, `false` otherwise.

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## CREATE_MODEL_SWAP
 
 ```c
@@ -14,11 +15,11 @@ Network players do not see changes done with this.
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **originalModel**: 
-* **newModel**: 
-* **bSurviveMapReload**:
 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **originalModel**:
+* **newModel**:
+* **bSurviveMapReload**:

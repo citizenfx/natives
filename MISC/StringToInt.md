@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## STRING_TO_INT
 
 ```c
@@ -14,7 +15,8 @@ If all checks have passed successfully, the return value will be set to whatever
 ```
 
 ## Parameters
-* **string**: 
-* **outInteger**: 
+
+* **string**:
+* **outInteger**:
 
 ## Return value

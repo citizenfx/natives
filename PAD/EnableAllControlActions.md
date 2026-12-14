@@ -1,6 +1,7 @@
 ---
 ns: PAD
 ---
+
 ## ENABLE_ALL_CONTROL_ACTIONS
 
 ```c
@@ -17,4 +18,5 @@ enum ePadType {
 ```
 
 ## Parameters
+
 * **padIndex**: The control system instance to use.

@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0x869DAACBBE9FA006"]
 ---
+
 ## GET_GPS_BLIP_ROUTE_FOUND
 
 ```c

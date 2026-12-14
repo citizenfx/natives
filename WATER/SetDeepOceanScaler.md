@@ -2,6 +2,7 @@
 ns: WATER
 aliases: ["0xB96B00E976BE977F","_SET_WAVES_INTENSITY","_SET_CURRENT_INTENSITY"]
 ---
+
 ## SET_DEEP_OCEAN_SCALER
 
 ```c
@@ -15,5 +16,5 @@ Works only ~200 meters around the player.
 ```
 
 ## Parameters
-* **intensity**: 
 
+* **intensity**:

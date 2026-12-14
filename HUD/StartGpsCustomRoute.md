@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xDB34E8D56FC13B08"]
 ---
+
 ## START_GPS_CUSTOM_ROUTE
 
 ```c
@@ -18,11 +19,13 @@ The GPS custom route works like the GPS multi route, except it does not follow r
 ![](https://i.imgur.com/DqmZyp2.png)
 
 ## Parameters
+
 * **hudColor**: The HUD color of the GPS path.
 * **displayOnFoot**: Draws the path regardless if the player is in a vehicle or not.
 * **followPlayer**: Draw the path partially between the previous and next point based on the players position between them. When false, the GPS appears to not disappear after the last leg is completed.
 
 ## Examples
+
 ```lua
 -- Clear any old route first
 ClearGpsCustomRoute()

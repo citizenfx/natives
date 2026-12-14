@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_GET_STRING
 
 ```c
@@ -13,7 +14,8 @@ p1 is always -1 in the script files
 ```
 
 ## Parameters
-* **statHash**: 
-* **p1**: 
+
+* **statHash**:
+* **p1**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["_IS_PICKUP_WITHIN_RADIUS"]
 ---
+
 ## DOES_PICKUP_OF_TYPE_EXIST_IN_AREA
 
 ```c
@@ -12,10 +13,11 @@ BOOL DOES_PICKUP_OF_TYPE_EXIST_IN_AREA(Hash pickupHash, float x, float y, float 
 Pickup hashes can be found [here](https://gist.github.com/4mmonium/1eabfb6b3996e3aa6b9525a3eccf8a0b).
 
 ## Parameters
-* **pickupHash**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
+
+* **pickupHash**:
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
 
 ## Return value

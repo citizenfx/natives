@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["0xEE4EBDD2593BA844"]
 ---
+
 ## _SET_PLAYER_HOMING_ROCKET_DISABLED
 
 ```c
@@ -14,5 +15,6 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **player**:
 * **p1**:

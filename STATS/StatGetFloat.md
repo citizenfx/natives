@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_GET_FLOAT
 
 ```c
@@ -8,10 +9,10 @@ ns: STATS
 BOOL STAT_GET_FLOAT(Hash statHash, float* outValue, Any p2);
 ```
 
-
 ## Parameters
-* **statHash**: 
-* **outValue**: 
-* **p2**: 
+
+* **statHash**:
+* **outValue**:
+* **p2**:
 
 ## Return value

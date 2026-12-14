@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _SET_FORCE_VEHICLE_TRAILS
 
 ```c
@@ -14,5 +15,5 @@ USE_/USING_*
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

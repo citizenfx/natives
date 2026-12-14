@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## GET_EVENT_AT_INDEX
 
 ```c
@@ -13,7 +14,8 @@ eventGroup: 0 = SCRIPT_EVENT_QUEUE_AI (CEventGroupScriptAI), 1 = SCRIPT_EVENT_QU
 ```
 
 ## Parameters
-* **eventGroup**: 
-* **eventIndex**: 
+
+* **eventGroup**:
+* **eventIndex**:
 
 ## Return value

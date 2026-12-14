@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xF8AD2EED7C47E8FE"]
 ---
+
 ## BLOCK_ALL_SPEECH_FROM_PED
 
 ```c
@@ -16,6 +17,7 @@ The flag itself is not synced, it must be called on each machine that wishes to 
 The `SuppressOutgoingNetworkSpeech` flag can be set to `false` if you want speech triggered locally through `PLAY_PED_AMBIENT_SPEECH_*` related native calls to still be audible on remote machines, even though it was blocked on the local one.
 
 ## Parameters
+
 * **ped**:
 * **shouldBlock**:
 * **suppressOutgoingNetworkSpeech**: Defaults to `true`.

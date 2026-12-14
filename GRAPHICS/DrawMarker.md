@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_MARKER
 
 ```c
@@ -13,6 +14,7 @@ Draws a marker with the specified appearance at the target location. This has to
 There's a [list of markers](https://docs.fivem.net/docs/game-references/markers/) on the FiveM documentation site.
 
 ## Parameters
+
 * **type**: The marker type to draw.
 * **posX**: The X coordinate to draw the marker at.
 * **posY**: The Y coordinate to draw the marker at.
@@ -39,14 +41,15 @@ There's a [list of markers](https://docs.fivem.net/docs/game-references/markers/
 * **drawOnEnts**: Whether or not the marker should draw on intersecting entities.
 
 ## Examples
+
 ```lua
 CreateThread(function()
-	while true do
-		-- draw every frame
-		Wait(0)
+    while true do
+        -- draw every frame
+        Wait(0)
 
-		local pedCoords = GetEntityCoords(PlayerPedId())
-		DrawMarker(2, pedCoords.x, pedCoords.y, pedCoords.z + 2, 0.0, 0.0, 0.0, 0.0, 180.0, 0.0, 2.0, 2.0, 2.0, 255, 128, 0, 50, false, true, 2, nil, nil, false)
-	end
+        local pedCoords = GetEntityCoords(PlayerPedId())
+        DrawMarker(2, pedCoords.x, pedCoords.y, pedCoords.z + 2, 0.0, 0.0, 0.0, 0.0, 180.0, 0.0, 2.0, 2.0, 2.0, 255, 128, 0, 50, false, true, 2, nil, nil, false)
+    end
 end)
 ```

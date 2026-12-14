@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_STEER_BIAS
 
 ```c
@@ -18,6 +19,6 @@ Steer bias:
 ```
 
 ## Parameters
-* **vehicle**: 
-* **value**: 
 
+* **vehicle**:
+* **value**:

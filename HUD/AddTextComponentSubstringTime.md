@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## ADD_TEXT_COMPONENT_SUBSTRING_TIME
 
 ```c
@@ -35,6 +36,7 @@ enum eTimeFormat {
 ```
 
 ## Parameters
+
 * **timestamp**: The timestamp in milliseconds
 * **format**: The format of the timestamp, as bitwise flags
 

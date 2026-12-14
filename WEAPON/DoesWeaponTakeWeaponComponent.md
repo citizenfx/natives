@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## DOES_WEAPON_TAKE_WEAPON_COMPONENT
 
 ```c
@@ -8,9 +9,9 @@ ns: WEAPON
 BOOL DOES_WEAPON_TAKE_WEAPON_COMPONENT(Hash weaponHash, Hash componentHash);
 ```
 
-
 ## Parameters
-* **weaponHash**: 
-* **componentHash**: 
+
+* **weaponHash**:
+* **componentHash**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SHOOT_SINGLE_BULLET_BETWEEN_COORDS
 
 ```c
@@ -11,6 +12,7 @@ void SHOOT_SINGLE_BULLET_BETWEEN_COORDS(float x1, float y1, float z1, float x2, 
 Shoots a bullet from the first vector to the second vector. The weapon used as weaponHash should already be loaded via REQUEST_WEAPON_ASSET, otherwise the bullet may fail to materialise.
 
 ## Parameters
+
 * **x1**: The X coordinate to start the shot at.
 * **y1**: The Y coordinate to start the shot at.
 * **z1**: The Z coordinate to start the shot at.
@@ -24,4 +26,3 @@ Shoots a bullet from the first vector to the second vector. The weapon used as w
 * **isAudible**: Whether the bullet should be audible. Optional, defaults to true
 * **isInvisible**: Whether the bullet should be invisible. Optional, defaults to false
 * **speed**: Speed the bullet should fly at. Optional
-

@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _SET_WEAPON_EXPLOSION_RADIUS_MULTIPLIER
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **weaponHash**:
 * **multiplier**:

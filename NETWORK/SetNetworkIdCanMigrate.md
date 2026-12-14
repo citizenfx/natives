@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_NETWORK_ID_CAN_MIGRATE
 
 ```c
@@ -13,6 +14,6 @@ Whether or not another player is allowed to take control of the entity
 ```
 
 ## Parameters
-* **netId**: 
-* **toggle**: 
 
+* **netId**:
+* **toggle**:

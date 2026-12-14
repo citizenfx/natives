@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## LOCK_MINIMAP_ANGLE
 
 ```c
@@ -14,5 +15,5 @@ angle: The angle in whole degrees. If less than 0 or greater than 360, unlocks t
 ```
 
 ## Parameters
-* **angle**: 
 
+* **angle**:

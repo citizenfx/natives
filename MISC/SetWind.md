@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_WIND
 
 ```c
@@ -11,9 +12,11 @@ void SET_WIND(float speed);
 Sets the the raw wind speed value. The wind speed will stay persistent until it is reset (see examples).
 
 ## Parameters
+
 * **speed**: The wind speed (clamped to between 0.0 and 1.0)
 
 ## Examples
+
 ```lua
 -- Stops all and any wind
 SetWind(0)

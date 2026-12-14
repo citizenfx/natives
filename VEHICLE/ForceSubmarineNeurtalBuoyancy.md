@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xC67DB108A9ADE3BE"]
 ---
+
 ## FORCE_SUBMARINE_NEURTAL_BUOYANCY
 
 ```c
@@ -16,5 +17,6 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **submarine**: The submarine vehicle to apply neutral buoyancy to.
 * **time**: The duration in milliseconds for which to maintain neutral buoyancy.
