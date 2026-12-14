@@ -11,16 +11,13 @@ jobs:
         uses: tim-actions/get-pr-commits@v1.1.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
         with:
           path: './'
           fetch-depth: 0
-      - uses: actions/setup-node@v2
+      - uses: actions/setup-node@v7
         with:
-          node-version: '12' # while 14+ technically works, it's 25-50x slower at running native-doc-tooling
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.8' # node-gyp compatibility
+          node-version: '26' 
       - name: Validate build
         id: 'validate'
         env:

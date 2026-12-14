@@ -40,18 +40,15 @@ jobs:
     name: Build & Deploy
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           path: './'
           fetch-depth: 2
 
       - name: Install Node.js
-        uses: actions/setup-node@v2
-
-      - name: Install Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-node@v7
         with:
-          python-version: '3.8' # node-gyp compatibility
+          node-version: '26'
 
       - name: Install SSH key
         if: inputs.no_input == false || inputs.output_action == 'Deploy to remote'
