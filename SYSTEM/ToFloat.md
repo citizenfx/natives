@@ -11,12 +11,15 @@ float TO_FLOAT(int value);
 Converts an integer to a float.
 
 ## Parameters
+
 * **value**: The integer to convert.
 
 ## Return value
+
 The value as a float.
 
 ## Examples
+
 ```lua
 local floatValue = ToFloat(5) -- 5.0
 ```

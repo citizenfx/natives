@@ -17,12 +17,15 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **value**: The number to get the base-10 logarithm of. Must be greater than 0.
 
 ## Return value
+
 The base-10 logarithm of value.
 
 ## Examples
+
 ```lua
 local log = Log10(100.0) -- 2.0
 local logLua = math.log(100.0, 10) -- 2.0

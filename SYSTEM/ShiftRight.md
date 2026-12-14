@@ -13,13 +13,16 @@ Right bit shifts a value.
 > Note: Prefer the `>>` operator, available in Lua, JS, and C#.
 
 ## Parameters
+
 * **value**: The integer to shift.
 * **bitShift**: The number of bits to shift by.
 
 ## Return value
+
 The value shifted right by bitShift bits.
 
 ## Examples
+
 ```lua
 local shifted = ShiftRight(16, 4) -- 1
 local shiftedLua = 16 >> 4 -- 1

@@ -13,13 +13,16 @@ Returns base raised to the power of exponent.
 > Note: Prefer the built-in equivalent: `math.pow` (Lua), `Math.pow` (JS), and `Math.Pow` (C#).
 
 ## Parameters
+
 * **base**: The base number.
 * **exponent**: The exponent.
 
 ## Return value
+
 The result of base raised to the exponent.
 
 ## Examples
+
 ```lua
 local power = Pow(2.0, 8.0) -- 256.0
 local powerLua = math.pow(2.0, 8.0) -- 256.0

@@ -14,12 +14,15 @@ Rounds a float up to the nearest whole number, toward positive infinity.
 > Note: Prefer the built-in equivalent: `math.ceil` (Lua), `Math.ceil` (JS), and `Math.Ceiling` (C#).
 
 ## Parameters
+
 * **value**: The number to round up.
 
 ## Return value
+
 The value rounded up to the nearest whole number.
 
 ## Examples
+
 ```lua
 local ceiled = Ceil(1.2) -- 2
 local ceiledLua = math.ceil(1.2) -- 2
