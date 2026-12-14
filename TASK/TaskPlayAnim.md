@@ -52,6 +52,7 @@ enum eScriptedAnimFlags
 ```
 
 ## Parameters
+
 * **ped**: The ped you want to play the animation.
 * **animDictionary**: The animation dictionary.
 * **animationName**: The animation name.
@@ -65,6 +66,7 @@ enum eScriptedAnimFlags
 * **lockZ**: Locks the ped's position on the Z axis while the animation plays. Usually `false`.
 
 ## Examples
+
 ```lua
 local dict = "mini@strip_club@pole_dance@pole_a_2_stage"
 local anim = "pole_a_2_stage"

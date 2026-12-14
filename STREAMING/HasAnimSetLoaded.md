@@ -13,12 +13,15 @@ Gets whether the specified animation set has finished loading. An animation set 
 Animation set and clip set are synonymous. See [`SET_PED_MOVEMENT_CLIPSET`](#_0xAF8A94EDE7712BEF).
 
 ## Parameters
+
 * **animSet**: The name of the animation set to check.
 
 ## Return value
+
 True if the animation set is loaded and ready to use, otherwise false.
 
 ## Examples
+
 ```lua
 local clipset = "move_m@drunk@moderatedrunk"
 
