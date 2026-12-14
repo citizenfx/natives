@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## DOES_BLIP_EXIST
 
 ```c
@@ -10,12 +11,15 @@ BOOL DOES_BLIP_EXIST(Blip blip);
 Returns whether the given blip handle refers to a blip that still exists.
 
 ## Parameters
+
 * **blip**: The blip handle to check.
 
 ## Return value
+
 `true` if the blip exists, `false` otherwise.
 
 ## Examples
+
 ```lua
 local blip = AddBlipForCoord(200.0, 200.0, 5.0)
 local exists = DoesBlipExist(blip)

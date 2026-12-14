@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## GET_CAM_COORD
 
 ```c
@@ -11,12 +12,15 @@ Vector3 GET_CAM_COORD(Cam cam);
 Returns the world position of the specified camera. The camera must exist; check with [DOES_CAM_EXIST](#_0xA7A932170592B50E) first. Use [GET_CAM_ROT](#_0x7D304C1C955E3E12) and [GET_CAM_FOV](#_0xC3330A45CCCDB26A) to also read the camera's orientation and field of view.
 
 ## Parameters
+
 * **cam**: The camera handle to get the position of.
 
 ## Return value
+
 The camera's world position as a `vector3`.
 
 ## Examples
+
 ```lua
 local cam = CreateCam("DEFAULT_SCRIPTED_CAMERA", false)
 local coords = GetCamCoord(cam)

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_ON_FOOT
 
 ```c
@@ -11,12 +12,15 @@ BOOL IS_PED_ON_FOOT(Ped ped);
 Returns whether the specified ped is on foot, meaning it is not inside a vehicle.
 
 ## Parameters
+
 * **ped**: The ped to check.
 
 ## Return value
+
 True if the ped is on foot, false otherwise.
 
 ## Examples
+
 ```lua
 local isOnFoot = IsPedOnFoot(PlayerPedId())
 ```

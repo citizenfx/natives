@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SET_FRIENDLY_FIRE_OPTION
 
 ```c
@@ -11,9 +12,11 @@ void NETWORK_SET_FRIENDLY_FIRE_OPTION(BOOL toggle);
 Sets whether friendly fire is enabled for the local player. When enabled, you can damage other players; disable it to prevent that, as in passive mode.
 
 ## Parameters
+
 * **toggle**: True to enable friendly fire, false to disable it.
 
 ## Examples
+
 ```lua
 -- Disable friendly fire
 NetworkSetFriendlyFireOption(false)

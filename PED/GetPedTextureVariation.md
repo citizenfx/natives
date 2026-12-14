@@ -17,9 +17,11 @@ Returns the current texture variation index of the specified component on the pe
 * **componentId**: The component id to get the texture variation from. Refer to [SET_PED_COMPONENT_VARIATION](#_0x262B14F48D29DE80).
 
 ## Return value
+
 The texture variation index of the given component.
 
 ## Examples
+
 ```lua
 local textureVariation = GetPedTextureVariation(PlayerPedId(), 3)
 ```

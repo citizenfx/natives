@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_PLAYING_ANIM
 
 ```c
@@ -15,15 +16,18 @@ See also [`IS_SCRIPTED_SCENARIO_PED_USING_CONDITIONAL_ANIM`](#_0x6EC47A344923E1E
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **entity**: The entity to check.
 * **animDict**: The animation dictionary name, e.g. `creatures@shark@move`.
 * **animName**: The animation name within the dictionary, e.g. `attack_player`.
 * **taskFlag**: The animation task flag to check. Most scripts pass `3`; `2` checks synchronized scene animations.
 
 ## Return value
+
 `true` if the entity is playing the animation, otherwise `false`.
 
 ## Examples
+
 ```lua
 local entity = PlayerPedId()
 local isPlaying = IsEntityPlayingAnim(entity, "creatures@shark@move", "attack_player", 3)

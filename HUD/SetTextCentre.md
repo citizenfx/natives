@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_CENTRE
 
 ```c
@@ -10,9 +11,11 @@ void SET_TEXT_CENTRE(BOOL align);
 Sets whether text drawn after this call is horizontally centered on the screen.
 
 ## Parameters
+
 * **align**: `true` to center text around the X position passed to the draw command, `false` to start the text at that position.
 
 ## Examples
+
 ```lua
 -- Center text drawn after this call
 SetTextCentre(true)

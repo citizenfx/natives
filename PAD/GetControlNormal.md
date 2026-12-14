@@ -21,6 +21,7 @@ Returns the normalized value of the specified control, in the range -1.0 to 1.0.
 Returns the value of [`GET_CONTROL_VALUE`](#_0xD95E79E8686D2C27) normalized, i.e. a real number value between -1.0 and 1.0
 
 ## Examples
+
 ```lua
 local steering = GetControlNormal(0, 30) -- INPUT_MOVE_LR
 ```

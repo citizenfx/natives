@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REQUEST_COLLISION_AT_COORD
 
 ```c
@@ -10,11 +11,13 @@ cs_type(Any) void REQUEST_COLLISION_AT_COORD(float x, float y, float z);
 Requests collision to be loaded around the specified world coordinates. This can be used to ensure solid ground, props or navmesh exist at a position before placing or moving entities there.
 
 ## Parameters
+
 * **x**: The X world coordinate.
 * **y**: The Y world coordinate.
 * **z**: The Z world coordinate.
 
 ## Examples
+
 ```lua
 local coords = vector3(500.0, -1500.0, 30.0)
 RequestCollisionAtCoord(coords.x, coords.y, coords.z)

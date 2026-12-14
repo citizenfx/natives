@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_SCALE
 
 ```c
@@ -10,10 +11,12 @@ void SET_BLIP_SCALE(Blip blip, float scale);
 Sets the size of the blip. A scale of `1.0` is the default size.
 
 ## Parameters
+
 * **blip**: The blip handle.
 * **scale**: The scale to set, where `1.0` is the default size.
 
 ## Examples
+
 ```lua
 local blip = AddBlipForCoord(200.0, 200.0, 5.0)
 

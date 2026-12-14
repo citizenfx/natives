@@ -17,9 +17,11 @@ Returns the current texture index of the specified prop on the ped.
 * **componentId**: The prop id to get the texture index from. Refer to [SET_PED_PROP_INDEX](#_0x93376B65A266EB5F).
 
 ## Return value
+
 The texture index of the given prop.
 
 ## Examples
+
 ```lua
 local textureIndex = GetPedPropTextureIndex(PlayerPedId(), 0)
 ```

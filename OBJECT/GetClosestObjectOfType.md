@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## GET_CLOSEST_OBJECT_OF_TYPE
 
 ```c
@@ -11,6 +12,7 @@ Object GET_CLOSEST_OBJECT_OF_TYPE(float x, float y, float z, float radius, Hash 
 Returns the closest object of the given model type within the given radius of the given coordinates.
 
 ## Parameters
+
 * **x**: The X coordinate of the center of the search area.
 * **y**: The Y coordinate of the center of the search area.
 * **z**: The Z coordinate of the center of the search area.
@@ -21,9 +23,11 @@ Returns the closest object of the given model type within the given radius of th
 * **p7**: Purpose unknown, the game scripts pass either `true` or `false`.
 
 ## Return value
+
 The closest object handle, or `0` if none was found.
 
 ## Examples
+
 ```lua
 local obj = GetClosestObjectOfType(1000.0, 1000.0, 10.0, 50.0, GetHashKey("prop_barrel_02a"), false, false, false)
 ```

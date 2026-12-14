@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## IS_PAUSE_MENU_ACTIVE
 
 ```c
@@ -10,9 +11,11 @@ BOOL IS_PAUSE_MENU_ACTIVE();
 Returns whether the pause menu is currently open.
 
 ## Return value
+
 `true` if the pause menu is open, `false` otherwise.
 
 ## Examples
+
 ```lua
 local isPaused = IsPauseMenuActive()
 ```

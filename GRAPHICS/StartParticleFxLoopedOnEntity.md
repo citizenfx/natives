@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## START_PARTICLE_FX_LOOPED_ON_ENTITY
 
 ```c
@@ -10,6 +11,7 @@ int START_PARTICLE_FX_LOOPED_ON_ENTITY(char* effectName, Entity entity, float xO
 Starts a looped particle effect attached to an entity. Pass the returned handle to [STOP_PARTICLE_FX_LOOPED](#_0x8F75998877616996) to stop the effect, use [DOES_PARTICLE_FX_LOOPED_EXIST](#_0x74AFEF0D2E1E409B) to check if it is still running, or [START_PARTICLE_FX_LOOPED_AT_COORD](#_0xE184F4F0DC5910E7) to start one at a fixed position instead.
 
 ## Parameters
+
 * **effectName**: The name of the particle effect to start, for example `scr_agency3b_proj_rpg_trail`.
 * **entity**: The entity to attach the effect to.
 * **xOffset**: The X offset from the entity's position.
@@ -24,9 +26,11 @@ Starts a looped particle effect attached to an entity. Pass the returned handle 
 * **zAxis**: If true, the effect follows the entity's rotation on the Z axis.
 
 ## Return value
+
 A handle to the started particle effect.
 
 ## Examples
+
 ```lua
 local ptfx = StartParticleFxLoopedOnEntity("scr_agency3b_proj_rpg_trail", PlayerPedId(), 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, false, false, false)
 ```

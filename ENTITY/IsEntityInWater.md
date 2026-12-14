@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_IN_WATER
 
 ```c
@@ -11,12 +12,15 @@ BOOL IS_ENTITY_IN_WATER(Entity entity);
 Checks whether the entity is currently in water.
 
 ## Parameters
+
 * **entity**: The entity to check.
 
 ## Return value
+
 `true` if the entity is in water, otherwise `false`.
 
 ## Examples
+
 ```lua
 local entity = PlayerPedId()
 local inWater = IsEntityInWater(entity)

@@ -21,6 +21,7 @@ Gets the index of the mod currently installed on the vehicle for the given mod t
 Returns the current modIndex, or `-1` if the mod is stock.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId())
 local modIndex = GetVehicleMod(vehicle, 0)

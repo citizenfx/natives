@@ -17,9 +17,11 @@ Returns whether the specified control was newly released since the last check, e
 * **control**: The [control ID](https://docs.fivem.net/docs/game-references/controls/#controls) to check.
 
 ## Return value
+
 True if the control was recently released, false otherwise.
 
 ## Examples
+
 ```lua
 local released = IsDisabledControlJustReleased(0, 32) -- INPUT_MOVE_UP
 ```

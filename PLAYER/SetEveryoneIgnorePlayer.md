@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_EVERYONE_IGNORE_PLAYER
 
 ```c
@@ -11,10 +12,12 @@ void SET_EVERYONE_IGNORE_PLAYER(Player player, BOOL toggle);
 Makes all peds ignore the specified player. While ignored, peds won't react to, target, or attack the player.
 
 ## Parameters
+
 * **player**: The player that peds should ignore.
 * **toggle**: True to make everyone ignore the player, false to restore normal behavior.
 
 ## Examples
+
 ```lua
 SetEveryoneIgnorePlayer(PlayerId(), true)
 ```

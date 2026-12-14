@@ -17,9 +17,11 @@ Returns the number of drawable variations available for the specified prop on th
 * **propId**: The prop id you want to get the drawable variations of. Refer to [SET_PED_PROP_INDEX](#_0x93376B65A266EB5F).
 
 ## Return value
+
 The number of drawable variations for the given prop.
 
 ## Examples
+
 ```lua
 local drawableVariations = GetNumberOfPedPropDrawableVariations(PlayerPedId(), 0)
 ```

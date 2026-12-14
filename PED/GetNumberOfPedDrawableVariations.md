@@ -17,9 +17,11 @@ Returns the number of drawable variations available for the specified component 
 * **componentId**: The component id you want to get the drawable variations of. Refer to [SET_PED_COMPONENT_VARIATION](#_0x262B14F48D29DE80).
 
 ## Return value
+
 The number of drawable variations for the given component.
 
 ## Examples
+
 ```lua
 local drawableVariations = GetNumberOfPedDrawableVariations(PlayerPedId(), 3)
 ```

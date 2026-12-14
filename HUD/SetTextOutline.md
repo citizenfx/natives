@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_OUTLINE
 
 ```c
@@ -10,6 +11,7 @@ void SET_TEXT_OUTLINE();
 Enables an outline around text drawn after this call.
 
 ## Examples
+
 ```lua
 -- Add an outline to text drawn after this call
 SetTextOutline()

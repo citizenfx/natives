@@ -17,9 +17,11 @@ Returns whether the specified control is currently held down, even when the cont
 * **control**: The [control ID](https://docs.fivem.net/docs/game-references/controls/#controls) to check.
 
 ## Return value
+
 True if the control is currently held down, false otherwise.
 
 ## Examples
+
 ```lua
 local pressed = IsDisabledControlPressed(0, 32) -- INPUT_MOVE_UP
 ```

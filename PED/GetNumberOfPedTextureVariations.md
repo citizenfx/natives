@@ -18,9 +18,11 @@ Returns the number of texture variations available for a drawable of the specifi
 * **drawableId**: The drawable id of the component you want to get the texture variations of. Refer to [GET_NUMBER_OF_PED_DRAWABLE_VARIATIONS](#_0x27561561732A7842).
 
 ## Return value
+
 The number of texture variations for the given drawable.
 
 ## Examples
+
 ```lua
 local textureVariations = GetNumberOfPedTextureVariations(PlayerPedId(), 3, 0)
 ```

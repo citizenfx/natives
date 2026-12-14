@@ -17,9 +17,11 @@ Returns the normalized value of the specified control, in the range -1.0 to 1.0,
 * **control**: The [control ID](https://docs.fivem.net/docs/game-references/controls/#controls) to check.
 
 ## Return value
+
 A float between -1.0 and 1.0 representing the control's current input value.
 
 ## Examples
+
 ```lua
 local steering = GetDisabledControlNormal(0, 30) -- INPUT_MOVE_LR
 ```

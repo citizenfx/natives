@@ -17,6 +17,7 @@ Removes the specified prop from the ped, clearing that prop slot.
 * **propId**: The prop id you want to clear from the ped. Refer to [SET_PED_PROP_INDEX](#_0x93376B65A266EB5F).
 
 ## Examples
+
 ```lua
 ClearPedProp(PlayerPedId(), 0)
 ```

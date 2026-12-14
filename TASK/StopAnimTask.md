@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## STOP_ANIM_TASK
 
 ```c
@@ -13,12 +14,14 @@ Stops the animation matching the given dictionary and animation name if the ped 
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **ped**: The ped whose animation to stop.
 * **animDictionary**: The animation dictionary containing the animation.
 * **animationName**: The name of the animation to stop.
 * **animExitSpeed**: The speed at which the animation blends out, usually a negative value such as -8.0. Values with a larger magnitude blend out faster; -1000.0 stops the animation almost instantly.
 
 ## Examples
+
 ```lua
 local dict = "missheist_agency3ashield_face"
 local anim = "Shield_Face_Player1"

@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GIVE_WEAPON_COMPONENT_TO_PED
 
 ```c
@@ -11,11 +12,13 @@ void GIVE_WEAPON_COMPONENT_TO_PED(Ped ped, Hash weaponHash, Hash componentHash);
 Gives a weapon component (attachment) to one of a ped's weapons. The ped must already have the weapon, for example from [GIVE_WEAPON_TO_PED](#_0xBF0FD6E56C964FCB).
 
 ## Parameters
+
 * **ped**: The ped that owns the weapon.
 * **weaponHash**: The weapon to attach the component to.
 * **componentHash**: The weapon component to give, for example `GetHashKey("COMPONENT_AT_PI_FLSH")`.
 
 ## Examples
+
 ```lua
 local ped = PlayerPedId()
 local weaponHash = GetHashKey("WEAPON_PISTOL")

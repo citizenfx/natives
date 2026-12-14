@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_GAME_TIMER
 
 ```c
@@ -11,9 +12,11 @@ int GET_GAME_TIMER();
 Returns the time elapsed since the game was started, in milliseconds. This is commonly used to measure time intervals or to timestamp events.
 
 ## Return value
+
 The number of milliseconds since the game started.
 
 ## Examples
+
 ```lua
 local start = GetGameTimer()
 Citizen.Wait(1000)

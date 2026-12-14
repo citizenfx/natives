@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## HAS_STREAMED_TEXTURE_DICT_LOADED
 
 ```c
@@ -10,12 +11,15 @@ BOOL HAS_STREAMED_TEXTURE_DICT_LOADED(char* textureDict);
 Returns whether a streamed texture dictionary has finished loading. See [REQUEST_STREAMED_TEXTURE_DICT](#_0xDFA2EF8E04127DD5).
 
 ## Parameters
+
 * **textureDict**: The name of the texture dictionary to check, for example `CommonMenu`.
 
 ## Return value
+
 Returns `true` if the texture dictionary is loaded, otherwise `false`.
 
 ## Examples
+
 ```lua
 RequestStreamedTextureDict("CommonMenu", false)
 while not HasStreamedTextureDictLoaded("CommonMenu") do
