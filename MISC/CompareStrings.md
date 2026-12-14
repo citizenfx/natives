@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## COMPARE_STRINGS
 
 ```c
@@ -32,9 +33,10 @@ MISC::COMPARE_STRINGS("a", "A", true, 1); // 1; 'a' > 'A'
 ```
 
 ## Parameters
-* **str1**: 
-* **str2**: 
-* **matchCase**: 
-* **maxLength**: 
+
+* **str1**:
+* **str2**:
+* **matchCase**:
+* **maxLength**:
 
 ## Return value

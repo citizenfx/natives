@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_JITTER_VEHICLE"]
 ---
+
 ## SET_SUBMARINE_CRUSH_DEPTHS
 
 ```c
@@ -10,9 +11,9 @@ void SET_SUBMARINE_CRUSH_DEPTHS(Vehicle vehicle, BOOL toggle, float depth1, floa
 ```
 
 ## Parameters
-* **vehicle**: 
-* **toggle**: 
-* **depth1**: 
-* **depth2**: 
-* **depth3**: 
 
+* **vehicle**:
+* **toggle**:
+* **depth1**:
+* **depth2**:
+* **depth3**:

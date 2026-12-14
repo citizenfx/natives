@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x62EC273D00187DCA"]
 ---
+
 ## _CREATE_SYNCHRONIZED_SCENE_2
 
 ```c
@@ -9,12 +10,12 @@ aliases: ["0x62EC273D00187DCA"]
 int _CREATE_SYNCHRONIZED_SCENE_2(float x, float y, float z, float radius, Hash object);
 ```
 
-
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **object**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **object**:
 
 ## Return value

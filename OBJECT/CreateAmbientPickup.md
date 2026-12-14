@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## CREATE_AMBIENT_PICKUP
 
 ```c
@@ -11,14 +12,15 @@ Pickup CREATE_AMBIENT_PICKUP(Hash pickupHash, float posX, float posY, float posZ
 Creates an ambient pickup given the hash. Pickup hashes can be found [here](https://gist.github.com/4mmonium/1eabfb6b3996e3aa6b9525a3eccf8a0b).
 
 ## Parameters
-* **pickupHash**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **flags**: 
-* **value**: 
-* **modelHash**: 
-* **returnHandle**: 
-* **p8**: 
+
+* **pickupHash**:
+* **posX**:
+* **posY**:
+* **posZ**:
+* **flags**:
+* **value**:
+* **modelHash**:
+* **returnHandle**:
+* **p8**:
 
 ## Return value

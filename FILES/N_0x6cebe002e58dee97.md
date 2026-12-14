@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## _0x6CEBE002E58DEE97
 
 ```c
@@ -16,4 +17,5 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **componentHash**:

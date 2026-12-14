@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xD202B92CBF1D816F","_DRAW_NOTIFICATION_WITH_ICON"]
 ---
+
 ## _END_TEXT_COMMAND_THEFEED_POST_REPLAY_ICON
 
 ```c
@@ -18,8 +19,9 @@ UI::_0xD202B92CBF1D816F(1, 20, "Who you trynna get crazy with, ese? Don't you kn
 ```
 
 ## Parameters
-* **eType**: 
-* **iIcon**: 
-* **sTitle**: 
+
+* **eType**:
+* **iIcon**:
+* **sTitle**:
 
 ## Return value

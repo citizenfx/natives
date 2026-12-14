@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x3BBBD13E5041A79E"]
 ---
+
 ## _LANDING_MENU_IS_ACTIVE
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_SPOT_LIGHT
 
 ```c
@@ -28,18 +29,18 @@ Function.Call(Hash.DRAW_SPOT_LIGHT, pos.X, pos.Y, pos.Z, dirVector.X, dirVector.
 ```
 
 ## Parameters
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **dirX**: 
-* **dirY**: 
-* **dirZ**: 
-* **colorR**: 
-* **colorG**: 
-* **colorB**: 
-* **distance**: 
-* **brightness**: 
-* **hardness**: 
-* **radius**: 
-* **falloff**: 
 
+* **posX**:
+* **posY**:
+* **posZ**:
+* **dirX**:
+* **dirY**:
+* **dirZ**:
+* **colorR**:
+* **colorG**:
+* **colorB**:
+* **distance**:
+* **brightness**:
+* **hardness**:
+* **radius**:
+* **falloff**:

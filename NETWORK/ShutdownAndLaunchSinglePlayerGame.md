@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SHUTDOWN_AND_LAUNCH_SINGLE_PLAYER_GAME
 
 ```c
@@ -11,4 +12,3 @@ void SHUTDOWN_AND_LAUNCH_SINGLE_PLAYER_GAME();
 ```
 Starts a new singleplayer game (at the prologue).  
 ```
-

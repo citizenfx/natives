@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_POLICE_RADAR_BLIPS
 
 ```c
@@ -16,5 +17,5 @@ If toggle is set to true:
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0xCFD16F0DB5A3535C
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **toggle**:

@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## _UNLOAD_CONTENT_CHANGE_SET_GROUP
 
 ```c
@@ -18,4 +19,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **hash**:

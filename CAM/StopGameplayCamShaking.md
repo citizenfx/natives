@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## STOP_GAMEPLAY_CAM_SHAKING
 
 ```c
@@ -9,5 +10,5 @@ void STOP_GAMEPLAY_CAM_SHAKING(BOOL bStopImmediately);
 ```
 
 ## Parameters
-* **bStopImmediately**: Should the shake stop this frame.
 
+* **bStopImmediately**: Should the shake stop this frame.

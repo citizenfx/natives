@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_MOD
 
 ```c
@@ -11,10 +12,12 @@ int GET_VEHICLE_MOD(Vehicle vehicle, int modType);
 Gets the index of the mod currently installed on the vehicle for the given mod type. The returned index can be passed to [SET_VEHICLE_MOD](#_0x6AF0636DDEDCB6DD) to restore the same mod.
 
 ## Parameters
+
 * **vehicle**: The vehicle to get the mod of.
 * **modType**: Refer to eVehicleModType in [`SET_VEHICLE_MOD`](#_0x6AF0636DDEDCB6DD).
 
 ## Return value
+
 Returns the current modIndex, or `-1` if the mod is stock.
 
 ## Examples

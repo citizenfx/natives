@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _GET_TEXT_SUBSTRING
 
 ```c
@@ -16,8 +17,9 @@ subStr = HUD::_GET_TEXT_SUBSTRING("MY_STRING", 3, 6);
 ```
 
 ## Parameters
-* **text**: 
-* **position**: 
-* **length**: 
+
+* **text**:
+* **position**:
+* **length**:
 
 ## Return value

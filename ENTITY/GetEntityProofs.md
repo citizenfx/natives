@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## _GET_ENTITY_PROOFS
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **entity**:
 * **bulletProof**:
 * **fireProof**:

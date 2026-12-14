@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## ADD_BLIP_FOR_COORD
 
 ```c
@@ -11,14 +12,17 @@ Blip ADD_BLIP_FOR_COORD(float x, float y, float z);
 Creates a blip for the specified coordinates. You can use `SET_BLIP_` natives to change the blip.
 
 ## Parameters
+
 * **x**: The X coordinate to create the blip on.
 * **y**: The Y coordinate.
 * **z**: The Z coordinate.
 
 ## Return value
+
 A blip handle.
 
 ## Examples
+
 ```lua
 local destination = AddBlipForCoord(200.0, 200.0, 5.0)
 ```

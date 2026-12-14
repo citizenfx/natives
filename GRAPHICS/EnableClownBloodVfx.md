@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["SET_CAMERA_ENDTIME"]
 ---
+
 ## ENABLE_CLOWN_BLOOD_VFX
 
 ```c
@@ -13,8 +14,8 @@ If true, this native will create purple explosions upon projectile impact, add c
 
 If the PTFX asset "scr_rcbarry2" is not requested using ([`RequestNamedPtfxAsset`](#_0xD821490579791273)) then this native **will not work as intended**.
 
-
 Excerpt from fm_content_drug_lab_work.c:
+
 ```
 STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_rcbarry2");
 if (STREAMING::HAS_NAMED_PTFX_ASSET_LOADED("scr_rcbarry2"))
@@ -26,9 +27,11 @@ if (STREAMING::HAS_NAMED_PTFX_ASSET_LOADED("scr_rcbarry2"))
 ```
 
 ## Parameters
+
 * **toggle**: Whether to toggle the clown VFX on or off.
 
 ## Examples
+
 ```lua
 RequestNamedPtfxAsset("scr_rcbarry2") -- Request the PTFX
 while not HasNamedPtfxAssetLoaded("scr_rcbarry2") do

@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_CURRENT_PED_VEHICLE_WEAPON
 
 ```c
@@ -8,9 +9,9 @@ ns: WEAPON
 BOOL SET_CURRENT_PED_VEHICLE_WEAPON(Ped ped, Hash weaponHash);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **weaponHash**: 
+
+* **ped**:
+* **weaponHash**:
 
 ## Return value

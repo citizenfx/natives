@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_RDR_BONUS
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_ARENA_WAR_SPECTATOR
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

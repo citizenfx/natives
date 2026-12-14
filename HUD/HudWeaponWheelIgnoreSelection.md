@@ -1,7 +1,8 @@
 ---
 ns: HUD
-aliases: ["_BLOCK_WEAPON_WHEEL_THIS_FRAME","0x0AFC4AF510774B47"]
+aliases: ["0x0AFC4AF510774B47","_BLOCK_WEAPON_WHEEL_THIS_FRAME"]
 ---
+
 ## _HUD_WEAPON_WHEEL_IGNORE_SELECTION
 
 ```c
@@ -12,4 +13,3 @@ void _HUD_WEAPON_WHEEL_IGNORE_SELECTION();
 ```
 Calling this each frame, stops the player from receiving a weapon via the weapon wheel.
 ```
-

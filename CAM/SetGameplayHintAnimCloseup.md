@@ -1,7 +1,8 @@
 ---
 ns: CAM
-aliases: ["GET_IS_MULTIPLAYER_BRIEF","0xE3433EADAAF7EE40"]
+aliases: ["0xE3433EADAAF7EE40","GET_IS_MULTIPLAYER_BRIEF"]
 ---
+
 ## _SET_GAMEPLAY_HINT_ANIM_CLOSEUP
 
 ```c
@@ -10,5 +11,5 @@ void _SET_GAMEPLAY_HINT_ANIM_CLOSEUP(BOOL toggle);
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

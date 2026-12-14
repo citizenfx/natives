@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_ROTATION
 
 ```c
@@ -9,7 +10,6 @@ Vector3 GET_ENTITY_ROTATION(Entity entity, int rotationOrder);
 ```
 
 **NOTE**: What you use for rotationOrder when getting must be the same as rotationOrder when setting the rotation.
-
 
 ```c
 enum eRotationOrder {
@@ -29,10 +29,12 @@ enum eRotationOrder {
 ```
 
 ## Parameters
+
 * **entity**: The entity to get the rotation for.
 * **rotationOrder**: The order yaw, pitch and roll is applied. Usually 2.
 
 ## Return value
+
 A vector where the Z coordinate is the yaw.
 
 ## Examples

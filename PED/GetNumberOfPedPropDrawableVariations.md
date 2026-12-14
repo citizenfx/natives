@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS
 
 ```c
@@ -11,6 +12,7 @@ int GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS(Ped ped, int propId);
 Returns the number of drawable variations available for the specified prop on the ped.
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **propId**: The prop id you want to get the drawable variations of. Refer to [SET_PED_PROP_INDEX](#_0x93376B65A266EB5F).
 

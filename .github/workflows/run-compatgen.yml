@@ -41,13 +41,13 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v3
-        with: 
+        with:
           path: './'
           fetch-depth: 2
-      
+
       - name: Install Node.js
         uses: actions/setup-node@v2
-      
+
       - name: Install Python
         uses: actions/setup-python@v5
         with:
@@ -59,7 +59,7 @@ jobs:
         with:
           key: ${{ secrets.NATIVE_DEPLOY_KEY }}
           known_hosts: ${{ secrets.NATIVE_DEPLOY_KNOWN_HOSTS }}
-      
+
       - name: Acquire latest compat file
         if: inputs.no_input == false
         env:
@@ -68,37 +68,37 @@ jobs:
           . ./.ci/config.sh
           mkdir ./in
           rsync -q --ignore-missing-args $NATIVE_DEPLOY_URL/$CONFIG_UPLOAD_COMPAT_FILE.lua ./in/$CONFIG_UPLOAD_COMPAT_FILE.lua
-      
+
       - name: Run build
         shell: bash
         run: |
           set -xe
           . ./.ci/config.sh
-          
+
           git fetch origin $GITHUB_REF_NAME --shallow-since=${{ inputs.since_date }}
-          
+
           pushd ./
           . ./.ci/setup-builder
           popd
-          
+
           mkdir -p out
           [ ${{ inputs.no_input }} == false ] && INPUT_FILE="./in/$CONFIG_UPLOAD_COMPAT_FILE..lua" || INPUT_FILE="skip"
-          
+
           ./.ci/run-compat $BUILDER_ROOT "./out/$CONFIG_UPLOAD_COMPAT_FILE.lua" "$INPUT_FILE" ${{ inputs.ignore_missing_input }} ${{ inputs.force }} ${{ inputs.use_history }} ${{ inputs.since_date }}
-          
+
       - name: Output -> Echo (stdout)
         if: inputs.output_action == 'Echo (stdout)'
         run: |
           . ./.ci/config.sh
           cat "./out/$CONFIG_UPLOAD_COMPAT_FILE.lua"
-      
+
       - name: Output -> Artifact
         if: inputs.output_action == 'Artifact'
         uses: actions/upload-artifact@v3
         with:
           name: ouput-data
           path: out/*
-      
+
       - name: Output -> Deploy
         if: inputs.output_action == 'Deploy to remote'
         run: rsync -rqb --backup-dir=./ --suffix=.bak --include=*compat.lua --exclude=* ./out/ ${{secrets.NATIVE_DEPLOY_URL}}

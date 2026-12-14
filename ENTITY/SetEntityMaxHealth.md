@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_MAX_HEALTH
 
 ```c
@@ -13,6 +14,6 @@ For instance: ENTITY::SET_ENTITY_MAX_HEALTH(PLAYER::PLAYER_PED_ID(), 200); // di
 ```
 
 ## Parameters
-* **entity**: 
-* **value**: 
 
+* **entity**:
+* **value**:

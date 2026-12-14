@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SESSION_END
 
 ```c
@@ -16,7 +17,8 @@ Results in: "Connection to session lost due to an unknown network error. Please 
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

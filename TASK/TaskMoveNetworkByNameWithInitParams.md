@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["_TASK_MOVE_NETWORK_SCRIPTED"]
 ---
+
 ## _TASK_MOVE_NETWORK_BY_NAME_WITH_INIT_PARAMS
 
 ```c
@@ -20,6 +21,7 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **ped**:
 * **p1**:
 * **data**:

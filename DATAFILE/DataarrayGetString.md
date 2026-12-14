@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_GET_STRING"]
 ---
+
 ## DATAARRAY_GET_STRING
 
 ```c
@@ -9,9 +10,9 @@ aliases: ["_ARRAY_VALUE_GET_STRING"]
 char* DATAARRAY_GET_STRING(Any* arrayData, int arrayIndex);
 ```
 
-
 ## Parameters
-* **arrayData**: 
-* **arrayIndex**: 
+
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

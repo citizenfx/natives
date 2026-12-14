@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_RANDOM_EVENT_FLAG
 
 ```c

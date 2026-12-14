@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## PULSE_BLIP
 
 ```c
@@ -8,7 +9,6 @@ ns: HUD
 void PULSE_BLIP(Blip blip);
 ```
 
-
 ## Parameters
-* **blip**: 
 
+* **blip**:

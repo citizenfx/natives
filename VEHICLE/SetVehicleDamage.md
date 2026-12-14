@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DAMAGE
 
 ```c
@@ -13,11 +14,12 @@ Radius of effect damage applied in a sphere at impact location
 When `focusOnModel` set to `true`, the damage sphere will travel towards the vehicle from the given point, thus guaranteeing an impact
 
 ## Parameters
-* **vehicle**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **damage**: 
+
+* **vehicle**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **damage**:
 * **radius**: the size of the damage sphere to apply
 * **focusOnModel**: when set to `true`, the damage sphere will travel towards the vehicle from the given point, thus guaranteeing an impact
 
@@ -32,4 +34,3 @@ SetVehicleDamage(vehicle, 0.0, 0.0, 0.33, 200.0, 100.0, false)
 -- will hit the first hitbox on your Z index line
 SetVehicleDamage(vehicle, 0.0, 0.0, 0.33, 200.0, 100.0, true)
 ```
-

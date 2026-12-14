@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_AFFECTS_AIMING
 
 ```c
@@ -13,6 +14,6 @@ Allows you to aim and shoot at the direction the camera is facing.
 ```
 
 ## Parameters
-* **cam**: 
-* **toggle**: 
 
+* **cam**:
+* **toggle**:

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_FADE_IN_AFTER_LOAD
 
 ```c
@@ -8,7 +9,6 @@ ns: MISC
 void SET_FADE_IN_AFTER_LOAD(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

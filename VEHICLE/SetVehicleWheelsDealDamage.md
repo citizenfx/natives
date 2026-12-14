@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x2970EAA18FD5E42F"]
 ---
+
 ## _SET_VEHICLE_WHEELS_DEAL_DAMAGE
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **toggle**:

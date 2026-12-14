@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_HEADTRACKING_ENTITY
 
 ```c
@@ -8,9 +9,9 @@ ns: PED
 BOOL IS_PED_HEADTRACKING_ENTITY(Ped ped, Entity entity);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **entity**: 
+
+* **ped**:
+* **entity**:
 
 ## Return value

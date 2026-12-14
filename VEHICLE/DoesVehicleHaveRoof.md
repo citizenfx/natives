@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## DOES_VEHICLE_HAVE_ROOF
 
 ```c
@@ -15,12 +16,15 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to check for a roof presence.
 
 ## Return value
+
 Returns `true` if the vehicle has a roof, `false` otherwise.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 if DoesVehicleHaveRoof(vehicle) then

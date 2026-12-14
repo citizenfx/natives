@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_JOB_SKIP
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **amount**:
 * **matchId**:
 * **p2**:

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_OBJECT_AS_NO_LONGER_NEEDED
 
 ```c
@@ -13,5 +14,5 @@ This is an alias of SET_ENTITY_AS_NO_LONGER_NEEDED.
 ```
 
 ## Parameters
-* **object**: 
 
+* **object**:

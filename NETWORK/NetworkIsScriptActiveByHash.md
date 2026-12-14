@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _NETWORK_IS_SCRIPT_ACTIVE_BY_HASH
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v2245
 ```
 
 ## Parameters
+
 * **scriptHash**:
 * **p1**:
 * **p2**:

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_START_SCENARIO_AT_POSITION
 
 ```c
@@ -11,6 +12,7 @@ void TASK_START_SCENARIO_AT_POSITION(Ped ped, char* scenarioName, float x, float
 The ped will move or warp to the position and heading given, then start the scenario passed. See [`TASK_START_SCENARIO_IN_PLACE`](#_0x142A02425FF02BD9) for a list of scenarios.
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **scenarioName**: The name of the scenario to start.
 * **x**: The x coordinate to start at.
@@ -20,4 +22,3 @@ The ped will move or warp to the position and heading given, then start the scen
 * **timeToLeave**: Sets the timeout on the scenario point to the specified time in milliseconds. If less than 0, sets the `IdleForever` flag.
 * **playIntro**: If the ped should play the scenarios enter animation. Sets the `SkipEnterClip` flag.
 * **warp**: If the ped should be warped to the position. Sets the `Warp` flag.
-

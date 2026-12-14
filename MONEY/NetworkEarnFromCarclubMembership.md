@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0xBC6227792A188E2E"]
 ---
+
 ## _NETWORK_EARN_FROM_CARCLUB_MEMBERSHIP
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:

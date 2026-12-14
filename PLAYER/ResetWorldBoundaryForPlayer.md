@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## RESET_WORLD_BOUNDARY_FOR_PLAYER
 
 ```c
@@ -11,4 +12,3 @@ void RESET_WORLD_BOUNDARY_FOR_PLAYER();
 ```
 NativeDB Introduced: v323
 ```
-

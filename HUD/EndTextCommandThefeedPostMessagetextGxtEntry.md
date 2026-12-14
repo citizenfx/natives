@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xC6F580E4C94926AC","_SET_NOTIFICATION_MESSAGE_3","_END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT_ENTRY"]
 ---
+
 ## _END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT_GXT_ENTRY
 
 ```c
@@ -17,11 +18,12 @@ HUD::_C6F580E4C94926AC("CHAR_ACTING_UP", "CHAR_ACTING_UP", 0, 0, "DI_FEED_CHAR",
 ```
 
 ## Parameters
-* **txdName**: 
-* **textureName**: 
-* **flash**: 
-* **iconType**: 
-* **sender**: 
-* **subject**: 
+
+* **txdName**:
+* **textureName**:
+* **flash**:
+* **iconType**:
+* **sender**:
+* **subject**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SCRIPTED_ANIMATION
 
 ```c
@@ -46,10 +47,10 @@ reserve_network_mission_objects(get_num_reserved_mission_objects(0) + 1);
 ```
 
 ## Parameters
-* **ped**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
 
+* **ped**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:

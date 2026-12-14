@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REQUEST_CLIP_SET
 
 ```c
@@ -8,7 +9,6 @@ ns: STREAMING
 void REQUEST_CLIP_SET(char* clipSet);
 ```
 
-
 ## Parameters
-* **clipSet**: 
 
+* **clipSet**:

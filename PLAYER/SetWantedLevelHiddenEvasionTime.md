@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["0x49B856B1360C47C7"]
 ---
+
 ## _SET_WANTED_LEVEL_HIDDEN_EVASION_TIME
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **player**:
 * **wantedLevel**:
 * **lossTime**:

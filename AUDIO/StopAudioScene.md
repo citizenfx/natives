@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## STOP_AUDIO_SCENE
 
 ```c
@@ -10,7 +11,6 @@ void STOP_AUDIO_SCENE(char* sceneName);
 
 Stops the named mixing scene (which was previously started by this script)
 
-
 ## Parameters
-* **sceneName**:
 
+* **sceneName**:

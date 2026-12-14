@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_TV_VOLUME
 
 ```c
@@ -8,7 +9,6 @@ ns: GRAPHICS
 void SET_TV_VOLUME(float volume);
 ```
 
-
 ## Parameters
-* **volume**: 
 
+* **volume**:

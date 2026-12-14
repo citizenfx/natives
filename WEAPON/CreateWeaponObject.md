@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## CREATE_WEAPON_OBJECT
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Added Parameter 10: BOOL bScriptHostObject
 ```
 
 ## Parameters
+
 * **weaponHash**: The hash of the weapon to create.
 * **ammoCount**: The amount of ammo for the weapon.
 * **x**: X coordinate for the weapon's position.

@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["0xA5EFC3E847D60507"]
 ---
+
 ## UGC_CREATE_MISSION
 
 ```c
@@ -14,10 +15,11 @@ NativeDB Added Parameter 6: Any p5
 ```
 
 ## Parameters
-* **contentName**: 
-* **description**: 
-* **tagsCsv**: 
-* **contentTypeName**: 
-* **publish**: 
+
+* **contentName**:
+* **description**:
+* **tagsCsv**:
+* **contentTypeName**:
+* **publish**:
 
 ## Return value

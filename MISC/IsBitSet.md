@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_BIT_SET
 
 ```c
@@ -18,7 +19,8 @@ MISC::CLEAR_BIT(&bitAddress, 1); // disable
 ```
 
 ## Parameters
-* **address**: 
-* **offset**: 
+
+* **address**:
+* **offset**:
 
 ## Return value

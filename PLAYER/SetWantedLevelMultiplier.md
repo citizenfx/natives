@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_WANTED_LEVEL_MULTIPLIER
 
 ```c
@@ -8,7 +9,6 @@ ns: PLAYER
 void SET_WANTED_LEVEL_MULTIPLIER(float multiplier);
 ```
 
-
 ## Parameters
-* **multiplier**: 
 
+* **multiplier**:

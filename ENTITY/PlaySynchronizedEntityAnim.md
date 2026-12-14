@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## PLAY_SYNCHRONIZED_ENTITY_ANIM
 
 ```c
@@ -11,6 +12,7 @@ BOOL PLAY_SYNCHRONIZED_ENTITY_ANIM(Entity entity, int syncedScene, char* animNam
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **entity**: The entity handle to play the animation on.
 * **syncedScene**:
 * **animName**: The name of the animation to play.

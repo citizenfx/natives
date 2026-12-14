@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x1761DC5D8471CBAA"]
 ---
+
 ## IS_PLAYER_PARTIALLY_INSIDE_GARAGE
 
 ```c
@@ -10,8 +11,9 @@ BOOL IS_PLAYER_PARTIALLY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, Player play
 ```
 
 ## Parameters
-* **garageHash**: 
-* **player**: 
-* **p2**: 
+
+* **garageHash**:
+* **player**:
+* **p2**:
 
 ## Return value

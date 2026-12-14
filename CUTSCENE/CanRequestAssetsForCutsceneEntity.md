@@ -2,6 +2,7 @@
 ns: CUTSCENE
 aliases: ["0xB56BBBCC2955D9CB"]
 ---
+
 ## CAN_REQUEST_ASSETS_FOR_CUTSCENE_ENTITY
 
 ```c
@@ -18,4 +19,5 @@ See [`SET_CUTSCENE_PED_COMPONENT_VARIATION_FROM_PED`](#_0x2A56C06EBEF2B0D9) and 
 This will be true before the cutscene is considered loaded
 
 ## Return value
+
 Whether you can request assets for cutscene entities, like components.

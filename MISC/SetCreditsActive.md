@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_CREDITS_ACTIVE
 
 ```c
@@ -8,7 +9,6 @@ ns: MISC
 void SET_CREDITS_ACTIVE(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

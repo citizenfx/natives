@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_COMBAT_RANGE
 
 ```c
@@ -20,5 +21,6 @@ enum eCombatRange {
 ```
 
 ## Parameters
+
 * **ped**: Ped index
 * **range**: See `eCombatRange` enum.

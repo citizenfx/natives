@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x83A169EABCDB10A2"]
 ---
+
 ## SET_PED_PHONE_PALETTE_IDX
 
 ```c
@@ -12,24 +13,26 @@ void SET_PED_PHONE_PALETTE_IDX(Ped ped, int index);
 Sets the palette index of a ped's phone.
 
 | Value | Color      |
-| :---: | :-----:    |
-|  `0`  | Light Blue |
-|  `1`  | Green      |
-|  `2`  | Red        |
-|  `3`  | Orange     |
-|  `4`  | Grey       |
-|  `5`  | Purple     |
-|  `6`  | Pink       |
+| :---: | ---------- |
+| `0`   | Light Blue |
+| `1`   | Green      |
+| `2`   | Red        |
+| `3`   | Orange     |
+| `4`   | Grey       |
+| `5`   | Purple     |
+| `6`   | Pink       |
 
 ```
 NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **ped**: The Ped whose phone palette is to be set.
 * **index**: The index of the color palette to apply to the ped's phone.
 
 ## Examples
+
 ```lua
 -- Define a table with color names mapped to their corresponding palette indices for phone colors
 local PhoneColors = {

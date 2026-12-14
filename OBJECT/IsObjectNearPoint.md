@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## IS_OBJECT_NEAR_POINT
 
 ```c
@@ -8,12 +9,12 @@ ns: OBJECT
 BOOL IS_OBJECT_NEAR_POINT(Hash objectHash, float x, float y, float z, float range);
 ```
 
-
 ## Parameters
-* **objectHash**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **range**: 
+
+* **objectHash**:
+* **x**:
+* **y**:
+* **z**:
+* **range**:
 
 ## Return value

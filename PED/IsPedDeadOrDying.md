@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_DEAD_OR_DYING
 
 ```c
@@ -15,8 +16,10 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **ped**: The ped to check.
 * **checkMeleeDeathFlags**: If set to `true`, extends the check to include melee takedown moves as part of the dying phase.
 
 ## Return value
+
 Returns `true` if the ped is dead. When `checkMeleeDeathFlags` is set to `true`, it also considers peds in melee takedown moves as dying, although the broader 'dying' phase may not be detected.

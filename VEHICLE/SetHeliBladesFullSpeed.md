@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_HELI_BLADES_FULL_SPEED
 
 ```c
@@ -15,4 +16,5 @@ Sets the speed of the helicopter blades to full speed.
 This is equivalent to calling `SetHeliBladesSpeed(vehicleHandle, 1.0);`
 
 ## Parameters
+
 * **vehicle**: The helicopter or the plane

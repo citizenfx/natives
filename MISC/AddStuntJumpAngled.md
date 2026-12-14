@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ADD_STUNT_JUMP_ANGLED
 
 ```c
@@ -8,32 +9,27 @@ ns: MISC
 int ADD_STUNT_JUMP_ANGLED(float x1, float y1, float z1, float x2, float y2, float z2, float radius1, float x3, float y3, float z3, float x4, float y4, float z4, float radius2, float camX, float camY, float camZ, int unk1, int unk2, int unk3);
 ```
 
-Creates a new stunt jump. 
+Creates a new stunt jump.
 
 The radius1 and radius2 might actually not be a radius at all, but that's what it seems to me testing them in-game. But they may be 'angle' floats instead, considering this native is named ADD\_STUNT\_JUMP\_**ANGLED**.
 
 Info about the specific 'parameter sections':
 
-
 **x1, y1, z1, x2, y2, z2 and radius1:**
 
 First coordinates are for the jump entry area, and the radius that will be checked around that area. So if you're not exactly within the coordinates, but you are within the outter radius limit then it will still register as entering the stunt jump. Note as mentioned above, the radius is just a guess, I'm not really sure about it's exact purpose.
-
 
 **x3, y3, z3, x4, y4, z4 and radius2:**
 
 Next part is the landing area, again starting with the left bottom (nearest to the stunt jump entry zone) coordinate, and the second one being the top right furthest away part of the landing area. Followed by another (most likely) radius float, this is usually slightly larger than the entry zone 'radius' float value, just because you have quite a lot of places where you can land (I'm guessing).
 
-
 **camX, camY and camZ:**
 
 The final coordinate in this native is the Camera position. Rotation and zoom/FOV is managed by the game itself, you just need to provide the camera location.
 
-
 **unk1, unk2 and unk3:**
 
 Not sure what these are for, but they're always `150, 0, 0` in decompiled scripts.
-
 
 Visualized example in-game:
 
@@ -41,8 +37,8 @@ Visualized example in-game:
 
 Here is a list of almost all of the stunt jumps from GTA V (taken from decompiled scripts): https://pastebin.com/EW1jBPkY
 
-
 ## Parameters
+
 * **x1**: Entry zone bottom left corner x.
 * **y1**: Entry zone bottom left corner y.
 * **z1**: Entry zone bottom left corner z.
@@ -65,9 +61,11 @@ Here is a list of almost all of the stunt jumps from GTA V (taken from decompile
 * **unk3**: always 0
 
 ## Return value
+
 The ID of the stuntjump that was created.
 
 ## Examples
+
 ```lua
 local data = {
     entry = {
@@ -88,7 +86,7 @@ local data = {
 }
 
 local stuntjump = AddStuntJumpAngled(
-    data.entry.leftbottom, 
+    data.entry.leftbottom,
     data.entry.righttop,
     data.entry.radius,
     data.landing.start,

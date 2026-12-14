@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_FACING_PED
 
 ```c
@@ -13,8 +14,9 @@ angle is ped's view cone
 ```
 
 ## Parameters
-* **ped**: 
-* **otherPed**: 
-* **angle**: 
+
+* **ped**:
+* **otherPed**:
+* **angle**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_WIDESCREEN_BORDERS
 
 ```c
@@ -9,7 +10,8 @@ cs_type(Any) void SET_WIDESCREEN_BORDERS(BOOL p0, int p1);
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_GET_LOCAL_HANDLE
 
 ```c
@@ -14,6 +15,6 @@ Retrieves the local player's NetworkHandle* and stores it in the given buffer.
 ```
 
 ## Parameters
-* **networkHandle**: 
-* **bufferSize**: 
 
+* **networkHandle**:
+* **bufferSize**:

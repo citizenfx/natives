@@ -2,6 +2,7 @@
 ns: CLOCK
 aliases: ["_GET_UTC_TIME"] # had _GET_LOCAL_TIME, but this conflicts
 ---
+
 ## GET_UTC_TIME
 
 ```c
@@ -14,10 +15,10 @@ Gets current UTC time
 ```
 
 ## Parameters
-* **year**: 
-* **month**: 
-* **day**: 
-* **hour**: 
-* **minute**: 
-* **second**: 
 
+* **year**:
+* **month**:
+* **day**:
+* **hour**:
+* **minute**:
+* **second**:

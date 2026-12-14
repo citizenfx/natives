@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_WEAPON_TINT_INDEX
 
 ```c
@@ -56,6 +57,7 @@ tintIndex for MK2 weapons :
 ```
 
 ## Parameters
+
 * **ped**: The target ped
 * **weaponHash**: The target weapon hash
 * **tintIndex**: Tint for weapon hash

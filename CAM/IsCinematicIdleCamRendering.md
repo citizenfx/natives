@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xCA9D2AA3E326D720"]
 ---
+
 ## IS_CINEMATIC_IDLE_CAM_RENDERING
 
 ```c

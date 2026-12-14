@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_SELLING_VEHICLE
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **amount**:

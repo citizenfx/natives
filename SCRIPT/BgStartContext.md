@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## BG_START_CONTEXT
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **contextName**:

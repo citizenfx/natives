@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _0x5CDAED54B34B0ED0
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **p0**:

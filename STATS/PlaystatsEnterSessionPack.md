@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_ENTER_SESSION_PACK
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **data**:

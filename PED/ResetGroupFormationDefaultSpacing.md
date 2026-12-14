@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_GROUP_FORMATION_DEFAULT_SPACING
 
 ```c
@@ -8,7 +9,6 @@ ns: PED
 void RESET_GROUP_FORMATION_DEFAULT_SPACING(int groupHandle);
 ```
 
-
 ## Parameters
-* **groupHandle**: 
 
+* **groupHandle**:

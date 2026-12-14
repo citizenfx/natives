@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_VARIANT_COMPONENT
 
 ```c
@@ -9,9 +10,9 @@ void GET_VARIANT_COMPONENT(Hash componentHash, int variantComponentIndex, cs_typ
 ```
 
 ## Parameters
-* **componentHash**: 
-* **variantComponentIndex**: 
-* **nameHash**: 
-* **enumValue**: 
-* **componentType**: 
 
+* **componentHash**:
+* **variantComponentIndex**:
+* **nameHash**:
+* **enumValue**:
+* **componentType**:

@@ -1,6 +1,7 @@
 ---
 ns: REPLAY
 ---
+
 ## _IS_INTERIOR_RENDERING_DISABLED
 
 ```c

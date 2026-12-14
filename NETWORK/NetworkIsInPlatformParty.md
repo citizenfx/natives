@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x2FC5650B0271CB57"]
 ---
+
 ## NETWORK_IS_IN_PLATFORM_PARTY
 
 ```c

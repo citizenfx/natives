@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_HELI_MISSION
 
 ```c
@@ -37,6 +38,7 @@ enum eHeliMissionFlags
 ```
 
 ## Parameters
+
 * **ped**: The ped to be tasked.
 * **heli**: The helicopters' entity handle.
 * **vehicleTarget**: The target vehicle (default is 0).
@@ -47,7 +49,7 @@ enum eHeliMissionFlags
 * **missionType**: The mission type (default is 0) (see [TaskVehicleMission](#_0x659427E0EF36BCDE)).
 * **speed**: The speed in m/s.
 * **radius**: The radius of when the task will be completed (default is -1.0f).
-* **heading**:  The heading the helicopter will face at task completion (default is -1.0f).
+* **heading**: The heading the helicopter will face at task completion (default is -1.0f).
 * **height**: The height the helicopter will fly at (default is -1.0f).
 * **minHeight**: The height the helicopter will not fly below (default is -1.0f).
 * **slowDist**: The distance to the target at which the helicopter will slow down (default is -1.0f).

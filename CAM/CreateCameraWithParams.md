@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## CREATE_CAMERA_WITH_PARAMS
 
 ```c
@@ -18,6 +19,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **camHash**: The hash of the camera type, use [GET_HASH_KEY](#_0xD24D37CC275948CC) to get the camera hash from the name.
 * **posX**: The x position of the camera.
 * **posY**: The y position of the camera.
@@ -29,6 +31,6 @@ NativeDB Introduced: v323
 * **active**: Set to true if you wish to make this new camera the active camera.
 * **rotationOrder**: The order of rotation, see [`GET_ENTITY_ROTATION`](#_0xAFBD61CC738D9EB9).
 
-
 ## Return value
+
 A camera handle.

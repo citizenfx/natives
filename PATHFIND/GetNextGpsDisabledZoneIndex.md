@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0xD3A6A0EF48823A8C"]
 ---
+
 ## GET_NEXT_GPS_DISABLED_ZONE_INDEX
 
 ```c
@@ -16,7 +17,9 @@ NativeDB Removed Parameter 1: int index
 ```
 
 ## Parameters
+
 * **index**:
 
 ## Return value
+
 The disabled zone index

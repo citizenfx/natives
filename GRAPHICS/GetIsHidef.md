@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## GET_IS_HIDEF
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v323
 ```
 
 ## Return value
+
 A boolean value indicating whether the game is running in high-definition (`true`) or not (`false`).

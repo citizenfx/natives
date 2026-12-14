@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_HANDBRAKE
 
 ```c
@@ -8,8 +9,7 @@ ns: VEHICLE
 void SET_VEHICLE_HANDBRAKE(Vehicle vehicle, BOOL toggle);
 ```
 
-
 ## Parameters
-* **vehicle**: 
-* **toggle**: 
 
+* **vehicle**:
+* **toggle**:

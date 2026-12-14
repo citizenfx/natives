@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xDB88A37483346780","_GET_TEXT_SCALE_HEIGHT"]
 ---
+
 ## GET_RENDERED_CHARACTER_HEIGHT
 
 ```c
@@ -15,7 +16,8 @@ Old name: _GET_TEXT_SCALE_HEIGHT
 ```
 
 ## Parameters
-* **size**: 
-* **font**: 
+
+* **size**:
+* **font**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_STEAM_VERSION
 
 ```c
@@ -9,8 +10,9 @@ BOOL IS_STEAM_VERSION();
 ```
 
 ```
-NativeDB Introduced: 2545
+NativeDB Introduced: v2545
 ```
 
 ## Return value
-Returns `true` when GTA:V is running with the Steam executable. 
+
+Returns `true` when GTA:V is running with the Steam executable.

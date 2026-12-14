@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_HELI_BLADES_SPEED
 
 ```c
@@ -12,7 +13,7 @@ Despite its name, this works on Helicopters and Planes.
 
 Sets the speed of the helicopter blades in percentage of the full speed.
 
-
 ## Parameters
+
 * **vehicle**: The helicopter or the plane
 * **speed**: Desired blade rotation speed from 0.0 to 1.0

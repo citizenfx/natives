@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_PED_IN_CURRENT_CONVERSATION
 
 ```c
@@ -8,9 +9,10 @@ ns: AUDIO
 BOOL IS_PED_IN_CURRENT_CONVERSATION(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**:
 
 ## Return value
+
 Returns true if the ped is in the currently playing conversation

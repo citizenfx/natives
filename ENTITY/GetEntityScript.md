@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## GET_ENTITY_SCRIPT
 
 ```c
@@ -13,7 +14,8 @@ All ambient entities in-world seem to have the same value for the second argumen
 ```
 
 ## Parameters
-* **entity**: 
-* **script**: 
+
+* **entity**:
+* **script**:
 
 ## Return value

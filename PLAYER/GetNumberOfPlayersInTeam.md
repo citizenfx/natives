@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## _GET_NUMBER_OF_PLAYERS_IN_TEAM
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **team**:

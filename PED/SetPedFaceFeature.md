@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _SET_PED_FACE_FEATURE
 
 ```c
@@ -8,7 +9,7 @@ ns: PED
 void _SET_PED_FACE_FEATURE(Ped ped, int index, float scale);
 ```
 
-Sets the various freemode face features, e.g. nose length, chin shape.  
+Sets the various freemode face features, e.g. nose length, chin shape.
 
 **Indexes (From 0 to 19):**
 
@@ -40,7 +41,7 @@ Parentheses indicate morph scale/direction as in (-1.0 to 1.0)
 You may need to call [`SetPedHeadBlendData`](#_0x9414E18B9434C2FE) prior to calling this native in order for it to work.
 
 ## Parameters
+
 * **ped**: The ped entity
 * **index**: An integer ranging from 0 to 19
 * **scale**: A float ranging from -1.0 to 1.0
-

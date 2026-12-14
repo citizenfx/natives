@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## USE_SIREN_AS_HORN
 
 ```c
@@ -9,5 +10,6 @@ void USE_SIREN_AS_HORN(Vehicle vehicle, BOOL sirenAsHorn);
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **sirenAsHorn**:

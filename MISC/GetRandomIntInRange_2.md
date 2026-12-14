@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## _GET_RANDOM_INT_IN_RANGE_2
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **startRange**:
 * **endRange**:

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_STONE_HATCHET_END
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **data**:

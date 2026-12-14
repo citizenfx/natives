@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x94A8394D150B013A"]
 ---
+
 ## NETWORK_IS_GETTING_GAMER_STATUS
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_DRAWABLE_VARIATION
 
 ```c
@@ -25,7 +26,8 @@ Ids
 ```
 
 ## Parameters
-* **ped**: 
-* **componentId**: 
+
+* **ped**:
+* **componentId**:
 
 ## Return value

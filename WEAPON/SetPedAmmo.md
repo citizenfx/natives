@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_AMMO
 
 ```c
@@ -13,7 +14,7 @@ NativeDB Added Parameter 4: BOOL p3
 ```
 
 ## Parameters
-* **ped**: 
-* **weaponHash**: 
-* **ammo**: 
 
+* **ped**:
+* **weaponHash**:
+* **ammo**:

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x45F35C0EDC33B03B"]
 ---
+
 ## NETWORK_ADD_MAP_ENTITY_TO_SYNCHRONISED_SCENE
 
 ```c
@@ -19,6 +20,7 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **netScene**: Net scene ID returned by [`NETWORK_CREATE_SYNCHRONISED_SCENE`](#_0x7CD6BC4C2BBDD526)
 * **modelHash**: Model hash of the object the script should look for.
 * **x**: Object X coord.

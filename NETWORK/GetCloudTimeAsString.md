@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xF12E6CD06C73D69E"]
 ---
+
 ## _GET_CLOUD_TIME_AS_STRING
 
 ```c

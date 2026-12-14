@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## REMOVE_CLIP_SET
 
 ```c
@@ -13,5 +14,5 @@ Alias for REMOVE_ANIM_SET.
 ```
 
 ## Parameters
-* **clipSet**: 
 
+* **clipSet**:

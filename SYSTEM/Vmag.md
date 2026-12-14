@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## VMAG
 
 ```c
@@ -13,8 +14,9 @@ Calculates the magnitude of a vector.
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
+
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

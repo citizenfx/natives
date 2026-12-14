@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_JAPANESE_VERSION
 
 ```c
@@ -9,8 +10,9 @@ BOOL IS_JAPANESE_VERSION();
 ```
 
 ```
-NativeDB Introduced: 2545
+NativeDB Introduced: v2545
 ```
 
 ## Return value
-Returns `true` when GTA:V is running with the Japanese executable. 
+
+Returns `true` when GTA:V is running with the Japanese executable.

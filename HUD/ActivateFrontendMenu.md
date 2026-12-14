@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## ACTIVATE_FRONTEND_MENU
 
 ```c
@@ -52,7 +53,7 @@ Below is a list of all known Frontend Menu Hashes.
 ```
 
 ## Parameters
-* **menuhash**: 
-* **togglePause**: 
-* **component**: 
 
+* **menuhash**:
+* **togglePause**:
+* **component**:

@@ -11,7 +11,7 @@ jobs:
     name: Build & Deploy
     steps:
       - uses: actions/checkout@v2
-        with: 
+        with:
           path: './'
           fetch-depth: 2
       - uses: actions/setup-node@v2

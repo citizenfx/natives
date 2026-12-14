@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x488043841BBE156F"]
 ---
+
 ## _HUD_DISPLAY_LOADING_SCREEN_TIPS
 
 ```c
@@ -18,6 +19,7 @@ Example result:
 ![](https://i.imgur.com/hzaHuPb.png)
 
 ## Examples
+
 ```lua
 HudDisplayLoadingScreenTips()
 ```

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## LEADERBOARDS_GET_NUMBER_OF_COLUMNS
 
 ```c
@@ -8,9 +9,9 @@ ns: STATS
 Any LEADERBOARDS_GET_NUMBER_OF_COLUMNS(Any p0, Any p1);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

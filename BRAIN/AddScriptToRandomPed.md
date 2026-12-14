@@ -1,6 +1,7 @@
 ---
 ns: BRAIN
 ---
+
 ## ADD_SCRIPT_TO_RANDOM_PED
 
 ```c
@@ -16,8 +17,8 @@ Hardcoded to not work in Multiplayer.
 ```
 
 ## Parameters
-* **name**: 
-* **model**: 
-* **p2**: 
-* **p3**: 
 
+* **name**:
+* **model**:
+* **p2**:
+* **p3**:

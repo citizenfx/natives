@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x06A320535F5F0248"]
 ---
+
 ## SET_MAX_ARMOUR_HUD_DISPLAY
 
 ```c
@@ -10,5 +11,5 @@ void SET_MAX_ARMOUR_HUD_DISPLAY(int maximumValue);
 ```
 
 ## Parameters
-* **maximumValue**: 
 
+* **maximumValue**:

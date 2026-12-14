@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## PLAYSTATS_AWARD_XP
 
 ```c
@@ -9,7 +10,7 @@ void PLAYSTATS_AWARD_XP(int amount, cs_type(Any) Hash type, cs_type(Any) Hash ca
 ```
 
 ## Parameters
-* **amount**: 
-* **type**: 
-* **category**: 
 
+* **amount**:
+* **type**:
+* **category**:

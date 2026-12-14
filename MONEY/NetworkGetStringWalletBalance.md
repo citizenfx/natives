@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_GET_STRING_WALLET_BALANCE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **characterSlot**:

@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_SET_INT
 
 ```c
@@ -13,8 +14,9 @@ Sets property to int.
 ```
 
 ## Parameters
-* **entity**: 
-* **propertyName**: 
-* **value**: 
+
+* **entity**:
+* **propertyName**:
+* **value**:
 
 ## Return value

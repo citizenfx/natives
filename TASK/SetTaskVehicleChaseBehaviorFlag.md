@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_TASK_VEHICLE_CHASE_BEHAVIOR_FLAG
 
 ```c
@@ -17,7 +18,7 @@ void SET_TASK_VEHICLE_CHASE_BEHAVIOR_FLAG(Ped ped, int flag, BOOL set);
 ```
 
 ## Parameters
-* **ped**: 
-* **flag**: 
-* **set**: 
 
+* **ped**:
+* **flag**:
+* **set**:

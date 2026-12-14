@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## UNREGISTER_SCRIPT_WITH_AUDIO
 
 ```c
@@ -13,4 +14,3 @@ void UNREGISTER_SCRIPT_WITH_AUDIO();
 ```
 On last-gen this just runs blr and this func is called by several other functions other then the native's table.  
 ```
-

@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## STOP_ALARM
 
 ```c
@@ -8,7 +9,7 @@ ns: AUDIO
 void STOP_ALARM(char* alarmName, BOOL instantStop);
 ```
 
-
 ## Parameters
+
 * **alarmName**:
 * **instantStop**: Whether to kill the alarm instantly, or to let the audio system turn it off when it becomes inaudible

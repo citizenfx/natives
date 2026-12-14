@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_WEAPON_OBJECT_FROM_PED
 
 ```c
@@ -14,7 +15,8 @@ Unknown behavior when unarmed.
 ```
 
 ## Parameters
-* **ped**: 
-* **p1**: 
+
+* **ped**:
+* **p1**:
 
 ## Return value

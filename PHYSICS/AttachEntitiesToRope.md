@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## ATTACH_ENTITIES_TO_ROPE
 
 ```c
@@ -13,18 +14,18 @@ Attaches entity 1 to entity 2.
 ```
 
 ## Parameters
-* **ropeId**: 
-* **ent1**: 
-* **ent2**: 
-* **ent1_x**: 
-* **ent1_y**: 
-* **ent1_z**: 
-* **ent2_x**: 
-* **ent2_y**: 
-* **ent2_z**: 
-* **length**: 
-* **p10**: 
-* **p11**: 
-* **boneName1**: 
-* **boneName2**: 
 
+* **ropeId**:
+* **ent1**:
+* **ent2**:
+* **ent1_x**:
+* **ent1_y**:
+* **ent1_z**:
+* **ent2_x**:
+* **ent2_y**:
+* **ent2_z**:
+* **length**:
+* **p10**:
+* **p11**:
+* **boneName1**:
+* **boneName2**:

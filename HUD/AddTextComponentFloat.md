@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## ADD_TEXT_COMPONENT_FLOAT
 
 ```c
@@ -13,10 +14,12 @@ Adds a float to a text component placeholder, replacing `~1~` in the current tex
 ![Example output](https://i.imgur.com/jvuQ0II.png)
 
 ## Parameters
+
 * **value**: The number to substitute in the label.
 * **decimalPlaces**: How many decimal places to add
 
 ## Examples
+
 ```lua
 -- on initialization
 AddTextEntry('TEST_LABEL', 'Label: ~1~')

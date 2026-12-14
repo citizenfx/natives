@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_VEHICLE_LANDING_GEAR"]
 ---
+
 ## GET_LANDING_GEAR_STATE
 
 ```c
@@ -21,7 +22,9 @@ Landing gear states:
 Landing gear state 2 is never used.
 
 ## Parameters
+
 * **vehicle**: The vehicle to check.
 
 ## Return value
+
 The current state of the vehicles landing gear.

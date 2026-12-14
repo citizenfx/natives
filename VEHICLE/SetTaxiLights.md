@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_TAXI_LIGHTS
 
 ```c
@@ -19,6 +20,6 @@ Doesn't work at all, wether with an bool neither an int
 ```
 
 ## Parameters
-* **vehicle**: 
-* **state**: 
 
+* **vehicle**:
+* **state**:

@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x1A67DFBF1F5C3835"]
 ---
+
 ## _PLAYSTATS_ROBBERY_PREP
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:

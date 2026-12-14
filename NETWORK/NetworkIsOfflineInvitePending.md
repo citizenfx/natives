@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x74698374C45701D2"]
 ---
+
 ## NETWORK_IS_OFFLINE_INVITE_PENDING
 
 ```c

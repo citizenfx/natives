@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_LAST_DAMAGE_BONE
 
 ```c
@@ -9,7 +10,8 @@ BOOL GET_PED_LAST_DAMAGE_BONE(Ped ped, int* outBone);
 ```
 
 ## Parameters
-* **ped**: 
-* **outBone**: 
+
+* **ped**:
+* **outBone**:
 
 ## Return value

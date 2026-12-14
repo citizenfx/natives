@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HIDE_SCRIPTED_HUD_COMPONENT_THIS_FRAME
 
 ```c
@@ -8,7 +9,6 @@ ns: HUD
 void HIDE_SCRIPTED_HUD_COMPONENT_THIS_FRAME(int id);
 ```
 
-
 ## Parameters
-* **id**: 
 
+* **id**:

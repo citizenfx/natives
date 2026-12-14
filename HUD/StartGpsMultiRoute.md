@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x3D3D15AF7BCAAF83"]
 ---
+
 ## START_GPS_MULTI_ROUTE
 
 ```c
@@ -20,11 +21,13 @@ Works independently from the player-placed waypoint and blip routes.
 ![](https://i.imgur.com/xIuEhwA.png)
 
 ## Parameters
+
 * **hudColor**: The HUD color of the GPS path.
 * **routeFromPlayer**: Makes the GPS draw a path from the player to the next point, rather than the original path from the previous point.
 * **displayOnFoot**: Draws the GPS path regardless if the player is in a vehicle or not.
 
 ## Examples
+
 ```lua
 -- Clear any old route first
 ClearGpsMultiRoute()

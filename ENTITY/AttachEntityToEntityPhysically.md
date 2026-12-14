@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## ATTACH_ENTITY_TO_ENTITY_PHYSICALLY
 
 ```c
@@ -18,23 +19,23 @@ p18 - is always 2 in scripts.
 ```
 
 ## Parameters
-* **entity1**: 
-* **entity2**: 
-* **boneIndex1**: 
-* **boneIndex2**: 
-* **xPos1**: 
-* **yPos1**: 
-* **zPos1**: 
-* **xPos2**: 
-* **yPos2**: 
-* **zPos2**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **breakForce**: 
-* **fixedRot**: 
-* **p15**: 
-* **collision**: 
-* **teleport**: 
-* **p18**: 
 
+* **entity1**:
+* **entity2**:
+* **boneIndex1**:
+* **boneIndex2**:
+* **xPos1**:
+* **yPos1**:
+* **zPos1**:
+* **xPos2**:
+* **yPos2**:
+* **zPos2**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **breakForce**:
+* **fixedRot**:
+* **p15**:
+* **collision**:
+* **teleport**:
+* **p18**:

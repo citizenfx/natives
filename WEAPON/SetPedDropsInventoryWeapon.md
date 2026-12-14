@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_DROPS_INVENTORY_WEAPON
 
 ```c
@@ -9,10 +10,10 @@ void SET_PED_DROPS_INVENTORY_WEAPON(Ped ped, Hash weaponHash, float xOffset, flo
 ```
 
 ## Parameters
-* **ped**: 
-* **weaponHash**: 
-* **xOffset**: 
-* **yOffset**: 
-* **zOffset**: 
-* **ammoCount**: 
 
+* **ped**:
+* **weaponHash**:
+* **xOffset**:
+* **yOffset**:
+* **zOffset**:
+* **ammoCount**:

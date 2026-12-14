@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _0xE6D2CEDD370FF98E
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_COLLECTABLES_ACTION_FIGURES
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **amount**:

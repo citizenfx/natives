@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## SET_AUDIO_FLAG
 
 ```c
@@ -11,48 +12,49 @@ void SET_AUDIO_FLAG(char* flagName, BOOL toggle);
 Generic interface to toggle audio functionality, with auto-reset on script termination and support for multiple script threads
 
 Flags used in game scripts:
-| Flag Name | Description of Usage | 
-| ----- | -------- |
-| ActivateSwitchWheelAudio | |
-| AllowAmbientSpeechInSlowMo | |
-| AllowCutsceneOverScreenFade | |
-| AllowForceRadioAfterRetune | |
-| AllowPainAndAmbientSpeechToPlayDuringCutscene | |
-| AllowPlayerAIOnMission | |
-| AllowPoliceScannerWhenPlayerHasNoControl | |
-| AllowRadioDuringSwitch | |
-| AllowRadioOverScreenFade | |
-| AllowScoreAndRadio | |
-| AllowScriptedSpeechInSlowMo | |
-| AvoidMissionCompleteDelay | |
-| DisableAbortConversationForDeathAndInjury | |
-| DisableAbortConversationForRagdoll | |
-| DisableBarks | |
-| DisableFlightMusic | |
-| DisableNPCHeadsetSpeechAttenuation | |
-| DisableReplayScriptStreamRecording | |
-| EnableHeadsetBeep | |
-| EnableMissileLockWarningForAllVehicles | |
-| ForceConversationInterrupt | |
-| ForceSeamlessRadioSwitch | |
-| ForceSniperAudio | |
-| FrontendRadioDisabled | |
-| HoldMissionCompleteWhenPrepared | |
-| IsDirectorModeActive |  Allows you to play speech infinitely without any pauses like in Director Mode. |
-| IsPlayerOnMissionForSpeech | |
-| ListenerReverbDisabled | |
-| LoadMPData | |
-| MobileRadioInGame | |
-| OnlyAllowScriptTriggerPoliceScanner | |
-| PlayerOnDLCHeist4Island | |
-| PlayMenuMusic | |
-| PoliceScannerDisabled | |
-| ScriptedConvListenerMaySpeak | |
-| SpeechDucksScore | |
-| SuppressPlayerScubaBreathing | |
-| UseQuietSceneSoftVersion | |
-| WantedMusicDisabled | |
-| WantedMusicOnMission | |
+
+| Flag Name                                     | Description of Usage                                                           |
+| --------------------------------------------- | ------------------------------------------------------------------------------ |
+| ActivateSwitchWheelAudio                      |                                                                                |
+| AllowAmbientSpeechInSlowMo                    |                                                                                |
+| AllowCutsceneOverScreenFade                   |                                                                                |
+| AllowForceRadioAfterRetune                    |                                                                                |
+| AllowPainAndAmbientSpeechToPlayDuringCutscene |                                                                                |
+| AllowPlayerAIOnMission                        |                                                                                |
+| AllowPoliceScannerWhenPlayerHasNoControl      |                                                                                |
+| AllowRadioDuringSwitch                        |                                                                                |
+| AllowRadioOverScreenFade                      |                                                                                |
+| AllowScoreAndRadio                            |                                                                                |
+| AllowScriptedSpeechInSlowMo                   |                                                                                |
+| AvoidMissionCompleteDelay                     |                                                                                |
+| DisableAbortConversationForDeathAndInjury     |                                                                                |
+| DisableAbortConversationForRagdoll            |                                                                                |
+| DisableBarks                                  |                                                                                |
+| DisableFlightMusic                            |                                                                                |
+| DisableNPCHeadsetSpeechAttenuation            |                                                                                |
+| DisableReplayScriptStreamRecording            |                                                                                |
+| EnableHeadsetBeep                             |                                                                                |
+| EnableMissileLockWarningForAllVehicles        |                                                                                |
+| ForceConversationInterrupt                    |                                                                                |
+| ForceSeamlessRadioSwitch                      |                                                                                |
+| ForceSniperAudio                              |                                                                                |
+| FrontendRadioDisabled                         |                                                                                |
+| HoldMissionCompleteWhenPrepared               |                                                                                |
+| IsDirectorModeActive                          | Allows you to play speech infinitely without any pauses like in Director Mode. |
+| IsPlayerOnMissionForSpeech                    |                                                                                |
+| ListenerReverbDisabled                        |                                                                                |
+| LoadMPData                                    |                                                                                |
+| MobileRadioInGame                             |                                                                                |
+| OnlyAllowScriptTriggerPoliceScanner           |                                                                                |
+| PlayerOnDLCHeist4Island                       |                                                                                |
+| PlayMenuMusic                                 |                                                                                |
+| PoliceScannerDisabled                         |                                                                                |
+| ScriptedConvListenerMaySpeak                  |                                                                                |
+| SpeechDucksScore                              |                                                                                |
+| SuppressPlayerScubaBreathing                  |                                                                                |
+| UseQuietSceneSoftVersion                      |                                                                                |
+| WantedMusicDisabled                           |                                                                                |
+| WantedMusicOnMission                          |                                                                                |
 
 ```
 All flag IDs and hashes:
@@ -122,6 +124,6 @@ ID: 63 | Hash: 0xBFFDD2B7
 ```
 
 ## Parameters
+
 * **flagName**:
 * **toggle**:
-

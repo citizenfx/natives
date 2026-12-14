@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_TEXTURE_VARIATION
 
 ```c
@@ -11,6 +12,7 @@ int GET_PED_TEXTURE_VARIATION(Ped ped, int componentId);
 Returns the current texture variation index of the specified component on the ped.
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **componentId**: The component id to get the texture variation from. Refer to [SET_PED_COMPONENT_VARIATION](#_0x262B14F48D29DE80).
 

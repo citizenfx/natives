@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## STOP_CAM_SHAKING
 
 ```c
@@ -8,8 +9,7 @@ ns: CAM
 void STOP_CAM_SHAKING(Cam cam, BOOL p1);
 ```
 
-
 ## Parameters
-* **cam**: 
-* **p1**: 
 
+* **cam**:
+* **p1**:

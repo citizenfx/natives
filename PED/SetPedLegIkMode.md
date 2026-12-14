@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_LEG_IK_MODE
 
 ```c
@@ -13,6 +14,6 @@ void SET_PED_LEG_IK_MODE(Ped ped, int mode);
 ```
 
 ## Parameters
-* **ped**: 
-* **mode**: 
 
+* **ped**:
+* **mode**:

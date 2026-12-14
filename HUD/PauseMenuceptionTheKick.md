@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xCDCA26E80FAECB8F"]
 ---
+
 ## PAUSE_MENUCEPTION_THE_KICK
 
 ```c

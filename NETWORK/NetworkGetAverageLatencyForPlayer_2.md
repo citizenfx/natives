@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x0E3A041ED6AC2B45"]
 ---
+
 ## _NETWORK_GET_AVERAGE_LATENCY_FOR_PLAYER_2
 
 ```c
@@ -18,4 +19,5 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **player**:

@@ -1,6 +1,7 @@
 ---
 ns: CLOCK
 ---
+
 ## GET_CLOCK_SECONDS
 
 ```c

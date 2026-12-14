@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x911024442F4898F0"]
 ---
+
 ## _SET_ENABLE_ARENA_PROP_PHYSICS
 
 ```c
@@ -18,6 +19,7 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **entity**:
 * **toggle**:
 * **p2**:

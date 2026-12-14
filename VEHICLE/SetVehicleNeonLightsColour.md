@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_VEHICLE_NEON_LIGHTS_COLOUR
 
 ```c
@@ -12,8 +13,8 @@ Sets the color of the neon lights on the specified vehicle.
 
 RGB values and colour names taken from the decompiled scripts:
 
-| Colour         |  R  |  G  |  B  |
-|---------------|:---:|:---:|:---:|
+| Colour        |  R  |  G  |  B  |
+| ------------- | :-: | :-: | :-: |
 | White         | 222 | 222 | 255 |
 | Blue          | 2   | 21  | 255 |
 | Electric Blue | 3   | 83  | 255 |
@@ -29,8 +30,8 @@ RGB values and colour names taken from the decompiled scripts:
 | Blacklight    | 15  | 3   | 255 |
 
 ## Parameters
-* **vehicle**: 
-* **r**: 
-* **g**: 
-* **b**: 
 
+* **vehicle**:
+* **r**:
+* **g**:
+* **b**:

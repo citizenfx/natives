@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _IS_SCUBA_GEAR_LIGHT_ENABLED
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **ped**:

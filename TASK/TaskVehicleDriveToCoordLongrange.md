@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_DRIVE_TO_COORD_LONGRANGE
 
 ```c
@@ -29,8 +30,8 @@ enum eDriveBehaviorFlags {
   DF_AdjustCruiseSpeedBasedOnRoadSpeed = 16384,
   DF_UseShortCutLinks = 262144,
   DF_ChangeLanesAroundObstructions = 524288,
-  DF_UseSwitchedOffNodes = 2097152,	//cruise tasks ignore this anyway--only used for goto's
-  DF_PreferNavmeshRoute = 4194304,	//if you're going to be primarily driving off road
+  DF_UseSwitchedOffNodes = 2097152, //cruise tasks ignore this anyway--only used for goto's
+  DF_PreferNavmeshRoute = 4194304, //if you're going to be primarily driving off road
   DF_PlaneTaxiMode = 8388608, // Only works for planes using MISSION_GOTO, will cause them to drive along the ground instead of fly
   DF_ForceStraightLine = 16777216,
   DF_UseStringPullingAtJunctions = 33554432,
@@ -40,8 +41,9 @@ enum eDriveBehaviorFlags {
 ```
 
 ## Parameters
+
 * **ped**: Ped id for the task.
-* **vehicle**: Vehicle entity id for the task. 
+* **vehicle**: Vehicle entity id for the task.
 * **x**: Destination X coordinate.
 * **y**: Destination Y coordinate.
 * **z**: Destination Z coordinate.
@@ -50,6 +52,7 @@ enum eDriveBehaviorFlags {
 * **stopRange**: Stops in the specific range near the destination. 20.0 works fine.
 
 ## Examples
+
 ```cs
 // A short example showcasing how this native works with map marks.
 

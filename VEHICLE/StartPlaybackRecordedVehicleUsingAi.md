@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## START_PLAYBACK_RECORDED_VEHICLE_USING_AI
 
 ```c
@@ -15,9 +16,9 @@ AI abides by the provided driving style (e.g., stopping at red lights or waiting
 ```
 
 ## Parameters
-* **vehicle**: 
-* **recording**: 
-* **script**: 
-* **speed**: 
-* **drivingStyle**: The driving style (default is 0) (see [SetDriveTaskDrivingStyle](#_0xDACE1BE37D88AF67)).
 
+* **vehicle**:
+* **recording**:
+* **script**:
+* **speed**:
+* **drivingStyle**: The driving style (default is 0) (see [SetDriveTaskDrivingStyle](#_0xDACE1BE37D88AF67)).

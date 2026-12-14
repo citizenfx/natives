@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_PED_WEAPONTYPE_IN_SLOT
 
 ```c
@@ -8,9 +9,9 @@ ns: WEAPON
 Hash GET_PED_WEAPONTYPE_IN_SLOT(Ped ped, Hash weaponSlot);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **weaponSlot**: 
+
+* **ped**:
+* **weaponSlot**:
 
 ## Return value

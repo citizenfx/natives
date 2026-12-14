@@ -1,7 +1,8 @@
 ---
 ns: HUD
-aliases: ["0xDD564BDD0472C936", "_ADD_FRONTEND_MENU_CONTEXT"]
+aliases: ["0xDD564BDD0472C936","_ADD_FRONTEND_MENU_CONTEXT"]
 ---
+
 ## PAUSE_MENU_ACTIVATE_CONTEXT
 
 ```c
@@ -11,7 +12,7 @@ void PAUSE_MENU_ACTIVATE_CONTEXT(Hash hash);
 
 Activates the specified frontend menu context.
 
-pausemenu.xml defines some specific menu options using 'context'. Context is basically a 'condition'. 
+pausemenu.xml defines some specific menu options using 'context'. Context is basically a 'condition'.
 
 The `*ALL*` part of the context means that whatever is being defined, will be active when any or all of those conditions after `*ALL*` are met.
 
@@ -21,8 +22,7 @@ This basically allows you to hide certain menu sections, or things like instruct
 
 See the old description below for more info.
 
-
-----------------------
+---
 
 ```
 Seems to add/set the current menu context (to show/hide buttons?)
@@ -44,5 +44,5 @@ Scripts do not make this native's purpose clear. However, this native most likel
 ```
 
 ## Parameters
-* **hash**: Context name hash.
 
+* **hash**: Context name hash.

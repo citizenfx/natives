@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_WARNING_MESSAGE
 
 ```c
@@ -74,8 +75,8 @@ Note: this list is definitely NOT complete, but these are the ones I've been abl
 **Result of the example code:**
 ![](https://i.imgur.com/aG6ROkP.png)
 
-
 ## Parameters
+
 * **entryLine1**: The text label to display as the first line of the warning message.
 * **instructionalKey**: This is an enum, check the description for a list.
 * **entryLine2**: The text label to display as the second line of the warning message.
@@ -86,10 +87,8 @@ Note: this list is definitely NOT complete, but these are the ones I've been abl
 * **showBg**: Purpose unknown.
 * **errorCode**: When not 0, adds a field displaying the value as 'error code' to the warning message.
 
-
-
-
 ## Examples
+
 ```lua
 -- Make the first line using custom text.
 AddTextEntry("warning_message_first_line", "This is the first line.")
@@ -105,17 +104,16 @@ AddEventHandler("optionSelected", function(selected)
     -- the event as well.
 end)
 
-
 -- Create a thread to loop this warning message.
 CreateThread(function()
     while true do
         Wait(0)
         -- Display the warning message every tick.
         SetWarningMessage("warning_message_first_line", 82, "warning_message_second_line", 0, -1, true, 0, 0, 0)
-        
+
         -- Check for key presses or instructional button clicks.
         -- Input group of 2 is required for this to work while the warning is being displayed.
-        
+
         if (IsControlJustReleased(2, 201) or IsControlJustReleased(2, 217)) then -- any select/confirm key was pressed.
             TriggerEvent("optionSelected", "select")
             break

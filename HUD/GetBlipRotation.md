@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x003E92BA477F9D7F"]
 ---
+
 ## _GET_BLIP_ROTATION
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **blip**:

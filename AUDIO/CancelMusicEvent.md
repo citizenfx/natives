@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## CANCEL_MUSIC_EVENT
 
 ```c
@@ -13,7 +14,9 @@ All music event names found in the b617d scripts: pastebin.com/GnYt0R3P
 ```
 
 ## Parameters
+
 * **eventName**: the name of the event to cancel
 
 ## Return value
+
 True of the event was cancelled, false otherwise.

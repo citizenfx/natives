@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_WANTED_LEVEL_DIFFICULTY
 
 ```c
@@ -13,6 +14,6 @@ Max value is 1.0
 ```
 
 ## Parameters
-* **player**: 
-* **difficulty**: 
 
+* **player**:
+* **difficulty**:

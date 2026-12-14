@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SEND_TRANSITION_GAMER_INSTRUCTION
 
 ```c
@@ -14,10 +15,11 @@ does this send an invite to a player?
 ```
 
 ## Parameters
-* **networkHandle**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
+
+* **networkHandle**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
 
 ## Return value

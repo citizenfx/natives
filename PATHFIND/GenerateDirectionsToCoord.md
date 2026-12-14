@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GENERATE_DIRECTIONS_TO_COORD
 
 ```c
@@ -25,12 +26,13 @@ return value set to 0 always
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **p3**: 
-* **direction**: 
-* **vehicle**: 
-* **distToNxJunction**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **p3**:
+* **direction**:
+* **vehicle**:
+* **distToNxJunction**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: ITEMSET
 ---
+
 ## IS_IN_ITEMSET
 
 ```c
@@ -8,9 +9,9 @@ ns: ITEMSET
 BOOL IS_IN_ITEMSET(Any p0, Any p1);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: FIRE
 aliases: ["_ADD_SPECFX_EXPLOSION"]
 ---
+
 ## ADD_EXPLOSION_WITH_USER_VFX
 
 ```c
@@ -10,13 +11,13 @@ void ADD_EXPLOSION_WITH_USER_VFX(float x, float y, float z, int explosionType, H
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
+
+* **x**:
+* **y**:
+* **z**:
 * **explosionType**: See [`ADD_EXPLOSION`](#_0xE3AD2BDBAEE269AC).
-* **explosionFx**: 
-* **damageScale**: 
+* **explosionFx**:
+* **damageScale**:
 * **isAudible**: If explosion makes a sound.
 * **isInvisible**: If the explosion is invisible or not.
-* **cameraShake**: 
-
+* **cameraShake**:

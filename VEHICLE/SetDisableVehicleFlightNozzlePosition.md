@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_SET_PLANE_VTOL_ANIMATION_DISABLED"]
 ---
+
 ## _SET_DISABLE_VEHICLE_FLIGHT_NOZZLE_POSITION
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **direction**:

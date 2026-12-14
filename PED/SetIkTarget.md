@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_IK_TARGET
 
 ```c
@@ -28,7 +29,6 @@ enum eIkPart {
   // Right Leg
   IK_PART_LEG_RIGHT = 6
 };
-
 ```
 
 ```c
@@ -49,7 +49,6 @@ enum eIkTargetFlags {
   // solve for orientation in addition to position
   ITF_ARM_USE_ORIENTATION = 64
 };
-
 ```
 
 ```
@@ -57,6 +56,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **ikIndex**: See `eIkPart` for indexes.
 * **entityLookAt**: Set to 0 for no entity, offsets will be world coordinates instead.
@@ -69,14 +69,17 @@ NativeDB Introduced: v323
 * **blendOutDuration**: Animation blending out (in ms). `-1` by default.
 
 ## Examples
+
 ```lua
 -- Points the right arm to -1849.0, -1231.0, 13.0 for 10 seconds
 SetIkTarget(PlayerPedId(), 4, 0, 0, -1849.0, -1231.0, 13.0, 0, 0, 10000)
 ```
+
 ```js
 // Points the right arm to -1849.0, -1231.0, 13.0 for 10 seconds
 SetIkTarget(PlayerPedId(), 4, 0, 0, -1849.0, -1231.0, 13.0, 0, 0, 10000);
 ```
+
 ```cs
 using static CitizenFX.Core.Native.API;
 // ...

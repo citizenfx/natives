@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_COLLECTABLE_COMPLETED_COLLECTION
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:

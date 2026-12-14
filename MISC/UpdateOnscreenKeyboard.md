@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## UPDATE_ONSCREEN_KEYBOARD
 
 ```c
@@ -22,4 +23,5 @@ enum eOSKStatus
 ```
 
 ## Return value
+
 Returns a value from the list above.

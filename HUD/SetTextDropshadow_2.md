@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_DROPSHADOW
 
 ```c
@@ -12,9 +13,9 @@ distance - shadow distance in pixels, both horizontal and vertical
 r, g, b, a - color
 
 ## Parameters
+
 * **distance**: Shadow distance in pixels, both horizontal and vertical.
 * **r**: Red color.
 * **g**: Green color.
 * **b**: Blue color.
 * **a**: Alpha.
-

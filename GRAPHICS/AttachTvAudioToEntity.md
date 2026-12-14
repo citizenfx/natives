@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## ATTACH_TV_AUDIO_TO_ENTITY
 
 ```c
@@ -13,5 +14,5 @@ Might be more appropriate in AUDIO?
 ```
 
 ## Parameters
-* **entity**: 
 
+* **entity**:

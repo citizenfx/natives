@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_INDICATOR_LIGHTS
 
 ```c
@@ -14,7 +15,7 @@ Set turnSignal to 1 for left light, 0 for right light.
 ```
 
 ## Parameters
-* **vehicle**: 
-* **turnSignal**: 
-* **toggle**: 
 
+* **vehicle**:
+* **turnSignal**:
+* **toggle**:

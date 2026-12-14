@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xC24075310A8B9CD1"]
 ---
+
 ## _SET_HYDRAULIC_WHEEL_STATE_TRANSITION
 
 ```c
@@ -17,9 +18,9 @@ Sets vehicle wheel hydraulic states transition. Known states:
 ```
 
 ## Parameters
-* **vehicle**: 
-* **wheelId**: 
-* **state**: 
-* **value**: 
-* **p4**: 
 
+* **vehicle**:
+* **wheelId**:
+* **state**:
+* **value**:
+* **p4**:

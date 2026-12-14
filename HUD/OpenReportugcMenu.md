@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x523A590C1A3CC0D3","_DISPLAY_JOB_REPORT"]
 ---
+
 ## OPEN_REPORTUGC_MENU
 
 ```c
@@ -12,4 +13,3 @@ void OPEN_REPORTUGC_MENU();
 ```
 Shows a menu for reporting UGC content.
 ```
-

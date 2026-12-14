@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## _0x53DDC75BC3AC0A90
 
 ```c
@@ -17,4 +18,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to have tasks cleared

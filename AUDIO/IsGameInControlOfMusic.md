@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_GAME_IN_CONTROL_OF_MUSIC
 
 ```c

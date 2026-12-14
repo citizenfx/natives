@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_PED_PROP
 
 ```c
@@ -11,6 +12,7 @@ void CLEAR_PED_PROP(Ped ped, int propId);
 Removes the specified prop from the ped, clearing that prop slot.
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **propId**: The prop id you want to clear from the ped. Refer to [SET_PED_PROP_INDEX](#_0x93376B65A266EB5F).
 

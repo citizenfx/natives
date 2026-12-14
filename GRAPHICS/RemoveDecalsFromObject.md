@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## REMOVE_DECALS_FROM_OBJECT
 
 ```c
@@ -8,7 +9,6 @@ ns: GRAPHICS
 void REMOVE_DECALS_FROM_OBJECT(Object obj);
 ```
 
-
 ## Parameters
-* **obj**: 
 
+* **obj**:

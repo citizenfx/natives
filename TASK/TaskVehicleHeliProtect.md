@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_HELI_PROTECT
 
 ```c
@@ -19,12 +20,12 @@ NOTE: If the pilot finds enemies, it will engage them until it kills them, but w
 ```
 
 ## Parameters
-* **pilot**: 
-* **vehicle**: 
-* **entityToFollow**: 
-* **targetSpeed**: 
-* **p4**: 
-* **radius**: 
-* **altitude**: 
-* **p7**: 
 
+* **pilot**:
+* **vehicle**:
+* **entityToFollow**:
+* **targetSpeed**:
+* **p4**:
+* **radius**:
+* **altitude**:
+* **p7**:

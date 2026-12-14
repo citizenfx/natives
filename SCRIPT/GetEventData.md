@@ -1,6 +1,7 @@
 ---
 ns: SCRIPT
 ---
+
 ## GET_EVENT_DATA
 
 ```c
@@ -14,9 +15,10 @@ Note: eventDataSize is NOT the size in bytes, it is the size determined by the S
 ```
 
 ## Parameters
-* **eventGroup**: 
-* **eventIndex**: 
-* **eventData**: 
-* **eventDataSize**: 
+
+* **eventGroup**:
+* **eventIndex**:
+* **eventData**:
+* **eventDataSize**:
 
 ## Return value

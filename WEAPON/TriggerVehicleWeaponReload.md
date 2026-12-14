@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _TRIGGER_VEHICLE_WEAPON_RELOAD
 
 ```c
@@ -15,9 +16,11 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle containing the weapon to reload.
 * **seat**: The seat/weapon index.
 * **ped**: The ped initiating the reload (the one using the weapon).
 
 ## Return value
+
 Return `true` if reload was triggered successfully, `false` otherwise.

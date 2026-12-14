@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_CLOSEST_VEHICLE_NODE_WITH_HEADING
 
 ```c
@@ -11,6 +12,7 @@ BOOL GET_CLOSEST_VEHICLE_NODE_WITH_HEADING(float x, float y, float z, Vector3* o
 Same as [`GET_CLOSEST_VEHICLE_NODE`](#_0x240A18690AE96513), but with the node flag `GCNF_GET_HEADING` set, causing the native to also return the heading.
 
 ## Parameters
+
 * **x**: X coordinate
 * **y**: Y coordinate
 * **z**: Z coordinate
@@ -21,4 +23,5 @@ Same as [`GET_CLOSEST_VEHICLE_NODE`](#_0x240A18690AE96513), but with the node fl
 * **zTolerance**: How far apart the Z coords have to be before `zMeasureMult` kicks in
 
 ## Return value
+
 Returns the closest vehicle node with its heading.

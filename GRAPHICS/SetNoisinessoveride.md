@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_NOISINESSOVERIDE
 
 ```c
@@ -8,7 +9,6 @@ ns: GRAPHICS
 void SET_NOISINESSOVERIDE(float value);
 ```
 
-
 ## Parameters
-* **value**: 
 
+* **value**:

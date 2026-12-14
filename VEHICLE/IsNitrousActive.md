@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_NITROUS_ACTIVE
 
 ```c
@@ -8,16 +9,18 @@ ns: VEHICLE
 BOOL IS_NITROUS_ACTIVE(Vehicle vehicle);
 ```
 
-```
-NativeDB Introduced: 3095
-```
-
 Determines if the nitrous is currently activated in the specified vehicle.
 
+```
+NativeDB Introduced: v3095
+```
+
 ## Parameters
+
 * **vehicle**: The vehicle to check.
 
 ## Return value
+
 Returns `true` if nitrous is active, otherwise `false`.
 
 ## Examples
@@ -26,7 +29,7 @@ Returns `true` if nitrous is active, otherwise `false`.
 -- Retrieve the player ped
 local playerPed = PlayerPedId()
 
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- Check if the vehicle exists in the game world.
@@ -50,7 +53,7 @@ if (vehicle == 0) return;
 console.log(IsNitrousActive(vehicle));
 ```
 
-```csharp
+```cs
 using static CitizenFX.Core.Native.API;
 
 // Retrieve the player ped

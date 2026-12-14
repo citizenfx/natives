@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## START_PLAYER_TELEPORT
 
 ```c
@@ -17,14 +18,15 @@ When trying to find the Z value the native will take longer the higher the diffe
 Also if you're in a vehicle and teleportWithVehicle is true it will not find the Z value for you.
 
 ## Parameters
-* **player**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
+
+* **player**:
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
 * **teleportWithVehicle**: Teleports the player along with the vehicle they are in.
 * **findCollisionLand**: Attempt to find a ground coordinate at the given XY location; overriding the Z value.
-* **p7**: 
+* **p7**:
 
 ## Examples
 

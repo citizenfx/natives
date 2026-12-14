@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GOTO_ENTITY_AIMING
 
 ```c
@@ -18,8 +19,8 @@ StartAimingDist = distance where the ped should start to aim.
 ```
 
 ## Parameters
-* **ped**: 
-* **target**: 
-* **distanceToStopAt**: 
-* **StartAimingDist**: 
 
+* **ped**:
+* **target**:
+* **distanceToStopAt**:
+* **StartAimingDist**:

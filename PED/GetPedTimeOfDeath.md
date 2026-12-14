@@ -1,7 +1,8 @@
 ---
 ns: PED
-aliases: ["_GET_PED_TIME_OF_DEATH","0x1E98817B311AE98A"]
+aliases: ["0x1E98817B311AE98A","_GET_PED_TIME_OF_DEATH"]
 ---
+
 ## GET_PED_TIME_OF_DEATH
 
 ```c
@@ -10,6 +11,7 @@ int GET_PED_TIME_OF_DEATH(Ped ped);
 ```
 
 ## Parameters
-* **ped**: 
+
+* **ped**:
 
 ## Return value

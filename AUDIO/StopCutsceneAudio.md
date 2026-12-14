@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0x806058BBDC136E06"]
 ---
+
 ## STOP_CUTSCENE_AUDIO
 
 ```c
@@ -10,4 +11,3 @@ void STOP_CUTSCENE_AUDIO();
 ```
 
 Stops audio for the current cutscene.
-

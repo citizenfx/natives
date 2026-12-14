@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_NUMBER_PLATE_TEXT
 
 ```c
@@ -11,10 +12,12 @@ void SET_VEHICLE_NUMBER_PLATE_TEXT(Vehicle vehicle, char* plateText);
 Sets the number plate text shown on the vehicle's plate. The text is limited to 8 characters, and empty strings are ignored.
 
 ## Parameters
+
 * **vehicle**: The vehicle to set the plate for
 * **plateText**: The text to set the plate to, 8 chars maximum
 
 ## Examples
+
 ```lua
 local playerPed = PlayerPedId()
 local vehicle = GetVehiclePedIsIn(playerPed)

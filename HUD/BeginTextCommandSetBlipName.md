@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## BEGIN_TEXT_COMMAND_SET_BLIP_NAME
 
 ```c
@@ -13,9 +14,11 @@ Starts a text command to change the name of a blip displayed in the pause menu.
 This should be paired with [`END_TEXT_COMMAND_SET_BLIP_NAME`](#_0xBC38B49BCB83BC9B), once adding all required text components.
 
 ## Parameters
+
 * **textLabel**: The text label to set.
 
 ## Examples
+
 ```lua
 -- creates a blip called 'Food for me!' at 0.0, 0.0, 0.0
 AddTextEntry('MYBLIP', 'Food for ~a~!')

@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0xF9C1681347C8BD15"]
 ---
+
 ## FIX_OBJECT_FRAGMENT
 
 ```c
@@ -18,11 +19,12 @@ The native should be executed after detaching the object from its parent entity 
 
 Example given down below.
 
-
 ## Parameters
+
 * **object**: The object to fix fragments for (a handle should be passed).
 
 ## Examples
+
 ```lua
 RegisterCommand("fixobject", function(source, args, rawCommand)
     -- prop_flag_ls does not get teleported after being attached to the player
@@ -38,23 +40,23 @@ RegisterCommand("fixobject", function(source, args, rawCommand)
     -- Set argument 1 to 0 if you wish to see what occurs when fragments aren't fixed.
     -- i.e. /fixobject 0
     local shouldFixFragments = tonumber(args[1]) or true
-    
+
     local entity = CreateObject(modelHash, GetEntityCoords(PlayerPedId()), true, false, false)
     AttachEntityToEntity(
         entity,
         PlayerPedId(),
         GetPedBoneIndex(PlayerPedId(), 0x796E), --0x796E
         0.0, 0.0, 0.1, -- offset attachment for the first entity
-        0.0, 0.0, 0.0, 
-        false, 
-        false, 
-        false, 
-        false, 
+        0.0, 0.0, 0.0,
+        false,
+        false,
+        false,
+        false,
         1, -- rotation order
-        true, 
+        true,
         false
     )
-    
+
     Citizen.SetTimeout(5000, function()
         DetachEntity(entity, true, true)
         Citizen.Trace("Detaching entity...")

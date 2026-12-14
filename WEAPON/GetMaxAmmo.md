@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_MAX_AMMO
 
 ```c
@@ -8,10 +9,10 @@ ns: WEAPON
 BOOL GET_MAX_AMMO(Ped ped, Hash weaponHash, int* ammo);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **weaponHash**: 
-* **ammo**: 
+
+* **ped**:
+* **weaponHash**:
+* **ammo**:
 
 ## Return value

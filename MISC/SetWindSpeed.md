@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_WIND_SPEED
 
 ```c
@@ -11,9 +12,11 @@ void SET_WIND_SPEED(float speed);
 Using this native will clamp the wind speed value to a range of 0.0 - 12.0. The wind speed will stay persistent until it is reset (see examples).
 
 ## Parameters
+
 * **speed**: wind speed in meters per second
 
 ## Examples
+
 ```lua
 -- Sets the wind speed to 0 meters per second
 SetWind(0)

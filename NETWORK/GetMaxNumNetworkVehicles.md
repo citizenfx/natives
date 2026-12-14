@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x0AFCE529F69B21FF"]
 ---
+
 ## GET_MAX_NUM_NETWORK_VEHICLES
 
 ```c

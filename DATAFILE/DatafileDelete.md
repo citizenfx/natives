@@ -1,6 +1,7 @@
 ---
 ns: DATAFILE
 ---
+
 ## DATAFILE_DELETE
 
 ```c
@@ -11,4 +12,3 @@ void DATAFILE_DELETE();
 ```
 NativeDB Added Parameter 1: int p0
 ```
-

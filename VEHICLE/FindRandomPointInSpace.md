@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x8DC9675797123522"]
 ---
+
 ## _FIND_RANDOM_POINT_IN_SPACE
 
 ```c
@@ -18,4 +19,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **ped**:

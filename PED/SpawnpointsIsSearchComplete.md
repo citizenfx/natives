@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xA586FBEB32A53DBB"]
 ---
+
 ## SPAWNPOINTS_IS_SEARCH_COMPLETE
 
 ```c

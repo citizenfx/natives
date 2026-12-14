@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_WAGE_PAYMENT_BONUS
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **amount**:

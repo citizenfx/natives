@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## CLEAR_AREA_OF_OBJECTS
 
 ```c
@@ -13,9 +14,9 @@ I looked through the PC scripts that this site provides you with a link to find.
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **flags**: 
 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **flags**:

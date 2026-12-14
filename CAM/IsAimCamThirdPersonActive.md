@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0x74BD83EA840F6BC9"]
 ---
+
 ## _IS_AIM_CAM_THIRD_PERSON_ACTIVE
 
 ```c

@@ -15,7 +15,7 @@ Returns the heading of the entity in degrees. Also know as the "Yaw" of an entit
 
 ## Parameters
 
-- **entity**: The entity to get the heading from.
+* **entity**: The entity to get the heading from.
 
 ## Return value
 

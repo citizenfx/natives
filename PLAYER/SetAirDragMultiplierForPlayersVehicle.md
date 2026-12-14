@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_AIR_DRAG_MULTIPLIER_FOR_PLAYERS_VEHICLE
 
 ```c
@@ -15,6 +16,6 @@ On PC the multiplier can be between 0.0f and 50.0f (inclusive).
 ```
 
 ## Parameters
-* **player**: 
-* **multiplier**: 
 
+* **player**:
+* **multiplier**:

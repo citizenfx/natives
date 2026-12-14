@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_AS_GROUP_MEMBER
 
 ```c
@@ -19,7 +20,8 @@ if (groupSize >= 1) {
 ```
 
 ## Parameters
-* **groupID**: 
-* **memberNumber**: 
+
+* **groupID**:
+* **memberNumber**:
 
 ## Return value

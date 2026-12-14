@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["0xC84527E235FCA219"]
 ---
+
 ## UGC_CREATE_CONTENT
 
 ```c
@@ -14,12 +15,13 @@ NativeDB Added Parameter 8: Any p7
 ```
 
 ## Parameters
-* **data**: 
-* **dataCount**: 
-* **contentName**: 
-* **description**: 
-* **tagsCsv**: 
-* **contentTypeName**: 
-* **publish**: 
+
+* **data**:
+* **dataCount**:
+* **contentName**:
+* **description**:
+* **tagsCsv**:
+* **contentTypeName**:
+* **publish**:
 
 ## Return value

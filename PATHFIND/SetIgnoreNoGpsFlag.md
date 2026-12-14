@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## SET_IGNORE_NO_GPS_FLAG
 
 ```c
@@ -8,7 +9,6 @@ ns: PATHFIND
 void SET_IGNORE_NO_GPS_FLAG(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

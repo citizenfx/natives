@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## CAN_SET_ENTER_STATE_FOR_REGISTERED_ENTITY
 
 ```c
@@ -13,7 +14,8 @@ modelHash (p1) was always 0 in R* scripts
 ```
 
 ## Parameters
-* **cutsceneEntName**: 
-* **modelHash**: 
+
+* **cutsceneEntName**:
+* **modelHash**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xB6871B0555B02996"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_VERSUS_TU
 
 ```c
@@ -15,11 +16,12 @@ NativeDB Added Parameter 8: int hudColorIndex2
 ```
 
 ## Parameters
-* **ch1TXD**: 
-* **ch1TXN**: 
-* **val1**: 
-* **ch2TXD**: 
-* **ch2TXN**: 
-* **val2**: 
+
+* **ch1TXD**:
+* **ch1TXN**:
+* **val1**:
+* **ch2TXD**:
+* **ch2TXN**:
+* **val2**:
 
 ## Return value

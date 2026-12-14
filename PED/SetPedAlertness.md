@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ALERTNESS
 
 ```c
@@ -13,6 +14,6 @@ value ranges from 0 to 3.
 ```
 
 ## Parameters
-* **ped**: 
-* **value**: 
 
+* **ped**:
+* **value**:

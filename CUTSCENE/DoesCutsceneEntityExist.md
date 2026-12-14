@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## DOES_CUTSCENE_ENTITY_EXIST
 
 ```c
@@ -8,9 +9,9 @@ ns: CUTSCENE
 BOOL DOES_CUTSCENE_ENTITY_EXIST(char* cutsceneEntName, Hash modelHash);
 ```
 
-
 ## Parameters
-* **cutsceneEntName**: 
-* **modelHash**: 
+
+* **cutsceneEntName**:
+* **modelHash**:
 
 ## Return value

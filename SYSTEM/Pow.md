@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## POW
 
 ```c
@@ -8,9 +9,9 @@ ns: SYSTEM
 float POW(float base, float exponent);
 ```
 
-
 ## Parameters
-* **base**: 
-* **exponent**: 
+
+* **base**:
+* **exponent**:
 
 ## Return value
