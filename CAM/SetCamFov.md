@@ -9,7 +9,7 @@ ns: CAM
 void SET_CAM_FOV(Cam cam, float fieldOfView);
 ```
 
-Adjusts the field of view (FOV) for a specified camera, allowing for a wider or narrower perspective of the game world. The field of view is measured in degrees and affects how much of the game world is visible at any given moment through the camera.
+Sets the field of view of a camera, in degrees. A larger value gives a wider view (more zoomed out) and a smaller value gives a narrower view (more zoomed in). The value is clamped between `1.0` and `130.0`.
 
 ```
 NativeDB Introduced: v323
@@ -17,5 +17,25 @@ NativeDB Introduced: v323
 
 ## Parameters
 
-* **cam**: The camera whose FOV is being set.
-* **fieldOfView**: The new FOV value, in degrees. Valid range is from `1.0f` (minimum FOV, for a very narrow view) to `130.0f` (maximum FOV, for a very wide view).
+* **cam**: The camera whose field of view to set.
+* **fieldOfView**: The field of view in degrees, from `1.0` (narrow) to `130.0` (wide).
+
+## Examples
+
+```lua
+local cam = CreateCam("DEFAULT_SCRIPTED_CAMERA", true)
+SetCamFov(cam, 90.0) -- wide view
+SetCamFov(cam, 20.0) -- narrow, zoomed in view
+```
+
+```js
+const cam = CreateCam("DEFAULT_SCRIPTED_CAMERA", true);
+SetCamFov(cam, 90.0); // wide view
+SetCamFov(cam, 20.0); // narrow, zoomed in view
+```
+
+```cs
+int cam = CreateCam("DEFAULT_SCRIPTED_CAMERA", true);
+SetCamFov(cam, 90.0f); // wide view
+SetCamFov(cam, 20.0f); // narrow, zoomed in view
+```
