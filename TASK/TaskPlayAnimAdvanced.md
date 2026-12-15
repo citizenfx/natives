@@ -29,5 +29,28 @@ Similar in functionality to [`TASK_PLAY_ANIM`](#_0xEA47FE3719165B94), except the
 * **duration**: The duration of the animation in milliseconds. -1 will play the animation until canceled
 * **flag**: See [`TASK_PLAY_ANIM`](#_0xEA47FE3719165B94)
 * **animTime**: Value between 0.0 and 1.0, lets you start an animation from the given point
-* **p14**:
-* **p15**:
+* **p14**: Purpose unknown. Typically 2.
+* **p15**: Purpose unknown. Typically 0.
+
+## Examples
+
+```lua
+local dict = "amb@world_human_leaning@male@wall@back@foot_up@base"
+RequestAnimDict(dict)
+while not HasAnimDictLoaded(dict) do Citizen.Wait(0) end
+TaskPlayAnimAdvanced(PlayerPedId(), dict, "base", 2511.3, -319.25, 91.99, 0.0, 0.0, 41.95, 8.0, -8.0, -1, 1, 0.0, 2, 0)
+```
+
+```js
+const dict = "amb@world_human_leaning@male@wall@back@foot_up@base";
+RequestAnimDict(dict);
+while (!HasAnimDictLoaded(dict)) await Delay(0);
+TaskPlayAnimAdvanced(PlayerPedId(), dict, "base", 2511.3, -319.25, 91.99, 0.0, 0.0, 41.95, 8.0, -8.0, -1, 1, 0.0, 2, 0);
+```
+
+```cs
+string dict = "amb@world_human_leaning@male@wall@back@foot_up@base";
+RequestAnimDict(dict);
+while (!HasAnimDictLoaded(dict)) await BaseScript.Delay(0);
+TaskPlayAnimAdvanced(PlayerPedId(), dict, "base", 2511.3f, -319.25f, 91.99f, 0.0f, 0.0f, 41.95f, 8.0f, -8.0f, -1, 1, 0.0f, 2, 0);
+```
