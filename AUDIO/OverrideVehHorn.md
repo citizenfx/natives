@@ -30,26 +30,24 @@ List of possible hashes (found in decompiled scripts):
 
 * **vehicle**: The vehicle you want to change the horn on.
 * **override**: Must be set to true. If set to false, the default horn hash will be restored.
-* **hornHash**: A horn hash.
+* **hornHash**: Sound name hash.
 
 ## Examples
 
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 
--- These are the most common horn hashes found in the decompiled scripts.
+-- Sound names
 local horns = {
-    1604822495,
-    3032502287,
-    3405413507,
-    2737024210,
-    2976270679,
-    4287227293,
-    2479820329,
-    3955047940
+    "DLC_Biker_Trailblazers_Horns_01",
+    "Brigham_Horn",
+    "kosatka_surface_horn",
+    "DLC_HALLOWEEN_BTYPE2_HORN",
+    "DLC_XM_Explosions_Orbital_Cannon"
 }
 
-local randomHornHash = horns[math.random(1, #horns)]
+-- Grab a random horn from the list above and convert into a hash
+local randomHornHash = GetHashKey(horns[math.random(1, #horns)])
 
 print(randomHornHash)
 
