@@ -9,40 +9,51 @@ ns: GRAPHICS
 void DRAW_POLY(float x1, float y1, float z1, float x2, float y2, float z2, float x3, float y3, float z3, int red, int green, int blue, int alpha);
 ```
 
-```
-x/y/z - Location of a vertex (in world coords), presumably.  
-----------------  
-x1, y1, z1     : Coordinates for the first point  
-x2, y2, z2     : Coordinates for the second point  
-x3, y3, z3     : Coordinates for the third point  
-r, g, b, alpha : Color with RGBA-Values  
-Keep in mind that only one side of the drawn triangle is visible: It's the side, in which the vector-product of the vectors heads to: (b-a)x(c-a) Or (b-a)x(c-b).  
-But be aware: The function seems to work somehow differently. I have trouble having them drawn in rotated orientation. Try it yourself and if you somehow succeed, please edit this and post your solution.  
-I recommend using a predefined function to call this.  
-[VB.NET]  
-Public Sub DrawPoly(a As Vector3, b As Vector3, c As Vector3, col As Color)  
-    [Function].Call(Hash.DRAW_POLY, a.X, a.Y, a.Z, b.X, b.Y, b.Z, c.X, c.Y, c.Z, col.R, col.G, col.B, col.A)  
-End Sub  
-[C#]  
-public void DrawPoly(Vector3 a, Vector3 b, Vector3 c, Color col)  
-{  
-    Function.Call(Hash.DRAW_POLY, a.X, a.Y, a.Z, b.X, b.Y, b.Z, c.X, c.Y, c.Z, col.R, col.G, col.B, col.A);  
-}  
-BTW: Intersecting triangles are not supported: They overlap in the order they were called.  
-```
+Draws a solid triangle in the world between three points. The triangle is one-sided: which face is visible depends on the winding order of the vertices. Overlapping triangles are not depth-sorted and render in the order they are drawn.
 
 ## Parameters
 
-* **x1**:
-* **y1**:
-* **z1**:
-* **x2**:
-* **y2**:
-* **z2**:
-* **x3**:
-* **y3**:
-* **z3**:
-* **red**:
-* **green**:
-* **blue**:
-* **alpha**:
+* **x1**: The world X coordinate of the first vertex.
+* **y1**: The world Y coordinate of the first vertex.
+* **z1**: The world Z coordinate of the first vertex.
+* **x2**: The world X coordinate of the second vertex.
+* **y2**: The world Y coordinate of the second vertex.
+* **z2**: The world Z coordinate of the second vertex.
+* **x3**: The world X coordinate of the third vertex.
+* **y3**: The world Y coordinate of the third vertex.
+* **z3**: The world Z coordinate of the third vertex.
+* **red**: The red component of the triangle color, from 0 to 255.
+* **green**: The green component of the triangle color, from 0 to 255.
+* **blue**: The blue component of the triangle color, from 0 to 255.
+* **alpha**: The alpha (opacity) component of the triangle color, from 0 to 255.
+
+## Examples
+
+```lua
+-- Draws a red triangle with 50% opacity for one frame.
+DrawPoly(
+    0.0, 0.0, 1.0,
+    0.0, 1.0, 1.0,
+    1.0, 0.0, 1.0,
+    255, 0, 0, 128
+)
+```
+
+```js
+// Draws a red triangle with 50% opacity for one frame.
+DrawPoly(
+    0.0, 0.0, 1.0,
+    0.0, 1.0, 1.0,
+    1.0, 0.0, 1.0,
+    255, 0, 0, 128
+);
+```
+
+```cs
+// Draws a red triangle with 50% opacity for one frame.
+DrawPoly(
+    0.0f, 0.0f, 1.0f,
+    0.0f, 1.0f, 1.0f,
+    1.0f, 0.0f, 1.0f,
+    255, 0, 0, 128);
+```

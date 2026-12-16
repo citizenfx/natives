@@ -9,15 +9,26 @@ ns: HUD
 void SET_BLIP_ALPHA(Blip blip, int alpha);
 ```
 
-```
-Sets alpha-channel for blip color.
-Example:
-Blip blip = HUD::ADD_BLIP_FOR_ENTITY(entity);
-HUD::SET_BLIP_COLOUR(blip , 3);
-HUD::SET_BLIP_ALPHA(blip , 64);
-```
+Sets the alpha channel (opacity) of a blip. `0` makes the blip invisible and `255` makes it fully opaque; values in between give partial transparency.
 
 ## Parameters
 
-* **blip**:
-* **alpha**:
+* **blip**: The blip to set the alpha of.
+* **alpha**: The opacity to apply, from `0` (invisible) to `255` (fully opaque).
+
+## Examples
+
+```lua
+local blip = AddBlipForCoord(200.0, 200.0, 5.0)
+SetBlipAlpha(blip, 128)
+```
+
+```js
+const blip = AddBlipForCoord(200.0, 200.0, 5.0);
+SetBlipAlpha(blip, 128);
+```
+
+```cs
+int blip = AddBlipForCoord(200.0f, 200.0f, 5.0f);
+SetBlipAlpha(blip, 128);
+```

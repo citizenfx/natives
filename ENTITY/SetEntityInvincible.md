@@ -9,24 +9,23 @@ ns: ENTITY
 void SET_ENTITY_INVINCIBLE(Entity entity, BOOL toggle);
 ```
 
-```
-Sets a ped or an object totally invincible. It doesn't take any kind of damage. Peds will not ragdoll on explosions and the tazer animation won't apply either.  
-If you use this for a ped and you want Ragdoll to stay enabled, then do:  
-*(DWORD *)(pedAddress + 0x188) |= (1 << 9);  
-Use this if you want to get the invincibility status:  
-	bool IsPedInvincible(Ped ped)  
-	{  
-auto addr = getScriptHandleBaseAddress(ped);	  
-if (addr)  
-{  
-	DWORD flag = *(DWORD *)(addr + 0x188);  
-	return ((flag & (1 << 8)) != 0) || ((flag & (1 << 9)) != 0);  
-}  
-return false;  
-	}  
-```
+Sets whether the entity is invincible. When `true`, the entity takes no damage, and peds won't ragdoll from explosions or be stunned by the taser.
 
 ## Parameters
 
-* **entity**:
-* **toggle**:
+* **entity**: The entity to set invincibility for.
+* **toggle**: `true` to make the entity invincible, `false` to allow it to take damage again.
+
+## Examples
+
+```lua
+SetEntityInvincible(PlayerPedId(), true)
+```
+
+```js
+SetEntityInvincible(PlayerPedId(), true);
+```
+
+```cs
+SetEntityInvincible(PlayerPedId(), true);
+```

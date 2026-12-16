@@ -9,23 +9,53 @@ ns: VEHICLE
 void SET_VEHICLE_TYRE_BURST(Vehicle vehicle, int index, BOOL onRim, float p3);
 ```
 
-```
-"To burst tyres VEHICLE::SET_VEHICLE_TYRE_BURST(vehicle, 0, true, 1000.0)  
-to burst all tyres type it 8 times where p1 = 0 to 7.  
-p3 seems to be how much damage it has taken. 0 doesn't deflate them, 1000 completely deflates them.  
-'0 = wheel_lf / bike, plane or jet front  
-'1 = wheel_rf  
-'2 = wheel_lm / in 6 wheels trailer, plane or jet is first one on left  
-'3 = wheel_rm / in 6 wheels trailer, plane or jet is first one on right  
-'4 = wheel_lr / bike rear / in 6 wheels trailer, plane or jet is last one on left  
-'5 = wheel_rr / in 6 wheels trailer, plane or jet is last one on right  
-'45 = 6 wheels trailer mid wheel left  
-'47 = 6 wheels trailer mid wheel right  
-```
+Bursts a tyre on the specified vehicle.
+
+`index` selects the wheel to burst; to burst every tyre, call this once per wheel. `onRim` controls whether the tyre is blown out down to the rim (`true`) or only deflated while still on the rim (`false`). `p3` is the damage applied when bursting, where `1000.0` fully bursts the tyre and lower values such as `1.0` produce a softer deflation. Use [`IS_VEHICLE_TYRE_BURST`](#_0xBA291848A0815CA9) to check a tyre's burst state.
 
 ## Parameters
 
-* **vehicle**:
-* **index**:
-* **onRim**:
-* **p3**:
+* **vehicle**: The vehicle whose tyre to burst.
+* **index**: The wheel index: `0` = front-left, `1` = front-right, `2` = left middle, `3` = right middle, `4` = rear-left, `5` = rear-right, `6` = bike front, `7` = bike rear.
+* **onRim**: `true` bursts the tyre completely down to the rim (a full blowout), while `false` only deflates it and leaves it on the rim.
+* **p3**: The amount of damage applied. `1000.0` fully bursts the tyre, `1.0` produces a soft deflation, and `0.0` has no effect.
+
+## Examples
+
+```lua
+local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
+
+-- Burst the rear-left tyre completely down to the rim.
+SetVehicleTyreBurst(vehicle, 4, true, 1000.0)
+
+-- Burst every tyre.
+for wheel = 0, 7 do
+    SetVehicleTyreBurst(vehicle, wheel, true, 1000.0)
+end
+```
+
+```js
+const vehicle = GetVehiclePedIsIn(PlayerPedId(), false);
+
+// Burst the rear-left tyre completely down to the rim.
+SetVehicleTyreBurst(vehicle, 4, true, 1000.0);
+
+// Burst every tyre.
+for (let wheel = 0; wheel <= 7; wheel++) {
+    SetVehicleTyreBurst(vehicle, wheel, true, 1000.0);
+}
+```
+
+```cs
+// ...
+int vehicle = GetVehiclePedIsIn(PlayerPedId(), false);
+
+// Burst the rear-left tyre completely down to the rim.
+SetVehicleTyreBurst(vehicle, 4, true, 1000.0f);
+
+// Burst every tyre.
+for (int wheel = 0; wheel <= 7; wheel++)
+{
+    SetVehicleTyreBurst(vehicle, wheel, true, 1000.0f);
+}
+```

@@ -11,6 +11,8 @@ void HIDE_HUD_COMPONENT_THIS_FRAME(int id);
 
 This function hides various HUD (Heads-up Display) components.
 
+It only hides the component for the current frame, so call it every frame to keep a component hidden.
+
 Listed below are the integers and the corresponding HUD component.
 
 - 1 : WANTED_STARS
@@ -40,4 +42,25 @@ These integers also work for the [`SHOW_HUD_COMPONENT_THIS_FRAME`](#_0x0B4DF1FA6
 
 ## Parameters
 
-* **id**:
+* **id**: The HUD component to hide, from the list above.
+
+## Examples
+
+```lua
+CreateThread(function()
+    while true do
+        HideHudComponentThisFrame(6) -- VEHICLE_NAME
+        Wait(0)
+    end
+end)
+```
+
+```js
+setTick(() => {
+    HideHudComponentThisFrame(6); // VEHICLE_NAME
+});
+```
+
+```cs
+Tick += (sender, e) => HideHudComponentThisFrame(6); // VEHICLE_NAME
+```
