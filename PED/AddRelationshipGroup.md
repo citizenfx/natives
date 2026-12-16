@@ -9,13 +9,34 @@ ns: PED
 Any ADD_RELATIONSHIP_GROUP(char* name, Hash* groupHash);
 ```
 
-```
-Can't select void. This function returns nothing. The hash of the created relationship group is output in the second parameter.  
-```
+Creates a new relationship group with the given name and writes its hash to `groupHash`. Assign the resulting hash to peds with [SET_PED_RELATIONSHIP_GROUP_HASH](#_0xC80A74AC829DDD92), and configure how the group relates to other groups with [SET_RELATIONSHIP_BETWEEN_GROUPS](#_0xBF25EB89375A37AD).
 
 ## Parameters
 
-* **name**:
-* **groupHash**:
+* **name**: The name of the relationship group.
+* **groupHash**: A pointer that receives the hash of the newly created relationship group.
 
 ## Return value
+
+The return value is unused; the created group's hash is written to `groupHash`.
+
+## Examples
+
+```lua
+local _, groupHash = AddRelationshipGroup("myGroup")
+SetPedRelationshipGroupHash(PlayerPedId(), groupHash)
+SetRelationshipBetweenGroups(5, groupHash, GetHashKey("player"))
+```
+
+```js
+const [, groupHash] = AddRelationshipGroup("myGroup");
+SetPedRelationshipGroupHash(PlayerPedId(), groupHash);
+SetRelationshipBetweenGroups(5, groupHash, GetHashKey("player"));
+```
+
+```cs
+int groupHash = 0;
+AddRelationshipGroup("myGroup", ref groupHash);
+SetPedRelationshipGroupHash(PlayerPedId(), groupHash);
+SetRelationshipBetweenGroups(5, groupHash, GetHashKey("player"));
+```

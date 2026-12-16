@@ -9,59 +9,53 @@ ns: PED
 void SET_PED_MOVEMENT_CLIPSET(Ped ped, char* clipSet, float transitionSpeed);
 ```
 
+Applies a movement clip set to the specified ped, changing how the ped walks, runs, and otherwise moves. Request the clip set first with [REQUEST_CLIP_SET](#_0xD2A71E1A77418A49) and wait for it to load with [HAS_CLIP_SET_LOADED](#_0x318234F4F3738AF3) before applying it. Reset to the default movement with [RESET_PED_MOVEMENT_CLIPSET](#_0xAA74EC0CB0AAEA2C).
+
+Common clip sets include:
+
+```c
+"move_m@drunk@verydrunk"
+"move_ped_crouched"
+"move_injured_generic"
+"move_m@fire"
+"MOVE_M@BAIL_BOND_TAZERED"
+"ANIM_GROUP_MOVE_BALLISTIC"
 ```
-List of movement clipsets:
-Thanks to elsewhat for list.
- "ANIM_GROUP_MOVE_BALLISTIC"
- "ANIM_GROUP_MOVE_LEMAR_ALLEY"
- "clipset@move@trash_fast_turn"
- "FEMALE_FAST_RUNNER"
- "missfbi4prepp1_garbageman"
- "move_characters@franklin@fire"
- "move_characters@Jimmy@slow@"
- "move_characters@michael@fire"
- "move_f@flee@a"
- "move_f@scared"
- "move_f@sexy@a"
- "move_heist_lester"
- "move_injured_generic"
- "move_lester_CaneUp"
- "move_m@bag"
- "MOVE_M@BAIL_BOND_NOT_TAZERED"
- "MOVE_M@BAIL_BOND_TAZERED"
- "move_m@brave"
- "move_m@casual@d"
- "move_m@drunk@moderatedrunk"
- "MOVE_M@DRUNK@MODERATEDRUNK"
- "MOVE_M@DRUNK@MODERATEDRUNK_HEAD_UP"
- "MOVE_M@DRUNK@SLIGHTLYDRUNK"
- "MOVE_M@DRUNK@VERYDRUNK"
- "move_m@fire"
- "move_m@gangster@var_e"
- "move_m@gangster@var_f"
- "move_m@gangster@var_i"
- "move_m@JOG@"
- "MOVE_M@PRISON_GAURD"
- "MOVE_P_M_ONE"
- "MOVE_P_M_ONE_BRIEFCASE"
- "move_p_m_zero_janitor"
- "move_p_m_zero_slow"
- "move_ped_bucket"
- "move_ped_crouched"
- "move_ped_mop"
- "MOVE_M@FEMME@"
- "MOVE_F@FEMME@"
- "MOVE_M@GANGSTER@NG"
- "MOVE_F@GANGSTER@NG"
- "MOVE_M@POSH@"
- "MOVE_F@POSH@"
- "MOVE_M@TOUGH_GUY@"
- "MOVE_F@TOUGH_GUY@"
-~ NotCrunchyTaco
-```
+
+To change how the ped holds weapons while moving, use [SET_PED_WEAPON_MOVEMENT_CLIPSET](#_0x2622E35B77D3ACA2); to change strafing movement, use [SET_PED_STRAFE_CLIPSET](#_0x29A28F3F8CF6D854).
 
 ## Parameters
 
-* **ped**:
-* **clipSet**:
-* **transitionSpeed**: time in seconds it takes to transition from one movement clipset to another.
+* **ped**: The ped to apply the movement clip set to.
+* **clipSet**: The name of the movement clip set to apply.
+* **transitionSpeed**: The speed used to blend into the new movement. Higher values blend faster; `0.25` is commonly used.
+
+## Examples
+
+```lua
+local clipSet = "move_ped_crouched"
+RequestClipSet(clipSet)
+while not HasClipSetLoaded(clipSet) do
+    Wait(0)
+end
+SetPedMovementClipset(PlayerPedId(), clipSet, 0.25)
+```
+
+```js
+const clipSet = "move_ped_crouched";
+RequestClipSet(clipSet);
+while (!HasClipSetLoaded(clipSet)) {
+    await Delay(0);
+}
+SetPedMovementClipset(PlayerPedId(), clipSet, 0.25);
+```
+
+```cs
+string clipSet = "move_ped_crouched";
+RequestClipSet(clipSet);
+while (!HasClipSetLoaded(clipSet))
+{
+    await BaseScript.Delay(0);
+}
+SetPedMovementClipset(PlayerPedId(), clipSet, 0.25f);
+```

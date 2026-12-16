@@ -9,23 +9,42 @@ ns: PED
 void SET_RELATIONSHIP_BETWEEN_GROUPS(int relationship, Hash group1, Hash group2);
 ```
 
-```
-Sets the relationship between two groups. This should be called twice (once for each group).  
-Relationship types:  
-0 = Companion  
-1 = Respect  
-2 = Like  
-3 = Neutral  
-4 = Dislike  
-5 = Hate  
-255 = Pedestrians  
-Example:  
-PED::SET_RELATIONSHIP_BETWEEN_GROUPS(2, l_1017, 0xA49E591C);  
-PED::SET_RELATIONSHIP_BETWEEN_GROUPS(2, 0xA49E591C, l_1017);  
-```
+Sets how peds in `group1` feel about peds in `group2`. The relationship is directional, so to make two groups mutually friendly or hostile, call this twice with the group arguments swapped. Groups are relationship group hashes, either from [ADD_RELATIONSHIP_GROUP](#_0xF372BC22FCB88606) or built-in groups such as `player`.
+
+### Relationship types
+
+- `0`: Companion
+- `1`: Respect
+- `2`: Like
+- `3`: Neutral
+- `4`: Dislike
+- `5`: Hate
+- `255`: Pedestrians
 
 ## Parameters
 
-* **relationship**:
-* **group1**:
-* **group2**:
+* **relationship**: The relationship type (see Relationship types).
+* **group1**: The hash of the first relationship group.
+* **group2**: The hash of the second relationship group.
+
+## Examples
+
+```lua
+local _, groupHash = AddRelationshipGroup("myGroup")
+SetRelationshipBetweenGroups(5, groupHash, GetHashKey("player"))
+SetRelationshipBetweenGroups(5, GetHashKey("player"), groupHash)
+```
+
+```js
+const [, groupHash] = AddRelationshipGroup("myGroup");
+SetRelationshipBetweenGroups(5, groupHash, GetHashKey("player"));
+SetRelationshipBetweenGroups(5, GetHashKey("player"), groupHash);
+```
+
+```cs
+int groupHash = 0;
+AddRelationshipGroup("myGroup", ref groupHash);
+int playerGroup = GetHashKey("player");
+SetRelationshipBetweenGroups(5, groupHash, playerGroup);
+SetRelationshipBetweenGroups(5, playerGroup, groupHash);
+```
