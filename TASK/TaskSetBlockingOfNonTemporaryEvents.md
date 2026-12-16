@@ -9,13 +9,26 @@ ns: TASK
 void TASK_SET_BLOCKING_OF_NON_TEMPORARY_EVENTS(Ped ped, BOOL toggle);
 ```
 
-```
-I cant believe I have to define this, this is one of the best natives.  
-It makes the ped ignore basically all shocking events around it. Occasionally the ped may comment or gesture, but other than that they just continue their daily activities. This includes shooting and wounding the ped. And - most importantly - they do not flee.  
-Since it is a task, every time the native is called the ped will stop for a moment.  
-```
+Makes the ped ignore non-temporary events, such as gunfire, explosions, dead bodies, and being attacked. The ped keeps performing their current or scripted tasks instead of fleeing or reacting to these events. Because this is applied through the task system, calling it causes the ped to briefly stop. Use [SET_BLOCKING_OF_NON_TEMPORARY_EVENTS](#_0x9F8AA94D6D97DBF4) to set the same state as a ped flag instead.
 
 ## Parameters
 
-* **ped**:
-* **toggle**:
+* **ped**: The ped to modify.
+* **toggle**: `true` to make the ped ignore non-temporary events, `false` to restore normal reactions.
+
+## Examples
+
+```lua
+-- Make the player's ped ignore gunfire and other ambient events
+TaskSetBlockingOfNonTemporaryEvents(PlayerPedId(), true)
+```
+
+```js
+// Make the player's ped ignore gunfire and other ambient events
+TaskSetBlockingOfNonTemporaryEvents(PlayerPedId(), true);
+```
+
+```cs
+// Make the player's ped ignore gunfire and other ambient events
+TaskSetBlockingOfNonTemporaryEvents(PlayerPedId(), true);
+```

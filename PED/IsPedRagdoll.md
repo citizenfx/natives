@@ -9,12 +9,26 @@ ns: PED
 BOOL IS_PED_RAGDOLL(Ped ped);
 ```
 
-```
-If the ped handle passed through the parenthesis is in a ragdoll state this will return true.  
-```
+Returns whether the specified ped is currently in a ragdoll state, for example after falling, being hit by a vehicle, or being ragdolled with [SET_PED_TO_RAGDOLL](#_0xAE99FB955581844A). Use this to check the state before applying forces or starting tasks.
 
 ## Parameters
 
-* **ped**:
+* **ped**: The ped to check.
 
 ## Return value
+
+Returns `true` if the ped is currently ragdolled, `false` otherwise.
+
+## Examples
+
+```lua
+local isRagdoll = IsPedRagdoll(PlayerPedId())
+```
+
+```js
+const isRagdoll = IsPedRagdoll(PlayerPedId());
+```
+
+```cs
+bool isRagdoll = IsPedRagdoll(PlayerPedId());
+```

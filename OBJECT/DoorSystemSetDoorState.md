@@ -24,7 +24,30 @@ Lockstates not applied and CNetObjDoor's not created until [DOOR_SYSTEM_GET_IS_P
 
 ## Parameters
 
-* **doorHash**:
-* **state**:
+* **doorHash**: The door system hash of the door, e.g. from [DOOR_SYSTEM_FIND_EXISTING_DOOR](#_0x589F80B325CC82C5).
+* **state**: The door state to set (see the door lock states above).
 * **requestDoor**: On true, and when door system is configured to, i.e., "persists w/o netobj", generate a CRequestDoorEvent.
-* **forceUpdate**: On true, forces an update on the door system (same path as netObjDoor_applyDoorStuff)
+* **forceUpdate**: On true, forces an update on the door system (same path as netObjDoor_applyDoorStuff).
+
+## Examples
+
+```lua
+-- Unlock a door (state 0) using its door system hash.
+-- Get the hash with DoorSystemFindExistingDoor.
+local doorHash = 0x6B918EA1
+DoorSystemSetDoorState(doorHash, 0, false, true)
+```
+
+```js
+// Unlock a door (state 0) using its door system hash.
+// Get the hash with DoorSystemFindExistingDoor.
+const doorHash = 0x6B918EA1;
+DoorSystemSetDoorState(doorHash, 0, false, true);
+```
+
+```cs
+// Unlock a door (state 0) using its door system hash.
+// Get the hash with DoorSystemFindExistingDoor.
+uint doorHash = 0x6B918EA1;
+DoorSystemSetDoorState(doorHash, 0, false, true);
+```

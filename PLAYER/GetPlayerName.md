@@ -13,8 +13,26 @@ Returns the players name from a specified player index
 
 ## Parameters
 
-* **player**: The player index, or -1 to get the local player ped.
+* **player**: The player index.
 
 ## Return value
 
-The name of the queried player. "**Invalid**" if the player does not exist.
+The name of the queried player, or "**Invalid**" if the player does not exist.
+
+## Examples
+
+```lua
+local player = PlayerId()
+print(GetPlayerName(player))
+```
+
+```js
+const player = PlayerId();
+console.log(GetPlayerName(player));
+```
+
+```cs
+int player = PlayerId();
+string name = GetPlayerName(player);
+Debug.WriteLine(name);
+```

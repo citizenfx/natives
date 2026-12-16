@@ -9,17 +9,11 @@ ns: PED
 void SET_PED_PROP_INDEX(Ped ped, int componentId, int drawableId, int textureId, BOOL attach);
 ```
 
-This native is used to set prop variation on a ped. Components, drawables and textures IDs are related to the ped model.
+Sets a prop (accessory) on the specified ped, such as a hat, glasses, or a watch. The valid prop slots, drawables, and textures depend on the ped model: query the available counts with [GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS](#_0x5FAF9754E789FB47) and [GET_NUMBER_OF_PED_PROP_TEXTURE_VARIATIONS](#_0xA6E7F1CEB523E171). To remove a prop, use [CLEAR_PED_PROP](#_0x0943E5B8E078E76E).
 
-### MP Freemode list of props
+Components (clothing and body parts) are set with [SET_PED_COMPONENT_VARIATION](#_0x262B14F48D29DE80).
 
-**0**: Hats
-**1**: Glasses
-**2**: Ears
-**6**: Watches
-**7**: Bracelets
-
-List of Prop IDs
+### Prop anchor points
 
 ```c
 enum eAnchorPoints
@@ -37,14 +31,32 @@ enum eAnchorPoints
     ANCHOR_RIGHT_FOOT = 10, // "p_rfoot"
     ANCHOR_PH_L_HAND = 11, // "ph_lhand"
     ANCHOR_PH_R_HAND = 12, // "ph_rhand"
-    NUM_ANCHORS = 13,
 };
 ```
 
+Common anchor points are 0 (hats), 1 (glasses), 2 (ears), 6 (watches), and 7 (bracelets).
+
 ## Parameters
 
-* **ped**: The ped handle.
-* **componentId**: The component that you want to set. Refer to [SET_PED_COMPONENT_VARIATION](#_0x262B14F48D29DE80).
-* **drawableId**: The drawable id that is going to be set. Refer to [GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS](#_0x5FAF9754E789FB47).
-* **textureId**: The texture id of the drawable. Refer to [GET_NUMBER_OF_PED_PROP_TEXTURE_VARIATIONS](#_0xA6E7F1CEB523E171).
-* **attach**: Attached or not.
+* **ped**: The ped to set the prop for.
+* **componentId**: The prop anchor point (see above). 0 is hats, 1 is glasses, 2 is ears, 6 is watches, and 7 is bracelets.
+* **drawableId**: The prop drawable (style) index. Use [GET_NUMBER_OF_PED_PROP_DRAWABLE_VARIATIONS](#_0x5FAF9754E789FB47) to get the number of available drawables for a slot.
+* **textureId**: The texture index of the prop drawable. Use [GET_NUMBER_OF_PED_PROP_TEXTURE_VARIATIONS](#_0xA6E7F1CEB523E171) to get the number of available textures for a drawable.
+* **attach**: Whether to attach the prop to the ped. Most calls pass `false`.
+
+## Examples
+
+```lua
+-- Give the player's ped a hat (anchor 0), drawable 0, texture 0.
+SetPedPropIndex(PlayerPedId(), 0, 0, 0, false)
+```
+
+```js
+// Give the player's ped a hat (anchor 0), drawable 0, texture 0.
+SetPedPropIndex(PlayerPedId(), 0, 0, 0, false);
+```
+
+```cs
+// Give the player's ped a hat (anchor 0), drawable 0, texture 0.
+SetPedPropIndex(PlayerPedId(), 0, 0, 0, false);
+```
