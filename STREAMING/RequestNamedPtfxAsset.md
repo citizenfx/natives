@@ -9,23 +9,32 @@ ns: STREAMING
 void REQUEST_NAMED_PTFX_ASSET(char* fxName);
 ```
 
-```
- From the b678d decompiled scripts:
- STREAMING::REQUEST_NAMED_PTFX_ASSET("core_snow");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("fm_mission_controler");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("proj_xmas_firework");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_apartment_mp");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_biolab_heist");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_indep_fireworks");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_indep_parachute");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_indep_wheelsmoke");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_mp_cig_plane");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_mp_creator");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_mp_tankbattle");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_ornate_heist");
- STREAMING::REQUEST_NAMED_PTFX_ASSET("scr_prison_break_heist_station");
-```
+Requests a named particle effects (PTFX) asset so that its effects can be spawned. Wait until it has loaded with [HAS_NAMED_PTFX_ASSET_LOADED](#_0x8702416E512EC454) before using the effects.
 
 ## Parameters
 
-* **fxName**:
+* **fxName**: The name of the particle effects asset to request.
+
+## Examples
+
+```lua
+RequestNamedPtfxAsset("scr_indep_fireworks")
+while not HasNamedPtfxAssetLoaded("scr_indep_fireworks") do
+    Wait(0)
+end
+```
+
+```js
+RequestNamedPtfxAsset("scr_indep_fireworks");
+while (!HasNamedPtfxAssetLoaded("scr_indep_fireworks")) {
+    await Delay(0);
+}
+```
+
+```cs
+RequestNamedPtfxAsset("scr_indep_fireworks");
+while (!HasNamedPtfxAssetLoaded("scr_indep_fireworks"))
+{
+    await BaseScript.Delay(0);
+}
+```

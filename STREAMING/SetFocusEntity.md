@@ -9,10 +9,29 @@ ns: STREAMING
 void SET_FOCUS_ENTITY(Entity entity);
 ```
 
-```
-It seems to make the entity's coords mark the point from which LOD-distances are measured. In my testing, setting a vehicle as the focus entity and moving that vehicle more than 300 distance units away from the player will make the level of detail around the player go down drastically (shadows disappear, textures go extremely low res, etc). The player seems to be the default focus entity.  
-```
+Sets the entity that the streaming system focuses on. The focus point is where the game prioritizes loading and level of detail, so moving it far from the player degrades detail around the player. The player ped is the default focus. Reset the focus with [CLEAR_FOCUS](#_0x31B73D1EA9F01DA2), or check an entity with [IS_ENTITY_FOCUS](#_0x2DDFF3FB9075D747).
 
 ## Parameters
 
-* **entity**:
+* **entity**: The entity to set as the streaming focus.
+
+## Examples
+
+```lua
+SetFocusEntity(PlayerPedId())
+Wait(1000)
+-- Restore the default focus behaviour
+ClearFocus()
+```
+
+```js
+SetFocusEntity(PlayerPedId());
+await Delay(1000);
+ClearFocus();
+```
+
+```cs
+SetFocusEntity(PlayerPedId());
+await BaseScript.Delay(1000);
+ClearFocus();
+```
