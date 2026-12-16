@@ -9,12 +9,45 @@ ns: HUD
 Blip GET_FIRST_BLIP_INFO_ID(int blipSprite);
 ```
 
-Also see [`GET_NEXT_BLIP_INFO_ID`](#_0x14F96AA50D6FBEA7) for an example.
+Returns the blip info ID of the first blip that has the specified blip sprite. Use this together with [GET_NEXT_BLIP_INFO_ID](#_0x14F96AA50D6FBEA7) to iterate over every blip with the sprite: check the result with [DOES_BLIP_EXIST](#_0xA6DB27D19ECBB7DA), then keep calling [GET_NEXT_BLIP_INFO_ID](#_0x14F96AA50D6FBEA7) with the same sprite until it returns a blip that no longer exists.
 
 ## Parameters
 
-* **blipSprite**: Sprite ID, see the [Blips Game Reference](https://docs.fivem.net/docs/game-references/blips/) for the full list.
+* **blipSprite**: The sprite ID to look for, from the [blips game reference](https://docs.fivem.net/docs/game-references/blips/).
 
 ## Return value
 
-Returns the first blip ID in an interator that has the specified blip sprite.
+The blip info ID of the first blip with the specified sprite, or an invalid blip if there are none.
+
+## Examples
+
+```lua
+local waypointSprite = GetWaypointBlipEnumId()
+local blip = GetFirstBlipInfoId(waypointSprite)
+while DoesBlipExist(blip) do
+    print(blip)
+    blip = GetNextBlipInfoId(waypointSprite)
+    Wait(0)
+end
+```
+
+```js
+const waypointSprite = GetWaypointBlipEnumId();
+let blip = GetFirstBlipInfoId(waypointSprite);
+while (DoesBlipExist(blip)) {
+    console.log(blip);
+    blip = GetNextBlipInfoId(waypointSprite);
+    await Delay(0);
+}
+```
+
+```cs
+int waypointSprite = GetWaypointBlipEnumId();
+int blip = GetFirstBlipInfoId(waypointSprite);
+while (DoesBlipExist(blip))
+{
+    Debug.WriteLine(blip);
+    blip = GetNextBlipInfoId(waypointSprite);
+    await BaseScript.Delay(0);
+}
+```
