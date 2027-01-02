@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## ADD_COVER_BLOCKING_AREA
 
 ```c
@@ -8,16 +9,15 @@ ns: TASK
 void ADD_COVER_BLOCKING_AREA(float playerX, float playerY, float playerZ, float radiusX, float radiusY, float radiusZ, BOOL p6, BOOL p7, BOOL p8, BOOL p9);
 ```
 
-
 ## Parameters
-* **playerX**: 
-* **playerY**: 
-* **playerZ**: 
-* **radiusX**: 
-* **radiusY**: 
-* **radiusZ**: 
-* **p6**: 
-* **p7**: 
-* **p8**: 
-* **p9**: 
 
+* **playerX**:
+* **playerY**:
+* **playerZ**:
+* **radiusX**:
+* **radiusY**:
+* **radiusZ**:
+* **p6**:
+* **p7**:
+* **p8**:
+* **p9**:

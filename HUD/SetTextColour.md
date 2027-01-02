@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_COLOUR
 
 ```c
@@ -14,8 +15,8 @@ A: for some reason its R B G A
 ```
 
 ## Parameters
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
 
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

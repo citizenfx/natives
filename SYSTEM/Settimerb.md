@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## SETTIMERB
 
 ```c
@@ -11,4 +12,5 @@ void SETTIMERB(int value);
 Sets the value for the timer B in milliseconds
 
 ## Parameters
+
 * **value**: In milliseconds.

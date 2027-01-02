@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_NEARBY_VEHICLES
 
 ```c
@@ -37,7 +38,8 @@ pastebin.com/SsFej963
 ```
 
 ## Parameters
-* **ped**: 
-* **sizeAndVehs**: 
+
+* **ped**:
+* **sizeAndVehs**:
 
 ## Return value

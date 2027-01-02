@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## ADD_VEHICLE_SUBTASK_ATTACK_PED
 
 ```c
@@ -8,8 +9,7 @@ ns: TASK
 void ADD_VEHICLE_SUBTASK_ATTACK_PED(Ped ped, Ped ped2);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **ped2**: 
 
+* **ped**:
+* **ped2**:

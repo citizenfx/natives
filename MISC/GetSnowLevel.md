@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_SNOW_LEVEL
 
 ```c

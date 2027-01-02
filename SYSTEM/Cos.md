@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## COS
 
 ```c
@@ -11,12 +12,15 @@ float COS(float value);
 Returns the cosine of the given number.
 
 ## Parameters
+
 * **value**: The number of degrees (in degrees, not radians)
 
 ## Return value
+
 The cosine of the given number
 
 ## Examples
+
 ```lua
 -- Get the heading
 local heading = GetEntityHeading(PlayerPedId())

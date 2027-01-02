@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_SUBMARINE_IS_BELOW_FIRST_CRUSH_DEPTH"]
 ---
+
 ## GET_SUBMARINE_IS_UNDER_DESIGN_DEPTH
 
 ```c
@@ -16,7 +17,9 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **submarine**: The submarine vehicle to be evaluated for being under its crush depth threshold.
 
 ## Return value
+
 Returns `true` if the submarine is below its designated crush depth, `false` otherwise.

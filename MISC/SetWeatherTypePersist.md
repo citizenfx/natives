@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_WEATHER_TYPE_PERSIST
 
 ```c
@@ -17,4 +18,5 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **weatherType**: The weather type to be set as persistent. Refer to [`SET_WEATHER_TYPE_NOW`](#_0x29B487C359E19889) for a list of weather type strings.

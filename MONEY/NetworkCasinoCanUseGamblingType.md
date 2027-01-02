@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_CASINO_CAN_USE_GAMBLING_TYPE
 
 ```c
@@ -22,4 +23,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **hash**:

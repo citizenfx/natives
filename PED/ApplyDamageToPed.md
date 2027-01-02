@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## APPLY_DAMAGE_TO_PED
 
 ```c
@@ -20,7 +21,7 @@ NativeDB Added Parameter 4: Any p3
 ```
 
 ## Parameters
-* **ped**: 
-* **damageAmount**: 
-* **armorFirst**: 
 
+* **ped**:
+* **damageAmount**:
+* **armorFirst**:

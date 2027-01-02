@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x67F6413D3220E18D"]
 ---
+
 ## ADD_POP_MULTIPLIER_AREA
 
 ```c
@@ -14,14 +15,15 @@ NativeDB Added Parameter 10: BOOL p9
 ```
 
 ## Parameters
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **p6**: 
-* **p7**: 
-* **p8**: 
+
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **p6**:
+* **p7**:
+* **p8**:
 
 ## Return value

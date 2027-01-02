@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x5FD5ED82CBBE9989"]
 ---
+
 ## NETWORK_PAY_EMPLOYEE_WAGE
 
 ```c
@@ -9,9 +10,8 @@ aliases: ["0x5FD5ED82CBBE9989"]
 void NETWORK_PAY_EMPLOYEE_WAGE(Any p0, BOOL p1, BOOL p2);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **p1**: 
-* **p2**: 
 
+* **p0**:
+* **p1**:
+* **p2**:

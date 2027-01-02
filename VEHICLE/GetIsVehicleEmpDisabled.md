@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_IS_VEHICLE_EMP_DISABLED
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **vehicle**:

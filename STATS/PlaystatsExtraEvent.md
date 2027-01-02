@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0xFA5B74BAB8A7EF99"]
 ---
+
 ## _PLAYSTATS_EXTRA_EVENT
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:

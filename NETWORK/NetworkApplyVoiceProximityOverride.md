@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["IS_NETWORK_VEHICLE_BEEN_DAMAGED_BY_ANY_OBJECT"]
 ---
+
 ## NETWORK_APPLY_VOICE_PROXIMITY_OVERRIDE
 
 ```c
@@ -10,8 +11,9 @@ cs_type(BOOL) void NETWORK_APPLY_VOICE_PROXIMITY_OVERRIDE(float x, float y, floa
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
+
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

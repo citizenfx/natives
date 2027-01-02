@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_START_SCREEN_EFFECT"]
 ---
+
 ## ANIMPOSTFX_PLAY
 
 ```c
@@ -15,7 +16,7 @@ if loop is true, the effect won't stop until you call ANIMPOSTFX_STOP on it. (on
 ```
 
 ## Parameters
-* **effectName**: 
-* **duration**: 
-* **looped**: 
 
+* **effectName**:
+* **duration**:
+* **looped**:

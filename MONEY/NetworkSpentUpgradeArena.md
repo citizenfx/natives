@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_UPGRADE_ARENA
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:
 * **p2**:

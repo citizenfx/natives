@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_GANGOPS_JOBS_SETUP
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **amount**:
 * **unk**:

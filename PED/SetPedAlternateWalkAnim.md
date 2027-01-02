@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ALTERNATE_WALK_ANIM
 
 ```c
@@ -11,9 +12,9 @@ void SET_PED_ALTERNATE_WALK_ANIM(Ped ped, char* animDict, char* animName, float 
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
-* **ped**: 
-* **animDict**: 
-* **animName**: 
-* **p3**: 
-* **p4**: 
 
+* **ped**:
+* **animDict**:
+* **animName**:
+* **p3**:
+* **p4**:

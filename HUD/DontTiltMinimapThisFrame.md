@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_CENTER_PLAYER_ON_RADAR_THIS_FRAME"]
 ---
+
 ## DONT_TILT_MINIMAP_THIS_FRAME
 
 ```c
@@ -12,4 +13,3 @@ void DONT_TILT_MINIMAP_THIS_FRAME();
 ```
 When calling this, the current frame will have the players "arrow icon" be focused on the dead center of the radar.
 ```
-

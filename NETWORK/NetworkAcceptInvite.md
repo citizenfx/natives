@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x62A0296C1BB1CEB3"]
 ---
+
 ## _NETWORK_ACCEPT_INVITE
 
 ```c

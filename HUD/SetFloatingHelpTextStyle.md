@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x788E7FD431BD67F1"]
 ---
+
 ## SET_FLOATING_HELP_TEXT_STYLE
 
 ```c
@@ -10,6 +11,7 @@ void SET_FLOATING_HELP_TEXT_STYLE(int hudIndex, int style, int hudColor, int alp
 ```
 
 ### Arrow Positions
+
 * 0 = Off / No arrow
 * 1 = Top
 * 2 = Left
@@ -17,14 +19,17 @@ void SET_FLOATING_HELP_TEXT_STYLE(int hudIndex, int style, int hudColor, int alp
 * 4 = Right
 
 ### Note
+
 Any numeric value greater than 4 will result in a right arrow (Index 4)
 
 ### Important
+
 Needs to be called every frame
 
 ![Preview of the provided example code](https://forum.cfx.re/uploads/default/original/4X/7/f/3/7f319bc93c3a00b8829bd4ac8dddc235fbf3a9ef.png)
 
 ## Parameters
+
 * **hudIndex**: The hud index for the floating help message
 * **style**: Value 0 won't show an arrow at all. Values 1, 2 and -2 will display an arrow.
 * **hudColor**: https://docs.fivem.net/docs/game-references/hud-colors/
@@ -33,6 +38,7 @@ Needs to be called every frame
 * **boxOffset**: Offset for the floating help box. Note: Arrow stays fixed
 
 ## Examples
+
 ```lua
 function DisplayHelpText(string)
     BeginTextCommandDisplayHelp("STRING")

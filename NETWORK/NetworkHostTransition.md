@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_HOST_TRANSITION
 
 ```c
@@ -14,8 +15,8 @@ Creates/hosts a new transition to another online session, using this in FiveM wi
 
 You also need to use `NetworkJoinTransition(Player player)` and `NetworkLaunchTransition()`.
 
-
 ## Parameters
+
 * **p0**: Unknown int
 * **p1**: Unknown int
 * **p2**: Unknown int
@@ -28,4 +29,5 @@ You also need to use `NetworkJoinTransition(Player player)` and `NetworkLaunchTr
 * **p9**: Unknown int, sometimes 0, but also 32768 or 16384 appear in decompiled scripst, maybe a flag of some sort?
 
 ## Return value
+
 Probably a bool indicating if the transition was created.

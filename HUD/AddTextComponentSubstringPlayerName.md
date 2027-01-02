@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_ADD_TEXT_COMPONENT_STRING"]
 ---
+
 ## ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME
 
 ```c
@@ -14,9 +15,11 @@ Adds an arbitrary string as a text component placeholder, replacing `~a~` in the
 See the documentation on text formatting for more information.
 
 ## Parameters
+
 * **text**: A string to add of up to 99 characters. This can contain additional `~` formatting directives.
 
 ## Examples
+
 ```lua
 -- on initialization
 AddTextEntry('TEST_LABEL', 'Label: ~a~')

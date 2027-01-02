@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## ADD_LINE_TO_CONVERSATION
 
 ```c
@@ -10,14 +11,15 @@ void ADD_LINE_TO_CONVERSATION(int speakerConversationIndex, char* context, char*
 
 ```cpp
 enum eAudibility {
-	AUD_AUDIBILITY_NORMAL = 0,
-	AUD_AUDIBILITY_CLEAR = 1,
-	AUD_AUDIBILITY_CRITICAL = 2,
-	AUD_AUDIBILITY_LEAD_IN = 3
+    AUD_AUDIBILITY_NORMAL = 0,
+    AUD_AUDIBILITY_CLEAR = 1,
+    AUD_AUDIBILITY_CRITICAL = 2,
+    AUD_AUDIBILITY_LEAD_IN = 3
 }
 ```
 
 ## Parameters
+
 * **speakerConversationIndex**:
 * **context**:
 * **subtitle**:
@@ -31,5 +33,3 @@ enum eAudibility {
 * **headset**:
 * **dontInterruptForSpecialAbility**:
 * **isPadSpeakerRoute**:
-
-

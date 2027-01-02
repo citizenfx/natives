@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## ADD_RELATIONSHIP_GROUP
 
 ```c
@@ -13,7 +14,8 @@ Can't select void. This function returns nothing. The hash of the created relati
 ```
 
 ## Parameters
-* **name**: 
-* **groupHash**: 
+
+* **name**:
+* **groupHash**:
 
 ## Return value

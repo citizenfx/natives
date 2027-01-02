@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_MINIMAP_SONAR_ENABLED"]
 ---
+
 ## SET_MINIMAP_SONAR_SWEEP
 
 ```c
@@ -16,7 +17,9 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **toggle**: A boolean value where `true` activates the sonar sweep animation on the minimap, and `false` turns it off.
 
 ## Return value
+
 This native does not return any value.

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_DEBUG_SPHERE
 
 ```c
@@ -13,12 +14,12 @@ NOTE: Debugging functions are not present in the retail version of the game.
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

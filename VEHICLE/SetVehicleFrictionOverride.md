@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_FRICTION_OVERRIDE
 
 ```c
@@ -14,6 +15,6 @@ Must be called every tick.
 ```
 
 ## Parameters
-* **vehicle**: 
-* **friction**: 
 
+* **vehicle**:
+* **friction**:

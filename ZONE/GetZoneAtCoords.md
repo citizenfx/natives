@@ -1,6 +1,7 @@
 ---
 ns: ZONE
 ---
+
 ## GET_ZONE_AT_COORDS
 
 ```c
@@ -8,10 +9,10 @@ ns: ZONE
 int GET_ZONE_AT_COORDS(float x, float y, float z);
 ```
 
-
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
+
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

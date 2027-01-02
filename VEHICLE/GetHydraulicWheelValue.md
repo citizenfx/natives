@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_HYDRAULIC_WHEEL_VALUE
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **wheelId**:

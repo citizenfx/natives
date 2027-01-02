@@ -1,6 +1,7 @@
 ---
 ns: PAD
 ---
+
 ## _0xA0CEFCEA390AAB9B
 
 ```c
@@ -8,7 +9,6 @@ ns: PAD
 void _0xA0CEFCEA390AAB9B(Any p0);
 ```
 
-
 ## Parameters
-* **p0**: 
 
+* **p0**:

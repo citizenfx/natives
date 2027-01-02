@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## _SET_SNOW_LEVEL
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **level**:

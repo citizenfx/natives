@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_DO_TRANSITION_TO_NEW_GAME
 
 ```c
@@ -8,10 +9,10 @@ ns: NETWORK
 BOOL NETWORK_DO_TRANSITION_TO_NEW_GAME(BOOL p0, int maxPlayers, BOOL p2);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **maxPlayers**: 
-* **p2**: 
+
+* **p0**:
+* **maxPlayers**:
+* **p2**:
 
 ## Return value

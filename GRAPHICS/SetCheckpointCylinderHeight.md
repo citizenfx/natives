@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_CHECKPOINT_CYLINDER_HEIGHT
 
 ```c
@@ -17,8 +18,8 @@ Parameters:
 ```
 
 ## Parameters
-* **checkpoint**: 
-* **nearHeight**: 
-* **farHeight**: 
-* **radius**: 
 
+* **checkpoint**:
+* **nearHeight**:
+* **farHeight**:
+* **radius**:

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## ATTACH_CAM_TO_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ Last param determines if its relative to the Entity
 ```
 
 ## Parameters
+
 * **cam**: The camera handle.
 * **entity**: The entity handle.
 * **xOffset**: X-axis offset
@@ -21,6 +23,7 @@ Last param determines if its relative to the Entity
 * **isRelative**: Whether or not the camera will be relative to the entity
 
 ## Examples
+
 ```lua
 local entity = PlayerPedId()
 local cam = CreateCam("DEFAULT_SCRIPTED_CAMERA", true)

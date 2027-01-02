@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## _RESET_DISPATCH_SPAWN_LOCATION
 
 ```c
@@ -11,4 +12,3 @@ void _RESET_DISPATCH_SPAWN_LOCATION();
 ```
 NativeDB Introduced: v1868
 ```
-

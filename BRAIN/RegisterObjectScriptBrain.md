@@ -1,6 +1,7 @@
 ---
 ns: BRAIN
 ---
+
 ## REGISTER_OBJECT_SCRIPT_BRAIN
 
 ```c
@@ -14,10 +15,10 @@ BRAIN::REGISTER_OBJECT_SCRIPT_BRAIN("ob_telescope", ${prop_telescope_01}, 100, 4
 ```
 
 ## Parameters
-* **scriptName**: 
-* **modelHash**: 
-* **p2**: 
-* **activationRange**: 
-* **p4**: 
-* **p5**: 
 
+* **scriptName**:
+* **modelHash**:
+* **p2**:
+* **activationRange**:
+* **p4**:
+* **p5**:

@@ -2,6 +2,7 @@
 ns: SCRIPT
 aliases: ["0xB1577667C3708F9B"]
 ---
+
 ## _LOCK_LOADING_SCREEN_BUTTONS
 
 ```c

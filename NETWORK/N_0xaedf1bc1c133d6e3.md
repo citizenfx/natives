@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0xAEDF1BC1C133D6E3
 
 ```c
@@ -13,4 +14,3 @@ Does nothing (it's a nullsub).
 
 NativeDB Introduced: v323
 ```
-

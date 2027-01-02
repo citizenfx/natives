@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xAEF12960FA943792"]
 ---
+
 ## _ARE_HELI_STUB_WINGS_DEPLOYED
 
 ```c
@@ -16,4 +17,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**:

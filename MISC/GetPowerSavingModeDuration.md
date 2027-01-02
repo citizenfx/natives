@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xABB2FA71C83A1B72"]
 ---
+
 ## _GET_POWER_SAVING_MODE_DURATION
 
 ```c

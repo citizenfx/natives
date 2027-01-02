@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SPECIAL_ABILITY_CHARGE_SMALL
 
 ```c
@@ -17,7 +18,7 @@ NativeDB Added Parameter 4: Any p3
 ```
 
 ## Parameters
-* **player**: 
-* **p1**: 
-* **p2**: 
 
+* **player**:
+* **p1**:
+* **p2**:

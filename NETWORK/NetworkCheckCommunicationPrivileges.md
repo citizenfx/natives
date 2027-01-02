@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x83F28CE49FBBFFBA"]
 ---
+
 ## NETWORK_CHECK_COMMUNICATION_PRIVILEGES
 
 ```c
@@ -10,8 +11,9 @@ BOOL NETWORK_CHECK_COMMUNICATION_PRIVILEGES(int p0, int p1, BOOL p2);
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
-* **p2**: 
+
+* **p0**:
+* **p1**:
+* **p2**:
 
 ## Return value

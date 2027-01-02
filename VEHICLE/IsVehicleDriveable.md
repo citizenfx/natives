@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_DRIVEABLE
 
 ```c
@@ -14,7 +15,8 @@ p1 = check if vehicle is on fire
 ```
 
 ## Parameters
-* **vehicle**: 
-* **isOnFireCheck**: 
+
+* **vehicle**:
+* **isOnFireCheck**:
 
 ## Return value

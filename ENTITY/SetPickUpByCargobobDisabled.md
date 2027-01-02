@@ -2,6 +2,7 @@
 ns: ENTITY
 aliases: ["0xD7B80E7C3BEFC396"]
 ---
+
 ## SET_PICK_UP_BY_CARGOBOB_DISABLED
 
 ```c
@@ -16,10 +17,12 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **entity**: The entity to be configured for pick up by Cargobob.
 * **toggle**: A boolean value where `true` prevents the entity from being picked up by Cargobobs, and `false` allows it.
 
 ## Examples
+
 ```lua
 -- This example prevents a entity (in this example the vehicle of the player) from being picked up by any Cargobobs.
 

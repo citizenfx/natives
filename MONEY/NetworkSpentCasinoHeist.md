@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_CASINO_HEIST
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

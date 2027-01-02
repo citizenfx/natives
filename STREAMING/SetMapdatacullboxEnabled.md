@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["0xAF12610C644A35C9"]
 ---
+
 ## SET_MAPDATACULLBOX_ENABLED
 
 ```c
@@ -16,6 +17,6 @@ Possible p0 values:
 ```
 
 ## Parameters
-* **name**: 
-* **toggle**: 
 
+* **name**:
+* **toggle**:

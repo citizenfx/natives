@@ -1,6 +1,7 @@
 ---
 ns: SYSTEM
 ---
+
 ## SHIFT_LEFT
 
 ```c
@@ -12,7 +13,8 @@ Left bit shifts a value.
 It is advised you use the `<<` operator instead of this native. It does the same and is faster.
 
 ## Parameters
-* **value**: 
-* **bitShift**: 
+
+* **value**:
+* **bitShift**:
 
 ## Return value

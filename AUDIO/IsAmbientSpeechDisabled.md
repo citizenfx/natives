@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_AMBIENT_SPEECH_DISABLED
 
 ```c
@@ -9,7 +10,9 @@ BOOL IS_AMBIENT_SPEECH_DISABLED(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**:
 
 ## Return value
+
 Returns true if ambient speech for the ped has been disabled

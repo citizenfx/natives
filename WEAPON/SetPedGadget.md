@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## SET_PED_GADGET
 
 ```c
@@ -14,7 +15,7 @@ p2 is always true.
 ```
 
 ## Parameters
-* **ped**: 
-* **gadgetHash**: 
-* **p2**: 
 
+* **ped**:
+* **gadgetHash**:
+* **p2**:

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_VEHICLE_OWNER"]
 ---
+
 ## GET_VEHICLE_LOCK_ON_TARGET
 
 ```c
@@ -10,7 +11,8 @@ BOOL GET_VEHICLE_LOCK_ON_TARGET(Vehicle vehicle, Entity* entity);
 ```
 
 ## Parameters
-* **vehicle**: 
-* **entity**: 
+
+* **vehicle**:
+* **entity**:
 
 ## Return value

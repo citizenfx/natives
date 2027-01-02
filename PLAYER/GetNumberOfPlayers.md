@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_NUMBER_OF_PLAYERS
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_ENTER_VEHICLE
 
 ```c
@@ -15,11 +16,11 @@ p6 is always 0
 ```
 
 ## Parameters
-* **ped**: 
-* **vehicle**: 
-* **timeout**: 
-* **seatIndex**: See eSeatPosition declared in [`IS_VEHICLE_SEAT_FREE`](#_0x22AC59A870E6A669).
-* **speed**: 
-* **flag**: 
-* **p6**: 
 
+* **ped**:
+* **vehicle**:
+* **timeout**:
+* **seatIndex**: See eSeatPosition declared in [`IS_VEHICLE_SEAT_FREE`](#_0x22AC59A870E6A669).
+* **speed**:
+* **flag**:
+* **p6**:

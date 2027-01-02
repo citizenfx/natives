@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x1DE0F5F50D723CAA"]
 ---
+
 ## UGC_PUBLISH
 
 ```c
@@ -9,10 +10,10 @@ aliases: ["0x1DE0F5F50D723CAA"]
 BOOL UGC_PUBLISH(char* contentId, char* baseContentId, char* contentTypeName);
 ```
 
-
 ## Parameters
-* **contentId**: 
-* **baseContentId**: 
-* **contentTypeName**: 
+
+* **contentId**:
+* **baseContentId**:
+* **contentTypeName**:
 
 ## Return value

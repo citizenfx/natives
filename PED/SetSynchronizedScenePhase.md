@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_SYNCHRONIZED_SCENE_PHASE
 
 ```c
@@ -8,8 +9,7 @@ ns: PED
 void SET_SYNCHRONIZED_SCENE_PHASE(int sceneID, float phase);
 ```
 
-
 ## Parameters
-* **sceneID**: 
-* **phase**: 
 
+* **sceneID**:
+* **phase**:

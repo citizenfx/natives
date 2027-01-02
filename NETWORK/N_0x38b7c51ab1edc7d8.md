@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _0x38B7C51AB1EDC7D8
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **entity**:
 * **toggle**:

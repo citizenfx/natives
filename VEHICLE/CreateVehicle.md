@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## CREATE_VEHICLE
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Added Parameter 8: BOOL p7
 ```
 
 ## Parameters
+
 * **modelHash**: The model of vehicle to spawn.
 * **x**: Spawn coordinate X component.
 * **y**: Spawn coordinate Y component.
@@ -25,9 +27,11 @@ NativeDB Added Parameter 8: BOOL p7
 * **netMissionEntity**: Whether to register the vehicle as pinned to the script host in the R* network model.
 
 ## Return value
+
 A script handle (fwScriptGuid index) for the vehicle, or `0` if the vehicle failed to be created.
 
 ## Examples
+
 ```lua
 local ModelHash = `adder` -- Use Compile-time hashes to get the hash of this model
 if not IsModelInCdimage(ModelHash) then return end

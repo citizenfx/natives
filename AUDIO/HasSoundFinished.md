@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## HAS_SOUND_FINISHED
 
 ```c
@@ -8,9 +9,10 @@ ns: AUDIO
 BOOL HAS_SOUND_FINISHED(int soundId);
 ```
 
-
 ## Parameters
+
 * **soundId**:
 
 ## Return value
+
 Returns true if the sound has finished playing, false otherwise.

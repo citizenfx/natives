@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x1FDA0AA679C9919B"]
 ---
+
 ## _NETWORK_EARN_FROM_FMBB_BOSS_WORK
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **p0**:

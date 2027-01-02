@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_FRONTEND_FADING
 
 ```c

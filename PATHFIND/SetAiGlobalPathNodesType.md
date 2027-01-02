@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## _SET_AI_GLOBAL_PATH_NODES_TYPE
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **type**:

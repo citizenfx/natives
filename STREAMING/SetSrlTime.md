@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## SET_SRL_TIME
 
 ```c
@@ -8,7 +9,6 @@ ns: STREAMING
 void SET_SRL_TIME(float p0);
 ```
 
-
 ## Parameters
-* **p0**: 
 
+* **p0**:

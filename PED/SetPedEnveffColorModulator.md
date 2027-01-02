@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0xD69411AA0CEBF9E9"]
 ---
+
 ## SET_PED_ENVEFF_COLOR_MODULATOR
 
 ```c
@@ -15,8 +16,8 @@ In the "agency_heist3b" script, p1 - p3 are always under 100 - usually they are 
 ```
 
 ## Parameters
-* **ped**: 
-* **r**: 
-* **g**: 
-* **b**: 
 
+* **ped**:
+* **r**:
+* **g**:
+* **b**:

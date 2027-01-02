@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_VEHICLE_NEON_LIGHTS_COLOR_2
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **color**:

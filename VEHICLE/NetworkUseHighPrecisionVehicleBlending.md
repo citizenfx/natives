@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xEC0C1D4922AF9754"]
 ---
+
 ## _NETWORK_USE_HIGH_PRECISION_VEHICLE_BLENDING
 
 ```c
@@ -18,5 +19,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **toggle**:

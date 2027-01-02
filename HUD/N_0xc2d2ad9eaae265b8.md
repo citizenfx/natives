@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _0xC2D2AD9EAAE265B8
 
 ```c

@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_OBJECT_VALUE_GET_VECTOR3"]
 ---
+
 ## DATADICT_GET_VECTOR
 
 ```c
@@ -9,9 +10,9 @@ aliases: ["_OBJECT_VALUE_GET_VECTOR3"]
 Vector3 DATADICT_GET_VECTOR(Any* objectData, char* key);
 ```
 
-
 ## Parameters
-* **objectData**: 
-* **key**: 
+
+* **objectData**:
+* **key**:
 
 ## Return value

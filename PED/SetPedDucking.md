@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_DUCKING
 
 ```c
@@ -13,6 +14,6 @@ This is the SET_CHAR_DUCKING from GTA IV, that makes Peds duck. This function do
 ```
 
 ## Parameters
-* **ped**: 
-* **toggle**: 
 
+* **ped**:
+* **toggle**:

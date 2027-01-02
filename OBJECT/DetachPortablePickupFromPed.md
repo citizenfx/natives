@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## DETACH_PORTABLE_PICKUP_FROM_PED
 
 ```c
@@ -8,7 +9,6 @@ ns: OBJECT
 void DETACH_PORTABLE_PICKUP_FROM_PED(Object pickupObject);
 ```
 
-
 ## Parameters
-* **pickupObject**: 
 
+* **pickupObject**:

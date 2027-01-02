@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_SEAT_FREE
 
 ```c
@@ -32,6 +33,7 @@ isTaskRunning = on true the function returns already false while a task on the t
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to check.
 * **seatIndex**: The eSeatPosition or -2 for **any** vehicle seat.
 

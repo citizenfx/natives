@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_HACKER_TRUCK_MISSION
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **p0**:
 * **amount**:
 * **p2**:

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_DISPLAY_NAME_FROM_VEHICLE_MODEL
 
 ```c
@@ -11,7 +12,9 @@ char* GET_DISPLAY_NAME_FROM_VEHICLE_MODEL(Hash modelHash);
 Returns the display name/text label (`gameName` in `vehicles.meta`) for the specified vehicle model.
 
 ## Parameters
+
 * **modelHash**: A vehicle model to check.
 
 ## Return value
+
 The display name for the vehicle, or `'CARNOTFOUND'` if invalid.

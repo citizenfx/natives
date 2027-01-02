@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _SET_ALLOW_ABILITY_BAR_IN_MULTIPLAYER
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1868
 ```
 
 ## Parameters
+
 * **toggle**:

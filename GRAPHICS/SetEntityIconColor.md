@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## SET_ENTITY_ICON_COLOR
 
 ```c
@@ -8,11 +9,10 @@ ns: GRAPHICS
 void SET_ENTITY_ICON_COLOR(Entity entity, int red, int green, int blue, int alpha);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
 
+* **entity**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["SET_FOLLOW_PED_CAM_CUTSCENE_CHAT"]
 ---
+
 ## SET_FOLLOW_PED_CAM_THIS_UPDATE
 
 ```c
@@ -12,7 +13,7 @@ BOOL SET_FOLLOW_PED_CAM_THIS_UPDATE(char* camName, int easeTime);
 Overrides the ped follow camera (not first person camera) with the specified camera. The game loads all camera metadata from `update/update.rpf/x64/data/metadata/cameras.ymt` and `x64a.rpf/data/metadata/cameras.ymt` with the ped follow cameras being of type `camFollowPedCameraMetadata`.
 
 | Follow Camera Names                          |
-|----------------------------------------------|
+| -------------------------------------------- |
 | DEFAULT_FOLLOW_PED_CAMERA                    |
 | FOLLOW_PED_ATTACHED_TO_ROPE_CAMERA           |
 | FOLLOW_PED_ON_EXILE1_LADDER_CAMERA           |
@@ -30,6 +31,7 @@ Overrides the ped follow camera (not first person camera) with the specified cam
 | FOLLOW_PED_ON_LOUNGER_CAMERA                 |
 
 Other camera hashes (names not found yet)
+
 ```c
 // 0x5DBBFB6E
 // 0xA38DB056
@@ -38,13 +40,16 @@ Other camera hashes (names not found yet)
 ```
 
 ## Parameters
+
 * **camName**: The name of the camera to use this update
 * **easeTime**: The time in milliseconds to ease in the camera
 
 ## Return value
+
 Return `true` if the camera is set successfully and `false` otherwise.
 
 ## Examples
+
 ```lua
 CreateThread(function()
     while true do
@@ -52,3 +57,4 @@ CreateThread(function()
         Wait(0)
     end
 end)
+```

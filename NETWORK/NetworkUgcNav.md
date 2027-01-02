@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xC1447451DDB512F0"]
 ---
+
 ## _NETWORK_UGC_NAV
 
 ```c
@@ -14,5 +15,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

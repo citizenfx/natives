@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## CLEAR_GPS_FLAGS
 
 ```c
@@ -12,4 +13,3 @@ void CLEAR_GPS_FLAGS();
 Clears the GPS flags. Only the script that originally called SET_GPS_FLAGS can clear them.  
 Doesn't seem like the flags are actually read by the game at all.  
 ```
-

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xAD2D28A1AFDFF131"]
 ---
+
 ## SET_PLANE_TURBULENCE_MULTIPLIER
 
 ```c
@@ -16,10 +17,12 @@ This native sets the turbulence multiplier. It only works for planes.
 Works by just calling it once, does not need to be called every tick.
 
 ## Parameters
+
 * **vehicle**: The plane to set the multiplier for
 * **multiplier**: The turbulence multiplier. Value between 0.0 and 1.0
 
 ## Examples
+
 ```lua
 local plane = GetVehiclePedIsIn(PlayerPedId(), false)
 if IsThisModelAPlane(GetEntityModel(plane)) then

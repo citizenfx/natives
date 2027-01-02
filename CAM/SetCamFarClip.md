@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## SET_CAM_FAR_CLIP
 
 ```c
@@ -8,8 +9,7 @@ ns: CAM
 void SET_CAM_FAR_CLIP(Cam cam, float farClip);
 ```
 
-
 ## Parameters
-* **cam**: 
-* **farClip**: 
 
+* **cam**:
+* **farClip**:

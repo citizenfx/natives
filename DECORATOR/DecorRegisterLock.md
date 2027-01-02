@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_REGISTER_LOCK
 
 ```c
@@ -11,4 +12,3 @@ void DECOR_REGISTER_LOCK();
 ```
 Called after all decorator type initializations.  
 ```
-

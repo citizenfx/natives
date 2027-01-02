@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_QUATERNION
 
 ```c
@@ -13,9 +14,9 @@ w is the correct parameter name!
 ```
 
 ## Parameters
-* **entity**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **w**: 
 
+* **entity**:
+* **x**:
+* **y**:
+* **z**:
+* **w**:

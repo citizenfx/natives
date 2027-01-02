@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_TURN_PED_TO_FACE_COORD
 
 ```c
@@ -13,9 +14,9 @@ duration in milliseconds
 ```
 
 ## Parameters
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **duration**: 
 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **duration**:

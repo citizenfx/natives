@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xBF4F34A85CA2970C"]
 ---
+
 ## DRAW_HUD_OVER_FADE_THIS_FRAME
 
 ```c

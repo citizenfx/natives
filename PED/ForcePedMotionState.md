@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## FORCE_PED_MOTION_STATE
 
 ```c
@@ -39,6 +40,7 @@ enum ePedMotionState
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
 * **motionStateHash**: The motion state hash.
 * **shouldReset**: If the motion state should be set even if the ped is already in the specified motion state.
@@ -46,4 +48,5 @@ enum ePedMotionState
 * **forceAIPreCameraUpdate**: If `updateState` is 1, will set either `CPED_RESET_FLAG_ForcePreCameraAIUpdate` (if true) or `CPED_RESET_FLAG_ForcePostCameraAIUpdate` (if false) ped reset flags.
 
 ## Return value
+
 Whether or not the motion state was forced on the ped successfully.

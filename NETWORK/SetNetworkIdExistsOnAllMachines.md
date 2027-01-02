@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_NETWORK_ID_EXISTS_ON_ALL_MACHINES
 
 ```c
@@ -8,8 +9,7 @@ ns: NETWORK
 void SET_NETWORK_ID_EXISTS_ON_ALL_MACHINES(int netId, BOOL toggle);
 ```
 
-
 ## Parameters
-* **netId**: 
-* **toggle**: 
 
+* **netId**:
+* **toggle**:

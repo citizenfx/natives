@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _SET_FLASH_LIGHT_ENABLED
 
 ```c
@@ -15,5 +16,6 @@ NativeDB Introduced: v2060
 ```
 
 ## Parameters
+
 * **ped**:
 * **toggle**:

@@ -1,7 +1,8 @@
 ---
 ns: GRAPHICS
-aliases: ["_GET_SCREEN_ASPECT_RATIO", "_GET_ASPECT_RATIO"]
+aliases: ["_GET_SCREEN_ASPECT_RATIO","_GET_ASPECT_RATIO"]
 ---
+
 ## GET_ASPECT_RATIO
 
 ```c
@@ -16,7 +17,9 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **physicalAspect**: A boolean value. Passing in `true` returns the physical aspect ratio of the game window. Passing in `false` returns the aspect ratio of the main game window.
 
 ## Return value
+
 The aspect ratio of the game window as a floating-point number.

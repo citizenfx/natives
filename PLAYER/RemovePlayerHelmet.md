@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## REMOVE_PLAYER_HELMET
 
 ```c
@@ -9,7 +10,8 @@ cs_type(Any) void REMOVE_PLAYER_HELMET(Player player, BOOL p2);
 ```
 
 ## Parameters
-* **player**: 
-* **p2**: 
+
+* **player**:
+* **p2**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_NTH_CLOSEST_VEHICLE_NODE_FAVOUR_DIRECTION
 
 ```c
@@ -11,6 +12,7 @@ BOOL GET_NTH_CLOSEST_VEHICLE_NODE_FAVOUR_DIRECTION(float x, float y, float z, fl
 Like [`GET_CLOSEST_VEHICLE_NODE_WITH_HEADING`](#_0xFF071FB798B803B0), but returns the nth closest node instead of the first.
 
 ## Parameters
+
 * **x**: X coordinate
 * **y**: Y coordinate
 * **z**: Z coordinate
@@ -25,4 +27,5 @@ Like [`GET_CLOSEST_VEHICLE_NODE_WITH_HEADING`](#_0xFF071FB798B803B0), but return
 * **zTolerance**: How far apart the Z coords have to be before `zMeasureMult` kicks in
 
 ## Return value
+
 Returns the nth closest vehicle node with its heading favouring the desired direction.

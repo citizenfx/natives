@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PLAY_ANIM_ADVANCED
 
 ```c
@@ -13,6 +14,7 @@ Similar in functionality to [`TASK_PLAY_ANIM`](#_0xEA47FE3719165B94), except the
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
+
 * **ped**: The ped you want to play the animation
 * **animDictionary**: The animation dictionary
 * **animationName**: The animation name
@@ -27,6 +29,5 @@ Similar in functionality to [`TASK_PLAY_ANIM`](#_0xEA47FE3719165B94), except the
 * **duration**: The duration of the animation in milliseconds. -1 will play the animation until canceled
 * **flag**: See [`TASK_PLAY_ANIM`](#_0xEA47FE3719165B94)
 * **animTime**: Value between 0.0 and 1.0, lets you start an animation from the given point
-* **p14**: 
-* **p15**: 
-
+* **p14**:
+* **p15**:

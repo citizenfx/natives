@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x1BB299305C3E8C13"]
 ---
+
 ## SCRIPT_RACE_PLAYER_HIT_CHECKPOINT
 
 ```c
@@ -16,6 +17,7 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **ped**: The index of the Ped who hit the checkpoint.
 * **checkpoint**: The checkpoint number that the player has passed.
 * **lap**: The current lap that the player is on.

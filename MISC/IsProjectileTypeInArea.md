@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_PROJECTILE_TYPE_IN_AREA
 
 ```c
@@ -13,13 +14,14 @@ Determines whether there is a projectile of a specific type within the specified
 ```
 
 ## Parameters
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **type**: 
-* **ownedByPlayer**: 
+
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **type**:
+* **ownedByPlayer**:
 
 ## Return value

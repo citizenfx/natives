@@ -1,7 +1,8 @@
 ---
 ns: HUD
-aliases: ["SET_USERIDS_UIHIDDEN","0xEF4CED81CEBEDC6D"]
+aliases: ["0xEF4CED81CEBEDC6D","SET_USERIDS_UIHIDDEN"]
 ---
+
 ## GET_MENU_PED_INT_STAT
 
 ```c
@@ -10,7 +11,8 @@ BOOL GET_MENU_PED_INT_STAT(Any p0, Any* p1);
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

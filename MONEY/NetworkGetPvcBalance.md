@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## NETWORK_GET_PVC_BALANCE
 
 ```c
@@ -11,4 +12,3 @@ int NETWORK_GET_PVC_BALANCE();
 ```
 NativeDB Introduced: v323
 ```
-

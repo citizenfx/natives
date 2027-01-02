@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_BRIGHT
 
 ```c
@@ -8,8 +9,7 @@ ns: HUD
 void SET_BLIP_BRIGHT(Blip blip, BOOL toggle);
 ```
 
-
 ## Parameters
-* **blip**: 
-* **toggle**: 
 
+* **blip**:
+* **toggle**:

@@ -1,13 +1,13 @@
 ---
 ns: ENTITY
 ---
+
 ## APPLY_FORCE_TO_ENTITY
 
 ```c
 // 0xC5F68BE9613E2D18 0xC1C0855A
 void APPLY_FORCE_TO_ENTITY(Entity entity, int forceType, float x, float y, float z, float offX, float offY, float offZ, int nComponent, BOOL bLocalForce, BOOL bLocalOffset, BOOL bScaleByMass, BOOL bPlayAudio, BOOL bScaleByTimeWarp);
 ```
-
 
 ```c
 enum eApplyForceTypes {
@@ -21,6 +21,7 @@ enum eApplyForceTypes {
 ```
 
 ## Parameters
+
 * **entity**: The entity handle
 * **forceType**: The force type
 * **x**: The x component of the force to apply
@@ -37,6 +38,7 @@ enum eApplyForceTypes {
 * **bScaleByTimeWarp**: Specifies whether to scale the force by time warp. Default is `true`
 
 ## Examples
+
 ```lua
 local entity = PlayerPedId()
 local forceType = 2

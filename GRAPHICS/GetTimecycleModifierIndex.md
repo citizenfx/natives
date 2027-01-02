@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## GET_TIMECYCLE_MODIFIER_INDEX
 
 ```c

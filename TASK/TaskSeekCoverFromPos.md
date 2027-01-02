@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SEEK_COVER_FROM_POS
 
 ```c
@@ -8,12 +9,11 @@ ns: TASK
 void TASK_SEEK_COVER_FROM_POS(Ped ped, float x, float y, float z, int duration, BOOL p5);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **duration**: 
-* **p5**: 
 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:
+* **duration**:
+* **p5**:

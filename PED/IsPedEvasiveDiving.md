@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_EVASIVE_DIVING
 
 ```c
@@ -16,7 +17,8 @@ var num3;
 ```
 
 ## Parameters
-* **ped**: 
-* **evadingEntity**: 
+
+* **ped**:
+* **evadingEntity**:
 
 ## Return value

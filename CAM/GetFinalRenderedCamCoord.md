@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["_GET_GAMEPLAY_CAM_COORDS"]
 ---
+
 ## GET_FINAL_RENDERED_CAM_COORD
 
 ```c

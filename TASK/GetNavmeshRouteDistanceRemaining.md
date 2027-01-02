@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## GET_NAVMESH_ROUTE_DISTANCE_REMAINING
 
 ```c
@@ -18,8 +19,9 @@ Looks like the native returns an int for the path's state:
 ```
 
 ## Parameters
-* **ped**: 
-* **distanceRemaining**: 
-* **isPathReady**: 
+
+* **ped**:
+* **distanceRemaining**:
+* **isPathReady**:
 
 ## Return value

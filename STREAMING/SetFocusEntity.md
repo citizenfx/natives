@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## SET_FOCUS_ENTITY
 
 ```c
@@ -13,5 +14,5 @@ It seems to make the entity's coords mark the point from which LOD-distances are
 ```
 
 ## Parameters
-* **entity**: 
 
+* **entity**:

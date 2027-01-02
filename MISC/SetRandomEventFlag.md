@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_RANDOM_EVENT_FLAG
 
 ```c
@@ -14,5 +15,5 @@ Does nothing if the mission flag is set.
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

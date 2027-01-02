@@ -1,13 +1,13 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_COMBAT_ATTRIBUTES
 
 ```c
 // 0x9F7794730795E019 0x81D64248
 void SET_PED_COMBAT_ATTRIBUTES(Ped ped, int attributeIndex, BOOL enabled);
 ```
-
 
 These combat attributes seem to be the same as the BehaviourFlags from combatbehaviour.meta.
 
@@ -16,7 +16,7 @@ So far, these are the equivalents found:
 ```c
 enum eCombatAttribute
 {
-  CA_INVALID = -1,	
+  CA_INVALID = -1,
   // AI will only use cover if this is set
   CA_USE_COVER = 0,
   // AI will only use vehicles if this is set
@@ -26,7 +26,7 @@ enum eCombatAttribute
   // Will be forced to stay in a ny vehicel if this isn't set
   CA_LEAVE_VEHICLES = 3,
   // This ped can make decisions on whether to strafe or not based on distance to destination, recent bullet events, etc.
-  CA_CAN_USE_DYNAMIC_STRAFE_DECISIONS	= 4,
+  CA_CAN_USE_DYNAMIC_STRAFE_DECISIONS = 4,
   // Ped will always fight upon getting threat response task
   CA_ALWAYS_FIGHT = 5,
   // If in combat and in a vehicle, the ped will flee rather than attacking
@@ -39,7 +39,7 @@ enum eCombatAttribute
   CA_WILL_SCAN_FOR_DEAD_PEDS = 9,
   // Deprecated
   CA_IS_A_GUARD = 10,
-  // The ped will seek cover only 
+  // The ped will seek cover only
   CA_JUST_SEEK_COVER = 11,
   // Ped will only blind fire when in cover
   CA_BLIND_FIRE_IN_COVER = 12,
@@ -70,15 +70,15 @@ enum eCombatAttribute
   // Force ped to be 100% accurate in all situations (added by Jay Reinebold)
   CA_PERFECT_ACCURACY = 27,
   // If we don't have cover and can't see our target it's possible we will advance, even if the target is in cover
-  CA_CAN_USE_FRUSTRATED_ADVANCE	= 28,
+  CA_CAN_USE_FRUSTRATED_ADVANCE = 28,
   // This will have the ped move to defensive areas and within attack windows before performing the cover search
   CA_MOVE_TO_LOCATION_BEFORE_COVER_SEARCH = 29,
   // Allow shooting of our weapon even if we don't have LOS (this isn't X-ray vision as it only affects weapon firing)
   CA_CAN_SHOOT_WITHOUT_LOS = 30,
-  // Ped will try to maintain a min distance to the target, even if using defensive areas (currently only for cover finding + usage) 
+  // Ped will try to maintain a min distance to the target, even if using defensive areas (currently only for cover finding + usage)
   CA_MAINTAIN_MIN_DISTANCE_TO_TARGET = 31,
   // Allows ped to use steamed variations of peeking anims
-  CA_CAN_USE_PEEKING_VARIATIONS	= 34,
+  CA_CAN_USE_PEEKING_VARIATIONS = 34,
   // Disables pinned down behaviors
   CA_DISABLE_PINNED_DOWN = 35,
   // Disables pinning down others
@@ -108,7 +108,7 @@ enum eCombatAttribute
   // Ped cannot adjust cover arcs when testing cover safety (atm done on corner cover points when  ped usingdefensive area + no LOS)
   CA_DISABLE_COVER_ARC_ADJUSTMENTS = 48,
   // Ped may use reduced accuracy with large number of enemies attacking the same local player target
-  CA_USE_ENEMY_ACCURACY_SCALING	= 49,
+  CA_USE_ENEMY_ACCURACY_SCALING = 49,
   // Ped is allowed to charge the enemy position
   CA_CAN_CHARGE = 50,
   // When defensive area is reached the area is cleared and the ped is set to use will advance movement
@@ -180,11 +180,12 @@ enum eCombatAttribute
   // Only allow mounted weapons to fire if within the correct attack angle (default 25-degree cone). On a flag in order to keep exiting behaviour and only fix in specific cases.
   CA_FORCE_CHECK_ATTACK_ANGLE_FOR_MOUNTED_GUNS = 89,
   // Blocks the firing state for passenger-controlled mounted weapons. Existing flags CA_USE_VEHICLE_ATTACK and CA_USE_VEHICLE_ATTACK_IF_VEHICLE_HAS_MOUNTED_GUNS only work for drivers.
-  CA_BLOCK_FIRE_FOR_VEHICLE_PASSENGER_MOUNTED_GUNS = 90 
+  CA_BLOCK_FIRE_FOR_VEHICLE_PASSENGER_MOUNTED_GUNS = 90
 };
 ```
 
 ## Parameters
+
 * **ped**: The ped to set attributes to.
 * **attributeIndex**: The attribute index to set. See `eCombatAttribute` enum.
 * **enabled**: A boolean to enable/disable the attribute (true/false).

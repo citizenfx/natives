@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_UNDRIVEABLE
 
 ```c
@@ -23,6 +24,7 @@ Pair with [SET_VEHICLE_DOORS_LOCKED](#_0xB664292EAECF7FA6) to keep peds out enti
 Bicycles accept the flag but have no engine to shut off, so the call has no meaningful effect on them.
 
 ## Parameters
+
 * **vehicle**: The vehicle to modify.
 * **toggle**: `true` to mark the vehicle as undriveable and immediately shut the engine off, `false` allows the vehicle to be driven again.
 

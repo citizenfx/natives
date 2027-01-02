@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x66979ACF5102FD2F"]
 ---
+
 ## SET_CARGOBOB_PICKUP_MAGNET_REDUCED_FALLOFF
 
 ```c
@@ -10,6 +11,6 @@ void SET_CARGOBOB_PICKUP_MAGNET_REDUCED_FALLOFF(Vehicle cargobob, float p1);
 ```
 
 ## Parameters
-* **cargobob**: 
-* **p1**: 
 
+* **cargobob**:
+* **p1**:

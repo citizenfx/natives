@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_AIM_AT_COORD
 
 ```c
@@ -8,10 +9,9 @@ ns: TASK
 void TASK_VEHICLE_AIM_AT_COORD(Ped ped, float x, float y, float z);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:

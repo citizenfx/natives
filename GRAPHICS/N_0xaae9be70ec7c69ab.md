@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _0xAAE9BE70EC7C69AB
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

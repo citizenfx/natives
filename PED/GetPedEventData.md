@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _GET_PED_EVENT_DATA
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **ped**:
 * **eventType**:
 * **outData**:

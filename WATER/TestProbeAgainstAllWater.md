@@ -1,6 +1,7 @@
 ---
 ns: WATER
 ---
+
 ## TEST_PROBE_AGAINST_ALL_WATER
 
 ```c
@@ -11,13 +12,14 @@ BOOL TEST_PROBE_AGAINST_ALL_WATER(float x1, float y1, float z1, float x2, float 
 Flags are identical to START_SHAPE_TEST*, however, 128 is automatically set.
 
 ## Parameters
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
+
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
 * **flag**: See [`START_SHAPE_TEST_LOS_PROBE`](#_0x7EE9F5D83DD4F90E)
-* **result**: 
+* **result**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0xA6A12939F16D85BE"]
 ---
+
 ## _REMOVE_STEALTH_KILL
 
 ```c
@@ -14,6 +15,6 @@ Appears to remove stealth kill action from memory
 ```
 
 ## Parameters
-* **hash**: 
-* **p1**: 
 
+* **hash**:
+* **p1**:

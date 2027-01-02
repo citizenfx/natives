@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_REDUCE_GRIP
 
 ```c
@@ -13,6 +14,6 @@ Reduces grip significantly so it's hard to go anywhere.
 ```
 
 ## Parameters
-* **vehicle**: 
-* **toggle**: 
 
+* **vehicle**:
+* **toggle**:

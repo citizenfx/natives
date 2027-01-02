@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _SHOW_SCRIPTED_HUD_COMPONENT_THIS_FRAME
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **id**:

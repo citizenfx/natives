@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## _0x27F248C3FEBFAAD3
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

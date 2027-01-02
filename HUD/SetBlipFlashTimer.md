@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_FLASH_TIMER
 
 ```c
@@ -11,10 +12,12 @@ void SET_BLIP_FLASH_TIMER(Blip blip, int duration);
 Flashes blip for time in milliseconds before stopping.
 
 ## Parameters
+
 * **blip**: The blip to start flashing
 * **duration**: Time in milliseconds to flash the blip before stopping
 
 ## Examples
+
 ```lua
 local blip = AddBlipForCoord(0, 0, 0)
 

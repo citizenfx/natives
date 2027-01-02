@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xA9CBFD40B3FA3010"]
 ---
+
 ## THEFEED_IS_PAUSED
 
 ```c

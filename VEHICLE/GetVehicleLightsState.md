@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_LIGHTS_STATE
 
 ```c
@@ -8,10 +9,10 @@ ns: VEHICLE
 BOOL GET_VEHICLE_LIGHTS_STATE(Vehicle vehicle, BOOL* lightsOn, BOOL* highbeamsOn);
 ```
 
-
 ## Parameters
-* **vehicle**: 
-* **lightsOn**: 
-* **highbeamsOn**: 
+
+* **vehicle**:
+* **lightsOn**:
+* **highbeamsOn**:
 
 ## Return value

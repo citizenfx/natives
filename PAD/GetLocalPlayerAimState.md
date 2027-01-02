@@ -1,6 +1,7 @@
 ---
 ns: PAD
 ---
+
 ## GET_LOCAL_PLAYER_AIM_STATE
 
 ```c

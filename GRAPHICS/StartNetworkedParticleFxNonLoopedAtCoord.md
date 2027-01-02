@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_START_PARTICLE_FX_NON_LOOPED_AT_COORD_2"]
 ---
+
 ## START_NETWORKED_PARTICLE_FX_NON_LOOPED_AT_COORD
 
 ```c
@@ -20,28 +21,30 @@ NativeDB Added Parameter 12: BOOL p11
 ```
 
 ## Parameters
-* **effectName**: 
-* **xPos**: 
-* **yPos**: 
-* **zPos**: 
-* **xRot**: 
-* **yRot**: 
-* **zRot**: 
-* **scale**: 
-* **xAxis**: 
-* **yAxis**: 
-* **zAxis**: 
+
+* **effectName**:
+* **xPos**:
+* **yPos**:
+* **zPos**:
+* **xRot**:
+* **yRot**:
+* **zRot**:
+* **scale**:
+* **xAxis**:
+* **yAxis**:
+* **zAxis**:
 
 ## Return value
 
 ## Examples
+
 ```lua
 -- If the PtfxAsset hasn't been loaded yet, you'll need to load it first
 if not HasNamedPtfxAssetLoaded("scr_indep_fireworks") then
-	RequestNamedPtfxAsset("scr_indep_fireworks")
-	while not HasNamedPtfxAssetLoaded("scr_indep_fireworks") do
-		Wait(10)
-	end
+    RequestNamedPtfxAsset("scr_indep_fireworks")
+    while not HasNamedPtfxAssetLoaded("scr_indep_fireworks") do
+        Wait(10)
+    end
 end
 
 local CurrentPlayerCoords = GetEntityCoords(GetPlayerPed(-1))
@@ -52,6 +55,3 @@ StartNetworkedParticleFxNonLoopedAtCoord("scr_indep_firework_burst_spawn", Curre
 
 RemoveNamedPtfxAsset("scr_indep_fireworks") -- Clean up
 ```
-
-
-

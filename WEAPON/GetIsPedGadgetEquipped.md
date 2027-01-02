@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## GET_IS_PED_GADGET_EQUIPPED
 
 ```c
@@ -13,7 +14,8 @@ gadgetHash - was always 0xFBAB5776 ("GADGET_PARACHUTE").
 ```
 
 ## Parameters
-* **ped**: 
-* **gadgetHash**: 
+
+* **ped**:
+* **gadgetHash**:
 
 ## Return value

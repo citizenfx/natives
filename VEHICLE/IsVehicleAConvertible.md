@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_A_CONVERTIBLE
 
 ```c
@@ -15,13 +16,16 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to check.
 * **checkRoofExtras**: When set to `false`, the native checks only for vehicles with an animatable convertible roof. Set to `true` to include additional checks for vehicles that might have a non-animatable roof (i.e., using vehicle extras)
 
 ## Return value
+
 Returns `true` if the vehicle is a convertible with an animatable roof or if `checkRoofExtras` is `true` and the vehicle has a roof (animatable or not). Returns `false` if the vehicle does not meet the criteria.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 if IsVehicleAConvertible(vehicle, false) then

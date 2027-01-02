@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## GET_HASH_NAME_FOR_COMPONENT
 
 ```c
@@ -8,11 +9,11 @@ ns: FILES
 Hash GET_HASH_NAME_FOR_COMPONENT(Entity entity, int componentId, int drawableVariant, int textureVariant);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **componentId**: 
-* **drawableVariant**: 
-* **textureVariant**: 
+
+* **entity**:
+* **componentId**:
+* **drawableVariant**:
+* **textureVariant**:
 
 ## Return value

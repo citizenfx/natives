@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## _GET_PLAYER_RESERVE_PARACHUTE_MODEL_OVERRIDE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **player**:

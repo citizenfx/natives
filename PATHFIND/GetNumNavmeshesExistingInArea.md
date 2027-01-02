@@ -2,6 +2,7 @@
 ns: PATHFIND
 aliases: ["0x01708E8DD3FF8C65"]
 ---
+
 ## GET_NUM_NAVMESHES_EXISTING_IN_AREA
 
 ```c
@@ -10,6 +11,7 @@ int GET_NUM_NAVMESHES_EXISTING_IN_AREA(float posMinX, float posMinY, float posMi
 ```
 
 ## Parameters
+
 * **posMinX**: Min X Coordinate.
 * **posMinY**: Min Y Coordinate.
 * **posMinZ**: Min Z Coordinate.
@@ -18,4 +20,5 @@ int GET_NUM_NAVMESHES_EXISTING_IN_AREA(float posMinX, float posMinY, float posMi
 * **posMaxZ**: Max Z Coordinate.
 
 ## Return value
+
 Returns the number of navmeshes which exist in the given area (irrespective of whether they are currently loaded or not)

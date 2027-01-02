@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_FORCE_SKIP_AIM_INTRO
 
 ```c
@@ -8,8 +9,7 @@ ns: PLAYER
 void SET_PLAYER_FORCE_SKIP_AIM_INTRO(Player player, BOOL toggle);
 ```
 
-
 ## Parameters
-* **player**: 
-* **toggle**: 
 
+* **player**:
+* **toggle**:

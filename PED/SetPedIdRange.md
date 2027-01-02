@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_ID_RANGE
 
 ```c
@@ -8,8 +9,7 @@ ns: PED
 void SET_PED_ID_RANGE(Ped ped, float value);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **value**: 
 
+* **ped**:
+* **value**:

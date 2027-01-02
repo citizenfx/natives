@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## DOES_SCENARIO_EXIST_IN_AREA
 
 ```c
@@ -8,12 +9,12 @@ ns: TASK
 BOOL DOES_SCENARIO_EXIST_IN_AREA(float x, float y, float z, float radius, BOOL b);
 ```
 
-
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **b**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **b**:
 
 ## Return value

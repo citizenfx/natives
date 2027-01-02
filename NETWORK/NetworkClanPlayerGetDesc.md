@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CLAN_PLAYER_GET_DESC
 
 ```c
@@ -16,8 +17,9 @@ pastebin.com/cSZniHak
 ```
 
 ## Parameters
-* **clanDesc**: 
-* **bufferSize**: 
-* **networkHandle**: 
+
+* **clanDesc**:
+* **bufferSize**:
+* **networkHandle**:
 
 ## Return value

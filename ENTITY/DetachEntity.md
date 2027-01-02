@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## DETACH_ENTITY
 
 ```c
@@ -9,7 +10,7 @@ void DETACH_ENTITY(Entity entity, BOOL dynamic, BOOL collision);
 ```
 
 ## Parameters
-* **entity**: 
-* **dynamic**: Set to `true` to keep velocity after detaching
-* **collision**: 
 
+* **entity**:
+* **dynamic**: Set to `true` to keep velocity after detaching
+* **collision**:

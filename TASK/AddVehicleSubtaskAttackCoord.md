@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## ADD_VEHICLE_SUBTASK_ATTACK_COORD
 
 ```c
@@ -13,8 +14,8 @@ x, y, z: offset in world coords from some entity.
 ```
 
 ## Parameters
-* **ped**: 
-* **x**: 
-* **y**: 
-* **z**: 
 
+* **ped**:
+* **x**:
+* **y**:
+* **z**:

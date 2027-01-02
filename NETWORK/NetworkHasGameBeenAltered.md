@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x659CF2EF7F550C4F"]
 ---
+
 ## _NETWORK_HAS_GAME_BEEN_ALTERED
 
 ```c

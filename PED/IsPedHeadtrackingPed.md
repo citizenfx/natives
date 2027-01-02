@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_HEADTRACKING_PED
 
 ```c
@@ -8,9 +9,9 @@ ns: PED
 BOOL IS_PED_HEADTRACKING_PED(Ped ped1, Ped ped2);
 ```
 
-
 ## Parameters
-* **ped1**: 
-* **ped2**: 
+
+* **ped1**:
+* **ped2**:
 
 ## Return value

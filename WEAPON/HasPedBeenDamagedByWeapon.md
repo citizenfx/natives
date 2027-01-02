@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## HAS_PED_BEEN_DAMAGED_BY_WEAPON
 
 ```c
@@ -16,8 +17,9 @@ If you want to identify any weapon (firearms, melee, rockets, etc.), second para
 ```
 
 ## Parameters
-* **ped**: 
-* **weaponHash**: 
-* **weaponType**: 
+
+* **ped**:
+* **weaponHash**:
+* **weaponType**:
 
 ## Return value

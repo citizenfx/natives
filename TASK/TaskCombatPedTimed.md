@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_COMBAT_PED_TIMED
 
 ```c
@@ -8,10 +9,9 @@ ns: TASK
 void TASK_COMBAT_PED_TIMED(Any p0, Ped ped, int p2, Any p3);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **ped**: 
-* **p2**: 
-* **p3**: 
 
+* **p0**:
+* **ped**:
+* **p2**:
+* **p3**:

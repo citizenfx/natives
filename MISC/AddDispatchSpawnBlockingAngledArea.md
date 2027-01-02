@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x918C7B2D2FF3928B"]
 ---
+
 ## _ADD_DISPATCH_SPAWN_BLOCKING_ANGLED_AREA
 
 ```c
@@ -14,6 +15,7 @@ To remove, see: [`REMOVE_DISPATCH_SPAWN_BLOCKING_AREA`](#_0x264AC28B01B353A5).
 See [`IS_POINT_IN_ANGLED_AREA`](#_0x2A70BAE8883E4C81) for the definition of an angled area.
 
 ## Parameters
+
 * **x1**: X dimension of the angled area 'origin'
 * **y1**: Y dimension of the angled area 'origin'
 * **z1**: Z dimension of the angled area 'origin'

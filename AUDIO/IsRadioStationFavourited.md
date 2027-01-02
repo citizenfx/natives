@@ -11,7 +11,9 @@ BOOL IS_RADIO_STATION_FAVOURITED(char* radioStation);
 ```
 
 ## Parameters
+
 * **radioStation**:
 
 ## Return value
+
 Returns whether a radio station is a favourite.

@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_IS_SUBMARINE_VEHICLE_TRANSFORMED"]
 ---
+
 ## IS_VEHICLE_IN_SUBMARINE_MODE
 
 ```c
@@ -14,4 +15,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**:

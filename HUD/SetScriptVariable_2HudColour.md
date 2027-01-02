@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x16A304E6CB2BFAB9"]
 ---
+
 ## _SET_SCRIPT_VARIABLE_2_HUD_COLOUR
 
 ```c
@@ -14,8 +15,8 @@ Sets the color of HUD_COLOUR_SCRIPT_VARIABLE_2
 ```
 
 ## Parameters
-* **r**: 
-* **g**: 
-* **b**: 
-* **a**: 
 
+* **r**:
+* **g**:
+* **b**:
+* **a**:

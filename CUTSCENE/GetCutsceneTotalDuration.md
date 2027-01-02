@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## GET_CUTSCENE_TOTAL_DURATION
 
 ```c
@@ -12,4 +13,5 @@ Gets the total length of the cutscene irrespective of playback list in milliseco
 To account for sections, see [`GET_CUTSCENE_END_TIME`](#_0x971D7B15BCDBEF99)
 
 ## Return value
+
 Cutscene total length in milliseconds

@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_SPECTATOR_WHEEL_SPIN
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

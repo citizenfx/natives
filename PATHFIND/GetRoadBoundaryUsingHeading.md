@@ -1,7 +1,8 @@
 ---
 ns: PATHFIND
-aliases: ["0xA0F8A7517A273C05", "_GET_ROAD_SIDE_POINT_WITH_HEADING"]
+aliases: ["0xA0F8A7517A273C05","_GET_ROAD_SIDE_POINT_WITH_HEADING"]
 ---
+
 ## GET_ROAD_BOUNDARY_USING_HEADING
 
 ```c
@@ -10,10 +11,11 @@ BOOL GET_ROAD_BOUNDARY_USING_HEADING(float x, float y, float z, float heading, V
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
-* **outPosition**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
+* **outPosition**:
 
 ## Return value

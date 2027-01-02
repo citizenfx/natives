@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _GET_AMMO_IN_VEHICLE_WEAPON_CLIP
 
 ```c
@@ -13,7 +14,7 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
-* **vehicle**: 
+
+* **vehicle**:
 * **seat**:
 * **ammo**:
-

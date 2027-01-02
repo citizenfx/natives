@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xCE5D0E5E315DB238"]
 ---
+
 ## _ADD_BLIP_FOR_AREA
 
 ```c
@@ -18,6 +19,7 @@ By default, the blip will show as a _regular_ blip with the specified color/spri
 (Native name is _likely_ to actually be ADD_BLIP_FOR_AREA, but due to the usual reasons this can't be confirmed)
 
 ## Parameters
+
 * **x**: The X coordinate of the center of the blip.
 * **y**: The Y coordinate of the center of the blip.
 * **z**: The Z coordinate of the center of the blip.
@@ -25,9 +27,11 @@ By default, the blip will show as a _regular_ blip with the specified color/spri
 * **height**: The height of the blip.
 
 ## Return value
+
 A handle to the blip.
 
 ## Examples
+
 ```lua
 local coords = GetEntityCoords(PlayerPedId())
 local blip = AddBlipForArea(coords.x, coords.y, coords.z, 100.0, 50.0)

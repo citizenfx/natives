@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## GET_CUTSCENE_PLAY_TIME
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v3258
 ```
 
 ## Return value
+
 Returns the current play time of the cutscene in milliseconds.

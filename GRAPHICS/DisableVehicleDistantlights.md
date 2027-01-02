@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DISABLE_VEHICLE_DISTANTLIGHTS
 
 ```c
@@ -8,7 +9,6 @@ ns: GRAPHICS
 void DISABLE_VEHICLE_DISTANTLIGHTS(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

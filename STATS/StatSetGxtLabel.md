@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_SET_GXT_LABEL
 
 ```c
@@ -76,8 +77,9 @@ The following values have been found in the decompiled scripts:
 ```
 
 ## Parameters
-* **statName**: 
-* **value**: 
-* **save**: 
+
+* **statName**:
+* **value**:
+* **save**:
 
 ## Return value

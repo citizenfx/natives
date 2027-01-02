@@ -2,6 +2,7 @@
 ns: STREAMING
 aliases: ["DESTROY_PLAYER_IN_PAUSE_MENU"]
 ---
+
 ## IS_SWITCH_SKIPPING_DESCENT
 
 ```c

@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## POINT_CAM_AT_ENTITY
 
 ```c
@@ -13,6 +14,7 @@ Points the camera at the specified entity.
 Offset works like [GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS](#_0x1899F328B0E12848).
 
 ## Parameters
+
 * **cam**: Cam (Return value of CREATE_CAM or CREATE_CAM_WITH_PARAMS).
 * **entity**: Entity for the camera to point at.
 * **offsetX**: X offset for the camera (left/right).
@@ -21,6 +23,7 @@ Offset works like [GET_OFFSET_FROM_ENTITY_IN_WORLD_COORDS](#_0x1899F328B0E12848)
 * **p5**: Always seems to be 1 (true).
 
 ## Examples
+
 ```lua
 local cam = CreateCameraWithParams("DEFAULT_SCRIPTED_CAMERA", GetEntityCoords(PlayerPedId()), 0.0, 0.0, 0.0, 90.0, true, 2)
 PointCamAtEntity(cam, PlayerPedId(), 0.0, 0.0, 0.0, true)

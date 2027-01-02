@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_CASINO_CLUB_GENERIC
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

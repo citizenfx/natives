@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DOORS_LOCKED
 
 ```c
@@ -9,10 +10,6 @@ void SET_VEHICLE_DOORS_LOCKED(Vehicle vehicle, int doorLockStatus);
 ```
 
 Locks the doors of a specified vehicle to a defined lock state, affecting how players and NPCs can interact with the vehicle.
-
-```
-NativeDB Introduced: v323
-```
 
 ```c
 enum eVehicleLockState {
@@ -37,16 +34,21 @@ enum eVehicleLockState {
     // Vehicle is locked and does not allow passengers, except for the driver.
     VEHICLELOCK_LOCKED_NO_PASSENGERS = 9,
     // Vehicle is completely locked, preventing entry entirely, even if previously inside.
-    VEHICLELOCK_CANNOT_ENTER = 10 
+    VEHICLELOCK_CANNOT_ENTER = 10
 };
+```
 
+```
+NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle whose doors are to be locked.
 * **doorLockStatus**: The lock state to apply to the vehicle's doors, see `eVehicleLockState`.
 
 ## Examples
+
 ```lua
 -- Command to lock the car of the player for everyone.
 RegisterCommand("lockcar", function()

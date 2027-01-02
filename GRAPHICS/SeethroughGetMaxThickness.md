@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _SEETHROUGH_GET_MAX_THICKNESS
 
 ```c
@@ -11,4 +12,3 @@ float _SEETHROUGH_GET_MAX_THICKNESS();
 ```
 NativeDB Introduced: v1290
 ```
-

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x5FBD7095FE7AE57F"]
 ---
+
 ## GET_MENU_PED_FLOAT_STAT
 
 ```c
@@ -10,7 +11,8 @@ BOOL GET_MENU_PED_FLOAT_STAT(Any p0, float* p1);
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

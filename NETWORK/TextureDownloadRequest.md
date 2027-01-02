@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## TEXTURE_DOWNLOAD_REQUEST
 
 ```c
@@ -8,11 +9,11 @@ ns: NETWORK
 int TEXTURE_DOWNLOAD_REQUEST(int* PlayerHandle, char* FilePath, char* Name, BOOL p3);
 ```
 
-
 ## Parameters
-* **PlayerHandle**: 
-* **FilePath**: 
-* **Name**: 
-* **p3**: 
+
+* **PlayerHandle**:
+* **FilePath**:
+* **Name**:
+* **p3**:
 
 ## Return value

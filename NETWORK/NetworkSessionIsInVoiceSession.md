@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x855BC38818F6F684"]
 ---
+
 ## NETWORK_SESSION_IS_IN_VOICE_SESSION
 
 ```c

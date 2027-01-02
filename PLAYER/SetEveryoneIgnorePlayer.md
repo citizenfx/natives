@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_EVERYONE_IGNORE_PLAYER
 
 ```c
@@ -8,8 +9,7 @@ ns: PLAYER
 void SET_EVERYONE_IGNORE_PLAYER(Player player, BOOL toggle);
 ```
 
-
 ## Parameters
-* **player**: 
-* **toggle**: 
 
+* **player**:
+* **toggle**:

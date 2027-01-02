@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## END_TEXT_COMMAND_SET_BLIP_NAME
 
 ```c
@@ -12,9 +13,11 @@ Finalizes a text command started with [`BEGIN_TEXT_COMMAND_SET_BLIP_NAME`](#_0xF
 of the specified blip.
 
 ## Parameters
+
 * **blip**: The blip to change the name for.
 
 ## Examples
+
 ```lua
 -- creates a blip called 'Food for me!' at 0.0, 0.0, 0.0
 AddTextEntry('MYBLIP', 'Food for ~a~!')

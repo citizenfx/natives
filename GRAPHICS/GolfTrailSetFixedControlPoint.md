@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xB1BB03742917A5D6"]
 ---
+
 ## GOLF_TRAIL_SET_FIXED_CONTROL_POINT
 
 ```c
@@ -18,13 +19,13 @@ Tested but noticed nothing.
 ```
 
 ## Parameters
-* **type**: 
-* **xPos**: 
-* **yPos**: 
-* **zPos**: 
-* **p4**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
 
+* **type**:
+* **xPos**:
+* **yPos**:
+* **zPos**:
+* **p4**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xBAE4F9B97CD43B30"]
 ---
+
 ## _THEFEED_SET_FLUSH_ANIMPOSTFX
 
 ```c
@@ -14,5 +15,5 @@ If true, remove all feed components instantly. Otherwise tween/animate close eac
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

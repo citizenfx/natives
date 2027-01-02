@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xB45085B721EFD38C"]
 ---
+
 ## GET_VEHICLE_MOD_COLOR_1_NAME
 
 ```c
@@ -15,7 +16,8 @@ p1 is always 0
 ```
 
 ## Parameters
-* **vehicle**: 
-* **p1**: 
+
+* **vehicle**:
+* **p1**:
 
 ## Return value

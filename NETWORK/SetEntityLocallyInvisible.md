@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## SET_ENTITY_LOCALLY_INVISIBLE
 
 ```c
@@ -11,6 +12,7 @@ void SET_ENTITY_LOCALLY_INVISIBLE(Entity entity);
 Sets the provided entity not visible for yourself for the current frame.
 
 ## Parameters
+
 * **entity**:
 
 ## Examples

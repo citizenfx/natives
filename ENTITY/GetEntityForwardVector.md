@@ -15,7 +15,7 @@ Gets the entity's forward vector.
 
 ## Parameters
 
-- **entity**: The entity to get the forward vector for.
+* **entity**: The entity to get the forward vector for.
 
 ## Return value
 

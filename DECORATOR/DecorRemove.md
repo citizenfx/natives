@@ -1,6 +1,7 @@
 ---
 ns: DECORATOR
 ---
+
 ## DECOR_REMOVE
 
 ```c
@@ -8,9 +9,9 @@ ns: DECORATOR
 BOOL DECOR_REMOVE(Entity entity, char* propertyName);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **propertyName**: 
+
+* **entity**:
+* **propertyName**:
 
 ## Return value

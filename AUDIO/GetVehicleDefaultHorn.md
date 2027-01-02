@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## GET_VEHICLE_DEFAULT_HORN
 
 ```c
@@ -8,9 +9,10 @@ ns: AUDIO
 Hash GET_VEHICLE_DEFAULT_HORN(Vehicle vehicle);
 ```
 
-
 ## Parameters
+
 * **vehicle**:
 
 ## Return value
+
 Returns the horn sound hash

@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_MISSION_COMPLETE_PLAYING
 
 ```c
@@ -9,4 +10,5 @@ BOOL IS_MISSION_COMPLETE_PLAYING();
 ```
 
 ## Return value
+
 Returns true if the mission complete audio is playing

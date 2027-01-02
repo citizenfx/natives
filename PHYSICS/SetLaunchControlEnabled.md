@@ -2,12 +2,14 @@
 ns: PHYSICS
 aliases: ["0xAA6A6098851C396F"]
 ---
+
 ## _SET_LAUNCH_CONTROL_ENABLED
 
 ```c
 // 0xAA6A6098851C396F
 void _SET_LAUNCH_CONTROL_ENABLED(BOOL toggle);
 ```
+
 Toggles "Arena Mode", a global flag that affects physics, damage, and handling for all vehicles.
 
 When enabled:
@@ -25,4 +27,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **toggle**:

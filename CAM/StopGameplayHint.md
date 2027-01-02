@@ -1,6 +1,7 @@
 ---
 ns: CAM
 ---
+
 ## STOP_GAMEPLAY_HINT
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **bStopImmediately**: Specifies whether the gameplay hint camera should stop instantly `true` or gradually transition out `false`.

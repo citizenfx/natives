@@ -1,6 +1,7 @@
 ---
 ns: WATER
 ---
+
 ## GET_WATER_HEIGHT_NO_WAVES
 
 ```c
@@ -8,14 +9,15 @@ ns: WATER
 BOOL GET_WATER_HEIGHT_NO_WAVES(float x, float y, float z, float* height);
 ```
 
-Retrieves the depth of the water beneath the specified position, disregarding wave effects. 
+Retrieves the depth of the water beneath the specified position, disregarding wave effects.
 
 **Note:** The result remains consistent across different frames as it doesn't consider wave fluctuations.
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **height**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **height**:
 
 ## Return value

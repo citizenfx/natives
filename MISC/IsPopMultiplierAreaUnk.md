@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## _IS_POP_MULTIPLIER_AREA_UNK
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **id**:

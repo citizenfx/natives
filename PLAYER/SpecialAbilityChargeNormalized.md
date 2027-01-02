@@ -2,6 +2,7 @@
 ns: PLAYER
 aliases: ["RESET_SPECIAL_ABILITY_CONTROLS_CINEMATIC"]
 ---
+
 ## SPECIAL_ABILITY_CHARGE_NORMALIZED
 
 ```c
@@ -19,7 +20,7 @@ NativeDB Added Parameter 4: Any p3
 ```
 
 ## Parameters
-* **player**: 
-* **normalizedValue**: 
-* **p2**: 
 
+* **player**:
+* **normalizedValue**:
+* **p2**:

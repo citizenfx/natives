@@ -13,17 +13,19 @@ Delete the specified entity, and invalidate the passed handle (i.e., the in/out 
 You might want to check if the entity exists before with [DOES_ENTITY_EXIST](#_0x7239B21A38F536BA).
 
 ## Parameters
-- **entity**: The entity to delete.
+
+* **entity**: The entity to delete.
 
 ## Examples
+
 ```lua
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 
 -- Check if the vehicle exists in the game world.
-if not DoesEntityExist(vehicle) then 
+if not DoesEntityExist(vehicle) then
     -- If the vehicle does not exist, end the execution of the code here.
-    return 
+    return
 end
 
 -- If the vehicle does exist, delete the vehicle entity from the game world.

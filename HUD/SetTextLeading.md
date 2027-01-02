@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_LEADING
 
 ```c
@@ -9,5 +10,5 @@ void SET_TEXT_LEADING(cs_type(BOOL) int p0);
 ```
 
 ## Parameters
-* **p0**: 
 
+* **p0**:

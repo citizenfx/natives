@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_RUN_SPRINT_MULTIPLIER_FOR_PLAYER
 
 ```c
@@ -16,6 +17,6 @@ It is not possible to "decrease" speed. Anything below 1 will be ignored.
 ```
 
 ## Parameters
-* **player**: 
-* **multiplier**: 
 
+* **player**:
+* **multiplier**:

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## UPDATE_TASK_HANDS_UP_DURATION
 
 ```c
@@ -8,8 +9,7 @@ ns: TASK
 void UPDATE_TASK_HANDS_UP_DURATION(Ped ped, int duration);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **duration**: 
 
+* **ped**:
+* **duration**:

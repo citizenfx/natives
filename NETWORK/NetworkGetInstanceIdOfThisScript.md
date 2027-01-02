@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x638A3A81733086DB"]
 ---
+
 ## NETWORK_GET_INSTANCE_ID_OF_THIS_SCRIPT
 
 ```c

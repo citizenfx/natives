@@ -2,6 +2,7 @@
 ns: NETSHOPPING
 aliases: ["_NETWORK_SHOP_GET_PRICE"]
 ---
+
 ## _NET_GAMESERVER_GET_PRICE
 
 ```c
@@ -14,8 +15,9 @@ bool is always true in game scripts
 ```
 
 ## Parameters
-* **itemHash**: 
-* **categoryHash**: 
-* **p2**: 
+
+* **itemHash**:
+* **categoryHash**:
+* **p2**:
 
 ## Return value

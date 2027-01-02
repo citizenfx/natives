@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _SET_VEHICLE_USE_HORN_BUTTON_FOR_NITROUS
 
 ```c
@@ -8,13 +9,14 @@ ns: VEHICLE
 void _SET_VEHICLE_USE_HORN_BUTTON_FOR_NITROUS(Vehicle vehicle, BOOL bToggle);
 ```
 
+Enables or disables the use of the vehicle's horn button for activating the nitrous system.
+
 ```
 NativeDB Introduced: v3095
 ```
 
-Enables or disables the use of the vehicle's horn button for activating the nitrous system.
-
 ## Parameters
+
 * **vehicle**: The vehicle where this setting will be applied.
 * **bToggle**: If set to `true`, the horn button will activate the nitrous system; if `false`, it will not.
 
@@ -24,7 +26,7 @@ Enables or disables the use of the vehicle's horn button for activating the nitr
 -- Retrieve the player ped
 local playerPed = PlayerPedId()
 
--- Retrieve the vehicle the player is currently in. 
+-- Retrieve the vehicle the player is currently in.
 local vehicle = GetVehiclePedIsIn(playerPed, false)
 
 -- Check if the vehicle exists in the game world.

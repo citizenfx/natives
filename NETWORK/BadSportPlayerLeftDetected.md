@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xEC5E3AF5289DCA81"]
 ---
+
 ## BAD_SPORT_PLAYER_LEFT_DETECTED
 
 ```c
@@ -9,10 +10,10 @@ aliases: ["0xEC5E3AF5289DCA81"]
 BOOL BAD_SPORT_PLAYER_LEFT_DETECTED(int* networkHandle, int event, int amountReceived);
 ```
 
-
 ## Parameters
-* **networkHandle**: 
-* **event**: 
-* **amountReceived**: 
+
+* **networkHandle**:
+* **event**:
+* **amountReceived**:
 
 ## Return value

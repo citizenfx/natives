@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_BOAT_MISSION
 
 ```c
@@ -37,6 +38,7 @@ enum eBoatMissionFlags
 ```
 
 ## Parameters
+
 * **ped**: The ped to be tasked.
 * **boat**: The boats' entity handle.
 * **vehicleTarget**: The target vehicle (default is 0).

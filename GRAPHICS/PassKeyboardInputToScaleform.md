@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xD1C7CB175E012964"]
 ---
+
 ## PASS_KEYBOARD_INPUT_TO_SCALEFORM
 
 ```c
@@ -15,7 +16,9 @@ The key parameter which is passed to the scaleform can also be: "BACKSPACE", "EN
 This native is only used in `web_browser.c` as of game build 2944.
 
 ## Parameters
+
 * **scaleformHandle**: Scaleform movie handle returned by [REQUEST_SCALEFORM_MOVIE](#_0x11FE353CF9733E6F)
 
 ## Return value
+
 Bool indicating if an input occurred this frame and was passed to the scaleform.

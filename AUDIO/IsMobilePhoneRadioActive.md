@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_MOBILE_PHONE_RADIO_ACTIVE
 
 ```c
@@ -8,6 +9,6 @@ ns: AUDIO
 BOOL IS_MOBILE_PHONE_RADIO_ACTIVE();
 ```
 
-
 ## Return value
+
 Returns true if the mobile phone radio is active

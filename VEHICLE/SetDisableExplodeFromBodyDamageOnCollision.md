@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x26E13D440E7F6064"]
 ---
+
 ## SET_DISABLE_EXPLODE_FROM_BODY_DAMAGE_ON_COLLISION
 
 ```c
@@ -11,7 +12,7 @@ void SET_DISABLE_EXPLODE_FROM_BODY_DAMAGE_ON_COLLISION(Vehicle vehicle, cs_type(
 
 This only works for planes.
 
-Prevents a vehicle from exploding upon sustaining body damage from physical collisions. 
+Prevents a vehicle from exploding upon sustaining body damage from physical collisions.
 
 For helicopters, you might want to check [`SET_DISABLE_HELI_EXPLODE_FROM_BODY_DAMAGE`](#_0xEDBC8405B3895CC9) instead.
 
@@ -20,10 +21,12 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **vehicle**: The vehicle to apply this setting to.
 * **disableExplode**: `true` to disable explosion from body damage on collision; `false` to allow explosions as normal.
 
 ## Examples
+
 ```lua
 -- Retrieve the player ped
 local playerPed = PlayerPedId()

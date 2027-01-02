@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xDA62027C8BDB326E","_GET_PLANE_HOVER_MODE_PERCENTAGE","_GET_VEHICLE_HOVER_MODE_PERCENTAGE","_GET_PLANE_VTOL_DIRECTION"]
 ---
+
 ## GET_VEHICLE_FLIGHT_NOZZLE_POSITION
 
 ```c
@@ -10,12 +11,15 @@ float GET_VEHICLE_FLIGHT_NOZZLE_POSITION(Vehicle aircraft);
 ```
 
 ## Parameters
+
 * **aircraft**: The vehicle to check the hover mode on.
 
 ## Return value
+
 A float indicating the percentage of the hover mode. 1.0 = in VTOL mode, 0.0 = in normal flying mode.
 
 ## Examples
+
 ```lua
 local vehicle = GetVehiclePedIsIn(PlayerPedId(), false)
 
@@ -26,9 +30,7 @@ elseif GetVehicleFlightNozzlePosition(vehicle) == 1.0 then
 else
     print("Currently switching hover mode!")
 end
-
 ```
-
 
 ```js
 let vehicle = GetVehiclePedIsIn(PlayerPedId(), false);

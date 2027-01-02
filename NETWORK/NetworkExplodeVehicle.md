@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_EXPLODE_VEHICLE
 
 ```c
@@ -25,9 +26,10 @@ Seems it's like ADD_EXPLOSION, etc. the first 2 params. The 3rd atm no need to w
 ```
 
 ## Parameters
-* **vehicle**: 
-* **isAudible**: 
-* **isInvisible**: 
-* **p3**: 
+
+* **vehicle**:
+* **isAudible**:
+* **isInvisible**:
+* **p3**:
 
 ## Return value

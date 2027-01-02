@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_CAN_BE_TARGETED_WITHOUT_LOS
 
 ```c
@@ -13,6 +14,6 @@ Sets whether the entity can be targeted without being in line-of-sight.
 ```
 
 ## Parameters
-* **entity**: 
-* **toggle**: 
 
+* **entity**:
+* **toggle**:

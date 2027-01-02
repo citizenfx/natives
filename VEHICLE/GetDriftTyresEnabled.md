@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_DRIFT_TYRES_ENABLED
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **vehicle**:

@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## _GET_NUM_DLC_WEAPONS_SP
 
 ```c
@@ -13,4 +14,3 @@ Returns the total number of DLC weapons that are available in SP (availableInSP 
 ```
 NativeDB Introduced: v2060
 ```
-

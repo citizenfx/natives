@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x1DD2139A9A20DCE8"]
 ---
+
 ## BEGIN_TAKE_MISSION_CREATOR_PHOTO
 
 ```c

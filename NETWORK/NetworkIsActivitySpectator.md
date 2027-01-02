@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_IS_ACTIVITY_SPECTATOR
 
 ```c

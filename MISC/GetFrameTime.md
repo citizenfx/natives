@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_FRAME_TIME
 
 ```c
@@ -13,9 +14,11 @@ Gets the high precision frame time of the last frame in seconds.
 _note: the example above is way less precise._
 
 ## Return value
+
 The frame time (in seconds) of the last frame.
 
 ## Examples
+
 ```lua
 local time1 = GetGameTimer()
 Citizen.Wait(0)

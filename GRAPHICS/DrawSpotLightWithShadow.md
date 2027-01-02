@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _DRAW_SPOT_LIGHT_WITH_SHADOW
 
 ```c
@@ -9,19 +10,19 @@ void _DRAW_SPOT_LIGHT_WITH_SHADOW(float posX, float posY, float posZ, float dirX
 ```
 
 ## Parameters
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **dirX**: 
-* **dirY**: 
-* **dirZ**: 
-* **colorR**: 
-* **colorG**: 
-* **colorB**: 
-* **distance**: 
-* **brightness**: 
-* **roundness**: 
-* **radius**: 
-* **falloff**: 
-* **shadowId**: 
 
+* **posX**:
+* **posY**:
+* **posZ**:
+* **dirX**:
+* **dirY**:
+* **dirZ**:
+* **colorR**:
+* **colorG**:
+* **colorB**:
+* **distance**:
+* **brightness**:
+* **roundness**:
+* **radius**:
+* **falloff**:
+* **shadowId**:

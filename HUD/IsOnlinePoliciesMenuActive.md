@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x6F72CD94F7B5B68C"]
 ---
+
 ## IS_ONLINE_POLICIES_MENU_ACTIVE
 
 ```c

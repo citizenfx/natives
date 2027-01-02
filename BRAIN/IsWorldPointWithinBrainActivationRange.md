@@ -1,6 +1,7 @@
 ---
 ns: BRAIN
 ---
+
 ## IS_WORLD_POINT_WITHIN_BRAIN_ACTIVATION_RANGE
 
 ```c

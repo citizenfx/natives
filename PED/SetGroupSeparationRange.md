@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_GROUP_SEPARATION_RANGE
 
 ```c
@@ -13,6 +14,6 @@ Sets the range at which members will automatically leave the group.
 ```
 
 ## Parameters
-* **groupHandle**: 
-* **separationRange**: 
 
+* **groupHandle**:
+* **separationRange**:

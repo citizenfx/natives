@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x6D955F6A9E0295B1"]
 ---
+
 ## _GRASS_LOD_SHRINK_SCRIPT_AREAS
 
 ```c
@@ -14,11 +15,11 @@ Wraps 0xAAE9BE70EC7C69AB with FLT_MAX as p7, Jenkins: 0x73E96210?
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **p4**: 
-* **p5**: 
-* **p6**: 
 
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **p4**:
+* **p5**:
+* **p6**:

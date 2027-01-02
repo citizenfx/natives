@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_SPRITE
 
 ```c
@@ -25,15 +26,15 @@ NativeDB Added Parameter 12: BOOL p11
 ```
 
 ## Parameters
-* **textureDict**: 
-* **textureName**: 
-* **screenX**: 
-* **screenY**: 
-* **width**: 
-* **height**: 
-* **heading**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
 
+* **textureDict**:
+* **textureName**:
+* **screenX**:
+* **screenY**:
+* **width**:
+* **height**:
+* **heading**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

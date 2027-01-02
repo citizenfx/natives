@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x46FB3ED415C7641C","_NETWORK_IS_PLAYER_IN_SCRIPT"]
 ---
+
 ## _TRIGGER_SCRIPT_CRC_CHECK_ON_PLAYER
 
 ```c
@@ -14,8 +15,9 @@ p1 = 6
 ```
 
 ## Parameters
-* **player**: 
-* **p1**: 
-* **scriptHash**: 
+
+* **player**:
+* **p1**:
+* **scriptHash**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["_POP_SCALEFORM_MOVIE_FUNCTION_VOID"]
 ---
+
 ## END_SCALEFORM_MOVIE_METHOD
 
 ```c
@@ -12,4 +13,3 @@ void END_SCALEFORM_MOVIE_METHOD();
 ```
 Pops and calls the Scaleform function on the stack  
 ```
-

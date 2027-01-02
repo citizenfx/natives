@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _0x49E50BDB8BA4DAB2
 
 ```c
@@ -13,6 +14,6 @@ SET_PED_ALLOW*
 ```
 
 ## Parameters
-* **ped**: 
-* **toggle**: 
 
+* **ped**:
+* **toggle**:

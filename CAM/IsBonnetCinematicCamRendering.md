@@ -2,6 +2,7 @@
 ns: CAM
 aliases: ["0xD7360051C885628B"]
 ---
+
 ## IS_BONNET_CINEMATIC_CAM_RENDERING
 
 ```c

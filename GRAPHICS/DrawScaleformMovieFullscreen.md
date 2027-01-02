@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_SCALEFORM_MOVIE_FULLSCREEN
 
 ```c
@@ -13,10 +14,10 @@ unk is not used so no need
 ```
 
 ## Parameters
-* **scaleform**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
-* **unk**: 
 
+* **scaleform**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:
+* **unk**:

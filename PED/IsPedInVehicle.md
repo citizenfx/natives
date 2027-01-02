@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_IN_VEHICLE
 
 ```c
@@ -14,8 +15,9 @@ If 'atGetIn' is false, the function will not return true until the ped is sittin
 ```
 
 ## Parameters
-* **ped**: 
-* **vehicle**: 
-* **atGetIn**: 
+
+* **ped**:
+* **vehicle**:
+* **atGetIn**:
 
 ## Return value

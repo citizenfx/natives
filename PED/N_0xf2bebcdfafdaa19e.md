@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _0xF2BEBCDFAFDAA19E
 
 ```c
@@ -15,5 +16,5 @@ The one time this is set to true seems to do with when you fail the mission.
 ```
 
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

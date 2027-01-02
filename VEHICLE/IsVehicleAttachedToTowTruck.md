@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## IS_VEHICLE_ATTACHED_TO_TOW_TRUCK
 
 ```c
@@ -13,7 +14,8 @@ Scripts verify that towTruck is the first parameter, not the second.
 ```
 
 ## Parameters
-* **towTruck**: 
-* **vehicle**: 
+
+* **towTruck**:
+* **vehicle**:
 
 ## Return value

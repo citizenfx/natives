@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x67EEDEA1B9BAFD94"]
 ---
+
 ## CLEAR_GPS_MULTI_ROUTE
 
 ```c

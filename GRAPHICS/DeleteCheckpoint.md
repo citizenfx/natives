@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DELETE_CHECKPOINT
 
 ```c
@@ -8,7 +9,6 @@ ns: GRAPHICS
 void DELETE_CHECKPOINT(int checkpoint);
 ```
 
-
 ## Parameters
-* **checkpoint**: 
 
+* **checkpoint**:

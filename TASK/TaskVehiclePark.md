@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_PARK
 
 ```c
@@ -18,13 +19,13 @@ Radius seems to define how close the vehicle has to be -after parking- to the po
 ```
 
 ## Parameters
-* **ped**: 
-* **vehicle**: 
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
-* **mode**: 
-* **radius**: 
-* **keepEngineOn**: 
 
+* **ped**:
+* **vehicle**:
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
+* **mode**:
+* **radius**:
+* **keepEngineOn**:

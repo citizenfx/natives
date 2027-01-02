@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0x26D99D5A82FD18E8"]
 ---
+
 ## SET_DISABLE_BMX_EXTRA_TRICK_FORCES
 
 ```c
@@ -16,9 +17,11 @@ NativeDB Introduced: v463
 ```
 
 ## Parameters
+
 * **disableExtraTrickForces**: Set to `true` to disable the extra forces applied for tricks on BMX bicycles, making the bike behave more like a regular bicycle without trick capabilities. Set to `false` to allow BMX bikes to perform tricks normally.
 
 ## Examples
+
 ```lua
 -- Retrieve the player ped
 local playerPed = PlayerPedId()

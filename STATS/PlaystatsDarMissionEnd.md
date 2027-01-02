@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_DAR_MISSION_END
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **data**:

@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_SPIN_THE_WHEEL_CASH
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1604
 ```
 
 ## Parameters
+
 * **amount**:

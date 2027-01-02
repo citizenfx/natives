@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## CALCULATE_TRAVEL_DISTANCE_BETWEEN_POINTS
 
 ```c
@@ -14,11 +15,12 @@ Doesn't seem to correlate with distance on gps sometimes.
 This function returns the value 100000.0 over long distances, seems to be a failure mode result, potentially occurring when not all path nodes are loaded into pathfind.
 
 ## Parameters
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
+
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
 
 ## Return value

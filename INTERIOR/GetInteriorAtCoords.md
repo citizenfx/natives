@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## GET_INTERIOR_AT_COORDS
 
 ```c
@@ -15,8 +16,9 @@ Dim interiorID As Integer = Native.Function.Call(Of Integer)(Hash.GET_INTERIOR_A
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
+
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

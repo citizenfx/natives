@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_PARACHUTE_VARIATION_OVERRIDE
 
 ```c
@@ -14,9 +15,9 @@ p4 was always false.
 ```
 
 ## Parameters
-* **player**: 
-* **p1**: 
-* **p2**: 
-* **p3**: 
-* **p4**: 
 
+* **player**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:

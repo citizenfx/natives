@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## SET_RANDOM_SEED
 
 ```c
@@ -8,7 +9,6 @@ ns: MISC
 void SET_RANDOM_SEED(int seed);
 ```
 
-
 ## Parameters
-* **seed**: 
 
+* **seed**:

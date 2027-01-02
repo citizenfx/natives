@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_PED_RINGTONE_PLAYING
 
 ```c
@@ -8,9 +9,10 @@ ns: AUDIO
 BOOL IS_PED_RINGTONE_PLAYING(Ped ped);
 ```
 
-
 ## Parameters
+
 * **ped**:
 
 ## Return value
+
 Returns true if the peds ringtone is currently playing

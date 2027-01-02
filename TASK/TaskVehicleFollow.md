@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["_TASK_VEHICLE_FOLLOW"]
 ---
+
 ## TASK_VEHICLE_FOLLOW
 
 ```c
@@ -15,10 +16,10 @@ drivingStyle: http://gtaforums.com/topic/822314-guide-driving-styles/
 ```
 
 ## Parameters
-* **driver**: 
-* **vehicle**: 
-* **targetEntity**: 
-* **speed**: 
-* **drivingStyle**: The driving style (default is 0) (see [SetDriveTaskDrivingStyle](#_0xDACE1BE37D88AF67)).
-* **minDistance**: 
 
+* **driver**:
+* **vehicle**:
+* **targetEntity**:
+* **speed**:
+* **drivingStyle**: The driving style (default is 0) (see [SetDriveTaskDrivingStyle](#_0xDACE1BE37D88AF67)).
+* **minDistance**:

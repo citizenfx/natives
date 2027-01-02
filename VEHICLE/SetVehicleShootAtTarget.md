@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_SHOOT_AT_TARGET
 
 ```c
@@ -14,9 +15,9 @@ WEAPON::SET_CURRENT_PED_VEHICLE_WEAPON(pilot,GAMEPLAY::GET_HASH_KEY("VEHICLE_WEA
 ```
 
 ## Parameters
-* **driver**: 
-* **entity**: 
-* **xTarget**: 
-* **yTarget**: 
-* **zTarget**: 
 
+* **driver**:
+* **entity**:
+* **xTarget**:
+* **yTarget**:
+* **zTarget**:

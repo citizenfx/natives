@@ -2,6 +2,7 @@
 ns: STATS
 aliases: ["0x69C922B677621428"]
 ---
+
 ## _PLAYSTATS_CARCLUB_PRIZE
 
 ```c
@@ -14,5 +15,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

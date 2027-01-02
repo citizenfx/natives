@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["_ARE_INTEGERS_EQUAL"]
 ---
+
 ## IS_TIME_EQUAL_TO
 
 ```c
@@ -14,7 +15,8 @@ Returns true if the two times are equal; otherwise returns false.
 ```
 
 ## Parameters
-* **timeA**: 
-* **timeB**: 
+
+* **timeA**:
+* **timeB**:
 
 ## Return value

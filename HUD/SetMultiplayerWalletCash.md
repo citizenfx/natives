@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xC2D15BEF167E27BC"]
 ---
+
 ## SET_MULTIPLAYER_WALLET_CASH
 
 ```c

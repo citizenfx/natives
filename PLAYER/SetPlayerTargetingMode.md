@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_TARGETING_MODE
 
 ```c
@@ -17,5 +18,5 @@ Sets your targeting mode.
 ```
 
 ## Parameters
-* **targetMode**: 
 
+* **targetMode**:

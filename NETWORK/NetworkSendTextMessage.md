@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_SEND_TEXT_MESSAGE
 
 ```c
@@ -13,7 +14,8 @@ Message is limited to 64 characters.
 ```
 
 ## Parameters
-* **message**: 
-* **networkHandle**: 
+
+* **message**:
+* **networkHandle**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## _SET_ABILITY_BAR_VISIBILITY_IN_MULTIPLAYER
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **visible**:

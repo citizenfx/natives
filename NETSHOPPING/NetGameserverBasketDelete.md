@@ -1,6 +1,7 @@
 ---
 ns: NETSHOPPING
 ---
+
 ## _NET_GAMESERVER_BASKET_DELETE
 
 ```c
@@ -11,4 +12,3 @@ BOOL _NET_GAMESERVER_BASKET_DELETE();
 ```
 NativeDB Introduced: v372
 ```
-

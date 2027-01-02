@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["_SUBTRACT_A_FROM_B_AND_CHECK_IF_NEGATIVE"]
 ---
+
 ## IS_TIME_MORE_THAN
 
 ```c
@@ -14,7 +15,8 @@ Subtracts the first argument from the second, then returns whether the result is
 ```
 
 ## Parameters
-* **timeA**: 
-* **timeB**: 
+
+* **timeA**:
+* **timeB**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x92CCC17A7A2285DA"]
 ---
+
 ## _CLEAR_EXTRA_TIMECYCLE_MODIFIER
 
 ```c
@@ -10,4 +11,3 @@ void _CLEAR_EXTRA_TIMECYCLE_MODIFIER();
 ```
 
 Clears the secondary timecycle modifier usually set with [`SetExtraTimecycleModifier`](#_0x5096FD9CCB49056D)
-

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## CLEAR_HELP
 
 ```c
@@ -8,7 +9,6 @@ ns: HUD
 void CLEAR_HELP(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_PLAYER_IS_BADSPORT
 
 ```c

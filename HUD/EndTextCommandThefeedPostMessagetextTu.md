@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x1E6611149DB3DB6B","_SET_NOTIFICATION_MESSAGE_4"]
 ---
+
 ## END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT_TU
 
 ```c
@@ -19,14 +20,14 @@ Example result:
 
 ![](https://i.imgur.com/Qrf486G.png)
 
-
 ## Parameters
-* **picTxd**: 
-* **picTxn**: 
-* **flash**: 
+
+* **picTxd**:
+* **picTxn**:
+* **flash**:
 * **iconType**: The icon type, you can find those here: [`END_TEXT_COMMAND_THEFEED_POST_MESSAGETEXT`](#_0x1CCD9A37359072CF)
-* **nameStr**: 
-* **subtitleStr**: 
+* **nameStr**:
+* **subtitleStr**:
 * **durationMultiplier**: 1.0 is normal, 2.0 is twice as long, and 0.5 is half its normal display time.
 
 ## Return value

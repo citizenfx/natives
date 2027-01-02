@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_PLAYBACK_SPEED
 
 ```c
@@ -8,8 +9,7 @@ ns: VEHICLE
 void SET_PLAYBACK_SPEED(Vehicle vehicle, float speed);
 ```
 
-
 ## Parameters
-* **vehicle**: 
-* **speed**: 
 
+* **vehicle**:
+* **speed**:

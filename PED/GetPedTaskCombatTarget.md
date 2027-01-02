@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x32C27A11307B01CC"]
 ---
+
 ## _GET_PED_TASK_COMBAT_TARGET
 
 ```c
@@ -14,5 +15,6 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **ped**:
 * **p1**:

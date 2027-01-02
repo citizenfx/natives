@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## RESET_PED_LAST_VEHICLE
 
 ```c
@@ -13,5 +14,5 @@ Resets the value for the last vehicle driven by the Ped.
 ```
 
 ## Parameters
-* **ped**: 
 
+* **ped**:

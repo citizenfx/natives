@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["_GET_SUBMARINE_CRUSH_DEPTH_WARNING_STATE"]
 ---
+
 ## GET_SUBMARINE_NUMBER_OF_AIR_LEAKS
 
 ```c
@@ -16,7 +17,9 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **submarine**: The submarine vehicle to check for air leaks.
 
 ## Return value
+
 Returns the number of air leaks on the submarine.

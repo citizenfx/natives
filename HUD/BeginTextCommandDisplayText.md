@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["_SET_TEXT_ENTRY"]
 ---
+
 ## BEGIN_TEXT_COMMAND_DISPLAY_TEXT
 
 ```c
@@ -18,5 +19,5 @@ Used to be known as _SET_TEXT_ENTRY
 ```
 
 ## Parameters
-* **text**: 
 
+* **text**:

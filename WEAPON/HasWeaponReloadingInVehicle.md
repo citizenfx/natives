@@ -1,6 +1,7 @@
 ---
 ns: WEAPON
 ---
+
 ## _HAS_WEAPON_RELOADING_IN_VEHICLE
 
 ```c
@@ -13,6 +14,6 @@ NativeDB Introduced: v3407
 ```
 
 ## Parameters
-* **vehicle**: 
-* **seat**: 
 
+* **vehicle**:
+* **seat**:

@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## GET_SAFE_PICKUP_COORDS
 
 ```c
@@ -9,10 +10,11 @@ Vector3 GET_SAFE_PICKUP_COORDS(float x, float y, float z, cs_type(Any) float p3,
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **p3**: 
-* **p4**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **p3**:
+* **p4**:
 
 ## Return value

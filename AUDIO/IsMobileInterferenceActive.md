@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xC8B1B2425604CDD0"]
 ---
+
 ## IS_MOBILE_INTERFERENCE_ACTIVE
 
 ```c
@@ -10,4 +11,5 @@ BOOL IS_MOBILE_INTERFERENCE_ACTIVE();
 ```
 
 ## Return value
+
 Returns true of mobile phone interference is currently happening

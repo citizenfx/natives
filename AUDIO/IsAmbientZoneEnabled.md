@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## IS_AMBIENT_ZONE_ENABLED
 
 ```c
@@ -8,9 +9,10 @@ ns: AUDIO
 BOOL IS_AMBIENT_ZONE_ENABLED(char* ambientZone);
 ```
 
-
 ## Parameters
+
 * **ambientZone**:
 
 ## Return value
+
 Returns true if the given ambient zone is allowed to be active

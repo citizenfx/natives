@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x2C8DF5D129595281"]
 ---
+
 ## _RESERVE_NETWORK_LOCAL_PEDS
 
 ```c
@@ -18,4 +19,5 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **amount**:

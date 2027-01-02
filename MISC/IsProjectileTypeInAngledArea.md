@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## IS_PROJECTILE_TYPE_IN_ANGLED_AREA
 
 ```c
@@ -15,6 +16,7 @@ NativeDB Removed Parameter 7: float p7
 ```
 
 ## Parameters
+
 * **x1**: X dimension of the angled area 'origin'
 * **y1**: Y dimension of the angled area 'origin'
 * **z1**: Z dimension of the angled area 'origin'
@@ -22,8 +24,8 @@ NativeDB Removed Parameter 7: float p7
 * **y2**: Y dimension of the angled area 'extent'
 * **z2**: Z dimension of the angled area 'extent'
 * **width**: Width of the angled area
-* **p7**: 
+* **p7**:
 * **weaponHash**:
-* **ownedByPlayer**: 
+* **ownedByPlayer**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_PLAY_PHONE_GESTURE_ANIMATION
 
 ```c
@@ -28,12 +29,12 @@ The values found above, I found within the 5 scripts this is ever called in. (fm
 ```
 
 ## Parameters
-* **ped**: 
-* **animDict**: 
-* **animation**: 
-* **boneMaskType**: 
-* **p4**: 
-* **p5**: 
-* **p6**: 
-* **p7**: 
 
+* **ped**:
+* **animDict**:
+* **animation**:
+* **boneMaskType**:
+* **p4**:
+* **p5**:
+* **p6**:
+* **p7**:

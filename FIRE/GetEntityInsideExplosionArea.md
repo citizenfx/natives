@@ -2,6 +2,7 @@
 ns: FIRE
 aliases: ["_GET_PED_INSIDE_EXPLOSION_AREA"]
 ---
+
 ## _GET_ENTITY_INSIDE_EXPLOSION_AREA
 
 ```c
@@ -14,13 +15,14 @@ Returns a handle to the first entity within the a circle spawned inside the 2 po
 ```
 
 ## Parameters
+
 * **explosionType**: See [`ADD_EXPLOSION`](#_0xE3AD2BDBAEE269AC).
-* **x1**: 
-* **y1**: 
-* **z1**: 
-* **x2**: 
-* **y2**: 
-* **z2**: 
-* **radius**: 
+* **x1**:
+* **y1**:
+* **z1**:
+* **x2**:
+* **y2**:
+* **z2**:
+* **radius**:
 
 ## Return value

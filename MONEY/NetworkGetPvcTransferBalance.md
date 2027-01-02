@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["_NETWORK_GET_REMAINING_VC_DAILY_TRANSFERS"]
 ---
+
 ## NETWORK_GET_PVC_TRANSFER_BALANCE
 
 ```c
@@ -18,4 +19,3 @@ Same as 0xEA560AC9EEB1E19B.
 
 NativeDB Introduced: v323
 ```
-

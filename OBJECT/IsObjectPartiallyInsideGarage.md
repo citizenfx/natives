@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0xF0EED5A6BC7B237A"]
 ---
+
 ## IS_OBJECT_PARTIALLY_INSIDE_GARAGE
 
 ```c
@@ -9,10 +10,10 @@ aliases: ["0xF0EED5A6BC7B237A"]
 BOOL IS_OBJECT_PARTIALLY_INSIDE_GARAGE(cs_type(Any) Hash garageHash, Entity entity, int p2);
 ```
 
-
 ## Parameters
-* **garageHash**: 
-* **entity**: 
-* **p2**: 
+
+* **garageHash**:
+* **entity**:
+* **p2**:
 
 ## Return value

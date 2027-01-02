@@ -1,6 +1,7 @@
 ---
 ns: CUTSCENE
 ---
+
 ## START_CUTSCENE
 
 ```c
@@ -13,5 +14,5 @@ flags: Usually 0.
 ```
 
 ## Parameters
-* **flags**: 
 
+* **flags**:

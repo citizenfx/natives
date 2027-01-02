@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x4E90D746056E273D","_SET_PED_ILLUMINATED_CLOTHING_GLOW_INTENSITY"]
 ---
+
 ## _SET_PED_EMISSIVE_INTENSITY
 
 ```c
@@ -13,7 +14,6 @@ This native sets the glow intensity of illuminated clothing items.
 
 This native does **NOT** need to be executed every tick.
 This native is **NOT** synced with other connected players, you will have to set the opacity on the ped on all clients individually.
-
 
 Glow intensity is a value between `0.0` and `1.0`.
 
@@ -33,12 +33,13 @@ Intensity: `0.0`:
 
 (Direct link if embed doesn't work: [here](https://www.vespura.com/hi/i/2018-11-13_17-11_10199_232.gif))
 
-
 ## Parameters
+
 * **ped**: The ped to set the glow intensity on.
 * **intensity**: The glow intensity, value between `0.0` and `1.0`.
 
 ## Examples
+
 ```lua
 CreateThread(function()
     local glowIntensity = 0.0

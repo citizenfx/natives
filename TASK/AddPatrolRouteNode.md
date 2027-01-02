@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## ADD_PATROL_ROUTE_NODE
 
 ```c
@@ -11,6 +12,7 @@ void ADD_PATROL_ROUTE_NODE(int id, char* guardScenario, float x1, float y1, floa
 x2,y2 and z2 are the coordinates to which the ped should look at
 
 ## Parameters
+
 * **id**: is an integer that "identifies" the route node for linking to the route with ADD_PATROL_ROUTE_LINK.
 * **guardScenario**: can be "WORLD_HUMAN_GUARD_STAND" or "StandGuard"
 * **x1**: destination

@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_ALL_PED_PROPS
 
 ```c
@@ -9,4 +10,5 @@ void CLEAR_ALL_PED_PROPS(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.

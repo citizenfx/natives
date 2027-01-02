@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x9DD368BF06983221"]
 ---
+
 ## NETWORK_DISABLE_INVINCIBLE_FLASHING
 
 ```c
@@ -10,6 +11,6 @@ void NETWORK_DISABLE_INVINCIBLE_FLASHING(Player player, BOOL toggle);
 ```
 
 ## Parameters
-* **player**: 
-* **toggle**: 
 
+* **player**:
+* **toggle**:

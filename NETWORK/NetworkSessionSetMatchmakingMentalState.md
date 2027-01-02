@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xF1EEA2DDA9FFA69D"]
 ---
+
 ## NETWORK_SESSION_SET_MATCHMAKING_MENTAL_STATE
 
 ```c
@@ -10,5 +11,5 @@ void NETWORK_SESSION_SET_MATCHMAKING_MENTAL_STATE(Any p0);
 ```
 
 ## Parameters
-* **p0**: 
 
+* **p0**:

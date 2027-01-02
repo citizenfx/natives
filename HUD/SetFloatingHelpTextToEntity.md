@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0xB094BC1DB4018240"]
 ---
+
 ## SET_FLOATING_HELP_TEXT_TO_ENTITY
 
 ```c
@@ -10,8 +11,8 @@ void SET_FLOATING_HELP_TEXT_TO_ENTITY(int hudIndex, Entity entity, float offsetX
 ```
 
 ## Parameters
-* **hudIndex**: 
-* **entity**: 
-* **offsetX**: 
-* **offsetY**: 
 
+* **hudIndex**:
+* **entity**:
+* **offsetX**:
+* **offsetY**:

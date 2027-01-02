@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_STAY_IN_COVER
 
 ```c
@@ -13,5 +14,5 @@ Makes the ped run to take cover
 ```
 
 ## Parameters
-* **ped**: 
 
+* **ped**:

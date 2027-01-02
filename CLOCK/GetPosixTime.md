@@ -1,6 +1,7 @@
 ---
 ns: CLOCK
 ---
+
 ## GET_POSIX_TIME
 
 ```c
@@ -21,10 +22,10 @@ Example usage:
 ```
 
 ## Parameters
-* **year**: 
-* **month**: 
-* **day**: 
-* **hour**: 
-* **minute**: 
-* **second**: 
 
+* **year**:
+* **month**:
+* **day**:
+* **hour**:
+* **minute**:
+* **second**:

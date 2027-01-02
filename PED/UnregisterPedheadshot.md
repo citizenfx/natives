@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## UNREGISTER_PEDHEADSHOT
 
 ```c
@@ -13,5 +14,5 @@ gtaforums.com/topic/885580-ped-headshotmugshot-txd/
 ```
 
 ## Parameters
-* **id**: 
 
+* **id**:

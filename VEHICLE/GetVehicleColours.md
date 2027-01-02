@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_VEHICLE_COLOURS
 
 ```c
@@ -8,9 +9,8 @@ ns: VEHICLE
 void GET_VEHICLE_COLOURS(Vehicle vehicle, int* colorPrimary, int* colorSecondary);
 ```
 
-
 ## Parameters
-* **vehicle**: 
-* **colorPrimary**: 
-* **colorSecondary**: 
 
+* **vehicle**:
+* **colorPrimary**:
+* **colorSecondary**:

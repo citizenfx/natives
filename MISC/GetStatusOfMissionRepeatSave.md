@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x2B5E102E4A42F2BF"]
 ---
+
 ## GET_STATUS_OF_MISSION_REPEAT_SAVE
 
 ```c

@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x2A25ADC48F87841F"]
 ---
+
 ## PAUSE_MENU_IS_CONTEXT_MENU_ACTIVE
 
 ```c

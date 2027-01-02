@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_RANDOM_PED_AT_COORD
 
 ```c
@@ -23,12 +24,13 @@ Army = 29
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **xRadius**: 
-* **yRadius**: 
-* **zRadius**: 
-* **pedType**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **xRadius**:
+* **yRadius**:
+* **zRadius**:
+* **pedType**:
 
 ## Return value

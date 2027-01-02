@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x4167EFE0527D706E"]
 ---
+
 ## IS_HOVERING_OVER_MISSION_CREATOR_BLIP
 
 ```c

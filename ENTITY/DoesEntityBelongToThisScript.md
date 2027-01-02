@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## DOES_ENTITY_BELONG_TO_THIS_SCRIPT
 
 ```c
@@ -8,9 +9,9 @@ ns: ENTITY
 BOOL DOES_ENTITY_BELONG_TO_THIS_SCRIPT(Entity entity, BOOL p2);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **p2**: 
+
+* **entity**:
+* **p2**:
 
 ## Return value

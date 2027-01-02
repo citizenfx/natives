@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_PED_PATH_CAN_USE_CLIMBOVERS
 
 ```c
@@ -9,7 +10,8 @@ cs_type(Any) void SET_PED_PATH_CAN_USE_CLIMBOVERS(Ped ped, BOOL Toggle);
 ```
 
 ## Parameters
-* **ped**: 
-* **Toggle**: 
+
+* **ped**:
+* **Toggle**:
 
 ## Return value

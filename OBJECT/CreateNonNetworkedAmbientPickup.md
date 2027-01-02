@@ -2,6 +2,7 @@
 ns: OBJECT
 aliases: ["0x9C93764223E29C50"]
 ---
+
 ## _CREATE_NON_NETWORKED_AMBIENT_PICKUP
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **pickupHash**:
 * **posX**:
 * **posY**:

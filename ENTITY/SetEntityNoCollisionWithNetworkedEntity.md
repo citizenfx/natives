@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## _SET_ENTITY_NO_COLLISION_WITH_NETWORKED_ENTITY
 
 ```c
@@ -12,7 +13,7 @@ void _SET_ENTITY_NO_COLLISION_WITH_NETWORKED_ENTITY(Entity entity1, Entity entit
 NativeDB Introduced: v3407
 ```
 
-
 ## Parameters
+
 * **entity1**:
 * **entity2**:

@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## _CLEAR_INTERIOR_FOR_ENTITY
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v2189
 ```
 
 ## Parameters
+
 * **entity**:

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## GET_HEADING_FROM_VECTOR_2D
 
 ```c
@@ -14,7 +15,8 @@ dy = y1 - y2
 ```
 
 ## Parameters
-* **dx**: 
-* **dy**: 
+
+* **dx**:
+* **dy**:
 
 ## Return value

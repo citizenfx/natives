@@ -1,6 +1,7 @@
 ---
 ns: MOBILE
 ---
+
 ## DESTROY_MOBILE_PHONE
 
 ```c
@@ -11,4 +12,3 @@ void DESTROY_MOBILE_PHONE();
 ```
 Destroys the currently active mobile phone.  
 ```
-

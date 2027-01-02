@@ -2,6 +2,7 @@
 ns: TASK
 aliases: ["0xB4F47213DF45A64C"]
 ---
+
 ## GET_TASK_MOVE_NETWORK_EVENT
 
 ```c
@@ -9,9 +10,9 @@ aliases: ["0xB4F47213DF45A64C"]
 BOOL GET_TASK_MOVE_NETWORK_EVENT(Ped ped, char* eventName);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **eventName**: 
+
+* **ped**:
+* **eventName**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## REQUEST_VEHICLE_ASSET
 
 ```c
@@ -17,6 +18,6 @@ blazer
 ```
 
 ## Parameters
-* **vehicleHash**: 
-* **vehicleAsset**: 
 
+* **vehicleHash**:
+* **vehicleAsset**:

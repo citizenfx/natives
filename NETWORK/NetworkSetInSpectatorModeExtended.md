@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x419594E137637120"]
 ---
+
 ## NETWORK_SET_IN_SPECTATOR_MODE_EXTENDED
 
 ```c
@@ -9,9 +10,8 @@ aliases: ["0x419594E137637120"]
 void NETWORK_SET_IN_SPECTATOR_MODE_EXTENDED(BOOL toggle, Ped playerPed, BOOL p2);
 ```
 
-
 ## Parameters
-* **toggle**: 
-* **playerPed**: 
-* **p2**: 
 
+* **toggle**:
+* **playerPed**:
+* **p2**:

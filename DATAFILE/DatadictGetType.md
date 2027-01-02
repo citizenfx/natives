@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_OBJECT_VALUE_GET_TYPE"]
 ---
+
 ## DATADICT_GET_TYPE
 
 ```c
@@ -21,7 +22,8 @@ Types:
 ```
 
 ## Parameters
-* **objectData**: 
-* **key**: 
+
+* **objectData**:
+* **key**:
 
 ## Return value

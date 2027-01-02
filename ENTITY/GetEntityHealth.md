@@ -23,7 +23,7 @@ float health = *(float *)(entityAddress + 0x280);
 
 ## Parameters
 
-- **entity**: The entity to get the health from.
+* **entity**: The entity to get the health from.
 
 ## Return value
 

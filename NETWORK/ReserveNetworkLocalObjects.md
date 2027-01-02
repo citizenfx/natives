@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x797F9C5E661D920E"]
 ---
+
 ## _RESERVE_NETWORK_LOCAL_OBJECTS
 
 ```c
@@ -18,4 +19,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **amount**:

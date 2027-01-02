@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_COLLECTION_ITEM
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **amount**:
 * **p1**:

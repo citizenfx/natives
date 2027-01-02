@@ -2,6 +2,7 @@
 ns: DATAFILE
 aliases: ["_ARRAY_VALUE_GET_FLOAT"]
 ---
+
 ## DATAARRAY_GET_FLOAT
 
 ```c
@@ -9,9 +10,9 @@ aliases: ["_ARRAY_VALUE_GET_FLOAT"]
 float DATAARRAY_GET_FLOAT(Any* arrayData, int arrayIndex);
 ```
 
-
 ## Parameters
-* **arrayData**: 
-* **arrayIndex**: 
+
+* **arrayData**:
+* **arrayIndex**:
 
 ## Return value

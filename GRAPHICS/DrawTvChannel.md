@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_TV_CHANNEL
 
 ```c
@@ -39,13 +40,13 @@ if (ENTITY::DOES_ENTITY_EXIST(a_2._f3)) {
 ```
 
 ## Parameters
-* **xPos**: 
-* **yPos**: 
-* **xScale**: 
-* **yScale**: 
-* **rotation**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
 
+* **xPos**:
+* **yPos**:
+* **xScale**:
+* **yScale**:
+* **rotation**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:

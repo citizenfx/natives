@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_EDGE
 
 ```c
@@ -11,9 +12,9 @@ void SET_TEXT_EDGE(int p0, int r, int g, int b, int a);
 **This native does absolutely nothing, just a nullsub**
 
 ## Parameters
-* **p0**: 
-* **r**: 
-* **g**: 
-* **b**: 
-* **a**: 
 
+* **p0**:
+* **r**:
+* **g**:
+* **b**:
+* **a**:

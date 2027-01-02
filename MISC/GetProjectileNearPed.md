@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["0x82FDE6A57EE4EE44"]
 ---
+
 ## _GET_PROJECTILE_NEAR_PED
 
 ```c
@@ -9,13 +10,13 @@ aliases: ["0x82FDE6A57EE4EE44"]
 BOOL _GET_PROJECTILE_NEAR_PED(Ped ped, Hash weaponHash, float distance, Vector3* outCoords, Object* outProjectile, BOOL ownedByPlayer);
 ```
 
-
 ## Parameters
-* **ped**: 
-* **weaponHash**: 
-* **distance**: 
-* **outCoords**: 
-* **outProjectile**: 
-* **ownedByPlayer**: 
+
+* **ped**:
+* **weaponHash**:
+* **distance**:
+* **outCoords**:
+* **outProjectile**:
+* **ownedByPlayer**:
 
 ## Return value

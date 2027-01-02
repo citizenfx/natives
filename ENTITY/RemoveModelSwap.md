@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## REMOVE_MODEL_SWAP
 
 ```c
@@ -8,13 +9,12 @@ ns: ENTITY
 void REMOVE_MODEL_SWAP(float x, float y, float z, float radius, Hash oldModelHash, Hash newModelHash, BOOL bLazy);
 ```
 
-
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
 * **oldModelHash**:
 * **newModelHash**:
 * **bLazy**:
-

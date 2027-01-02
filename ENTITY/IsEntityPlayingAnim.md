@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## IS_ENTITY_PLAYING_ANIM
 
 ```c
@@ -20,9 +21,10 @@ taskFlag:
 [Animations list](https://alexguirre.github.io/animations-list/)
 
 ## Parameters
-* **entity**: 
-* **animDict**: 
-* **animName**: 
-* **taskFlag**: 
+
+* **entity**:
+* **animDict**:
+* **animName**:
+* **taskFlag**:
 
 ## Return value

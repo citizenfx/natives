@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_CAN_BE_DAMAGED
 
 ```c
@@ -8,8 +9,7 @@ ns: ENTITY
 void SET_ENTITY_CAN_BE_DAMAGED(Entity entity, BOOL toggle);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **toggle**: 
 
+* **entity**:
+* **toggle**:

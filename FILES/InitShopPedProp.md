@@ -1,6 +1,7 @@
 ---
 ns: FILES
 ---
+
 ## INIT_SHOP_PED_PROP
 
 ```c
@@ -8,7 +9,6 @@ ns: FILES
 void INIT_SHOP_PED_PROP(int* outProp);
 ```
 
-
 ## Parameters
-* **outProp**: 
 
+* **outProp**:

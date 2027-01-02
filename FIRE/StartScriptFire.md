@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## START_SCRIPT_FIRE
 
 ```c
@@ -16,10 +17,11 @@ isGasFire: Whether or not the fire is powered by gasoline.
 ```
 
 ## Parameters
-* **X**: 
-* **Y**: 
-* **Z**: 
-* **maxChildren**: 
-* **isGasFire**: 
+
+* **X**:
+* **Y**:
+* **Z**:
+* **maxChildren**:
+* **isGasFire**:
 
 ## Return value

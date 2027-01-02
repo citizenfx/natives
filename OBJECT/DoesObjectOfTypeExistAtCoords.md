@@ -1,6 +1,7 @@
 ---
 ns: OBJECT
 ---
+
 ## DOES_OBJECT_OF_TYPE_EXIST_AT_COORDS
 
 ```c
@@ -13,11 +14,12 @@ p5 is usually 0.
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **hash**: 
-* **p5**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **hash**:
+* **p5**:
 
 ## Return value

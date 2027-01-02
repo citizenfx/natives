@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xEDBC8405B3895CC9"]
 ---
+
 ## SET_DISABLE_HELI_EXPLODE_FROM_BODY_DAMAGE
 
 ```c
@@ -11,17 +12,19 @@ void SET_DISABLE_HELI_EXPLODE_FROM_BODY_DAMAGE(Vehicle helicopter, cs_type(Any) 
 
 This works on helicopters and planes.
 
-Prevents a helicopter from exploding due to relatively minor body damage. 
+Prevents a helicopter from exploding due to relatively minor body damage.
 
 ```
 NativeDB Introduced: v1103
 ```
 
 ## Parameters
+
 * **helicopter**: The helicopter to apply this setting to.
 * **disableExplode**: `true` to disable explosion from body damage on collision; `false` to allow explosions as normal.
 
 ## Examples
+
 ```lua
 -- Retrieve the player ped.
 local playerPed = PlayerPedId()

@@ -2,6 +2,7 @@
 ns: PED
 aliases: ["0x687C0B594907D2E8"]
 ---
+
 ## CLEAR_PED_STORED_HAT_PROP
 
 ```c
@@ -10,5 +11,5 @@ void CLEAR_PED_STORED_HAT_PROP(Ped ped);
 ```
 
 ## Parameters
-* **ped**: 
 
+* **ped**:

@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_GET_IS_HIGH_EARNER
 
 ```c
@@ -11,4 +12,3 @@ BOOL _NETWORK_GET_IS_HIGH_EARNER();
 ```
 NativeDB Introduced: v323
 ```
-

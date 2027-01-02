@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0xD66C9E72B3CC4982"]
 ---
+
 ## _NETWORK_DISPLAYNAMES_FROM_HANDLES_START
 
 ```c
@@ -14,7 +15,8 @@ Hardcoded to return -1.
 ```
 
 ## Parameters
-* **p0**: 
-* **p1**: 
+
+* **p0**:
+* **p1**:
 
 ## Return value

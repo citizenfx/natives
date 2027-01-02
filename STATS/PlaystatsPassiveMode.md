@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_PASSIVE_MODE
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

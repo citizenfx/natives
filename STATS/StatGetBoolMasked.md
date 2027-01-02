@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## STAT_GET_BOOL_MASKED
 
 ```c
@@ -13,8 +14,9 @@ p2 - Default value? Seems to be -1 most of the time.
 ```
 
 ## Parameters
-* **statName**: 
-* **mask**: 
-* **p2**: 
+
+* **statName**:
+* **mask**:
+* **p2**:
 
 ## Return value

@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## REMOVE_VEHICLE_RECORDING
 
 ```c
@@ -11,6 +12,6 @@ void REMOVE_VEHICLE_RECORDING(int recording, char* script);
 See [REQUEST_VEHICLE_RECORDING](#_0xAF514CABE74CBF15)
 
 ## Parameters
-* **recording**: 
-* **script**: 
 
+* **recording**:
+* **script**:

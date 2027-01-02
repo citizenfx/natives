@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0x2201C576FACAEBE8"]
 ---
+
 ## SET_TV_CHANNEL_PLAYLIST_AT_HOUR
 
 ```c
@@ -9,9 +10,8 @@ aliases: ["0x2201C576FACAEBE8"]
 void SET_TV_CHANNEL_PLAYLIST_AT_HOUR(int tvChannel, char* playlistName, int hour);
 ```
 
-
 ## Parameters
-* **tvChannel**: 
-* **playlistName**: 
-* **hour**: 
 
+* **tvChannel**:
+* **playlistName**:
+* **hour**:

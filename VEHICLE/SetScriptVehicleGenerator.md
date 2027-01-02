@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_SCRIPT_VEHICLE_GENERATOR
 
 ```c
@@ -13,6 +14,6 @@ Only called once in the decompiled scripts. Presumably activates the specified g
 ```
 
 ## Parameters
-* **vehicleGenerator**: 
-* **enabled**: 
 
+* **vehicleGenerator**:
+* **enabled**:

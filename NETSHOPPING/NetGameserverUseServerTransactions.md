@@ -1,6 +1,7 @@
 ---
 ns: NETSHOPPING
 ---
+
 ## _NET_GAMESERVER_USE_SERVER_TRANSACTIONS
 
 ```c
@@ -11,4 +12,3 @@ BOOL _NET_GAMESERVER_USE_SERVER_TRANSACTIONS();
 ```
 NativeDB Introduced: v1290
 ```
-

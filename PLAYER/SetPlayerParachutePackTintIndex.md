@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_PLAYER_PARACHUTE_PACK_TINT_INDEX
 
 ```c
@@ -18,6 +19,6 @@ tints 0- 13
 ```
 
 ## Parameters
-* **player**: 
-* **tintIndex**: 
 
+* **player**:
+* **tintIndex**:

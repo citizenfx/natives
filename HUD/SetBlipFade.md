@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_FADE
 
 ```c
@@ -8,9 +9,8 @@ ns: HUD
 void SET_BLIP_FADE(Blip blip, int opacity, int duration);
 ```
 
-
 ## Parameters
-* **blip**: 
-* **opacity**: 
-* **duration**: 
 
+* **blip**:
+* **opacity**:
+* **duration**:

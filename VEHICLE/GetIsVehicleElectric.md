@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## _GET_IS_VEHICLE_ELECTRIC
 
 ```c
@@ -15,12 +16,15 @@ NativeDB Introduced: v3258
 ```
 
 ## Parameters
+
 * **vehicleModel**: The hash of the vehicle model to check.
 
 ## Return value
+
 Returns `true` if the vehicle is electric or `false` otherwise.
 
 ## Examples
+
 ```lua
 local veh = GetVehiclePedIsIn(PlayerPedId(), false)
 -- GetVehiclePedIsIn will return 0 if the ped isn't currently in a vehicle

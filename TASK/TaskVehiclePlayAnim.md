@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_VEHICLE_PLAY_ANIM
 
 ```c
@@ -17,7 +18,7 @@ FYI : Speedo is the name of van in which chop was put in the mission.
 ```
 
 ## Parameters
-* **vehicle**: 
-* **animationSet**: 
-* **animationName**: 
 
+* **vehicle**:
+* **animationSet**:
+* **animationName**:

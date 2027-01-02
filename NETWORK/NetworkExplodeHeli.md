@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x2A5E0621DD815A9A"]
 ---
+
 ## NETWORK_EXPLODE_HELI
 
 ```c
@@ -9,10 +10,9 @@ aliases: ["0x2A5E0621DD815A9A"]
 void NETWORK_EXPLODE_HELI(Vehicle heli, BOOL isAudible, BOOL isInvisible, int netScriptEntityId);
 ```
 
-
 ## Parameters
-* **heli**: Heli to explode 
-* **isAudible**: 
-* **isInvisible**: 
-* **netScriptEntityId**: 
 
+* **heli**: Heli to explode
+* **isAudible**:
+* **isInvisible**:
+* **netScriptEntityId**:

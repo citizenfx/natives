@@ -1,6 +1,7 @@
 ---
 ns: INTERIOR
 ---
+
 ## GET_OFFSET_FROM_INTERIOR_IN_WORLD_COORDS
 
 ```c
@@ -8,11 +9,11 @@ ns: INTERIOR
 Vector3 GET_OFFSET_FROM_INTERIOR_IN_WORLD_COORDS(int interior, float x, float y, float z);
 ```
 
-
 ## Parameters
-* **interior**: 
-* **x**: 
-* **y**: 
-* **z**: 
+
+* **interior**:
+* **x**:
+* **y**:
+* **z**:
 
 ## Return value

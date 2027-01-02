@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## ENABLE_TENNIS_MODE
 
 ```c
@@ -13,7 +14,7 @@ Makes the ped jump around like they're in a tennis match
 ```
 
 ## Parameters
-* **ped**: 
-* **toggle**: 
-* **p2**: 
 
+* **ped**:
+* **toggle**:
+* **p2**:

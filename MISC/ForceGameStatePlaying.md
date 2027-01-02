@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_RESET_LOCALPLAYER_STATE"]
 ---
+
 ## FORCE_GAME_STATE_PLAYING
 
 ```c
@@ -21,4 +22,3 @@ States are:
 5: "Respawn"  
 6: "In MP Cutscene"  
 ```
-

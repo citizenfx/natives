@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## SET_DAMPING
 
 ```c
@@ -8,9 +9,8 @@ ns: PHYSICS
 void SET_DAMPING(Entity entity, int vertex, float value);
 ```
 
-
 ## Parameters
-* **entity**: 
-* **vertex**: 
-* **value**: 
 
+* **entity**:
+* **vertex**:
+* **value**:

@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_BLIP_SHOW_CONE
 
 ```c
@@ -13,6 +14,6 @@ NativeDB Added Parameter 3: Any p2
 ```
 
 ## Parameters
-* **blip**: 
-* **toggle**: 
 
+* **blip**:
+* **toggle**:

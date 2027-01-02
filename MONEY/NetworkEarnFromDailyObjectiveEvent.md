@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_EARN_FROM_DAILY_OBJECTIVE_EVENT
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **amount**:

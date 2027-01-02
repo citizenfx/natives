@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## IS_PED_SITTING_IN_VEHICLE
 
 ```c
@@ -14,7 +15,8 @@ Detect if ped is sitting in the specified vehicle
 ```
 
 ## Parameters
-* **ped**: 
-* **vehicle**: 
+
+* **ped**:
+* **vehicle**:
 
 ## Return value

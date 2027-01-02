@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_MAX_WANTED_LEVEL
 
 ```c

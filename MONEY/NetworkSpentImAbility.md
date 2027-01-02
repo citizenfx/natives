@@ -2,6 +2,7 @@
 ns: MONEY
 aliases: ["0x93AA4165CB67E925"]
 ---
+
 ## _NETWORK_SPENT_IM_ABILITY
 
 ```c
@@ -14,6 +15,7 @@ NativeDB Introduced: v2372
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

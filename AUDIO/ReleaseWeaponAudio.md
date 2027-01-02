@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## RELEASE_WEAPON_AUDIO
 
 ```c
@@ -11,4 +12,3 @@ void RELEASE_WEAPON_AUDIO();
 ```
 NativeDB Introduced: v323
 ```
-

@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## GET_PLAYER_RGB_COLOUR
 
 ```c
@@ -9,8 +10,8 @@ void GET_PLAYER_RGB_COLOUR(Player player, int* r, int* g, int* b);
 ```
 
 ## Parameters
-* **player**: 
-* **r**: 
-* **g**: 
-* **b**: 
 
+* **player**:
+* **r**:
+* **g**:
+* **b**:

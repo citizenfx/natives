@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## ATTACH_VEHICLE_TO_TOW_TRUCK
 
 ```c
@@ -13,10 +14,10 @@ HookOffset defines where the hook is attached. leave at 0 for default attachment
 ```
 
 ## Parameters
-* **towTruck**: 
-* **vehicle**: 
-* **rear**: 
-* **hookOffsetX**: 
-* **hookOffsetY**: 
-* **hookOffsetZ**: 
 
+* **towTruck**:
+* **vehicle**:
+* **rear**:
+* **hookOffsetX**:
+* **hookOffsetY**:
+* **hookOffsetZ**:

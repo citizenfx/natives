@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## CLEAR_PED_BLOOD_DAMAGE
 
 ```c
@@ -11,5 +12,5 @@ void CLEAR_PED_BLOOD_DAMAGE(Ped ped);
 Clears the blood on a ped.
 
 ## Parameters
-* **ped**: Ped id.
 
+* **ped**: Ped id.

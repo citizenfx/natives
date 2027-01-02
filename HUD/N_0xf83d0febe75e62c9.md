@@ -1,16 +1,12 @@
 ---
 ns: HUD
 ---
+
 ## _0xF83D0FEBE75E62C9
 
 ```c
 // 0xF83D0FEBE75E62C9
 void _0xF83D0FEBE75E62C9(cs_type(Any) Blip blip, Any p1, Any p2, cs_type(Any) float width, Any p4, cs_type(Any) float length, cs_type(Any) float heading, Any p7);
-```
-
-```
-NativeDB Added Parameter 9: int hudColour
-NativeDB Introduced: v1290
 ```
 
 Sets the 'data' for a cone for a blip
@@ -26,7 +22,13 @@ degrees = radians * 180 / pi
 radians = degrees * pi / 180
 ```
 
+```
+NativeDB Added Parameter 9: int hudColour
+NativeDB Introduced: v1290
+```
+
 ## Parameters
+
 * **blip**: A blip from an entity. The entity can not be a ped. The width and length will not change if it is a ped.
 * **p1**: -1.0 in decompiled scripts (unk)
 * **p2**: 1.0 in decompiled scripts (unk)

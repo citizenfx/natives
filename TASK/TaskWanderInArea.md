@@ -1,12 +1,14 @@
 ---
 ns: TASK
 ---
+
 ## TASK_WANDER_IN_AREA
 
 ```c
 // 0xE054346CA3A0F315 0xC6981FB9
 void TASK_WANDER_IN_AREA(Ped ped, float x, float y, float z, float radius, cs_type(float) int minimalLength, float timeBetweenWalks);
 ```
+
 Makes a ped wander/patrol around the specified area.
 
 The ped will continue to wander after getting distracted, but only if this additional task is temporary, ie. killing a target, after killing the target it will continue to wander around.
@@ -14,6 +16,7 @@ The ped will continue to wander after getting distracted, but only if this addit
 Use `GetIsTaskActive(ped, 222)` to check if the ped is still wandering the area.
 
 ## Parameters
+
 * **ped**: The ped which will wander the area.
 * **x**: The X coordinate.
 * **y**: The Y coordinate

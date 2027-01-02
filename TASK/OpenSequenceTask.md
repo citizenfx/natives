@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## OPEN_SEQUENCE_TASK
 
 ```c
@@ -9,15 +10,17 @@ cs_type(Any) void OPEN_SEQUENCE_TASK(int* taskSequenceId);
 ```
 
 ### NOTE
+
 If this returns 0 that means it failed to get a sequence id.
 
 If you fail to call [`CLOSE_SEQUENCE_TASK`](#_0x39E72BC99E6360CB) and [`CLEAR_SEQUENCE_TASK`](#_0x3841422E9C488D8C) the sequence system can get stuck in a broken state until you restart your client.
 
-
 ## Parameters
+
 * **taskSequenceId**: The reference to bind to, in Lua/JS this will be returned as a value
 
 ## Examples
+
 ```lua
 Citizen.CreateThread(function()
     local animDict = 'timetable@ron@ig_5_p3'
@@ -75,7 +78,7 @@ string animDict = "timetable@ron@ig_5_p3";
 RequestAnimDict(animDict);
 while (!HasAnimDictLoaded(animDict))
 {
-	await BaseScript.Delay(0);
+    await BaseScript.Delay(0);
 }
 
 int ped = PlayerPedId();
@@ -87,8 +90,8 @@ uint hash = Game.GenerateHashASCII("prop_bench_01a");
 int obj = GetClosestObjectOfType(pos.X, pos.Y, pos.Z, 5.0f, hash, false, false, false);
 if (obj == 0)
 {
-	Debug.WriteLine("No valid object within range!");
-	return;
+    Debug.WriteLine("No valid object within range!");
+    return;
 }
 
 Vector3 tgtPos = GetOffsetFromEntityInWorldCoords(obj, 0.0f, -0.7f, 0.0f);

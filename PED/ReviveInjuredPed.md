@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## REVIVE_INJURED_PED
 
 ```c
@@ -15,5 +16,5 @@ This function is well suited there.
 ```
 
 ## Parameters
-* **ped**: 
 
+* **ped**:

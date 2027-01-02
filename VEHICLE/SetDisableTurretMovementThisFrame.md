@@ -2,6 +2,7 @@
 ns: VEHICLE
 aliases: ["0xE615BB7A7752C76A","_SET_DISABLE_TURRET_MOVEMENT"]
 ---
+
 ## _SET_DISABLE_TURRET_MOVEMENT_THIS_FRAME
 
 ```c
@@ -16,5 +17,6 @@ NativeDB Introduced: v1365
 ```
 
 ## Parameters
+
 * **vehicle**:
 * **turretIdx**:

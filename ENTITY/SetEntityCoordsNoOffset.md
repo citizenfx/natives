@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_COORDS_NO_OFFSET
 
 ```c
@@ -11,11 +12,13 @@ void SET_ENTITY_COORDS_NO_OFFSET(Entity entity, float x, float y, float z, BOOL 
 Teleports an entity to specified coordinates directly, with options to maintain certain behaviors post-teleportation.
 
 **Note**:
+
 - This native allows precise placement of entities without the usual adjustments for collision or interaction with the environment that may occur with other teleportation natives.
 - The `keepTasks` and `keepIK` parameters are specifically useful for maintaining the current state of a ped, ensuring actions or animations are not abruptly stopped due to the teleportation.
 - Setting `doWarp` to `false` is useful when simulating continuous movement or when the entity should interact with its immediate surroundings upon arrival.
 
 ## Parameters
+
 * **entity**: The entity to reposition.
 * **x**: X coordinate for the new position.
 * **y**: Y coordinate for the new position.

@@ -1,6 +1,7 @@
 ---
 ns: ENTITY
 ---
+
 ## SET_ENTITY_ALPHA
 
 ```c
@@ -11,6 +12,7 @@ void SET_ENTITY_ALPHA(Entity entity, int alphaLevel, cs_type(int) BOOL skin);
 This native sets the entity's alpha level.
 
 ## Parameters
+
 * **entity**: The entity to change the alpha for.
 * **alphaLevel**: The alpha level ranges from 0 to 255, but changes occur every 20% (every 51).
 * **skin**: Whether or not to change the alpha of the entity's skin.

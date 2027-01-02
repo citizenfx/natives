@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_SHOOT_RATE
 
 ```c
@@ -13,6 +14,6 @@ shootRate 0-1000
 ```
 
 ## Parameters
-* **ped**: 
-* **shootRate**: 
 
+* **ped**:
+* **shootRate**:

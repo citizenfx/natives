@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## HIDE_HUD_AND_RADAR_THIS_FRAME
 
 ```c
@@ -11,4 +12,3 @@ void HIDE_HUD_AND_RADAR_THIS_FRAME();
 ```
 I think this works, but seems to prohibit switching to other weapons (or accessing the weapon wheel)  
 ```
-

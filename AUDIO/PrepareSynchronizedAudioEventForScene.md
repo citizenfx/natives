@@ -1,6 +1,7 @@
 ---
 ns: AUDIO
 ---
+
 ## PREPARE_SYNCHRONIZED_AUDIO_EVENT_FOR_SCENE
 
 ```c
@@ -8,10 +9,11 @@ ns: AUDIO
 BOOL PREPARE_SYNCHRONIZED_AUDIO_EVENT_FOR_SCENE(int sceneId, cs_type(AnyPtr) char* audioEvent);
 ```
 
-
 ## Parameters
+
 * **sceneId**:
 * **audioEvent**:
 
 ## Return value
+
 Returns true if prepared, false otherwise

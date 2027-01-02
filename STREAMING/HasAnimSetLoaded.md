@@ -1,6 +1,7 @@
 ---
 ns: STREAMING
 ---
+
 ## HAS_ANIM_SET_LOADED
 
 ```c
@@ -13,6 +14,7 @@ Gets whether the specified animation set has finished loading. An animation set 
 Animation set and clip set are synonymous. See [`SET_PED_MOVEMENT_CLIPSET`](#_0xAF8A94EDE7712BEF).
 
 ## Parameters
+
 * **animSet**:
 
 ## Return value

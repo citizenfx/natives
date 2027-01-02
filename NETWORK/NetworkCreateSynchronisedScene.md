@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_CREATE_SYNCHRONISED_SCENE
 
 ```c
@@ -12,6 +13,7 @@ Creates a networked synchronized scene.
 Be sure to actually start the scene with [`NETWORK_START_SYNCHRONISED_SCENE`](#_0x9A1B3FCDB36C8697) after you're done adding peds or entities to the scene.
 
 ## Parameters
+
 * **x**: X coord of the scene position (If the scene is for an object, the position should be of the object's coordinates most of the time)
 * **y**: Y coord of the scene position.
 * **z**: Z coord of the scene position.
@@ -26,5 +28,6 @@ Be sure to actually start the scene with [`NETWORK_START_SYNCHRONISED_SCENE`](#_
 * **animSpeed**: Speed of the animation. Default is `1.0`
 
 ## Return value
+
 Returns the network synchronized scene's handle. You can get information regarding the phase, rate etc of this synchronised scene by using local synchronized scene natives (e.g [`GET_SYNCHRONIZED_SCENE_PHASE`](#_0xE4A310B1D7FA73CC)).
 Do note that you need to get the local scene handle from the network scene handle (using [`NETWORK_GET_LOCAL_SCENE_FROM_NETWORK_ID`](#_0x02C40BF885C567B6)) and then pass the returned value to the local synchronized scene info natives.

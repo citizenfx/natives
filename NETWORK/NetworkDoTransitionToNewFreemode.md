@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_DO_TRANSITION_TO_NEW_FREEMODE
 
 ```c
@@ -8,13 +9,13 @@ ns: NETWORK
 BOOL NETWORK_DO_TRANSITION_TO_NEW_FREEMODE(Any* p0, Any* p1, int players, BOOL p3, BOOL p4, BOOL p5);
 ```
 
-
 ## Parameters
-* **p0**: 
-* **p1**: 
-* **players**: 
-* **p3**: 
-* **p4**: 
-* **p5**: 
+
+* **p0**:
+* **p1**:
+* **players**:
+* **p3**:
+* **p4**:
+* **p5**:
 
 ## Return value

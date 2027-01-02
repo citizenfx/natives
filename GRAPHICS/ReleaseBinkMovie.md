@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _RELEASE_BINK_MOVIE
 
 ```c
@@ -13,4 +14,5 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **binkMovie**:

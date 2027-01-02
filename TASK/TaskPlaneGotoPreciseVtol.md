@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## _TASK_PLANE_GOTO_PRECISE_VTOL
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **ped**:
 * **vehicle**:
 * **p2**:

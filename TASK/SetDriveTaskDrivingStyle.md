@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## SET_DRIVE_TASK_DRIVING_STYLE
 
 ```c
@@ -59,6 +60,7 @@ enum eVehicleDrivingFlags
 ```
 
 ## Parameters
+
 * **ped**: The ped to have their driving style set.
 * **drivingStyle**: The driving style (see `eVehicleDrivingFlags`).
 

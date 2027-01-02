@@ -1,7 +1,8 @@
 ---
 ns: NETWORK
-aliases: ["USING_NETWORK_WEAPONTYPE","0xE26CCFF8094D8C74"]
+aliases: ["0xE26CCFF8094D8C74","USING_NETWORK_WEAPONTYPE"]
 ---
+
 ## _0xE26CCFF8094D8C74
 
 ```c
@@ -9,8 +10,8 @@ aliases: ["USING_NETWORK_WEAPONTYPE","0xE26CCFF8094D8C74"]
 BOOL REFRESH_PLAYER_LIST_STATS(int p0);
 ```
 
-
 ## Parameters
-* **p0**: 
+
+* **p0**:
 
 ## Return value

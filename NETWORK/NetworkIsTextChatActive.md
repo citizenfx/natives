@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _NETWORK_IS_TEXT_CHAT_ACTIVE
 
 ```c

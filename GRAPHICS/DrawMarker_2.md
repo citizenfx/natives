@@ -2,6 +2,7 @@
 ns: GRAPHICS
 aliases: ["0xE82728F0DE75D13A"]
 ---
+
 ## _DRAW_MARKER_2
 
 ```c
@@ -14,29 +15,29 @@ NativeDB Added Parameter 26: BOOL p25
 ```
 
 ## Parameters
-* **type**: 
-* **posX**: 
-* **posY**: 
-* **posZ**: 
-* **dirX**: 
-* **dirY**: 
-* **dirZ**: 
-* **rotX**: 
-* **rotY**: 
-* **rotZ**: 
-* **scaleX**: 
-* **scaleY**: 
-* **scaleZ**: 
-* **red**: 
-* **green**: 
-* **blue**: 
-* **alpha**: 
-* **bobUpAndDown**: 
-* **faceCamera**: 
-* **rotationOrder**: 
-* **rotate**: 
-* **textureDict**: 
-* **textureName**: 
-* **drawOnEnts**: 
-* **p24**: 
 
+* **type**:
+* **posX**:
+* **posY**:
+* **posZ**:
+* **dirX**:
+* **dirY**:
+* **dirZ**:
+* **rotX**:
+* **rotY**:
+* **rotZ**:
+* **scaleX**:
+* **scaleY**:
+* **scaleZ**:
+* **red**:
+* **green**:
+* **blue**:
+* **alpha**:
+* **bobUpAndDown**:
+* **faceCamera**:
+* **rotationOrder**:
+* **rotate**:
+* **textureDict**:
+* **textureName**:
+* **drawOnEnts**:
+* **p24**:

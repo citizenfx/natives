@@ -2,6 +2,7 @@
 ns: MISC
 aliases: ["_GET_PREV_WEATHER_TYPE"]
 ---
+
 ## GET_PREV_WEATHER_TYPE_HASH_NAME
 
 ```c

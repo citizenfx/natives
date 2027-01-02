@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_VEHICLE_DOORS_SHUT
 
 ```c
@@ -13,6 +14,6 @@ Closes all doors of a vehicle:
 ```
 
 ## Parameters
-* **vehicle**: 
-* **closeInstantly**: 
 
+* **vehicle**:
+* **closeInstantly**:

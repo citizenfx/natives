@@ -1,6 +1,7 @@
 ---
 ns: PHYSICS
 ---
+
 ## DELETE_ROPE
 
 ```c
@@ -15,4 +16,5 @@ You should check if the rope exists before trying to delete it, see [DOES_ROPE_E
 For an example on how to use this native please refer to [ADD_ROPE](#_0xE832D760399EB220)
 
 ## Parameters
+
 * **ropeId**: The handle of the rope to delete

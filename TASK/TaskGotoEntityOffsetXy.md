@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GOTO_ENTITY_OFFSET_XY
 
 ```c
@@ -11,6 +12,7 @@ void TASK_GOTO_ENTITY_OFFSET_XY(Ped ped, Entity entity, int duration, float targ
 Instructs the ped to go to the entity with the given offset.
 
 ## Parameters
+
 * **ped**: The ped handle
 * **entity**: The target entity handle
 * **duration**: The duration in seconds or -1 for forever

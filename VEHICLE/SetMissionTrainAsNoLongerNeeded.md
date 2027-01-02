@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## SET_MISSION_TRAIN_AS_NO_LONGER_NEEDED
 
 ```c
@@ -13,6 +14,6 @@ p1 is always 0
 ```
 
 ## Parameters
-* **train**: 
-* **p1**: 
 
+* **train**:
+* **p1**:

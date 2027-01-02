@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## NETWORK_RESURRECT_LOCAL_PLAYER
 
 ```c
@@ -91,15 +92,16 @@ enum eSpawnReason {
 ```
 
 ### Added parameters
+
 * **bUnpauseRenderPhases**: This boolean parameter will unpause the render phases when set to `true`.
 * **iSpawnLocation**: This integer parameter sets the player's spawn location metric for telemetry. See `ePlayerSpawnLocation` enum.
 * **iSpawnReason**: This integer parameter sets the player's spawn reason metric for telemetry. See `eSpawnReason` enum.
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **heading**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **heading**:
 * **nInvincibilityTime**: This is the length of time in milliseconds that the player will be invincible for after resurrection.
 * **bLeaveDeadPed**: Leaves the dead ped behind when resurrecting.
-

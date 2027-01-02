@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## GET_DEFAULT_SCRIPT_RENDERTARGET_RENDER_ID
 
 ```c

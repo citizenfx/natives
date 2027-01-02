@@ -1,6 +1,7 @@
 ---
 ns: PATHFIND
 ---
+
 ## GET_CLOSEST_MAJOR_VEHICLE_NODE
 
 ```c
@@ -11,6 +12,7 @@ BOOL GET_CLOSEST_MAJOR_VEHICLE_NODE(float x, float y, float z, Vector3* outPosit
 Same as [`GET_CLOSEST_VEHICLE_NODE`](#_0x240A18690AE96513), but with the node flag `GCNF_INCLUDE_SWITCHED_OFF_NODES` set.
 
 ## Parameters
+
 * **x**: X coordinate
 * **y**: Y coordinate
 * **z**: Z coordinate
@@ -19,4 +21,5 @@ Same as [`GET_CLOSEST_VEHICLE_NODE`](#_0x240A18690AE96513), but with the node fl
 * **zTolerance**: How far apart the Z coords have to be before `zMeasureMult` kicks in
 
 ## Return value
+
 Returns the closest major vehicle node.

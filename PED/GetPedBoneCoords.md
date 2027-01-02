@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## GET_PED_BONE_COORDS
 
 ```c
@@ -18,10 +19,11 @@ offsetZ: The Z-component of the offset to add to the position relative to the bo
 ```
 
 ## Parameters
-* **ped**: 
-* **boneId**: 
-* **offsetX**: 
-* **offsetY**: 
-* **offsetZ**: 
+
+* **ped**:
+* **boneId**:
+* **offsetX**:
+* **offsetY**:
+* **offsetZ**:
 
 ## Return value

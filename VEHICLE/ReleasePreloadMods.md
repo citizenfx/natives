@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## RELEASE_PRELOAD_MODS
 
 ```c
@@ -8,7 +9,6 @@ ns: VEHICLE
 void RELEASE_PRELOAD_MODS(Vehicle vehicle);
 ```
 
-
 ## Parameters
-* **vehicle**: 
 
+* **vehicle**:

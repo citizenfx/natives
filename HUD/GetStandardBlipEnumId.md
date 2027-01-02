@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x4A9923385BDB9DAD","_GET_LEVEL_BLIP_SPRITE"]
 ---
+
 ## GET_STANDARD_BLIP_ENUM_ID
 
 ```c

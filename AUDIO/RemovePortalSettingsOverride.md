@@ -2,6 +2,7 @@
 ns: AUDIO
 aliases: ["0xB4BBFD9CD8B3922B"]
 ---
+
 ## REMOVE_PORTAL_SETTINGS_OVERRIDE
 
 ```c
@@ -21,4 +22,5 @@ void REMOVE_PORTAL_SETTINGS_OVERRIDE(char* portalSettingsName);
 For events like cars driving through windows, allows script to unocclude that window
 
 ## Parameters
+
 * **portalSettingsName**:

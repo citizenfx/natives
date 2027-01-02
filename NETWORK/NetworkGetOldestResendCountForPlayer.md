@@ -1,6 +1,7 @@
 ---
 ns: NETWORK
 ---
+
 ## _NETWORK_GET_OLDEST_RESEND_COUNT_FOR_PLAYER
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v323
 ```
 
 ## Parameters
+
 * **player**:

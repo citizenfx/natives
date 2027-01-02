@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_TRAIN_CARRIAGE
 
 ```c
@@ -13,7 +14,8 @@ Corrected p1. it's basically the 'carriage/trailer number'. So if the train has 
 ```
 
 ## Parameters
-* **train**: 
-* **trailerNumber**: 
+
+* **train**:
+* **trailerNumber**:
 
 ## Return value

@@ -2,6 +2,7 @@
 ns: NETWORK
 aliases: ["0x299EF3C576773506"]
 ---
+
 ## UGC_HAS_MODIFY_FINISHED
 
 ```c

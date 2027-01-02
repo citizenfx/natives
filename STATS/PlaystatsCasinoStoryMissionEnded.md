@@ -1,6 +1,7 @@
 ---
 ns: STATS
 ---
+
 ## _PLAYSTATS_CASINO_STORY_MISSION_ENDED
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:

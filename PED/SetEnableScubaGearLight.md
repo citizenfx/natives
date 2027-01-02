@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## _SET_ENABLE_SCUBA_GEAR_LIGHT
 
 ```c
@@ -13,5 +14,6 @@ NativeDB Introduced: v1493
 ```
 
 ## Parameters
+
 * **ped**:
 * **toggle**:

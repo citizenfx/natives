@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_GOTO_ENTITY_OFFSET
 
 ```c
@@ -18,6 +19,7 @@ enum eSeekEntityOffsetFlags {
 ```
 
 ## Parameters
+
 * **ped**: The ped handle
 * **entity**: The target entity handle
 * **duration**: The duration in seconds or -1 for forever

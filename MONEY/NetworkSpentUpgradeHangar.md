@@ -1,6 +1,7 @@
 ---
 ns: MONEY
 ---
+
 ## _NETWORK_SPENT_UPGRADE_HANGAR
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1180
 ```
 
 ## Parameters
+
 * **p0**:
 * **p1**:
 * **p2**:

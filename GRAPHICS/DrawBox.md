@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## DRAW_BOX
 
 ```c
@@ -14,8 +15,8 @@ This native draws a box between two vectors in the game world. It is typically u
 NativeDB Introduced: v323
 ```
 
-
 ## Parameters
+
 * **x1**: The x-coordinate of the first corner of the box.
 * **y1**: The y-coordinate of the first corner of the box.
 * **z1**: The z-coordinate of the first corner of the box.

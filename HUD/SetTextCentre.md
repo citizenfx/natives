@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_CENTRE
 
 ```c
@@ -8,7 +9,6 @@ ns: HUD
 void SET_TEXT_CENTRE(BOOL align);
 ```
 
-
 ## Parameters
-* **align**: 
 
+* **align**:

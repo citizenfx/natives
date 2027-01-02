@@ -1,6 +1,7 @@
 ---
 ns: TASK
 ---
+
 ## TASK_SET_DECISION_MAKER
 
 ```c
@@ -13,6 +14,6 @@ p1 is always GET_HASH_KEY("empty") in scripts, for the rare times this is used
 ```
 
 ## Parameters
-* **ped**: 
-* **p1**: 
 
+* **ped**:
+* **p1**:

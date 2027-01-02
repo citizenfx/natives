@@ -1,6 +1,7 @@
 ---
 ns: HUD
 ---
+
 ## SET_TEXT_RIGHT_JUSTIFY
 
 ```c
@@ -8,7 +9,6 @@ ns: HUD
 void SET_TEXT_RIGHT_JUSTIFY(BOOL toggle);
 ```
 
-
 ## Parameters
-* **toggle**: 
 
+* **toggle**:

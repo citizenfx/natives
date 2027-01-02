@@ -1,6 +1,7 @@
 ---
 ns: PLAYER
 ---
+
 ## SET_ALL_RANDOM_PEDS_FLEE_THIS_FRAME
 
 ```c
@@ -8,7 +9,6 @@ ns: PLAYER
 void SET_ALL_RANDOM_PEDS_FLEE_THIS_FRAME(Player player);
 ```
 
-
 ## Parameters
-* **player**: 
 
+* **player**:

@@ -1,6 +1,7 @@
 ---
 ns: GRAPHICS
 ---
+
 ## _GET_BINK_MOVIE_TIME
 
 ```c
@@ -15,4 +16,5 @@ NativeDB Introduced: v1734
 ```
 
 ## Parameters
+
 * **binkMovie**:

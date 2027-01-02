@@ -1,6 +1,7 @@
 ---
 ns: VEHICLE
 ---
+
 ## GET_RANDOM_VEHICLE_IN_SPHERE
 
 ```c
@@ -19,11 +20,12 @@ flags: The bitwise flags that modifies the behaviour of this function.
 ```
 
 ## Parameters
-* **x**: 
-* **y**: 
-* **z**: 
-* **radius**: 
-* **modelHash**: 
-* **flags**: 
+
+* **x**:
+* **y**:
+* **z**:
+* **radius**:
+* **modelHash**:
+* **flags**:
 
 ## Return value

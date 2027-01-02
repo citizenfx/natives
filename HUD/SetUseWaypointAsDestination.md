@@ -2,6 +2,7 @@
 ns: HUD
 aliases: ["0x6CDD58146A436083"]
 ---
+
 ## _SET_USE_WAYPOINT_AS_DESTINATION
 
 ```c
@@ -21,5 +22,5 @@ Name guess:
 -->
 
 ## Parameters
-* **toggle**: `true` to show 'Destination', `false` to show 'Waypoint' (the default)
 
+* **toggle**: `true` to show 'Destination', `false` to show 'Waypoint' (the default)

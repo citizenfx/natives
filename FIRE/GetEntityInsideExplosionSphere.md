@@ -1,6 +1,7 @@
 ---
 ns: FIRE
 ---
+
 ## _GET_ENTITY_INSIDE_EXPLOSION_SPHERE
 
 ```c
@@ -13,6 +14,7 @@ NativeDB Introduced: v1290
 ```
 
 ## Parameters
+
 * **explosionType**:
 * **x**:
 * **y**:

@@ -1,6 +1,7 @@
 ---
 ns: MISC
 ---
+
 ## DISPLAY_ONSCREEN_KEYBOARD
 
 ```c
@@ -24,6 +25,7 @@ enum eKeyboardType
 ```
 
 ## Parameters
+
 * **keyboardType**: See the list above. Default is `0`.
 * **windowTitle**: Text label for the title of the box.
 * **description**: Has no use on PC.
@@ -33,8 +35,8 @@ enum eKeyboardType
 * **defaultConcat3**:
 * **maxInputLength**: Max number of characters that can be typed (2 - 256).
 
-
 ## Examples
+
 ```lua
 AddTextEntry("my_input_title", "Enter something cool:")
 

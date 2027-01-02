@@ -1,6 +1,7 @@
 ---
 ns: PED
 ---
+
 ## SET_PED_RANDOM_PROPS
 
 ```c
@@ -9,4 +10,5 @@ void SET_PED_RANDOM_PROPS(Ped ped);
 ```
 
 ## Parameters
+
 * **ped**: The ped handle.
